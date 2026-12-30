@@ -1,0 +1,1572 @@
+{
+  "game/monDB.xml::mon_disp::Blobby": {
+    "en": "Blobby",
+    "ua": "Блоббі",
+    "ctx": "monster displayName (internal=Blobby)"
+  },
+  "game/monDB.xml::mon_info::Blobby": {
+    "en": "It's a blob of animated slime,\npossibly from an adventurer's armpit.",
+    "ua": "Згусток живого слизу,\nможливо, з-під пахви якогось шукача пригод.",
+    "ctx": "monster description (Blobby)"
+  },
+  "game/monDB.xml::submon_disp::Blobby::Electroblobby": {
+    "en": "Electroblobby",
+    "ua": "Електроблоббі",
+    "ctx": "variant monster displayName (parent=Blobby)"
+  },
+  "game/monDB.xml::submon_info::Blobby::Electroblobby": {
+    "en": "If you thought this was just a regular blob of animated slime then you're in for a shock.",
+    "ua": "Якщо ви думали, що це звичайнісінький згусток живого слизу, то на вас чекає справжній шок.",
+    "ctx": "variant monster description (Electroblobby)"
+  },
+  "game/monDB.xml::submon_disp::Blobby::Kleptoblobby": {
+    "en": "Kleptoblobby",
+    "ua": "Клептоблоббі",
+    "ctx": "variant monster displayName (parent=Blobby)"
+  },
+  "game/monDB.xml::submon_info::Blobby::Kleptoblobby": {
+    "en": "The kleptoblobby likes to get ahold of everything it can get its hands(?) on.",
+    "ua": "Клептоблоббі обожнює хапати все, до чого тільки дотягнуться його руки(?).",
+    "ctx": "variant monster description (Kleptoblobby)"
+  },
+  "game/monDB.xml::submon_disp::Blobby::Toxiblobby": {
+    "en": "Toxiblobby",
+    "ua": "Токсиблоббі",
+    "ctx": "variant monster displayName (parent=Blobby)"
+  },
+  "game/monDB.xml::submon_info::Blobby::Toxiblobby": {
+    "en": "It's a particularly revolting blob of animated slime.",
+    "ua": "Особливо огидний згусток живого слизу.",
+    "ctx": "variant monster description (Toxiblobby)"
+  },
+  "game/monDB.xml::submon_disp::Blobby::Sanguiblobby": {
+    "en": "Sanguiblobby",
+    "ua": "Сангвіблоббі",
+    "ctx": "variant monster displayName (parent=Blobby)"
+  },
+  "game/monDB.xml::submon_info::Blobby::Sanguiblobby": {
+    "en": "It's a very tough blob of animated slime, the sort of which collects around the drainpipes of gym showers.",
+    "ua": "Надзвичайно живучий згусток живого слизу — приблизно такий самий, що збирається біля зливів у душових спортзалів.",
+    "ctx": "variant monster description (Sanguiblobby)"
+  },
+  "game/monDB.xml::submon_disp::Blobby::Thermoblobby": {
+    "en": "Thermoblobby",
+    "ua": "Термоблоббі",
+    "ctx": "variant monster displayName (parent=Blobby)"
+  },
+  "game/monDB.xml::submon_info::Blobby::Thermoblobby": {
+    "en": "It's a very hot blob of animated slime.",
+    "ua": "Дуже гарячий згусток живого слизу.",
+    "ctx": "variant monster description (Thermoblobby)"
+  },
+  "game/monDB.xml::submon_disp::Blobby::Blob of Corruption": {
+    "en": "Blob of Corruption",
+    "ua": "Згусток скверни",
+    "ctx": "variant monster displayName (parent=Blobby)"
+  },
+  "game/monDB.xml::submon_info::Blobby::Blob of Corruption": {
+    "en": "It's a blob of death and despair, in slime form. It has a corrupting effect on any weapons and armour it touches.",
+    "ua": "Згусток смерті й відчаю у формі слизу. Псує скверною будь-яку зброю та броню, яких торкнеться.",
+    "ctx": "variant monster description (Blob of Corruption)"
+  },
+  "game/monDB.xml::submon_disp::Blobby::Animated Oil": {
+    "en": "Petrolblobby",
+    "ua": "Нафтоблоббі",
+    "ctx": "variant monster displayName (parent=Blobby)"
+  },
+  "game/monDB.xml::submon_info::Blobby::Animated Oil": {
+    "en": "It's an oily blob of animated slime.",
+    "ua": "Масний нафтовий згусток живого слизу.",
+    "ctx": "variant monster description (Petrolblobby)"
+  },
+  "game/monDB.xml::submon_disp::Blobby::Animate Blood": {
+    "en": "Your Sanguiblobby",
+    "ua": "Ваш Сангвіблоббі",
+    "ctx": "variant monster displayName (parent=Blobby)"
+  },
+  "game/monDB.xml::submon_info::Blobby::Animate Blood": {
+    "en": "It's a very tough blob of animated slime, the sort of which collects around the drainpipes of gym showers.",
+    "ua": "Надзвичайно живучий згусток живого слизу — приблизно такий самий, що збирається біля зливів у душових спортзалів.",
+    "ctx": "variant monster description (Your Sanguiblobby)"
+  },
+  "game/monDB.xml::submon_disp::Blobby::Summon Slime": {
+    "en": "Summoned Slime",
+    "ua": "Прикликаний слиз",
+    "ctx": "variant monster displayName (parent=Blobby)"
+  },
+  "game/monDB.xml::submon_info::Blobby::Summon Slime": {
+    "en": "Your very own slime. Sometimes drops clouds of toxic spores.",
+    "ua": "Ваш власний ручний слиз. Іноді випускає хмари отруйних спор.",
+    "ctx": "variant monster description (Summoned Slime)"
+  },
+  "game/monDB.xml::mon_disp::Diggle": {
+    "en": "Diggle",
+    "ua": "Діггл",
+    "ctx": "monster displayName (internal=Diggle)"
+  },
+  "game/monDB.xml::mon_info::Diggle": {
+    "en": "A strange little bird-thing that tunnels through walls with its odd, rubbery nasal appliance.",
+    "ua": "Дивненьке птахоподібне створіння, що прориває тунелі крізь стіни за допомогою свого чудернацького гумового носового придатка.",
+    "ctx": "monster description (Diggle)"
+  },
+  "game/monDB.xml::submon_disp::Diggle::Sickly Diggle": {
+    "en": "Sickly Diggle",
+    "ua": "Хворобливий діггл",
+    "ctx": "variant monster displayName (parent=Diggle)"
+  },
+  "game/monDB.xml::submon_info::Diggle::Sickly Diggle": {
+    "en": "A strange little bird-thing that tunnels through walls with its odd, rubbery nasal appliance. This one looks like it has some kind of disease.",
+    "ua": "Дивненьке птахоподібне створіння, що прориває тунелі крізь стіни за допомогою свого чудернацького гумового носового придатка. Цей має вигляд, наче підхопив якусь болячку.",
+    "ctx": "variant monster description (Sickly Diggle)"
+  },
+  "game/monDB.xml::submon_disp::Diggle::Enraged Diggle": {
+    "en": "Enraged Diggle",
+    "ua": "Розлючений діггл",
+    "ctx": "variant monster displayName (parent=Diggle)"
+  },
+  "game/monDB.xml::submon_info::Diggle::Enraged Diggle": {
+    "en": "A strange little bird-thing that tunnels through walls with its odd, rubbery nasal appliance. This one looks really mad.",
+    "ua": "Дивненьке птахоподібне створіння, що прориває тунелі крізь стіни за допомогою свого чудернацького гумового носового придатка. Цей, схоже, страшенно розлючений.",
+    "ctx": "variant monster description (Enraged Diggle)"
+  },
+  "game/monDB.xml::submon_disp::Diggle::Arch Diggle": {
+    "en": "Arch Diggle",
+    "ua": "Архідіггл",
+    "ctx": "variant monster displayName (parent=Diggle)"
+  },
+  "game/monDB.xml::submon_info::Diggle::Arch Diggle": {
+    "en": "The secret leaders of Diggle society. (Such as it is.)",
+    "ua": "Таємні ватажки дігглівського суспільства. (Ну, яке вже там є.)",
+    "ctx": "variant monster description (Arch Diggle)"
+  },
+  "game/monDB.xml::submon_disp::Diggle::Diggle Commando": {
+    "en": "Diggle Commando",
+    "ua": "Діггл-командос",
+    "ctx": "variant monster displayName (parent=Diggle)"
+  },
+  "game/monDB.xml::submon_info::Diggle::Diggle Commando": {
+    "en": "The fearsome Diggle Commando sneaks through the dungeons, being all it can be.",
+    "ua": "Грізний діггл-командос крадеться підземеллями, стаючи найкращою версією себе.",
+    "ctx": "variant monster description (Diggle Commando)"
+  },
+  "game/monDB.xml::submon_disp::Diggle::Hungry Diggle": {
+    "en": "Hungry Diggle",
+    "ua": "Голодний діггл",
+    "ctx": "variant monster displayName (parent=Diggle)"
+  },
+  "game/monDB.xml::submon_info::Diggle::Hungry Diggle": {
+    "en": "It's so hungry. So very, VERY hungry.",
+    "ua": "Він такий голодний. Такий страшенно, НЕЙМОВІРНО голодний.",
+    "ctx": "variant monster description (Hungry Diggle)"
+  },
+  "game/monDB.xml::submon_disp::Diggle::Thirsty Diggle": {
+    "en": "Thirsty Diggle",
+    "ua": "Спраглий діггл",
+    "ctx": "variant monster displayName (parent=Diggle)"
+  },
+  "game/monDB.xml::submon_info::Diggle::Thirsty Diggle": {
+    "en": "It hatesh you sho much... *hic*",
+    "ua": "Він ненавидитьш тебе ш-страшенно... *гик*",
+    "ctx": "variant monster description (Thirsty Diggle)"
+  },
+  "game/monDB.xml::submon_disp::Diggle::Trained Hunting Diggle": {
+    "en": "Trained Hunting Diggle",
+    "ua": "Вишколений мисливський діггл",
+    "ctx": "variant monster displayName (parent=Diggle)"
+  },
+  "game/monDB.xml::submon_info::Diggle::Trained Hunting Diggle": {
+    "en": "A strange little bird-thing that tunnels through walls with its odd, rubbery nasal appliance. This one has been trained to hunt with absolute loyalty. Well, some loyalty. Mostly.",
+    "ua": "Дивненьке птахоподібне створіння, що прориває тунелі крізь стіни за допомогою свого чудернацького гумового носового придатка. Цього навчили полювати з абсолютною відданістю. Ну, певною відданістю. Переважно.",
+    "ctx": "variant monster description (Trained Hunting Diggle)"
+  },
+  "game/monDB.xml::submon_disp::Diggle::Impish Diggle": {
+    "en": "Impish Diggle",
+    "ua": "Діггл-бісеня",
+    "ctx": "variant monster displayName (parent=Diggle)"
+  },
+  "game/monDB.xml::submon_info::Diggle::Impish Diggle": {
+    "en": "An infernal little diggle, burning with infernal little diggle rage.",
+    "ua": "Пекельний маленький діггл, що палає пекельною маленькою дігглівською люттю.",
+    "ctx": "variant monster description (Impish Diggle)"
+  },
+  "game/monDB.xml::submon_disp::Diggle::Siegfried": {
+    "en": "Siegfried",
+    "ua": "Зіґфрід",
+    "ctx": "variant monster displayName (parent=Diggle)"
+  },
+  "game/monDB.xml::submon_info::Diggle::Siegfried": {
+    "en": "Trapped in Diggle form, he wanders the Dungeons looking for revenge.",
+    "ua": "Ув'язнений у подобі діггла, він блукає Підземеллями в пошуках помсти.",
+    "ctx": "variant monster description (Siegfried)"
+  },
+  "game/monDB.xml::mon_disp::Octo": {
+    "en": "Octo",
+    "ua": "Окто",
+    "ctx": "monster displayName (internal=Octo)"
+  },
+  "game/monDB.xml::mon_info::Octo": {
+    "en": "Spell-casting cephalopods with a\ntaste for human brains. Make\ncalamari out of them.",
+    "ua": "Головоногі чаклуни з витонченим\nсмаком до людських мізків.\nЗробіть із них кільця кальмарів.",
+    "ctx": "monster description (Octo)"
+  },
+  "game/monDB.xml::submon_disp::Octo::Molluscus": {
+    "en": "Molluscus",
+    "ua": "Молюскус",
+    "ctx": "variant monster displayName (parent=Octo)"
+  },
+  "game/monDB.xml::submon_info::Octo::Molluscus": {
+    "en": "A wizard who sought too greedily for magical power. Transformed into a cephalopod, he vainly seeks a cure for his curse.",
+    "ua": "Чарівник, який надто пожадливо прагнув магічної могутності. Перетворений на головоногого, він марно шукає ліки від свого прокляття.",
+    "ctx": "variant monster description (Molluscus)"
+  },
+  "game/monDB.xml::mon_disp::Zomby": {
+    "en": "Zomby",
+    "ua": "Зомбі",
+    "ctx": "monster displayName (internal=Zomby)"
+  },
+  "game/monDB.xml::mon_info::Zomby": {
+    "en": "The remains of one of your predecessors, restored to life by the evil magic of Lord Dredmor and sent out to kill more adventurers.",
+    "ua": "Рештки одного з ваших попередників, повернуті до життя лихою магією Лорда Дредмора й відправлені вбивати нових шукачів пригод.",
+    "ctx": "monster description (Zomby)"
+  },
+  "game/monDB.xml::mon_disp::Deth": {
+    "en": "Deth",
+    "ua": "Смерть",
+    "ctx": "monster displayName (internal=Deth)"
+  },
+  "game/monDB.xml::mon_info::Deth": {
+    "en": "A terrifying phantasmal reaper with a menacing scythe.",
+    "ua": "Жахливий примарний жнець із грізною косою.",
+    "ctx": "monster description (Deth)"
+  },
+  "game/monDB.xml::submon_disp::Deth::Megadeth": {
+    "en": "Megadeth",
+    "ua": "Мегадет",
+    "ctx": "variant monster displayName (parent=Deth)"
+  },
+  "game/monDB.xml::submon_info::Deth::Megadeth": {
+    "en": "A terrifying phantasmal reaper with a menacing scythe and a couple of missing umlauts.",
+    "ua": "Жахливий примарний жнець із грізною косою та парою втрачених умлаутів.",
+    "ctx": "variant monster description (Megadeth)"
+  },
+  "game/monDB.xml::submon_disp::Deth::Red Deth": {
+    "en": "Red Deth",
+    "ua": "Червона Смерть",
+    "ctx": "variant monster displayName (parent=Deth)"
+  },
+  "game/monDB.xml::submon_info::Deth::Red Deth": {
+    "en": "All shall know the darkness of the tomb!",
+    "ua": "Усі пізнають морок гробниці!",
+    "ctx": "variant monster description (Red Deth)"
+  },
+  "game/monDB.xml::mon_disp::Djinn": {
+    "en": "Djinn",
+    "ua": "Джин",
+    "ctx": "monster displayName (internal=Djinn)"
+  },
+  "game/monDB.xml::mon_info::Djinn": {
+    "en": "The Djinns like to inhabit small, attractive glass vessels, like gin bottles, because they think it's slimming.",
+    "ua": "Джини полюбляють оселятися в маленьких привабливих скляних посудинах, на кшталт пляшок з-під джину, бо вважають, що це робить їх стрункішими.",
+    "ctx": "monster description (Djinn)"
+  },
+  "game/monDB.xml::submon_disp::Djinn::Djinn Fizz": {
+    "en": "Djinn Fizz",
+    "ua": "Джин-фіз",
+    "ctx": "variant monster displayName (parent=Djinn)"
+  },
+  "game/monDB.xml::submon_info::Djinn::Djinn Fizz": {
+    "en": "The Djinn Fizz likes to blow things up. It's not a complicated thinker.",
+    "ua": "Джин-фіз обожнює все підривати. Великою глибиною думки він не вирізняється.",
+    "ctx": "variant monster description (Djinn Fizz)"
+  },
+  "game/monDB.xml::mon_disp::s1Djinn": {
+    "en": "Djinn",
+    "ua": "Джин",
+    "ctx": "monster displayName (internal=s1Djinn)"
+  },
+  "game/monDB.xml::mon_info::s1Djinn": {
+    "en": "The Djinn likes to inhabit small, attractive glass vessels, like gin bottles, because they think it's slimming.",
+    "ua": "Джин полюбляє оселятися в маленьких привабливих скляних посудинах, на кшталт пляшок з-під джину, бо вважає, що це робить його стрункішим.",
+    "ctx": "monster description (Djinn)"
+  },
+  "game/monDB.xml::mon_disp::Batty": {
+    "en": "Batty",
+    "ua": "Кажан",
+    "ctx": "monster displayName (internal=Batty)"
+  },
+  "game/monDB.xml::mon_info::Batty": {
+    "en": "It's a bat! It flaps! It has teeth.",
+    "ua": "Це кажан! Він махає крилами! У нього є зуби.",
+    "ctx": "monster description (Batty)"
+  },
+  "game/monDB.xml::submon_disp::Batty::Lil Batty": {
+    "en": "Lil Batty",
+    "ua": "Кажанчик",
+    "ctx": "variant monster displayName (parent=Batty)"
+  },
+  "game/monDB.xml::submon_info::Batty::Lil Batty": {
+    "en": "It's a bat! It flaps! It has teeth.",
+    "ua": "Це кажан! Він махає крилами! У нього є зуби.",
+    "ctx": "variant monster description (Lil Batty)"
+  },
+  "game/monDB.xml::submon_disp::Batty::Blink Batty": {
+    "en": "Blink Batty",
+    "ua": "Мерехтливий кажан",
+    "ctx": "variant monster displayName (parent=Batty)"
+  },
+  "game/monDB.xml::submon_info::Batty::Blink Batty": {
+    "en": "It's a bat! It flaps! It has teeth. This one randomly teleports when the mood takes it.",
+    "ua": "Це кажан! Він махає крилами! У нього є зуби. А ще цей випадково телепортується, коли на нього знайде настрій.",
+    "ctx": "variant monster description (Blink Batty)"
+  },
+  "game/monDB.xml::mon_disp::Thrusty": {
+    "en": "Thrusty",
+    "ua": "Штрикун",
+    "ctx": "monster displayName (internal=Thrusty)"
+  },
+  "game/monDB.xml::mon_info::Thrusty": {
+    "en": "These are Thrusties. They love to thrust; in thrust they trust, and thrust they must.",
+    "ua": "Це Штрикуни. Вони обожнюють штрикати; штрик — їхня віра, штрик — їхня доля, штрикати мусять вони мимоволі.",
+    "ctx": "monster description (Thrusty)"
+  },
+  "game/monDB.xml::submon_disp::Thrusty::Creep-Creep": {
+    "en": "Creep-Creep",
+    "ua": "Липун-Набрида",
+    "ctx": "variant monster displayName (parent=Thrusty)"
+  },
+  "game/monDB.xml::submon_info::Thrusty::Creep-Creep": {
+    "en": "The Creep-Creep wanders through the Dungeon, not taking a hint.",
+    "ua": "Липун-Набрида блукає Підземеллям, геть не розуміючи натяків.",
+    "ctx": "variant monster description (Creep-Creep)"
+  },
+  "game/monDB.xml::mon_disp::Pumpkinn": {
+    "en": "Pumpkinn",
+    "ua": "Гарбузян",
+    "ctx": "monster displayName (internal=Pumpkinn)"
+  },
+  "game/monDB.xml::mon_info::Pumpkinn": {
+    "en": "A misanthropic jack-o-lantern\non a scarecrow's body.",
+    "ua": "Мізантропічний ліхтар Джека\nна тілі городнього опудала.",
+    "ctx": "monster description (Pumpkinn)"
+  },
+  "game/monDB.xml::submon_disp::Pumpkinn::The Great Pumpkinn": {
+    "en": "The Great Pumpkinn",
+    "ua": "Великий Гарбузян",
+    "ctx": "variant monster displayName (parent=Pumpkinn)"
+  },
+  "game/monDB.xml::submon_info::Pumpkinn::The Great Pumpkinn": {
+    "en": "Do not question its existence! All shall tremble and fall!",
+    "ua": "Не смій сумніватися в його існуванні! Усі затремтять і впадуть ниць!",
+    "ctx": "variant monster description (The Great Pumpkinn)"
+  },
+  "game/monDB.xml::submon_disp::Pumpkinn::Rotten Pumpkinn": {
+    "en": "Rotten Pumpkinn",
+    "ua": "Гнилий Гарбузян",
+    "ctx": "variant monster displayName (parent=Pumpkinn)"
+  },
+  "game/monDB.xml::submon_info::Pumpkinn::Rotten Pumpkinn": {
+    "en": "Something has gone terribly wrong deep inside this vegetative horror.",
+    "ua": "Глибоко всередині цього овочевого жахіття щось пішло страшенно не так.",
+    "ctx": "variant monster description (Rotten Pumpkinn)"
+  },
+  "game/monDB.xml::mon_disp::Eely": {
+    "en": "Eely",
+    "ua": "Вугор",
+    "ctx": "monster displayName (internal=Eely)"
+  },
+  "game/monDB.xml::mon_info::Eely": {
+    "en": "A vicious, man-eating creature from the deep. How it wound up in the Dungeon is anyone's guess.",
+    "ua": "Люта хижа істота з морських глибин. Як вона взагалі опинилася в Підземеллі — ніхто й гадки не має.",
+    "ctx": "monster description (Eely)"
+  },
+  "game/monDB.xml::submon_disp::Eely::Lava Eely": {
+    "en": "Lava Eely",
+    "ua": "Лавовий вугор",
+    "ctx": "variant monster displayName (parent=Eely)"
+  },
+  "game/monDB.xml::mon_disp::Witchy": {
+    "en": "Witchy",
+    "ua": "Знахар",
+    "ctx": "monster displayName (internal=Witchy)"
+  },
+  "game/monDB.xml::mon_info::Witchy": {
+    "en": "A mysterious tribal shaman in a giant wooden mask. Beware of his terrifying curses!",
+    "ua": "Таємничий племінний шаман у величезній дерев'яній масці. Стережіться його жахливих проклять!",
+    "ctx": "monster description (Witchy)"
+  },
+  "game/monDB.xml::submon_disp::Witchy::Monstrous Mask": {
+    "en": "Monstrous Mask",
+    "ua": "Жахлива Маска",
+    "ctx": "variant monster displayName (parent=Witchy)"
+  },
+  "game/monDB.xml::submon_info::Witchy::Monstrous Mask": {
+    "en": "A dark enchanter who hides behind an enormous wooden mask. Beware of his dire magic!",
+    "ua": "Темний чародій, що ховається за велетенською дерев'яною маскою. Стережіться його лихої магії!",
+    "ctx": "variant monster description (Monstrous Mask)"
+  },
+  "game/monDB.xml::submon_disp::Witchy::The Masked Marvel": {
+    "en": "The Masked Marvel",
+    "ua": "Диво в Масці",
+    "ctx": "variant monster displayName (parent=Witchy)"
+  },
+  "game/monDB.xml::submon_info::Witchy::The Masked Marvel": {
+    "en": "Who is this mysterious stranger behind the mask - and why is he such a nuisance?",
+    "ua": "Хто ж цей загадковий незнайомець під маскою — і чому він такий докучливий?",
+    "ctx": "variant monster description (The Masked Marvel)"
+  },
+  "game/monDB.xml::submon_disp::Witchy::Voodoo Joe": {
+    "en": "Voodoo Joe",
+    "ua": "Вуду-Джо",
+    "ctx": "variant monster displayName (parent=Witchy)"
+  },
+  "game/monDB.xml::submon_info::Witchy::Voodoo Joe": {
+    "en": "He does that Voodoo that you do so well.",
+    "ua": "Він творить те саме вуду, яке й у вас так вправно виходить.",
+    "ctx": "variant monster description (Voodoo Joe)"
+  },
+  "game/monDB.xml::mon_disp::Swarmy": {
+    "en": "Swarmy",
+    "ua": "Рояк",
+    "ctx": "monster displayName (internal=Swarmy)"
+  },
+  "game/monDB.xml::mon_info::Swarmy": {
+    "en": "As the name implies, they travel in swarms. Brutal, adventurer-destroying swarms.",
+    "ua": "Як підказує назва, вони пересуваються роями. Жорстокими роями, що нищать шукачів пригод.",
+    "ctx": "monster description (Swarmy)"
+  },
+  "game/monDB.xml::submon_disp::Swarmy::Demonic Denizen": {
+    "en": "Demonic Denizen",
+    "ua": "Демонічний мешканець",
+    "ctx": "variant monster displayName (parent=Swarmy)"
+  },
+  "game/monDB.xml::submon_info::Swarmy::Demonic Denizen": {
+    "en": "A vaguely loyal demonic minion from the demonic bits of the Realm of Minions.",
+    "ua": "Помірно відданий демонічний посіпака з демонічних закутків Царства Посіпак.",
+    "ctx": "variant monster description (Demonic Denizen)"
+  },
+  "game/monDB.xml::mon_disp::Mushy": {
+    "en": "Mushy",
+    "ua": "Грибань",
+    "ctx": "monster displayName (internal=Mushy)"
+  },
+  "game/monDB.xml::mon_info::Mushy": {
+    "en": "What happens when good spores go bad.",
+    "ua": "Ось що буває, коли добрі спори стають на слизьку доріжку.",
+    "ctx": "monster description (Mushy)"
+  },
+  "game/monDB.xml::submon_disp::Mushy::Summon Mushroom-beast": {
+    "en": "Summoned Mushroom Beast",
+    "ua": "Прикликаний грибозвір",
+    "ctx": "variant monster displayName (parent=Mushy)"
+  },
+  "game/monDB.xml::submon_info::Mushy::Summon Mushroom-beast": {
+    "en": "Your very own Mushroom Beast. Sometimes drops clouds of toxic spores.",
+    "ua": "Ваш власний ручний грибозвір. Іноді випускає хмари отруйних спор.",
+    "ctx": "variant monster description (Summoned Mushroom Beast)"
+  },
+  "game/monDB.xml::submon_disp::Mushy::Toady": {
+    "en": "Toady",
+    "ua": "Тоаді",
+    "ctx": "variant monster displayName (parent=Mushy)"
+  },
+  "game/monDB.xml::submon_info::Mushy::Toady": {
+    "en": "I'm sorry, but your love interest is in another dungeon.",
+    "ua": "Вибачте, але ваш об'єкт кохання в іншому підземеллі.",
+    "ctx": "variant monster description (Toady)"
+  },
+  "game/monDB.xml::mon_disp::Carrotty": {
+    "en": "Carrotty",
+    "ua": "Морквище",
+    "ctx": "monster displayName (internal=Carrotty)"
+  },
+  "game/monDB.xml::mon_info::Carrotty": {
+    "en": "A man-eating carrot. Not to be confused with a man eating carrot. Zomg! The tables have turned!",
+    "ua": "Морквина, що їсть людей. Не плутати з людиною, що їсть моркву. ЗОМГ! Оце так ролі помінялися!",
+    "ctx": "monster description (Carrotty)"
+  },
+  "game/monDB.xml::submon_disp::Carrotty::Young Carrot": {
+    "en": "Young Carrot",
+    "ua": "Молода морквина",
+    "ctx": "variant monster displayName (parent=Carrotty)"
+  },
+  "game/monDB.xml::submon_info::Carrotty::Young Carrot": {
+    "en": "A man-eating carrot. Not to be confused with a man eating carrot. This one is young and crisp.",
+    "ua": "Морквина, що їсть людей. Не плутати з людиною, що їсть моркву. Ця ще молоденька й хрумка.",
+    "ctx": "variant monster description (Young Carrot)"
+  },
+  "game/monDB.xml::submon_disp::Carrotty::Cold Carrot": {
+    "en": "Cold Carrot",
+    "ua": "Холодна морквина",
+    "ctx": "variant monster displayName (parent=Carrotty)"
+  },
+  "game/monDB.xml::submon_info::Carrotty::Cold Carrot": {
+    "en": "A man-eating carrot. Not to be confused with a man eating carrot. This one looks rather cold.",
+    "ua": "Морквина, що їсть людей. Не плутати з людиною, що їсть моркву. Ця виглядає добряче промерзлою.",
+    "ctx": "variant monster description (Cold Carrot)"
+  },
+  "game/monDB.xml::submon_disp::Carrotty::Magma Carrot": {
+    "en": "Magma Carrot",
+    "ua": "Магмова морквина",
+    "ctx": "variant monster displayName (parent=Carrotty)"
+  },
+  "game/monDB.xml::submon_info::Carrotty::Magma Carrot": {
+    "en": "A man-eating carrot. Not to be confused with a man eating carrot. This one looks over-hot.",
+    "ua": "Морквина, що їсть людей. Не плутати з людиною, що їсть моркву. Ця здається аж занадто гарячою.",
+    "ctx": "variant monster description (Magma Carrot)"
+  },
+  "game/monDB.xml::submon_disp::Carrotty::Fell Carrot": {
+    "en": "Fell Carrot",
+    "ua": "Лиховісна морквина",
+    "ctx": "variant monster displayName (parent=Carrotty)"
+  },
+  "game/monDB.xml::submon_info::Carrotty::Fell Carrot": {
+    "en": "A man-eating carrot. Not to be confused with a man eating carrot. This one looks decidedly evil.",
+    "ua": "Морквина, що їсть людей. Не плутати з людиною, що їсть моркву. Ця має відверто лихий вигляд.",
+    "ctx": "variant monster description (Fell Carrot)"
+  },
+  "game/monDB.xml::mon_disp::Icy Golem": {
+    "en": "Icy Golem",
+    "ua": "Крижаний голем",
+    "ctx": "monster displayName (internal=Icy Golem)"
+  },
+  "game/monDB.xml::mon_info::Icy Golem": {
+    "en": "A thin sheen of ice covers this golem.",
+    "ua": "Тонкий шар криги вкриває цього голема.",
+    "ctx": "monster description (Icy Golem)"
+  },
+  "game/monDB.xml::submon_disp::Icy Golem::Flaming Golem": {
+    "en": "Flaming Golem",
+    "ua": "Палаючий голем",
+    "ctx": "variant monster displayName (parent=Icy Golem)"
+  },
+  "game/monDB.xml::submon_info::Icy Golem::Flaming Golem": {
+    "en": "A sheath of flame wreathes this golem.",
+    "ua": "Язики полум'я огортають цього голема.",
+    "ctx": "variant monster description (Flaming Golem)"
+  },
+  "game/monDB.xml::submon_disp::Icy Golem::Unhealthful Golem": {
+    "en": "Unhealthful Golem",
+    "ua": "Нездоровий голем",
+    "ctx": "variant monster displayName (parent=Icy Golem)"
+  },
+  "game/monDB.xml::submon_info::Icy Golem::Unhealthful Golem": {
+    "en": "This golem is formed from highly unpleasant poisons.",
+    "ua": "Цей голем виліплений із надзвичайно неприємних отрут.",
+    "ctx": "variant monster description (Unhealthful Golem)"
+  },
+  "game/monDB.xml::submon_disp::Icy Golem::Magic Golem": {
+    "en": "Magic Golem",
+    "ua": "Магічний голем",
+    "ctx": "variant monster displayName (parent=Icy Golem)"
+  },
+  "game/monDB.xml::submon_info::Icy Golem::Magic Golem": {
+    "en": "This golem is made of impure magicks. Be wary, for its touch may harm magical items.",
+    "ua": "Цей голем створений із нечистої магії. Будьте обачні, адже його дотик здатен пошкодити магічні предмети.",
+    "ctx": "variant monster description (Magic Golem)"
+  },
+  "game/monDB.xml::submon_disp::Icy Golem::Steam Golem": {
+    "en": "Steam Golem",
+    "ua": "Паровий голем",
+    "ctx": "variant monster displayName (parent=Icy Golem)"
+  },
+  "game/monDB.xml::submon_info::Icy Golem::Steam Golem": {
+    "en": "This golem is most often found lurking around saunas and is a traditional enemy of the Finns. It is well known for operating on a timescale beyond the ken of mundane beings such as yourself.",
+    "ua": "Цього голема найчастіше можна застати біля саун — він споконвічний ворог фінів. А ще він славиться тим, що живе за власним часовим виміром, незбагненним для таких звичайних істот, як ви.",
+    "ctx": "variant monster description (Steam Golem)"
+  },
+  "game/monDB.xml::submon_disp::Icy Golem::Gold Golem": {
+    "en": "Gold Golem",
+    "ua": "Золотий голем",
+    "ctx": "variant monster displayName (parent=Icy Golem)"
+  },
+  "game/monDB.xml::submon_info::Icy Golem::Gold Golem": {
+    "en": "This golem is fabulously blinged out.",
+    "ua": "Цей голем казково блищить золотом і понтами.",
+    "ctx": "variant monster description (Gold Golem)"
+  },
+  "game/monDB.xml::mon_disp::Squiddy": {
+    "en": "Squiddy",
+    "ua": "Сквідді",
+    "ctx": "monster displayName (internal=Squiddy)"
+  },
+  "game/monDB.xml::mon_info::Squiddy": {
+    "en": "The constant lack of feeling in its tentacles has made this Squiddy ill-tempered. Beware its blinding ink attacks!",
+    "ua": "Постійна втрата чутливості в щупальцях зіпсувала цьому Сквідді характер. Стережіться його сліпучих чорнильних атак!",
+    "ctx": "monster description (Squiddy)"
+  },
+  "game/monDB.xml::mon_disp::Footy": {
+    "en": "Footy",
+    "ua": "Ступняк",
+    "ctx": "monster displayName (internal=Footy)"
+  },
+  "game/monDB.xml::mon_info::Footy": {
+    "en": "Nobody's entirely sure how this demon\nmanages to kill adventurers. But it does.",
+    "ua": "Ніхто достеменно не знає, як цьому демону\nвдається вбивати шукачів пригод. Але якось вдається.",
+    "ctx": "monster description (Footy)"
+  },
+  "game/monDB.xml::mon_disp::Grandpa Mustache": {
+    "en": "Grandpa Mustache",
+    "ua": "Дідусь Вусань",
+    "ctx": "monster displayName (internal=Grandpa Mustache)"
+  },
+  "game/monDB.xml::mon_info::Grandpa Mustache": {
+    "en": "The Grandpa Mustache: a pinnacle of wisdom and experience in the Mustache Community.",
+    "ua": "Дідусь Вусань: вершина мудрості й життєвого досвіду у Вусатій Спільноті.",
+    "ctx": "monster description (Grandpa Mustache)"
+  },
+  "game/monDB.xml::submon_disp::Grandpa Mustache::Mustache Spirit": {
+    "en": "Mustache Spirit",
+    "ua": "Дух Вусів",
+    "ctx": "variant monster displayName (parent=Grandpa Mustache)"
+  },
+  "game/monDB.xml::submon_info::Grandpa Mustache::Mustache Spirit": {
+    "en": "These strange, brick-shaped creatures have a\nMysterious Growing Moustache Attack.",
+    "ua": "Ці дивні цеглиноподібні істоти володіють\nТаємничою Атакою Зростаючих Вусів.",
+    "ctx": "variant monster description (Mustache Spirit)"
+  },
+  "game/monDB.xml::submon_disp::Grandpa Mustache::Mustache League Champion": {
+    "en": "Mustache League Champion",
+    "ua": "Чемпіон Ліги Вусів",
+    "ctx": "variant monster displayName (parent=Grandpa Mustache)"
+  },
+  "game/monDB.xml::submon_info::Grandpa Mustache::Mustache League Champion": {
+    "en": "This hardened veteran of the Mustache Fighting League has been training its entire life to face you in melee.",
+    "ua": "Цей загартований ветеран Бойової Ліги Вусів тренувався все життя, щоб зійтися з вами в ближньому бою.",
+    "ctx": "variant monster description (Mustache League Champion)"
+  },
+  "game/monDB.xml::submon_disp::Grandpa Mustache::Animate Mustache": {
+    "en": "Mustache Golem",
+    "ua": "Вусатий голем",
+    "ctx": "variant monster displayName (parent=Grandpa Mustache)"
+  },
+  "game/monDB.xml::submon_info::Grandpa Mustache::Animate Mustache": {
+    "en": "It's an animated mustache which will serve you until death.",
+    "ua": "Оживлені вуса, які служитимуть вам аж до самої смерті.",
+    "ctx": "variant monster description (Mustache Golem)"
+  },
+  "game/monDB.xml::mon_disp::Flamer": {
+    "en": "Flamer",
+    "ua": "Вогнедих",
+    "ctx": "monster displayName (internal=Flamer)"
+  },
+  "game/monDB.xml::mon_info::Flamer": {
+    "en": "A fire-breathing dragon.",
+    "ua": "Вогнедишний дракон.",
+    "ctx": "monster description (Flamer)"
+  },
+  "game/monDB.xml::submon_disp::Flamer::Ice Wyrm": {
+    "en": "Ice Wyrm",
+    "ua": "Крижаний вірм",
+    "ctx": "variant monster displayName (parent=Flamer)"
+  },
+  "game/monDB.xml::submon_info::Flamer::Ice Wyrm": {
+    "en": "A snow-breathing dragonling.",
+    "ua": "Снігодишний дракончик.",
+    "ctx": "variant monster description (Ice Wyrm)"
+  },
+  "game/monDB.xml::submon_disp::Flamer::Magic Dragon": {
+    "en": "Magic Dragon",
+    "ua": "Магічний дракон",
+    "ctx": "variant monster displayName (parent=Flamer)"
+  },
+  "game/monDB.xml::submon_info::Flamer::Magic Dragon": {
+    "en": "A magic-breathing dragonling. Beware, for its magic breath can corrupt magical items.",
+    "ua": "Магієдишний дракончик. Стережіться, адже його чарівний подих здатен спотворити магічні предмети.",
+    "ctx": "variant monster description (Magic Dragon)"
+  },
+  "game/monDB.xml::submon_disp::Flamer::Summon Wyrmling": {
+    "en": "Friendly Wyrmling",
+    "ua": "Дружелюбний дракончик",
+    "ctx": "variant monster displayName (parent=Flamer)"
+  },
+  "game/monDB.xml::submon_info::Flamer::Summon Wyrmling": {
+    "en": "This fire-breathing drake is sooo cute.",
+    "ua": "Цей вогнедишний дракончик та-а-акий милий.",
+    "ctx": "variant monster description (Friendly Wyrmling)"
+  },
+  "game/monDB.xml::mon_disp::Big Red": {
+    "en": "Big Red",
+    "ua": "Великий Червоний",
+    "ctx": "monster displayName (internal=Big Red)"
+  },
+  "game/monDB.xml::mon_info::Big Red": {
+    "en": "It's a big, red, demon. It likes lifting weights.\nLike adventurers.",
+    "ua": "Це великий червоний демон. Він любить підіймати важке.\nНаприклад, шукачів пригод.",
+    "ctx": "monster description (Big Red)"
+  },
+  "game/monDB.xml::submon_disp::Big Red::Snow Baal": {
+    "en": "Snow Baal",
+    "ua": "Сніговий Баал",
+    "ctx": "variant monster displayName (parent=Big Red)"
+  },
+  "game/monDB.xml::submon_info::Big Red::Snow Baal": {
+    "en": "It's a big, blue, demon. It likes lifting weights.\nLike adventurers.",
+    "ua": "Це великий синій демон. Він любить підіймати важке.\nНаприклад, шукачів пригод.",
+    "ctx": "variant monster description (Snow Baal)"
+  },
+  "game/monDB.xml::submon_disp::Big Red::Dread Collector": {
+    "en": "Dread Collector",
+    "ua": "Жахливий Колектор",
+    "ctx": "variant monster displayName (parent=Big Red)"
+  },
+  "game/monDB.xml::submon_info::Big Red::Dread Collector": {
+    "en": "It's a Dread Collector. It likes pulverizing things, and it hates Criminal Scum like you.",
+    "ua": "Це Жахливий Колектор. Він обожнює розплющувати все на порох і ненавидить таку злочинну наволоч, як ви.",
+    "ctx": "variant monster description (Dread Collector)"
+  },
+  "game/monDB.xml::mon_disp::Lucky": {
+    "en": "Lucky",
+    "ua": "Щасливчик",
+    "ctx": "monster displayName (internal=Lucky)"
+  },
+  "game/monDB.xml::mon_info::Lucky": {
+    "en": "These little green men wander around the Dungeons of Dredmor looking for pots of gold, bottles of Guinness, and heroes to rob.",
+    "ua": "Ці маленькі зелені чоловічки блукають Підземеллями Дредмора в пошуках горщиків із золотом, пляшок «Гіннеса» та героїв, яких можна обібрати.",
+    "ctx": "monster description (Lucky)"
+  },
+  "game/monDB.xml::submon_disp::Lucky::Far Darrig": {
+    "en": "Far Darrig",
+    "ua": "Фар Дарріґ",
+    "ctx": "variant monster displayName (parent=Lucky)"
+  },
+  "game/monDB.xml::submon_info::Lucky::Far Darrig": {
+    "en": "These little invisible men wander around the Dungeons of Dredmor looking for pots of gold, bottles of Guinness, and heroes to rob.",
+    "ua": "Ці маленькі невидимі чоловічки блукають Підземеллями Дредмора в пошуках горщиків із золотом, пляшок «Гіннеса» та героїв, яких можна обібрати.",
+    "ctx": "variant monster description (Far Darrig)"
+  },
+  "game/monDB.xml::mon_disp::Robo": {
+    "en": "Robo",
+    "ua": "Робо",
+    "ctx": "monster displayName (internal=Robo)"
+  },
+  "game/monDB.xml::mon_info::Robo": {
+    "en": "As robots go, this one is a basic model. It has shiny blades, though.",
+    "ua": "Як для робота, це базова модель. Хоча леза в нього блискучі.",
+    "ctx": "monster description (Robo)"
+  },
+  "game/monDB.xml::submon_disp::Robo::Unfriendly AI": {
+    "en": "Unfriendly AI",
+    "ua": "Недружній ШІ",
+    "ctx": "variant monster displayName (parent=Robo)"
+  },
+  "game/monDB.xml::submon_info::Robo::Unfriendly AI": {
+    "en": "This shows the tangible threat of the Unfriendly AI problem.",
+    "ua": "Наочна демонстрація цілком відчутної загрози проблеми Недружнього ШІ.",
+    "ctx": "variant monster description (Unfriendly AI)"
+  },
+  "game/monDB.xml::submon_disp::Robo::Mortal Machine": {
+    "en": "The Robo That Loves",
+    "ua": "Робо, який кохає",
+    "ctx": "variant monster displayName (parent=Robo)"
+  },
+  "game/monDB.xml::submon_info::Robo::Mortal Machine": {
+    "en": "This robot has some kind of malevolent inner life.",
+    "ua": "У цього робота вирує якесь зловісне внутрішнє життя.",
+    "ctx": "variant monster description (The Robo That Loves)"
+  },
+  "game/monDB.xml::submon_disp::Robo::Flint Ultrasparc": {
+    "en": "Flint Ultrasparc",
+    "ua": "Флінт Ультраспарк",
+    "ctx": "variant monster displayName (parent=Robo)"
+  },
+  "game/monDB.xml::submon_info::Robo::Flint Ultrasparc": {
+    "en": "The ultimate communist machine, Flint Ultrasparc only turns right by performing an inversion function on its Turn Left sequence.",
+    "ua": "Абсолютна комуністична машина: Флінт Ультраспарк повертає праворуч виключно шляхом інверсії алгоритму повороту ліворуч.",
+    "ctx": "variant monster description (Flint Ultrasparc)"
+  },
+  "game/monDB.xml::mon_disp::Lord Dredmor": {
+    "en": "Lord Dredmor",
+    "ua": "Лорд Дредмор",
+    "ctx": "monster displayName (internal=Lord Dredmor)"
+  },
+  "game/monDB.xml::mon_info::Lord Dredmor": {
+    "en": "A terrifying sorcerer, who sought to defy death by means of his powerful magic. Now, trapped in the Dungeon, he seeks to turn the world to dust. Evil dust.",
+    "ua": "Жахливий чаклун, який намагався обдурити смерть за допомогою своєї могутньої магії. Тепер, ув'язнений у Підземеллі, він прагне обернути світ на порох. На злий порох.",
+    "ctx": "monster description (Lord Dredmor)"
+  },
+  "game/monDB.xml::submon_disp::Lord Dredmor::Tougher Lord Dredmor": {
+    "en": "Lord Dredmor",
+    "ua": "Лорд Дредмор",
+    "ctx": "variant monster displayName (parent=Lord Dredmor)"
+  },
+  "game/monDB.xml::mon_disp::Brax": {
+    "en": "Brax",
+    "ua": "Бракс",
+    "ctx": "monster displayName (internal=Brax)"
+  },
+  "game/monDB.xml::mon_info::Brax": {
+    "en": "A villainous Salesdemon with a terrible checkered suit. He will\nsell you the equipment that you need for\nyour quest, but he does not take to shoplifters.",
+    "ua": "Підступний демон-торговець у жахливому картатому костюмі. Він\nпродасть вам спорядження, потрібне для\nвашого походу, але крадіїв терпіти не може.",
+    "ctx": "monster description (Brax)"
+  },
+  "expansion/game/monDB.xml::mon_disp::Fish Warrior": {
+    "en": "Fish Warrior",
+    "ua": "Рибовоїн",
+    "ctx": "monster displayName (internal=Fish Warrior)"
+  },
+  "expansion/game/monDB.xml::mon_info::Fish Warrior": {
+    "en": "A sworn defender of the Lutefisk God, this fishy fighter is as fanatic as it is awkward.",
+    "ua": "Присяжний оборонець Бога Лютефіску — цей риб'ячий боєць настільки ж фанатичний, наскільки й незграбний.",
+    "ctx": "monster description (Fish Warrior)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Fish Warrior::Fish Paladin": {
+    "en": "Fish Paladin",
+    "ua": "Рибопаладин",
+    "ctx": "variant monster displayName (parent=Fish Warrior)"
+  },
+  "expansion/game/monDB.xml::submon_info::Fish Warrior::Fish Paladin": {
+    "en": "A champion of the Lutefisk God, sent to this material plane to spread the Watery Word in the most ungainly way possible.",
+    "ua": "Поборник Бога Лютефіску, посланий у цей матеріальний світ нести Водянисте Слово у максимально незграбний спосіб.",
+    "ctx": "variant monster description (Fish Paladin)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Fish Warrior::Cold Fish": {
+    "en": "Cold Fish",
+    "ua": "Холодна риба",
+    "ctx": "variant monster displayName (parent=Fish Warrior)"
+  },
+  "expansion/game/monDB.xml::submon_info::Fish Warrior::Cold Fish": {
+    "en": "A freezing champion of the Lutefisk God, the cold does not stop its passionate service to the fishy lord.",
+    "ua": "Крижаний поборник Бога Лютефіску: холод анітрохи не гасить його палкого служіння риб'ячому владиці.",
+    "ctx": "variant monster description (Cold Fish)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Fish Warrior::Lava Fish": {
+    "en": "Lava Fish",
+    "ua": "Лавова риба",
+    "ctx": "variant monster displayName (parent=Fish Warrior)"
+  },
+  "expansion/game/monDB.xml::submon_info::Fish Warrior::Lava Fish": {
+    "en": "A champion of the Lutefisk God, its burning faith in its fishy lord allows it to swim in lava. If it wanted to.",
+    "ua": "Поборник Бога Лютефіску: його палка віра в риб'ячого владику дозволяє йому плавати в лаві. Якби він захотів.",
+    "ctx": "variant monster description (Lava Fish)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Fish Warrior::Sea Crusader": {
+    "en": "Sea Crusader",
+    "ua": "Морський хрестоносець",
+    "ctx": "variant monster displayName (parent=Fish Warrior)"
+  },
+  "expansion/game/monDB.xml::submon_info::Fish Warrior::Sea Crusader": {
+    "en": "It came from the deep to battle for the Lutefisk God.",
+    "ua": "Він вийшов із морських глибин, щоб битися за Бога Лютефіску.",
+    "ctx": "variant monster description (Sea Crusader)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Fish Warrior::Lutefisk Avatar": {
+    "en": "Lutefisk Avatar",
+    "ua": "Аватар Лютефіску",
+    "ctx": "variant monster displayName (parent=Fish Warrior)"
+  },
+  "expansion/game/monDB.xml::submon_info::Fish Warrior::Lutefisk Avatar": {
+    "en": "This warrior has been given a holy mission by the Lutefisk God -- to test you at any cost.",
+    "ua": "Бог Лютефіску поклав на цього воїна священну місію — випробувати вас за будь-яку ціну.",
+    "ctx": "variant monster description (Lutefisk Avatar)"
+  },
+  "expansion/game/monDB.xml::mon_disp::Evil Magic Potato": {
+    "en": "Evil Magic Potato",
+    "ua": "Зла магічна картоплина",
+    "ctx": "monster displayName (internal=Evil Magic Potato)"
+  },
+  "expansion/game/monDB.xml::mon_info::Evil Magic Potato": {
+    "en": "A giant, floating, root-flapping, eye-encrusted demonic potato. The horror!",
+    "ua": "Гігантська летюча, вкрита вічками демонічна картоплина, що тріпоче корінцями. Який жах!",
+    "ctx": "monster description (Evil Magic Potato)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Evil Magic Potato::Enchanted Plaguetato": {
+    "en": "Enchanted Plaguetato",
+    "ua": "Зачарована чумобульба",
+    "ctx": "variant monster displayName (parent=Evil Magic Potato)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Evil Magic Potato::Golden Doom-Tuber": {
+    "en": "Golden Doom-Tuber",
+    "ua": "Золота бульба погибелі",
+    "ctx": "variant monster displayName (parent=Evil Magic Potato)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Evil Magic Potato::Eldritch Tuber": {
+    "en": "Eldritch Tuber",
+    "ua": "Потойбічна бульба",
+    "ctx": "variant monster displayName (parent=Evil Magic Potato)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Evil Magic Potato::Tuber-spirit": {
+    "en": "Tuber-spirit",
+    "ua": "Бульбодух",
+    "ctx": "variant monster displayName (parent=Evil Magic Potato)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Evil Magic Potato::Butcher Yam": {
+    "en": "Butcher Yam",
+    "ua": "Батат-різник",
+    "ctx": "variant monster displayName (parent=Evil Magic Potato)"
+  },
+  "expansion/game/monDB.xml::mon_disp::Sparky": {
+    "en": "Sparky",
+    "ua": "Іскрик",
+    "ctx": "monster displayName (internal=Sparky)"
+  },
+  "expansion/game/monDB.xml::mon_info::Sparky": {
+    "en": "A small glowing ball of fire with a somewhat sad, pouty expression.",
+    "ua": "Маленька сяюча куля вогню з дещо сумним, надутим виразом.",
+    "ctx": "monster description (Sparky)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Sparky::Entropic Elemental": {
+    "en": "Entropic Elemental",
+    "ua": "Ентропійний елементаль",
+    "ctx": "variant monster displayName (parent=Sparky)"
+  },
+  "expansion/game/monDB.xml::submon_info::Sparky::Entropic Elemental": {
+    "en": "A small glowing ball of frost. Beware its icy touches!",
+    "ua": "Маленька сяюча куля морозу. Стережіться її крижаних дотиків!",
+    "ctx": "variant monster description (Entropic Elemental)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Sparky::Arboreal Wisp": {
+    "en": "Arboreal Wisp",
+    "ua": "Деревний вогник",
+    "ctx": "variant monster displayName (parent=Sparky)"
+  },
+  "expansion/game/monDB.xml::submon_info::Sparky::Arboreal Wisp": {
+    "en": "A small glowing ball of invisibility from the Elemental Plane of Invisibility... which few wizards have ever seen. Surprisingly.",
+    "ua": "Маленька сяюча куля невидимості зі Стихійного Плану Невидимості... який, як не дивно, мало хто з чарівників бачив на власні очі.",
+    "ctx": "variant monster description (Arboreal Wisp)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Sparky::Sanguinous Conflageration": {
+    "en": "Sanguinous Conflageration",
+    "ua": "Криваве пожарище",
+    "ctx": "variant monster displayName (parent=Sparky)"
+  },
+  "expansion/game/monDB.xml::mon_disp::Slick": {
+    "en": "Slick",
+    "ua": "Жижа",
+    "ctx": "monster displayName (internal=Slick)"
+  },
+  "expansion/game/monDB.xml::mon_info::Slick": {
+    "en": "A demon that takes the form of a giant, moving blob of petroleum. Beware its oily drippings!",
+    "ua": "Демон у подобі гігантської рухомої нафтової калюжі. Стережіться його масних крапель!",
+    "ctx": "monster description (Slick)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Slick::Acidic Slick": {
+    "en": "Acidic Slick",
+    "ua": "Кислотна жижа",
+    "ctx": "variant monster displayName (parent=Slick)"
+  },
+  "expansion/game/monDB.xml::submon_info::Slick::Acidic Slick": {
+    "en": "This demon is formed of acidic goo. Icky.",
+    "ua": "Цей демон складається з їдкої кислотної маси. Гидота.",
+    "ctx": "variant monster description (Acidic Slick)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Slick::Eldritch Slick": {
+    "en": "Eldritch Slick",
+    "ua": "Потойбічна жижа",
+    "ctx": "variant monster displayName (parent=Slick)"
+  },
+  "expansion/game/monDB.xml::submon_info::Slick::Eldritch Slick": {
+    "en": "This demon is formed from the detritus between abnatural dimensions. Don't let it touch you.",
+    "ua": "Цей демон утворений із покидьків, що скупчуються між протиприродними вимірами. Не дайте йому себе торкнутися.",
+    "ctx": "variant monster description (Eldritch Slick)"
+  },
+  "expansion/game/monDB.xml::mon_disp::Mummy": {
+    "en": "Mummy",
+    "ua": "Мумія",
+    "ctx": "monster displayName (internal=Mummy)"
+  },
+  "expansion/game/monDB.xml::mon_info::Mummy": {
+    "en": "It is a popular misconception that the creation of a mummy requires days of backbreaking labour and preservatives. A talented necromancer can knock one up with a fresh corpse, a plunger, and a large quantity of toilet paper.",
+    "ua": "Поширена хибна думка, ніби створення мумії вимагає днів виснажливої праці та консервантів. Талановитий некромант змайструє таку нашвидкуруч зі свіжого трупа, вантуза й чималого запасу туалетного паперу.",
+    "ctx": "monster description (Mummy)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Mummy::Preserved Witch": {
+    "en": "Preserved Witch",
+    "ua": "Законсервована відьма",
+    "ctx": "variant monster displayName (parent=Mummy)"
+  },
+  "expansion/game/monDB.xml::submon_info::Mummy::Preserved Witch": {
+    "en": "This witch has been preserved by some strange alchemy and is none too pleased about it.",
+    "ua": "Цю відьму законсервували за допомогою якоїсь дивної алхімії, і вона цим геть незадоволена.",
+    "ctx": "variant monster description (Preserved Witch)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Mummy::Red Lichess": {
+    "en": "Red Lichess",
+    "ua": "Червона лічеса",
+    "ctx": "variant monster displayName (parent=Mummy)"
+  },
+  "expansion/game/monDB.xml::submon_info::Mummy::Red Lichess": {
+    "en": "Best not to think about why Lord Dredmor keeps these undead sorceresses company.",
+    "ua": "Краще не замислюватися, навіщо Лорд Дредмор тримає при собі товариство цих немертвих чаклунок.",
+    "ctx": "variant monster description (Red Lichess)"
+  },
+  "expansion/game/monDB.xml::mon_disp::Agar Aguardian": {
+    "en": "Agar Aguardian",
+    "ua": "Агар-охоронець",
+    "ctx": "monster displayName (internal=Agar Aguardian)"
+  },
+  "expansion/game/monDB.xml::mon_info::Agar Aguardian": {
+    "en": "The Agar Aguardian: for a wizard who wants a gelatinous cube but is too squeamish to actually boil an entire horse.",
+    "ua": "Агар-охоронець: вибір чарівника, який хоче мати желатиновий куб, але надто гидливий, щоб варити для цього цілого коня.",
+    "ctx": "monster description (Agar Aguardian)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Agar Aguardian::Ectoplasmic Excession": {
+    "en": "Ectoplasmic Excession",
+    "ua": "Ектоплазмовий ексцес",
+    "ctx": "variant monster displayName (parent=Agar Aguardian)"
+  },
+  "expansion/game/monDB.xml::submon_info::Agar Aguardian::Ectoplasmic Excession": {
+    "en": "This ... thing? ... creeped out of some crack between dimensions.",
+    "ua": "Ця... штуковина?.. виповзла з якоїсь тріщини між вимірами.",
+    "ctx": "variant monster description (Ectoplasmic Excession)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Agar Aguardian::Plegmatic Animation": {
+    "en": "Phlegmatic Animation",
+    "ua": "Оживлена флегма",
+    "ctx": "variant monster displayName (parent=Agar Aguardian)"
+  },
+  "expansion/game/monDB.xml::submon_info::Agar Aguardian::Plegmatic Animation": {
+    "en": "This creature? is one of the reasons why no-one trusts alchemists.",
+    "ua": "Ця... істота? — одна з причин, чому ніхто не довіряє алхімікам.",
+    "ctx": "variant monster description (Phlegmatic Animation)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Agar Aguardian::Nether Cube": {
+    "en": "Nether Cube",
+    "ua": "Куб Потойбіччя",
+    "ctx": "variant monster displayName (parent=Agar Aguardian)"
+  },
+  "expansion/game/monDB.xml::submon_info::Agar Aguardian::Nether Cube": {
+    "en": "Don't touch it! It's an EVIL cube.",
+    "ua": "Не чіпай його! Це ЗЛИЙ куб.",
+    "ctx": "variant monster description (Nether Cube)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Agar Aguardian::Cosbian Horror": {
+    "en": "Cosbian Horror",
+    "ua": "Косбійський жах",
+    "ctx": "variant monster displayName (parent=Agar Aguardian)"
+  },
+  "expansion/game/monDB.xml::submon_info::Agar Aguardian::Cosbian Horror": {
+    "en": "This mind-reaping scourge was the last mistake of a particularly cheerful wizard.",
+    "ua": "Ця пошесть, що пожирає розум, стала останньою помилкою одного напрочуд життєрадісного чарівника.",
+    "ctx": "variant monster description (Cosbian Horror)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Agar Aguardian::Pectinous Tesseract": {
+    "en": "Pectinous Tesseract",
+    "ua": "Пектиновий тесеракт",
+    "ctx": "variant monster displayName (parent=Agar Aguardian)"
+  },
+  "expansion/game/monDB.xml::submon_info::Agar Aguardian::Pectinous Tesseract": {
+    "en": "A being of space-bending fruit-derived polysaccharides from another dimension.",
+    "ua": "Істота з іншого виміру, утворена з фруктових полісахаридів, що викривляють простір.",
+    "ctx": "variant monster description (Pectinous Tesseract)"
+  },
+  "expansion/game/monDB.xml::mon_disp::Muscle Diggle": {
+    "en": "Muscle Diggle",
+    "ua": "Діггл-качок",
+    "ctx": "monster displayName (internal=Muscle Diggle)"
+  },
+  "expansion/game/monDB.xml::mon_info::Muscle Diggle": {
+    "en": "A frightening muscle-bound apparatition with a fondness for tanning lotion, posing, and bench-pressing things.",
+    "ua": "Жахлива перекачана потвора з пристрастю до автозасмаги, позування та жиму лежачи.",
+    "ctx": "monster description (Muscle Diggle)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Muscle Diggle::Monstrous Demon Diggle": {
+    "en": "Monstrous Demon Diggle",
+    "ua": "Жахливий діггл-демон",
+    "ctx": "variant monster displayName (parent=Muscle Diggle)"
+  },
+  "expansion/game/monDB.xml::submon_info::Muscle Diggle::Monstrous Demon Diggle": {
+    "en": "A monstrous demon diggle burning with monstrous diggle rage.",
+    "ua": "Жахливий діггл-демон, що палає жахливою дігглівською люттю.",
+    "ctx": "variant monster description (Monstrous Demon Diggle)"
+  },
+  "expansion/game/monDB.xml::mon_disp::Living Statue": {
+    "en": "Living Statue",
+    "ua": "Жива статуя",
+    "ctx": "monster displayName (internal=Living Statue)"
+  },
+  "expansion/game/monDB.xml::mon_info::Living Statue": {
+    "en": "A monstrous statue animated by Dwarven magics, pure hatred, and a nine-volt battery.",
+    "ua": "Гігантська статуя, оживлена дворфською магією, чистою ненавистю та дев'ятивольтовою батарейкою.",
+    "ctx": "monster description (Living Statue)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Living Statue::Stone Guardian": {
+    "en": "Stone Guardian",
+    "ua": "Кам'яний страж",
+    "ctx": "variant monster displayName (parent=Living Statue)"
+  },
+  "expansion/game/monDB.xml::submon_info::Living Statue::Stone Guardian": {
+    "en": "This massive, murderous statue begs the question: Who guards the guardian?",
+    "ua": "Ця масивна кровожерна статуя мимоволі ставить питання: а хто стереже самого стража?",
+    "ctx": "variant monster description (Stone Guardian)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Living Statue::Iron Man": {
+    "en": "Iron Man",
+    "ua": "Залізна Людина",
+    "ctx": "variant monster displayName (parent=Living Statue)"
+  },
+  "expansion/game/monDB.xml::submon_info::Living Statue::Iron Man": {
+    "en": "He was turned to iron in a great thaumoentropic field. Now he wreaks vengeance on all the people.",
+    "ua": "Його перетворило на залізо у великому тавмоентропійному полі. Тепер він мститься всім людям.",
+    "ctx": "variant monster description (Iron Man)"
+  },
+  "expansion/game/monDB.xml::mon_disp::Wight": {
+    "en": "Wight",
+    "ua": "Умертвіння",
+    "ctx": "monster displayName (internal=Wight)"
+  },
+  "expansion/game/monDB.xml::mon_info::Wight": {
+    "en": "Lovely; it's a levitating, spellcasting skull.",
+    "ua": "Чудово; це летючий череп, що вміє чаклувати.",
+    "ctx": "monster description (Wight)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Wight::Dead Head": {
+    "en": "Dead Head",
+    "ua": "Мертва голова",
+    "ctx": "variant monster displayName (parent=Wight)"
+  },
+  "expansion/game/monDB.xml::submon_info::Wight::Dead Head": {
+    "en": "This levitating skull enjoys improvisational rock and musty bookcases.",
+    "ua": "Цей летючий череп полюбляє імпровізаційний рок і запліснявілі книжкові шафи.",
+    "ctx": "variant monster description (Dead Head)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Wight::Witch Head": {
+    "en": "Witch Head",
+    "ua": "Відьомська голова",
+    "ctx": "variant monster displayName (parent=Wight)"
+  },
+  "expansion/game/monDB.xml::submon_info::Wight::Witch Head": {
+    "en": "This evil skull thing doesn't like you very much. It wants its bees back.",
+    "ua": "Ця зла черепушка вас не надто полюбляє. Вона хоче повернути своїх бджіл.",
+    "ctx": "variant monster description (Witch Head)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Wight::Screaming Skull": {
+    "en": "Screaming Skull",
+    "ua": "Крикливий череп",
+    "ctx": "variant monster displayName (parent=Wight)"
+  },
+  "expansion/game/monDB.xml::submon_info::Wight::Screaming Skull": {
+    "en": "For whom does the skull scream? It screams for thee.",
+    "ua": "По кому кричить череп? Він кричить по тобі.",
+    "ctx": "variant monster description (Screaming Skull)"
+  },
+  "expansion/game/monDB.xml::mon_disp::Gnome": {
+    "en": "Gnome",
+    "ua": "Гном",
+    "ctx": "monster displayName (internal=Gnome)"
+  },
+  "expansion/game/monDB.xml::mon_info::Gnome": {
+    "en": "A tiny, elderly man? in an enormous hat.",
+    "ua": "Крихітний літній дідуган? у величезному капелюсі.",
+    "ctx": "monster description (Gnome)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Gnome::Jiggy Gnome": {
+    "en": "Jiggy Gnome",
+    "ua": "Запальний гном",
+    "ctx": "variant monster displayName (parent=Gnome)"
+  },
+  "expansion/game/monDB.xml::submon_info::Gnome::Jiggy Gnome": {
+    "en": "The Jiggy Gnome! Why is it Jiggy? Who cares?",
+    "ua": "Запальний гном! Чого він такий запальний? Та кому яка різниця?",
+    "ctx": "variant monster description (Jiggy Gnome)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Gnome::Villain Gnome": {
+    "en": "Villain Gnome",
+    "ua": "Гном-лиходій",
+    "ctx": "variant monster displayName (parent=Gnome)"
+  },
+  "expansion/game/monDB.xml::submon_info::Gnome::Villain Gnome": {
+    "en": "Squish it! Squish it quickly!",
+    "ua": "Роздави його! Мерщій розчави його!",
+    "ctx": "variant monster description (Villain Gnome)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Gnome::Elder Gnome": {
+    "en": "Elder Gnome",
+    "ua": "Старійшина гномів",
+    "ctx": "variant monster displayName (parent=Gnome)"
+  },
+  "expansion/game/monDB.xml::submon_info::Gnome::Elder Gnome": {
+    "en": "The Elder Gnome has spent a lot time at the bottom of this dungeon, thinking up new ways to annoy you.",
+    "ua": "Старійшина гномів провів чимало часу на самому дні цього підземелля, вигадуючи нові способи вам дошкулити.",
+    "ctx": "variant monster description (Elder Gnome)"
+  },
+  "expansion/game/monDB.xml::mon_disp::Undead Aethernaut": {
+    "en": "Undead Aethernaut",
+    "ua": "Немертвий етернавт",
+    "ctx": "monster displayName (internal=Undead Aethernaut)"
+  },
+  "expansion/game/monDB.xml::mon_info::Undead Aethernaut": {
+    "en": "Just some dead guy in a suit.",
+    "ua": "Просто якийсь мрець у скафандрі.",
+    "ctx": "monster description (Undead Aethernaut)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Undead Aethernaut::Aether Oddity": {
+    "en": "Aether Oddity",
+    "ua": "Етерна дивовижа",
+    "ctx": "variant monster displayName (parent=Undead Aethernaut)"
+  },
+  "expansion/game/monDB.xml::submon_info::Undead Aethernaut::Aether Oddity": {
+    "en": "Ground Control really lost this one.",
+    "ua": "Центр керування польотами цього точно загубив.",
+    "ctx": "variant monster description (Aether Oddity)"
+  },
+  "expansion/game/monDB.xml::submon_disp::Undead Aethernaut::Major Tom": {
+    "en": "Major Tom",
+    "ua": "Майор Том",
+    "ctx": "variant monster displayName (parent=Undead Aethernaut)"
+  },
+  "expansion/game/monDB.xml::submon_info::Undead Aethernaut::Major Tom": {
+    "en": "His circuit's dead; there's something wrong.",
+    "ua": "Його схема згоріла — щось пішло не так.",
+    "ctx": "variant monster description (Major Tom)"
+  },
+  "expansion3/game/monDB.xml::mon_disp::Murderous Rutabaga": {
+    "en": "Murderous Rutabaga",
+    "ua": "Кровожерна бруква",
+    "ctx": "monster displayName (internal=Murderous Rutabaga)"
+  },
+  "expansion3/game/monDB.xml::mon_info::Murderous Rutabaga": {
+    "en": "Known also as 'The Swedish Turnip'; Evidently root vegetables are huge and murderous in the Viking Lands.",
+    "ua": "Також відома як «шведська ріпа». Вочевидь, у землях вікінгів коренеплоди виростають величезними й кровожерними.",
+    "ctx": "monster description (Murderous Rutabaga)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Murderous Rutabaga::Ancient Rutabaga": {
+    "en": "Ancient Rutabaga",
+    "ua": "Прадавня бруква",
+    "ctx": "variant monster displayName (parent=Murderous Rutabaga)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Murderous Rutabaga::Ancient Rutabaga": {
+    "en": "A reminder to store your root vegetables in a cool, dry place, or this is what you'll get.",
+    "ua": "Нагадування зберігати коренеплоди в сухому прохолодному місці, інакше отримаєте ось таке.",
+    "ctx": "variant monster description (Ancient Rutabaga)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Murderous Rutabaga::Mandragora": {
+    "en": "Mandragora",
+    "ua": "Мандрагора",
+    "ctx": "variant monster displayName (parent=Murderous Rutabaga)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Murderous Rutabaga::Mandragora": {
+    "en": "Pulled screaming from the earth by the light of the full moon, this monstrous plant thirsts for human blood!",
+    "ua": "Вирвана з землі під світлом повного місяця з несамовитим криком, ця моторошна рослина жадає людської крові!",
+    "ctx": "variant monster description (Mandragora)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Murderous Rutabaga::The Root Ram": {
+    "en": "The Root Ram",
+    "ua": "Корінь-Таран",
+    "ctx": "variant monster displayName (parent=Murderous Rutabaga)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Murderous Rutabaga::The Root Ram": {
+    "en": "The Ur-Turnip, progenitor of all known root vegetables. It is ancient, cunning and wholly evil.",
+    "ua": "Праріпа, прародителька всіх відомих коренеплодів. Вона прадавня, підступна і сповнена чистого зла.",
+    "ctx": "variant monster description (The Root Ram)"
+  },
+  "expansion3/game/monDB.xml::mon_disp::Crustaceanoid Warrior": {
+    "en": "Crustaceanoid Warrior",
+    "ua": "Воїн-раколюд",
+    "ctx": "monster displayName (internal=Crustaceanoid Warrior)"
+  },
+  "expansion3/game/monDB.xml::mon_info::Crustaceanoid Warrior": {
+    "en": "It came from crabby shores to seek adventure.",
+    "ua": "Він прибув із похмурих крабових берегів у пошуках пригод.",
+    "ctx": "monster description (Crustaceanoid Warrior)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Crustaceanoid Warrior::Veteran Crustaceanoid": {
+    "en": "Veteran Crustaceanoid",
+    "ua": "Ветеран-раколюд",
+    "ctx": "variant monster displayName (parent=Crustaceanoid Warrior)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Crustaceanoid Warrior::Veteran Crustaceanoid": {
+    "en": "The veteran of many wars, this Crustaceanoid is battle-hardened and wily.",
+    "ua": "Ветеран багатьох війн, цей раколюд загартований у боях і хитрий, мов лис.",
+    "ctx": "variant monster description (Veteran Crustaceanoid)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Crustaceanoid Warrior::Guerilla Crustaceanoid": {
+    "en": "Guerilla Crustaceanoid",
+    "ua": "Партизан-раколюд",
+    "ctx": "variant monster displayName (parent=Crustaceanoid Warrior)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Crustaceanoid Warrior::Guerilla Crustaceanoid": {
+    "en": "Crustaceanoid guerilla units attempt to outflank their enemies by means of stealth scuttling. It works better than you might expect.",
+    "ua": "Партизанські загони раколюдів намагаються обходити ворогів із флангу, крадькома бігаючи боком. Це працює краще, ніж можна було б подумати.",
+    "ctx": "variant monster description (Guerilla Crustaceanoid)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Crustaceanoid Warrior::The Crab King": {
+    "en": "The Crab King",
+    "ua": "Король Крабів",
+    "ctx": "variant monster displayName (parent=Crustaceanoid Warrior)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Crustaceanoid Warrior::The Crab King": {
+    "en": "A mighty king of Crustaceanoids, the Crab King is a reknowned warrior and brilliant strategist.",
+    "ua": "Могутній правитель раколюдів, Король Крабів — прославлений воїн і блискучий стратег.",
+    "ctx": "variant monster description (The Crab King)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Crustaceanoid Warrior::The Crab Composer": {
+    "en": "The Crab Composer",
+    "ua": "Краб-Композитор",
+    "ctx": "variant monster displayName (parent=Crustaceanoid Warrior)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Crustaceanoid Warrior::The Crab Composer": {
+    "en": "The Crab Composer sits deep in the Dungeon, composing terrible and monstrous odes about how life is better under the sea.",
+    "ua": "Краб-Композитор сидить глибоко в Підземеллі й складає жахливі, моторошні оди про те, як чудово живеться на дні морському.",
+    "ctx": "variant monster description (The Crab Composer)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Crustaceanoid Warrior::Crabnir": {
+    "en": "Crabnir",
+    "ua": "Крабнір",
+    "ctx": "variant monster displayName (parent=Crustaceanoid Warrior)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Crustaceanoid Warrior::Crabnir": {
+    "en": "The Crustaceanoid God of battle, magic and the hunt. From his home in Crabsgard, he watches over the seas.",
+    "ua": "Бог війни, магії та полювання у раколюдів. Зі своєї обителі в Крабсгарді він пильнує за морями.",
+    "ctx": "variant monster description (Crabnir)"
+  },
+  "expansion3/game/monDB.xml::mon_disp::Muninn": {
+    "en": "Muninn",
+    "ua": "Мунін",
+    "ctx": "monster displayName (internal=Muninn)"
+  },
+  "expansion3/game/monDB.xml::mon_info::Muninn": {
+    "en": "Memory, one of the ravens of Crabnir. It is affiliated with ice.",
+    "ua": "Пам'ять — один із круків Крабніра. Пов'язаний зі стихією криги.",
+    "ctx": "monster description (Muninn)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Muninn::Huginn": {
+    "en": "Huginn",
+    "ua": "Гугін",
+    "ctx": "variant monster displayName (parent=Muninn)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Muninn::Huginn": {
+    "en": "Thought, one of the ravens of Crabnir. It is affiliated with fire.",
+    "ua": "Думка — один із круків Крабніра. Пов'язаний зі стихією вогню.",
+    "ctx": "variant monster description (Huginn)"
+  },
+  "expansion3/game/monDB.xml::mon_disp::Cloud Gremlin": {
+    "en": "Cloud Gremlin",
+    "ua": "Хмарний гремлін",
+    "ctx": "monster displayName (internal=Cloud Gremlin)"
+  },
+  "expansion3/game/monDB.xml::mon_info::Cloud Gremlin": {
+    "en": "Cloud Gremlins! Riding Clouds! Out for Adventure and Shocking Times!",
+    "ua": "Хмарні гремліни! Верхи на хмарах! Назустріч пригодам і справді шокуючим враженням!",
+    "ctx": "monster description (Cloud Gremlin)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Cloud Gremlin::Gaseous Gremlin": {
+    "en": "Gaseous Gremlin",
+    "ua": "Газовий гремлін",
+    "ctx": "variant monster displayName (parent=Cloud Gremlin)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Cloud Gremlin::Gaseous Gremlin": {
+    "en": "Gaseous Gremlins are, for obvious reasons, generally pretty unpopular. This tends to make them cross and aggressive.",
+    "ua": "Газові гремліни зі зрозумілих причин не надто популярні в товаристві. Через це вони стають сердитими й агресивними.",
+    "ctx": "variant monster description (Gaseous Gremlin)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Cloud Gremlin::Thorling": {
+    "en": "Thorling",
+    "ua": "Тореня",
+    "ctx": "variant monster displayName (parent=Cloud Gremlin)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Cloud Gremlin::Thorling": {
+    "en": "Innumerable offspring of the famous God of Thunder, their squabbles provide constant fodder for the celestial tabloids.",
+    "ua": "Незліченні нащадки славетного Бога Грому, чиї сварки незмінно дають поживу небесним таблоїдам.",
+    "ctx": "variant monster description (Thorling)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Cloud Gremlin::Tesla's Horror": {
+    "en": "Tesla's Horror",
+    "ua": "Жахіття Тесли",
+    "ctx": "variant monster displayName (parent=Cloud Gremlin)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Cloud Gremlin::Tesla's Horror": {
+    "en": "This wee monstrosity was created by the wizard Tesla in an experiment gone awry. Now it thirsts for tiny vengeance!",
+    "ua": "Це малесеньке чудовисько створив чарівник Тесла під час невдалого експерименту. Тепер воно прагне крихітної помсти!",
+    "ctx": "variant monster description (Tesla's Horror)"
+  },
+  "expansion3/game/monDB.xml::mon_disp::Samedi": {
+    "en": "Samedi",
+    "ua": "Самеді",
+    "ctx": "monster displayName (internal=Samedi)"
+  },
+  "expansion3/game/monDB.xml::mon_info::Samedi": {
+    "en": "Samedi never let a small matter of death get in the way of having a good time.",
+    "ua": "Самеді ніколи не дозволяв такій дрібниці, як смерть, завадити гарній вечірці.",
+    "ctx": "monster description (Samedi)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Samedi::The Baron": {
+    "en": "The Baron",
+    "ua": "Барон",
+    "ctx": "variant monster displayName (parent=Samedi)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Samedi::The Baron": {
+    "en": "The Baron is going to make sure you have a good time whether you like it or not.",
+    "ua": "Барон подбає про те, щоб ви гарно провели час — подобається вам це чи ні.",
+    "ctx": "variant monster description (The Baron)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Samedi::Mercredi": {
+    "en": "Mercredi",
+    "ua": "Меркреді",
+    "ctx": "variant monster displayName (parent=Samedi)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Samedi::Mercredi": {
+    "en": "Also known as \"The Hump Baron.\" You are about halfway through the Barons, so keep it up.",
+    "ua": "Також відомий як «Барон Середини Тижня». Ви вже приблизно на півдорозі крізь Баронів, так тримати!",
+    "ctx": "variant monster description (Mercredi)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Samedi::Lundi": {
+    "en": "Lundi",
+    "ua": "Люнді",
+    "ctx": "variant monster displayName (parent=Samedi)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Samedi::Lundi": {
+    "en": "Feared by office workers everywhere, Lundi inflicts exhaustion which no amount of coffee can remedy.",
+    "ua": "Гроза всіх офісних працівників: Люнді насилає таку втому, від якої не врятує жодна кількість кави.",
+    "ctx": "variant monster description (Lundi)"
+  },
+  "expansion3/game/monDB.xml::mon_disp::Fruit Treant": {
+    "en": "Fruit Treant",
+    "ua": "Фруктовий ент",
+    "ctx": "monster displayName (internal=Fruit Treant)"
+  },
+  "expansion3/game/monDB.xml::mon_info::Fruit Treant": {
+    "en": "The Fruit Treants have heard every possible variant of \"an apple a day...\" joke, and they do not find them amusing.",
+    "ua": "Фруктові енти вже чули всі можливі варіації жартів про «яблуко на день...», і смішними вони їх не вважають.",
+    "ctx": "monster description (Fruit Treant)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Fruit Treant::Luminescent Fruit Treant": {
+    "en": "Luminescent Fruit Treant",
+    "ua": "Сяючий фруктовий ент",
+    "ctx": "variant monster displayName (parent=Fruit Treant)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Fruit Treant::Luminescent Fruit Treant": {
+    "en": "This treant blooms beautifully in dark caverns deep beneath the earth.",
+    "ua": "Цей ент прегарно цвіте в темних печерах глибоко під землею.",
+    "ctx": "variant monster description (Luminescent Fruit Treant)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Fruit Treant::Fruit Treant of Knowledge": {
+    "en": "Fruit Treant of Knowledge",
+    "ua": "Фруктовий ент пізнання",
+    "ctx": "variant monster displayName (parent=Fruit Treant)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Fruit Treant::Fruit Treant of Knowledge": {
+    "en": "It has all been downhill since humans were first struck violently about the head by this forbidden treant.",
+    "ua": "Усе покотилося шкереберть відтоді, як цей заборонений ент уперше добряче вгатив людей по голові.",
+    "ctx": "variant monster description (Fruit Treant of Knowledge)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Fruit Treant::The Tree of Woe": {
+    "en": "The Tree of Woe",
+    "ua": "Дерево Скорботи",
+    "ctx": "variant monster displayName (parent=Fruit Treant)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Fruit Treant::The Tree of Woe": {
+    "en": "The Tree of Woe hates everyone, but it hates barbarians especially.",
+    "ua": "Дерево Скорботи ненавидить усіх, але варварів — особливо.",
+    "ctx": "variant monster description (The Tree of Woe)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Fruit Treant::Banana the Hutt": {
+    "en": "Banana the Hutt",
+    "ua": "Банан Гатт",
+    "ctx": "variant monster displayName (parent=Fruit Treant)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Fruit Treant::Banana the Hutt": {
+    "en": "A feared interdimensional loanshark and an excellent source of potassium.",
+    "ua": "Грізний міжвимірний лихвар і чудове джерело калію.",
+    "ctx": "variant monster description (Banana the Hutt)"
+  },
+  "expansion3/game/monDB.xml::mon_disp::Samurai-Bot Mk. III": {
+    "en": "Samurai-Bot Mk. III",
+    "ua": "Самурай-бот мод. III",
+    "ctx": "monster displayName (internal=Samurai-Bot Mk. III)"
+  },
+  "expansion3/game/monDB.xml::mon_info::Samurai-Bot Mk. III": {
+    "en": "Samurai-Bot Mk III, the latest in coal-fired Samurai Robot technology.",
+    "ua": "Самурай-бот мод. III — останнє слово в технології вугільних роботів-самураїв.",
+    "ctx": "monster description (Samurai-Bot Mk. III)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Samurai-Bot Mk. III::Daimyo-Bot Mk IV": {
+    "en": "Daimyo-Bot Mk IV",
+    "ua": "Даймьо-бот мод. IV",
+    "ctx": "variant monster displayName (parent=Samurai-Bot Mk. III)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Samurai-Bot Mk. III::Daimyo-Bot Mk IV": {
+    "en": "The B-package: this Samurai-Bot comes complete with colour-matched bumpers and an unquenchable hatred for all life.",
+    "ua": "Комплектація «Б»: цей Самурай-бот оснащений бамперами в тон корпусу та невгамовною ненавистю до всього живого.",
+    "ctx": "variant monster description (Daimyo-Bot Mk IV)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Samurai-Bot Mk. III::Shogun-Bot Mk V": {
+    "en": "Shogun-Bot Mk V",
+    "ua": "Сьоґун-бот мод. V",
+    "ctx": "variant monster displayName (parent=Samurai-Bot Mk. III)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Samurai-Bot Mk. III::Shogun-Bot Mk V": {
+    "en": "The absolute top of the line. The Shogun-Bot Mk V slices, dices, and rules over feudal nations with an iron fist.",
+    "ua": "Абсолютний флагман лінійки. Сьоґун-бот мод. V ріже, шинкує та править феодальними державами залізним кулаком.",
+    "ctx": "variant monster description (Shogun-Bot Mk V)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Samurai-Bot Mk. III::Tokugawa Roboyatsu": {
+    "en": "Tokugawa Roboyatsu",
+    "ua": "Токуґава Робояцу",
+    "ctx": "variant monster displayName (parent=Samurai-Bot Mk. III)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Samurai-Bot Mk. III::Tokugawa Roboyatsu": {
+    "en": "A famed Sengoku era roboshogun. Fiercely loyal to friends and merciless to enemies, it was said he could compute pi to a staggering precision.",
+    "ua": "Славетний робосьоґун доби Сенґоку. Непохитно вірний друзям і нещадний до ворогів — подейкують, він умів обчислювати число пі з приголомшливою точністю.",
+    "ctx": "variant monster description (Tokugawa Roboyatsu)"
+  },
+  "expansion3/game/monDB.xml::mon_disp::Amazonian Bumblebeeperson": {
+    "en": "Amazonian Bumblebeeperson",
+    "ua": "Амазонський джмелелюд",
+    "ctx": "monster displayName (internal=Amazonian Bumblebeeperson)"
+  },
+  "expansion3/game/monDB.xml::mon_info::Amazonian Bumblebeeperson": {
+    "en": "Contrary to popular belief, not all of the Amazonian Bumblebeepeople are women. It's just that male beepeople are also exceedingly pretty with very long hair.",
+    "ua": "Усупереч поширеній думці, не всі амазонські джмелелюди — жінки. Просто джмелелюди-чоловіки теж напрочуд вродливі й носять дуже довге волосся.",
+    "ctx": "monster description (Amazonian Bumblebeeperson)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Amazonian Bumblebeeperson::Spelling Bee": {
+    "en": "Spelling Bee",
+    "ua": "Чарослівна бджола",
+    "ctx": "variant monster displayName (parent=Amazonian Bumblebeeperson)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Amazonian Bumblebeeperson::Spelling Bee": {
+    "en": "A member of the priestly caste, this Bumblebeeperson wields awesome magical powers.",
+    "ua": "Представник жрецької касти, цей джмелелюд володіє приголомшливою магічною силою.",
+    "ctx": "variant monster description (Spelling Bee)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Amazonian Bumblebeeperson::Royal Bee": {
+    "en": "Royal Bee",
+    "ua": "Королівська бджола",
+    "ctx": "variant monster displayName (parent=Amazonian Bumblebeeperson)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Amazonian Bumblebeeperson::Royal Bee": {
+    "en": "The Queen Bee. King Bee? Honestly, it didn't seem polite to ask.",
+    "ua": "Бджолина королева. Чи бджолиний король? Чесно кажучи, питати якось незручно.",
+    "ctx": "variant monster description (Royal Bee)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Amazonian Bumblebeeperson::Bee Arthur": {
+    "en": "Bee Arthur",
+    "ua": "Бджола Артур",
+    "ctx": "variant monster displayName (parent=Amazonian Bumblebeeperson)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Amazonian Bumblebeeperson::Bee Arthur": {
+    "en": "A heroine among the Bumblebeepeople, with a long and distinguished career.",
+    "ua": "Героїня серед джмелелюдів із довгою та славетною кар'єрою.",
+    "ctx": "variant monster description (Bee Arthur)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Amazonian Bumblebeeperson::The Green Hornet": {
+    "en": "The Green Hornet",
+    "ua": "Зелений Шершень",
+    "ctx": "variant monster displayName (parent=Amazonian Bumblebeeperson)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Amazonian Bumblebeeperson::The Green Hornet": {
+    "en": "A green hornet is born to the Bumblebeepeople only once every ten generations. It is destined to fight Bee Crime.",
+    "ua": "Зелений шершень народжується серед джмелелюдів лише раз на десять поколінь. Його покликання — боротися з бджолиною злочинністю.",
+    "ctx": "variant monster description (The Green Hornet)"
+  },
+  "expansion3/game/monDB.xml::submon_disp::Amazonian Bumblebeeperson::Evil Clone": {
+    "en": "Evil Clone",
+    "ua": "Злий клон",
+    "ctx": "variant monster displayName (parent=Amazonian Bumblebeeperson)"
+  },
+  "expansion3/game/monDB.xml::submon_info::Amazonian Bumblebeeperson::Evil Clone": {
+    "en": "It is often believed that the first copy is evil and the second is a loveable sidekick.  It turns out they're all evil.",
+    "ua": "Часто вважають, що перша копія зла, а друга — милий напарник. Як з'ясувалося, злі вони всі.",
+    "ctx": "variant monster description (Evil Clone)"
+  },
+  "expansion3/game/monDB.xml::mon_disp::Vlad Digula": {
+    "en": "Vlad Digula",
+    "ua": "Влад Діггула",
+    "ctx": "monster displayName (internal=Vlad Digula)"
+  },
+  "expansion3/game/monDB.xml::mon_info::Vlad Digula": {
+    "en": "A despotic prince of diggles, condemned to Diggle Hell for all eternity for his terrible crimes. (Ah ah ah ah!)",
+    "ua": "Деспотичний князь дігглів, приречений на вічні муки в Діггловому Пеклі за свої жахливі злочини. (Ах-ах-ах-ах!)",
+    "ctx": "monster description (Vlad Digula)"
+  }
+}

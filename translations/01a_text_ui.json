@@ -1,0 +1,1927 @@
+{
+  "game/text.xml::qb_name::0": {
+    "en": "Switch Click Mode",
+    "ua": "Змінити режим клацання",
+    "ctx": "questionblock panel=config"
+  },
+  "game/text.xml::qb_text::0": {
+    "en": "Enabling this setting reverses the behaviour of the click and SHIFT-click operations. SHIFT-clicking will pick items up into your hand; clicking will put items in your belt or inventory.",
+    "ua": "Увімкнення цього параметра міняє місцями дію звичайного клацання та SHIFT-клацання. Клацання із SHIFT братиме предмети в руку, а звичайне клацання — переміщуватиме їх на пояс або в інвентар.",
+    "ctx": "questionblock panel=config name=Switch Click Mode"
+  },
+  "game/text.xml::qb_name::1": {
+    "en": "Move as Combat/Use",
+    "ua": "Рух для бою та взаємодії",
+    "ctx": "questionblock panel=config"
+  },
+  "game/text.xml::qb_text::1": {
+    "en": "Enabling this setting will let you attack things, interact with objects, and open doors by moving to objects with the move keys (WASD by default.)",
+    "ua": "Увімкнення цього параметра дасть змогу атакувати ворогів, взаємодіяти з об'єктами та відчиняти двері, просто рухаючись у їхній бік клавішами пересування (типово WASD).",
+    "ctx": "questionblock panel=config name=Move as Combat/Use"
+  },
+  "game/text.xml::qb_name::2": {
+    "en": "Use Autoloot",
+    "ua": "Автопідбір здобичі",
+    "ctx": "questionblock panel=config"
+  },
+  "game/text.xml::qb_text::2": {
+    "en": "Turning on auto-loot lets your character pick up items by stepping on them. You can control which items get picked up by using the auto-loot settings to your right.",
+    "ua": "Увімкнення автопідбору дозволяє персонажу підбирати предмети, просто наступаючи на них. Які саме предмети підбиратимуться, можна налаштувати у параметрах автопідбору праворуч.",
+    "ctx": "questionblock panel=config name=Use Autoloot"
+  },
+  "game/text.xml::qb_name::3": {
+    "en": "Disable Click-To-Move",
+    "ua": "Вимкнути рух клацанням",
+    "ctx": "questionblock panel=config"
+  },
+  "game/text.xml::qb_text::3": {
+    "en": "If click-to-move is disabled, the player will not walk anywhere when you click on empty ground. Instead, you must use the movement keys (WASD by default) to maneuver.",
+    "ua": "Якщо рух клацанням вимкнено, персонаж нікуди не піде після клацання по порожній підлозі. Натомість для маневрування доведеться використовувати клавіші пересування (типово WASD).",
+    "ctx": "questionblock panel=config name=Disable Click-To-Move"
+  },
+  "game/text.xml::qb_name::4": {
+    "en": "Belt Help",
+    "ua": "Довідка: пояс",
+    "ctx": "questionblock panel=bottomthing"
+  },
+  "game/text.xml::qb_text::4": {
+    "en": "This is your belt bar. Crossbow ammunition, thrown weapons, and wands must be placed here to be used with a right-click. Other items can also be held in your belt for convenient access. Any slot in your belt with an item can be used by pressing shift and the number of the belt slot.",
+    "ua": "Це ваша панель пояса. Сюди потрібно покласти арбалетні болти, метальну зброю та жезли, щоб застосовувати їх правою кнопкою миші. Інші предмети теж можна тримати на поясі для зручності. Будь-який предмет у комірці пояса можна застосувати, натиснувши SHIFT і номер відповідної комірки.",
+    "ctx": "questionblock panel=bottomthing name=Belt Help"
+  },
+  "game/text.xml::qb_name::5": {
+    "en": "Spell Help",
+    "ua": "Довідка: закляття",
+    "ctx": "questionblock panel=bottomthing"
+  },
+  "game/text.xml::qb_text::5": {
+    "en": "This is your spell and skill bar. Icons representing all spells or skills can be placed here using the [+] button (and are placed automatically upon learning the appropriate spell or skill). To use a spell or skill, left click to select it and you will see the icon placed into the gold active skill slot which is to the left of your spellbar. You can then right click on the dungeon to use the spell or skill on something.",
+    "ua": "Це ваша панель заклять і вмінь. Значки всіх заклять або вмінь можна додати сюди за допомогою кнопки [+] (вони також з'являються автоматично після вивчення відповідного закляття чи вміння). Щоб застосувати закляття або вміння, виберіть його лівою кнопкою миші — його значок з'явиться у золотій комірці активного вміння ліворуч від панелі заклять. Після цього клацніть правою кнопкою миші в підземеллі, щоб застосувати закляття чи вміння на ціль.",
+    "ctx": "questionblock panel=bottomthing name=Spell Help"
+  },
+  "game/text.xml::tt_text::6": {
+    "en": "Crushing damage is caused by maces, blunt objects, feet, rocks, and elderly gravy. It is affected by your opponent's armour.",
+    "ua": "Дробильну шкоду завдають булави, тупі предмети, ноги, каміння та давня підлива. На неї впливає броня супротивника.",
+    "ctx": "tooltip panel=damages name=crushing"
+  },
+  "game/text.xml::tt_text::7": {
+    "en": "Slashing damage is caused when you manage to get the sharp bit of the weapon to cut through the flesh of the other guy. It is affected by your opponent's armour.",
+    "ua": "Рубальна шкода виникає тоді, коли вам вдається провести гострою частиною зброї крізь плоть іншого бідолахи. На неї впливає броня супротивника.",
+    "ctx": "tooltip panel=damages name=slashing"
+  },
+  "game/text.xml::tt_text::8": {
+    "en": "Blasting damage, first discovered by Alfred Nobel, refers to any damage projected from the quasi-elemental plane of dynamite. It is affected by your opponent's armour.",
+    "ua": "Вибухова шкода, вперше відкрита Альфредом Нобелем, означає будь-яку шкоду, що походить із квазістихійного плану динаміту. На неї впливає броня супротивника.",
+    "ctx": "tooltip panel=damages name=blasting"
+  },
+  "game/text.xml::tt_text::9": {
+    "en": "Piercing damage is caused when you manage to get the pointy bit of the weapon to stick into the other guy's flesh. It is not affected by your opponent's armour.",
+    "ua": "Колюча шкода виникає тоді, коли вам вдається встромити вістря зброї у плоть іншого бідолахи. Броня супротивника на неї не впливає.",
+    "ctx": "tooltip panel=damages name=piercing"
+  },
+  "game/text.xml::tt_text::10": {
+    "en": "Conflagratory damage is inflicted upon your opponent when you manage to set any part of them on fire. It is not affected by your opponent's armour.",
+    "ua": "Вогняна шкода завдається супротивнику, коли вам вдається підпалити бодай якусь його частину. Броня супротивника на неї не впливає.",
+    "ctx": "tooltip panel=damages name=conflagratory"
+  },
+  "game/text.xml::tt_text::11": {
+    "en": "Hyperborean damage is inflicted by frostbite, frost demons, frost weapons, Frost Brand, and frost giants. It is not affected by your opponent's armour.",
+    "ua": "Гіперборейську шкоду завдають обмороження, морозні демони, морозна зброя, Морозний Клинок і морозні велетні. Броня супротивника на неї не впливає.",
+    "ctx": "tooltip panel=damages name=hyperborean"
+  },
+  "game/text.xml::tt_text::12": {
+    "en": "Voltaic damage is any damage of an electrical nature. It is not affected by your opponent's armour.",
+    "ua": "Електрична шкода — це будь-яка шкода електричної природи. Броня супротивника на неї не впливає.",
+    "ctx": "tooltip panel=damages name=voltaic"
+  },
+  "game/text.xml::tt_text::13": {
+    "en": "Toxic damage is everything icky, nasty, and poisonous. It is often inflicted by tiny Brazilian frogs. The frogs do not like you very much, and we do not recommend strapping them to your equipment. It is not affected by your opponent's armour.",
+    "ua": "Токсична шкода — це все гидке, мерзенне й отруйне. Часто її завдають крихітні бразильські жабки. Ці жабки вас недолюблюють, тож ми не радимо прив'язувати їх до свого спорядження. Броня супротивника на неї не впливає.",
+    "ctx": "tooltip panel=damages name=toxic"
+  },
+  "game/text.xml::tt_text::14": {
+    "en": "Righteous damage is inflicted by holy weaponry, really pretty elven maidens, angelic beings, certain sorts of very mystical and holy crystals, and mineral water. It is not affected by your opponent's armour.",
+    "ua": "Праведну шкоду завдають свята зброя, страшенно вродливі ельфійські діви, ангельські створіння, певні різновиди вельми містичних і святих кристалів, а також мінеральна вода. Броня супротивника на неї не впливає.",
+    "ctx": "tooltip panel=damages name=righteous"
+  },
+  "game/text.xml::tt_text::15": {
+    "en": "Necromantic damage is inflicted by necromancy, which usually means that you have a sword that drains life or turns people into zombies or something. It is not affected by your opponent's armour.",
+    "ua": "Некромантичну шкоду завдає некромантія, що зазвичай означає наявність у вас меча, який висмоктує життя, перетворює людей на зомбі чи щось таке. Броня супротивника на неї не впливає.",
+    "ctx": "tooltip panel=damages name=necromantic"
+  },
+  "game/text.xml::tt_text::16": {
+    "en": "Acidic damage is why you should always be careful when attempting to make a really large baking-soda-and-vinegar volcano. It is not affected by your opponent's armour.",
+    "ua": "Кислотна шкода — ось чому варто завжди бути обережним, коли намагаєшся змайструвати справді великий вулкан із соди та оцту. Броня супротивника на неї не впливає.",
+    "ctx": "tooltip panel=damages name=acidic"
+  },
+  "game/text.xml::tt_text::17": {
+    "en": "Putrefying damage is inflicted by any attacks that cause your opponent's flesh to decay and rot, such as by attacking them with the vegetable crisper in a refrigerator. It is not affected by your opponent's armour.",
+    "ua": "Гнильну шкоду завдають будь-які атаки, від яких плоть супротивника тліє та розкладається — наприклад, удар ящиком для овочів із холодильника. Броня супротивника на неї не впливає.",
+    "ctx": "tooltip panel=damages name=putrefying"
+  },
+  "game/text.xml::tt_text::18": {
+    "en": "Transmutative damage is inflicted when your attack changes something into something else, like clean white linens into a very large dry-cleaning bill. It is not affected by your opponent's armour.",
+    "ua": "Трансмутаційна шкода завдається, коли ваша атака перетворює одне на інше — скажімо, чисту білу постіль на чималий рахунок із хімчистки. Броня супротивника на неї не впливає.",
+    "ctx": "tooltip panel=damages name=transmutative"
+  },
+  "game/text.xml::tt_text::19": {
+    "en": "Aethereal damage is inflicted when your attack damages using the power of the stars. We have absolutely nothing funny to say about this, because we take astronomy very seriously. So should you. It is not affected by your opponent's armour.",
+    "ua": "Етерна шкода завдається, коли ваша атака б'є силою зірок. Ми не маємо жодного жарту на цю тему, адже ставимося до астрономії вкрай серйозно. Вам теж варто. Броня супротивника на неї не впливає.",
+    "ctx": "tooltip panel=damages name=aethereal"
+  },
+  "game/text.xml::tt_text::20": {
+    "en": "Asphyxiative damage is very hard to spell, and is inflicted upon your opponent when your attack suddenly causes them to stop breathing. This is usually accomplished by removing air from the room, and replacing it with gas, cabbage scents, or noxious cologne. It is not affected by your opponent's armour.",
+    "ua": "Задушливу шкоду (спробуйте-но ще виписати «асфіксія»!) завдають супротивнику, коли ваша атака раптово змушує його припинити дихати. Зазвичай цього досягають, прибираючи повітря з кімнати й замінюючи його газом, запахом капусти або їдким одеколоном. Броня супротивника на неї не впливає.",
+    "ctx": "tooltip panel=damages name=asphyxiative"
+  },
+  "game/text.xml::tt_text::21": {
+    "en": "Existential damage: does it exist or not? We don't know, but your weapon may inflict it on somebody... if they exist. It is not affected by your opponent's armour, if it exists. This tooltip is now going to go off and question its existence, read Heidegger, and weep piteously into a bottle of Dr. Sanin's New-Age Pilsner.",
+    "ua": "Екзистенційна шкода: існує вона чи ні? Ми не знаємо, проте ваша зброя може завдати її комусь... якщо цей хтось існує. Броня супротивника на неї не впливає — якщо вона існує. А тепер ця підказка піде ставити під сумнів власне буття, читати Гайдеггера й жалібно ридати у пляшку нью-ейдж пілзнера доктора Саніна.",
+    "ctx": "tooltip panel=damages name=existential"
+  },
+  "game/text.xml::tt_text::22": {
+    "en": "Crushing resistance allows you to successfully resist the impact of large, blunt objects like bricks.",
+    "ua": "Опір дробильній шкоді дає змогу успішно витримувати удари великих тупих предметів на кшталт цеглин.",
+    "ctx": "tooltip panel=resistances name=crushing"
+  },
+  "game/text.xml::tt_text::23": {
+    "en": "Slashing resistance protects you from attacks with bladed edges. It also helps reduce razor burn.",
+    "ua": "Опір рубальній шкоді захищає від ударів клинковою зброєю. Також допомагає зменшити подразнення після гоління.",
+    "ctx": "tooltip panel=resistances name=slashing"
+  },
+  "game/text.xml::tt_text::24": {
+    "en": "Blasting resistance lets you go out with a bang.",
+    "ua": "Опір вибуховій шкоді дозволяє гримнути наостанок.",
+    "ctx": "tooltip panel=resistances name=blasting"
+  },
+  "game/text.xml::tt_text::25": {
+    "en": "Piercing resistance allows you to be stung by twenty thousand bees and not feel a thing! (Well, very little.)",
+    "ua": "Опір колючій шкоді дозволяє витримати укуси двадцяти тисяч бджіл і нічого не відчути! (Ну, майже нічого.)",
+    "ctx": "tooltip panel=resistances name=piercing"
+  },
+  "game/text.xml::tt_text::26": {
+    "en": "Conflagratory resistance is very useful if you're a witch, or are likely to be working near witches or other flammable objects. Caution: asbestos armour has been determined by the Dwarven Mountainhomes to cause an increase in lung cancer, beard rot, and Strange Moods.",
+    "ua": "Опір вогняній шкоді дуже корисний, якщо ви відьма або працюєте поруч із відьмами чи іншими легкозаймистими об'єктами. Застереження: у Дворфських Гірських Оселях встановили, що азбестова броня підвищує ризик раку легень, гниття бороди та Дивних Настроїв.",
+    "ctx": "tooltip panel=resistances name=conflagratory"
+  },
+  "game/text.xml::tt_text::27": {
+    "en": "Hyperborean resistance, common amongst the savage Viking hordes, helps you survive even the chilliest of winters or wintery attacks.",
+    "ua": "Опір гіперборейській шкоді, поширений серед лютих орд вікінгів, допомагає пережити навіть найлютіші зими й крижані атаки.",
+    "ctx": "tooltip panel=resistances name=hyperborean"
+  },
+  "game/text.xml::tt_text::28": {
+    "en": "Voltaic resistance is best achieved by strapping frogs to your body. Their tough, thick, insulating hides will help protect you from any electrical encounters. Failing that, we recommend magic rings or something.",
+    "ua": "Опір електричній шкоді найкраще здобути, обв'язавшись жабами. Їхні цупкі, товсті й струмонепроникні шкурки захистять вас від будь-яких електричних неприємностей. Якщо ж жаб бракує, радимо магічні персні чи щось таке.",
+    "ctx": "tooltip panel=resistances name=voltaic"
+  },
+  "game/text.xml::tt_text::29": {
+    "en": "Toxic resistance is highly praised by those gourmands wishing to dine on the finest in Goblin cuisine.",
+    "ua": "Опір токсичній шкоді високо цінують гурмани, що бажають скуштувати найвишуканіші страви гоблінської кухні.",
+    "ctx": "tooltip panel=resistances name=toxic"
+  },
+  "game/text.xml::tt_text::30": {
+    "en": "Righteous resistance helps protect you from being smote by Divine Powers. It will not, however, protect you from being eaten by bears, as befell the children who mocked the prophet Elisha.",
+    "ua": "Опір праведній шкоді допомагає захиститися від кари Божественних Сил. Утім, він не врятує вас від ведмедів, які роздерли дітей за глузування з пророка Єлисея.",
+    "ctx": "tooltip panel=resistances name=righteous"
+  },
+  "game/text.xml::tt_text::31": {
+    "en": "Necromantic resistance is very useful when dealing with any members of the undead, and the occasional politican.",
+    "ua": "Опір некромантичній шкоді вельми корисний у справах із будь-якими представниками нежиті та деякими політиками.",
+    "ctx": "tooltip panel=resistances name=necromantic"
+  },
+  "game/text.xml::tt_text::32": {
+    "en": "Acidic resistance is best achieved by covering yourself, head to toe, in baking soda. Failing that, we suggest the adventurer's fallback: magic rings, again.",
+    "ua": "Опір кислотній шкоді найкраще здобути, обсипавшись із голови до ніг харчовою содою. Якщо не вийде, пропонуємо перевірений вихід шукачів пригод — знову магічні персні.",
+    "ctx": "tooltip panel=resistances name=acidic"
+  },
+  "game/text.xml::tt_text::33": {
+    "en": "Putrefying resistance lets you survive attacks which try to rot your skin off.",
+    "ua": "Опір гнильній шкоді дає змогу пережити атаки, які намагаються згноїти з вас шкіру.",
+    "ctx": "tooltip panel=resistances name=putrefying"
+  },
+  "game/text.xml::tt_text::34": {
+    "en": "Transmutative resistance helps you resist transmutation. Whatever that is.",
+    "ua": "Опір трансмутаційній шкоді допомагає опиратися трансмутації. Хоч би що це означало.",
+    "ctx": "tooltip panel=resistances name=transmutative"
+  },
+  "game/text.xml::tt_text::35": {
+    "en": "Aethereal resistance protects you from attacks fuelled by the power of the stars, the universe, and the influences of the Celestial Bodies upon your more earthly body. Caution: do not stare directly into the Celestial Aegis.",
+    "ua": "Опір етерній шкоді захищає від атак, живлених силою зірок, усесвіту та впливом Небесних Тіл на ваше куди приземленіше тіло. Застереження: не дивіться просто на Небесну Егіду.",
+    "ctx": "tooltip panel=resistances name=aethereal"
+  },
+  "game/text.xml::tt_text::36": {
+    "en": "Asphyxiative resistance: the Heimlich Maneuver of the tenth century.",
+    "ua": "Опір задушливій шкоді: прийом Геймліха десятого століття.",
+    "ctx": "tooltip panel=resistances name=asphyxiative"
+  },
+  "game/text.xml::tt_text::37": {
+    "en": "Existential resistance: you think, therefore you resist.",
+    "ua": "Опір екзистенційній шкоді: ти мислиш — отже, чиниш опір.",
+    "ctx": "tooltip panel=resistances name=existential"
+  },
+  "game/text.xml::tt_name::38": {
+    "en": "Burliness",
+    "ua": "Кремезність",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::38": {
+    "en": "Burliness is the primary attribute of the Warrior and pertains to getting into trouble, hitting one's head on other people, and getting hit by large objects/limbs/pseudopods. It affects life points, melee power, and block chance.",
+    "ua": "Кремезність — головна характеристика Воїна, що відповідає за вляпування у халепи, биття головою об інших людей і витримування ударів великих предметів/кінцівок/псевдоподій. Впливає на очки життя, силу ближнього бою та шанс блоку.",
+    "ctx": "tooltip panel=equip name=Burliness"
+  },
+  "game/text.xml::tt_name::39": {
+    "en": "Sagacity",
+    "ua": "Мудрість",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::39": {
+    "en": "Sagacity is the primary attribute of the Wizard, and is mostly about being a know-it-all. It affects mana points and magic power.",
+    "ua": "Мудрість — головна характеристика Чарівника, що здебільшого зводиться до вміння бути всезнайкою. Впливає на очки мани та силу магії.",
+    "ctx": "tooltip panel=equip name=Sagacity"
+  },
+  "game/text.xml::tt_name::40": {
+    "en": "Nimbleness",
+    "ua": "Спритність",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::40": {
+    "en": "Nimbleness is the primary attribute of the Rogue and is the quality of swiftness, grace, and not getting hit by things. It affects dodge chance, sneakiness, enemy dodge reduction, and counter-attack chance. Nimbleness is pretty great.",
+    "ua": "Спритність — головна характеристика Розбійника; це проворність, грація та вміння не потрапляти під удари. Впливає на шанс ухилення, непомітність, зниження ухилення ворога та шанс контратаки. Спритність — чудова річ.",
+    "ctx": "tooltip panel=equip name=Nimbleness"
+  },
+  "game/text.xml::tt_name::41": {
+    "en": "Caddishness",
+    "ua": "Зухвалість",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::41": {
+    "en": "Caddishness is the primary attribute of the Pirate and revolves around not caring about the feelings of others. It affects critical hit and counter-attack chance.",
+    "ua": "Зухвалість — головна характеристика Пірата, що полягає у цілковитій байдужості до почуттів інших. Впливає на шанс криту та шанс контратаки.",
+    "ctx": "tooltip panel=equip name=Caddishness"
+  },
+  "game/text.xml::tt_name::42": {
+    "en": "Savvy",
+    "ua": "Кмітливість",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::42": {
+    "en": "Savvy is the primary attribute of the Bard and involves being clever while avoiding trouble. It affects magical haywire chance and sneakiness.",
+    "ua": "Кмітливість — головна характеристика Барда, що поєднує розум із хистом уникати неприємностей. Впливає на шанс сплеску магії та непомітність.",
+    "ctx": "tooltip panel=equip name=Savvy"
+  },
+  "game/text.xml::tt_name::43": {
+    "en": "Stubbornness",
+    "ua": "Впертість",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::43": {
+    "en": "Stubbornness is the primary attribute of the Monk and enhances self-righteousness and the ability to ignore mean things other people say about you. It affects magical resistance and block chance.",
+    "ua": "Впертість — головна характеристика Монаха; вона підсилює самовпевненість і здатність пропускати повз вуха гидкі слова на свою адресу. Впливає на опір магії та шанс блоку.",
+    "ctx": "tooltip panel=equip name=Stubbornness"
+  },
+  "game/text.xml::tt_name::44": {
+    "en": "Melee Power",
+    "ua": "Сила ближнього бою",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::44": {
+    "en": "Melee Power affects how hard you hit with your weapons (or feet, if you don't have any). It's also how hard you throw stuff, but not how hard you shoot your crossbow bolts because that wouldn't make sense.",
+    "ua": "Сила ближнього бою визначає, наскільки дошкульно ви б'єте зброєю (або ногами, якщо зброї немає). Вона також впливає на силу кидка, але не на силу пострілу з арбалета, бо це було б позбавлено сенсу.",
+    "ctx": "tooltip panel=equip name=Melee Power"
+  },
+  "game/text.xml::tt_name::45": {
+    "en": "Critical Chance",
+    "ua": "Шанс криту",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::45": {
+    "en": "Critical Chance affects how likely you are to land a particularly effective blow in combat, dealing double damage.",
+    "ua": "Шанс криту визначає ймовірність завдати в бою особливо влучного удару з подвійною шкодою.",
+    "ctx": "tooltip panel=equip name=Critical Chance"
+  },
+  "game/text.xml::tt_name::46": {
+    "en": "Counter Chance",
+    "ua": "Шанс контратаки",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::46": {
+    "en": "Counter Chance affects how likely you are to commit a vindictive act in melee combat by returning an enemy's attack with one of your own.",
+    "ua": "Шанс контратаки визначає ймовірність мстиво відповісти в ближньому бою власним ударом на атаку ворога.",
+    "ctx": "tooltip panel=equip name=Counter Chance"
+  },
+  "game/text.xml::tt_name::47": {
+    "en": "Magic Power",
+    "ua": "Сила магії",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::47": {
+    "en": "Magic Power affects the power of your spells.",
+    "ua": "Сила магії впливає на потужність ваших заклять.",
+    "ctx": "tooltip panel=equip name=Magic Power"
+  },
+  "game/text.xml::tt_name::48": {
+    "en": "Haywire Chance",
+    "ua": "Шанс сплеску",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::48": {
+    "en": "Haywire Chance affects how likely your spells are to trigger a highly unstable resonance cascade event.",
+    "ua": "Шанс сплеску визначає ймовірність того, що ваше закляття спричинить украй нестабільний резонансний каскад.",
+    "ctx": "tooltip panel=equip name=Haywire Chance"
+  },
+  "game/text.xml::tt_name::49": {
+    "en": "Magic Resistance",
+    "ua": "Опір магії",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::49": {
+    "en": "Magic Resistance affects how intuitively you can (mostly) nullify a magical attack against you.",
+    "ua": "Опір магії визначає, наскільки інтуїтивно ви здатні (здебільшого) звести нанівець спрямовану проти вас магічну атаку.",
+    "ctx": "tooltip panel=equip name=Magic Resistance"
+  },
+  "game/text.xml::tt_name::50": {
+    "en": "Armour Absorption",
+    "ua": "Поглинання броні",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::50": {
+    "en": "Armour Absorption is how good your armor is at standing between you and inevitability. Each point of Armour Absorption removes one point of mundane damage types (eg. crushing, slashing, and blasting).",
+    "ua": "Поглинання броні показує, наскільки добре ваша броня стоїть між вами та неминучим. Кожна одиниця поглинання броні зменшує на одиницю звичайну шкоду (як-от дробильну, рубальну та вибухову).",
+    "ctx": "tooltip panel=equip name=Armour Absorption"
+  },
+  "game/text.xml::tt_name::51": {
+    "en": "Block Chance",
+    "ua": "Шанс блоку",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::51": {
+    "en": "Block Chance affects how likely you are to (mostly) block what you deserve, at least so far as physical attacks go.",
+    "ua": "Шанс блоку визначає ймовірність (здебільшого) заблокувати те, на що ви заслуговуєте — принаймні якщо йдеться про фізичні атаки.",
+    "ctx": "tooltip panel=equip name=Block Chance"
+  },
+  "game/text.xml::tt_name::52": {
+    "en": "Dodge Chance",
+    "ua": "Шанс ухилення",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::52": {
+    "en": "Dodge Chance affects how likely you are to avoid the consequences of your actions and physical attacks.",
+    "ua": "Шанс ухилення визначає ймовірність уникнути наслідків власних учинків і фізичних атак.",
+    "ctx": "tooltip panel=equip name=Dodge Chance"
+  },
+  "game/text.xml::tt_name::53": {
+    "en": "Enemy Dodge Reduction",
+    "ua": "Зниження ухилення ворога",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::53": {
+    "en": "Enemy Dodge Reduction affects how likely an enemy is to not dodge your attacks. Because heroes never miss - but sometimes their attacks are dodged.",
+    "ua": "Зниження ухилення ворога визначає, наскільки менше шансів має ворог ухилитися від ваших ударів. Адже герої ніколи не хиблять — просто інколи від їхніх атак ухиляються.",
+    "ctx": "tooltip panel=equip name=Enemy Dodge Reduction"
+  },
+  "game/text.xml::tt_name::54": {
+    "en": "Sneakiness",
+    "ua": "Непомітність",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::54": {
+    "en": "Sneakiness is how good you are at tip-toeing around your problems rather than facing them. Helps with sneaking by enemies, not waking sleeping enemies, and with avoiding traps.",
+    "ua": "Непомітність показує, як вправно ви крадетеся навшпиньки повз свої проблеми замість того, щоб дивитися їм в очі. Допомагає прослизати повз ворогів, не будити сплячих і оминати пастки.",
+    "ctx": "tooltip panel=equip name=Sneakiness"
+  },
+  "game/text.xml::tt_name::55": {
+    "en": "Visual Sight Radius",
+    "ua": "Радіус огляду",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::55": {
+    "en": "Visual Sight Radius is how far you can see in the dark dungeon.",
+    "ua": "Радіус огляду визначає, як далеко ви бачите в темряві підземелля.",
+    "ctx": "tooltip panel=equip name=Visual Sight Radius"
+  },
+  "game/text.xml::tt_name::56": {
+    "en": "Trap Sight Radius",
+    "ua": "Радіус виявлення пасток",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::56": {
+    "en": "Trap Sight Radius determines the distance at which you can spot and identify traps.",
+    "ua": "Радіус виявлення пасток визначає відстань, із якої ви здатні помітити й розпізнати пастку.",
+    "ctx": "tooltip panel=equip name=Trap Sight Radius"
+  },
+  "game/text.xml::tt_name::57": {
+    "en": "Trap Affinity",
+    "ua": "Майстерність із пастками",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::57": {
+    "en": "Trap Affinity is a rating of your ability to avoid and disarm traps.",
+    "ua": "Майстерність із пастками — це показник вашого вміння уникати пасток і знешкоджувати їх.",
+    "ctx": "tooltip panel=equip name=Trap Affinity"
+  },
+  "game/text.xml::tt_name::58": {
+    "en": "Wandcrafting Level",
+    "ua": "Рівень жезлотворення",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::58": {
+    "en": "This is a rating of how good you are at wandcraft.",
+    "ua": "Цей показник відображає вашу вправність у жезлотворенні.",
+    "ctx": "tooltip panel=equip name=Wandcrafting Level"
+  },
+  "game/text.xml::tt_name::59": {
+    "en": "Smithing Level",
+    "ua": "Рівень ковальства",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::59": {
+    "en": "This is a rating of how good you are at smithery.",
+    "ua": "Цей показник відображає вашу вправність у ковальстві.",
+    "ctx": "tooltip panel=equip name=Smithing Level"
+  },
+  "game/text.xml::tt_name::60": {
+    "en": "Alchemy Level",
+    "ua": "Рівень алхімії",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::60": {
+    "en": "This is a rating of how good you are at alchemizing.",
+    "ua": "Цей показник відображає вашу вправність в алхімії.",
+    "ctx": "tooltip panel=equip name=Alchemy Level"
+  },
+  "game/text.xml::tt_name::61": {
+    "en": "Tinkerer Level",
+    "ua": "Рівень винахідництва",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::61": {
+    "en": "This is a rating of how good you are at tinkering.",
+    "ua": "Цей показник відображає вашу вправність у винахідництві.",
+    "ctx": "tooltip panel=equip name=Tinkerer Level"
+  },
+  "game/text.xml::tt_name::62": {
+    "en": "Life Points",
+    "ua": "Очки життя",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::62": {
+    "en": "This number shows how not-dead you are. When it hits zero you cease to live. Try not to let this happen.",
+    "ua": "Це число показує, наскільки ви ще не мертві. Коли воно сягне нуля, ви перестанете жити. Намагайтеся цього не допустити.",
+    "ctx": "tooltip panel=equip name=Life Points"
+  },
+  "game/text.xml::tt_name::63": {
+    "en": "Mana Points",
+    "ua": "Очки мани",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::63": {
+    "en": "This number shows your capacity to cast magic spells, all of which cost mana to some degree or other.",
+    "ua": "Це число показує вашу здатність чаклувати, адже кожне магічне закляття так чи інакше витрачає ману.",
+    "ctx": "tooltip panel=equip name=Mana Points"
+  },
+  "game/text.xml::tt_name::64": {
+    "en": "Health Regeneration Bonus",
+    "ua": "Бонус відновлення здоров'я",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::64": {
+    "en": "Listen up, this one is tricky: This number is your health regeneration bonus. It is subtracted from the base health regeneration rate to determine the number of steps it takes for you to regenerate one point of health. A higher number is better.",
+    "ua": "Слухайте уважно, тут є підступ: це число — ваш бонус відновлення здоров'я. Воно віднімається від базової швидкості відновлення, визначаючи, скільки кроків потрібно для відновлення однієї одиниці здоров'я. Більше число — краще.",
+    "ctx": "tooltip panel=equip name=Health Regeneration Bonus"
+  },
+  "game/text.xml::tt_name::65": {
+    "en": "Mana Regeneration Bonus",
+    "ua": "Бонус відновлення мани",
+    "ctx": "tooltip title panel=equip"
+  },
+  "game/text.xml::tt_text::65": {
+    "en": "Listen up, this one is tricky: This number is your mana regeneration bonus. It is subtracted from the base mana regeneration rate to determine the number of steps it takes for you to regenerate one point of mana. A higher number is better.",
+    "ua": "Слухайте уважно, тут є підступ: це число — ваш бонус відновлення мани. Воно віднімається від базової швидкості відновлення, визначаючи, скільки кроків потрібно для відновлення однієї одиниці мани. Більше число — краще.",
+    "ctx": "tooltip panel=equip name=Mana Regeneration Bonus"
+  },
+  "game/text.xml::qb_text::66": {
+    "en": "These are your primary statistics. Each one represents a certain primariness.",
+    "ua": "Це ваші основні характеристики. Кожна з них уособлює певну міру основності.",
+    "ctx": "questionblock panel=equip name="
+  },
+  "game/text.xml::qb_text::67": {
+    "en": "To the right are the number of skills you've learned in the category of each Heroic Archetype. For every skill learned, you gain a corresponding Archetype level.",
+    "ua": "Праворуч показано кількість умінь, вивчених вами в категорії кожного Героїчного архетипу. За кожне вивчене вміння ви отримуєте рівень відповідного архетипу.",
+    "ctx": "questionblock panel=equip name="
+  },
+  "game/text.xml::qb_name::68": {
+    "en": "Horadric Lutefisk Cube",
+    "ua": "Горадричний Куб Лютефіску",
+    "ctx": "questionblock panel=lutefisk"
+  },
+  "game/text.xml::qb_text::68": {
+    "en": "Before the Lutefisk God, all is fisk to the lut. Place your inedible items into the cube to transform them into possibly even less edible Lutefisk. SHIFT+ALT click them to do so automagically. Skol!",
+    "ua": "Перед Богом Лютефіску все перетвориться на лют і фіск. Покладіть неїстівні предмети в куб, щоб обернути їх на, ймовірно, ще менш їстівний Лютефіск. Клацніть по них із SHIFT+ALT, щоб зробити це автомагічно. Скол!",
+    "ctx": "questionblock panel=lutefisk name=Horadric Lutefisk Cube"
+  },
+  "game/text.xml::insult::759": {
+    "en": "...",
+    "ua": "...",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::760": {
+    "en": "a zorkmid for his head",
+    "ua": "зоркмід за його голову",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::761": {
+    "en": "do you feel lucky, punk?",
+    "ua": "почуваєшся щасливчиком, шмаркачу?",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::762": {
+    "en": "fear my martial prowess",
+    "ua": "бійся моєї бойової звитяги",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::763": {
+    "en": "from hell's heart, i stab at thee",
+    "ua": "із серця пекла я б'ю в тебе",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::764": {
+    "en": "FUS RO DAH!",
+    "ua": "ФУС РО ДА!",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::765": {
+    "en": "get thee away",
+    "ua": "геть із очей моїх",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::766": {
+    "en": "hang on, i have a cramp",
+    "ua": "стривай, у мене судома",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::767": {
+    "en": "hello",
+    "ua": "привіт",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::768": {
+    "en": "hero -- come out to play --",
+    "ua": "герою -- виходь погратися --",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::769": {
+    "en": "his name is robert paulson",
+    "ua": "його звали роберт полсон",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::770": {
+    "en": "honk if you love dredmor",
+    "ua": "посигналь, якщо любиш дредмора",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::771": {
+    "en": "i breathe defiance",
+    "ua": "я дихаю непокорою",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::772": {
+    "en": "i hate you so much",
+    "ua": "як же я тебе ненавиджу",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::773": {
+    "en": "i have a bad feeling about this",
+    "ua": "у мене погане передчуття щодо цього",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::774": {
+    "en": "i have battled diggles more fearsome than thee",
+    "ua": "я бився з дігглами грізнішими за тебе",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::775": {
+    "en": "i hope they nerfed your spells",
+    "ua": "сподіваюся, твої закляття понерфили",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::776": {
+    "en": "i hope you have a terrible day",
+    "ua": "бажаю тобі жахливого дня",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::777": {
+    "en": "i need an adult! help",
+    "ua": "потрібен дорослий! рятуйте",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::778": {
+    "en": "i require assistance",
+    "ua": "мені потрібна підмога",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::779": {
+    "en": "i smell a promotion",
+    "ua": "пахне підвищенням",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::780": {
+    "en": "i will use your tongue as chewing gum",
+    "ua": "я жуватиму твій язик замість жуйки",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::781": {
+    "en": "i'll be in my bunk",
+    "ua": "я буду в себе на койці",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::782": {
+    "en": "i'm not even supposed to be here today...",
+    "ua": "та я ж сьогодні навіть не мав виходити на зміну...",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::783": {
+    "en": "it's a trap!",
+    "ua": "це пастка!",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::784": {
+    "en": "just walk away",
+    "ua": "просто йди геть",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::785": {
+    "en": "kill the eyebrowed one",
+    "ua": "убийте бровастого",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::786": {
+    "en": "killing me won't bring back your honey!",
+    "ua": "моя смерть не поверне твій мед!",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::787": {
+    "en": "leave me alone",
+    "ua": "відчепися від мене",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::788": {
+    "en": "my therapist says this will be good for me",
+    "ua": "мій психотерапевт каже, це піде мені на користь",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::789": {
+    "en": "no hard feelings",
+    "ua": "без образ",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::790": {
+    "en": "one more adventurer and i can finally retire",
+    "ua": "ще один шукач пригод — і нарешті на пенсію",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::791": {
+    "en": "prepare to re-roll",
+    "ua": "готуйся до реролу",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::792": {
+    "en": "shoo! shoo!",
+    "ua": "киш! киш!",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::793": {
+    "en": "spaaaaaaaaaaaaaaaaaaaaaaaaaaace",
+    "ua": "коооооооооооооооооооооооосмос",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::794": {
+    "en": "strength in numbers, boys, strength in numbers",
+    "ua": "сила в кількості, хлопці, сила в кількості",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::795": {
+    "en": "thine eyebrows cannot protect thee this time",
+    "ua": "цього разу твої брови тебе не врятують",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::796": {
+    "en": "this is very awkward...",
+    "ua": "якось дуже незручно вийшло...",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::797": {
+    "en": "this was supposed to be my day off",
+    "ua": "у мене ж сьогодні мав бути вихідний",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::798": {
+    "en": "thou art a hack",
+    "ua": "ти — жалюгідний халтурник",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::799": {
+    "en": "thou art a pimple on the dungeon floor",
+    "ua": "ти — прищ на підлозі підземелля",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::800": {
+    "en": "thou art a troll-whoring sheep buggerer",
+    "ua": "ти — тролелюбний вівцеблуд",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::801": {
+    "en": "thou hast a terrible disease",
+    "ua": "на тобі страшна хвороба",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::802": {
+    "en": "thy degree in dungeoneering means nothing",
+    "ua": "твій диплом підземеллєзнавця нічого не вартий",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::803": {
+    "en": "time to bring the pain",
+    "ua": "час завдати болю",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::804": {
+    "en": "to the slaughter",
+    "ua": "на забій",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::805": {
+    "en": "we have ways of making you talk",
+    "ua": "у нас є способи тебе розговорити",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::806": {
+    "en": "what, you again?",
+    "ua": "що, знову ти?",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::807": {
+    "en": "why does nothing love me",
+    "ua": "чому мене ніхто не любить",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::808": {
+    "en": "would you kindly go away",
+    "ua": "будь ласкавий, піди геть",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::809": {
+    "en": "you are a murdering sneak",
+    "ua": "ти — підступний душогуб",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::810": {
+    "en": "you are a pus-filled abscess",
+    "ua": "ти — гнійний нарив",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::811": {
+    "en": "you do know i'm at least five levels higher than you are, right?",
+    "ua": "ти ж знаєш, що я щонайменше на п'ять рівнів вищий за тебе, правда?",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::812": {
+    "en": "you festering poltroon",
+    "ua": "ти, гнилий боягузе",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::813": {
+    "en": "you n'wah",
+    "ua": "ти, н'вах",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::814": {
+    "en": "you reek of fear and lutefisk",
+    "ua": "від тебе тхне страхом і лютефіском",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::815": {
+    "en": "you smell like diggle pee",
+    "ua": "від тебе тхне дігглячою сечею",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::816": {
+    "en": "you walk like an undead turkey",
+    "ua": "ти шкандибаєш, мов індик-нежить",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::817": {
+    "en": "you're really terrible at this",
+    "ua": "у тебе це справді жахливо виходить",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::818": {
+    "en": "you're scruffy looking",
+    "ua": "ти якийсь обшарпаний",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::819": {
+    "en": "you're terrible at this",
+    "ua": "у тебе це жахливо виходить",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::820": {
+    "en": "your father was a quivering side of man-beef",
+    "ua": "твій батько був драглистим шматком людинятини",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::821": {
+    "en": "your mother was a radish",
+    "ua": "твоя мати була редискою",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::822": {
+    "en": "yuck",
+    "ua": "фу",
+    "ctx": "insult"
+  },
+  "game/text.xml::insult::823": {
+    "en": "i'm a nihilist i believe in nothing!",
+    "ua": "я нігіліст, я ні в що не вірю!",
+    "ctx": "insult"
+  },
+  "game/text.xml::random::824": {
+    "en": "Dungeons of Dredmor would like to remind you that today is Take Your Daughter to Work Day. This is a perfect time to... oh, never mind.",
+    "ua": "«Підземелля Дредмора» нагадують, що сьогодні День «Візьми доньку на роботу». Це чудова нагода... а, байдуже.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::825": {
+    "en": "Maybe you shouldn't have eaten that lutefisk...",
+    "ua": "Мабуть, не варто було їсти той лютефіск...",
+    "ctx": "random"
+  },
+  "game/text.xml::random::826": {
+    "en": "Plebs are needed.",
+    "ua": "Потрібні плебеї.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::827": {
+    "en": "Something smells like burning. Mmm, hickory.",
+    "ua": "Пахне смаленим. Ммм, гікорі.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::828": {
+    "en": "Something smells really, really good.",
+    "ua": "Чимось пахне дуже, дуже смачно.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::829": {
+    "en": "Suddenly you feel like you've forgotten something very important. What was it?",
+    "ua": "Раптом вас охоплює відчуття, ніби ви забули щось надзвичайно важливе. Що ж це було?",
+    "ctx": "random"
+  },
+  "game/text.xml::random::830": {
+    "en": "The hollow calls of undead mandrill echo through the dungeon.",
+    "ua": "Підземеллям лунають порожнисті крики мандрила-нежиті.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::831": {
+    "en": "The pungent stench of mildew emanates from the wet dungeon walls.",
+    "ua": "Від вогких стін підземелля тягне їдким смородом плісняви.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::832": {
+    "en": "You can't cut back on funding! You will regret this!",
+    "ua": "Ви не можете урізати фінансування! Ви про це пошкодуєте!",
+    "ctx": "random"
+  },
+  "game/text.xml::random::833": {
+    "en": "You feel a sudden, overpowering sense of regret.",
+    "ua": "Вас раптово накриває непереборне відчуття жалю.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::834": {
+    "en": "You feel good about yourself.",
+    "ua": "Ви собою пишаєтеся.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::835": {
+    "en": "You have insufficient Vespene gas. Mine more Vespene gas.",
+    "ua": "Недостатньо веспенового газу. Видобудьте більше веспенового газу.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::836": {
+    "en": "You hear chimes in the distance.",
+    "ua": "Десь удалині дзвенять дзвіночки.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::837": {
+    "en": "You hear haunting moos.",
+    "ua": "Ви чуєте моторошне мукання.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::838": {
+    "en": "You hear the carousing of the Dwarf Lords.",
+    "ua": "Ви чуєте гульбище Дворфських Лордів.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::839": {
+    "en": "You hear the howl of a banshee.",
+    "ua": "Ви чуєте завивання банші.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::840": {
+    "en": "You hear the sound of a man trying to remove himself from an Evisceration Chute.",
+    "ua": "Ви чуєте, як хтось марно намагається вибратися із Жолоба Потрошіння.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::841": {
+    "en": "You hear the sound of gurgling pipes.",
+    "ua": "Ви чуєте булькотіння в трубах.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::842": {
+    "en": "You hear the thrumming of runes of power.",
+    "ua": "Ви чуєте гудіння рун сили.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::843": {
+    "en": "You narrowly avoid stepping on an olm.",
+    "ua": "Ви ледве не наступили на протея.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::844": {
+    "en": "You step on something squishy.",
+    "ua": "Ви наступаєте на щось слизьке й м'яке.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::845": {
+    "en": "You're doing swell! Give yourself a pat on the back.",
+    "ua": "У вас чудово виходить! Поплескайте себе по плечу.",
+    "ctx": "random"
+  },
+  "game/text.xml::random::846": {
+    "en": "You must gather your party before venturing forth.",
+    "ua": "Перш ніж рушати далі, ви мусите зібрати свій загін.",
+    "ctx": "random"
+  },
+  "game/text.xml::firstname::1002": {
+    "en": "Alistair",
+    "ua": "Алістер",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1003": {
+    "en": "Bart",
+    "ua": "Барт",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1004": {
+    "en": "Blast",
+    "ua": "Грим",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1005": {
+    "en": "Bold",
+    "ua": "Бравий",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1006": {
+    "en": "Bolt",
+    "ua": "Болт",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1007": {
+    "en": "Buck",
+    "ua": "Бак",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1008": {
+    "en": "Buff",
+    "ua": "Качок",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1009": {
+    "en": "Butch",
+    "ua": "Бутч",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1010": {
+    "en": "Charles",
+    "ua": "Чарльз",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1011": {
+    "en": "Citizen",
+    "ua": "Громадянин",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1012": {
+    "en": "Dave",
+    "ua": "Дейв",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1013": {
+    "en": "Fish",
+    "ua": "Риба",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1014": {
+    "en": "Fist",
+    "ua": "Кулак",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1015": {
+    "en": "Flint",
+    "ua": "Кремінь",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1016": {
+    "en": "Fridge",
+    "ua": "Холодильник",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1017": {
+    "en": "Joe",
+    "ua": "Джо",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1018": {
+    "en": "Lump",
+    "ua": "Брила",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1019": {
+    "en": "Moe",
+    "ua": "Мо",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1020": {
+    "en": "Punch",
+    "ua": "Хук",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1021": {
+    "en": "Punt",
+    "ua": "Копняк",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1022": {
+    "en": "Razor",
+    "ua": "Бритва",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1023": {
+    "en": "Shrimp",
+    "ua": "Креветка",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1024": {
+    "en": "Slab",
+    "ua": "Плита",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1025": {
+    "en": "Smash",
+    "ua": "Трощило",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1026": {
+    "en": "Splint",
+    "ua": "Скіпка",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1027": {
+    "en": "Stump",
+    "ua": "Пень",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1028": {
+    "en": "Stump",
+    "ua": "Пеньок",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1029": {
+    "en": "Thick",
+    "ua": "Здоровань",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1030": {
+    "en": "Toad",
+    "ua": "Ропуха",
+    "ctx": "firstname"
+  },
+  "game/text.xml::firstname::1031": {
+    "en": "Trunk",
+    "ua": "Стовбур",
+    "ctx": "firstname"
+  },
+  "game/text.xml::title::1032": {
+    "en": "Ales of",
+    "ua": "Елі",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1033": {
+    "en": "Badly Dressed",
+    "ua": "Погано вдягнений",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1034": {
+    "en": "Bearer of",
+    "ua": "Носій",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1035": {
+    "en": "Birth of",
+    "ua": "Народження",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1036": {
+    "en": "Blasted",
+    "ua": "Проклятий",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1037": {
+    "en": "Bringer of",
+    "ua": "Несучий",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1038": {
+    "en": "Captain of",
+    "ua": "Капітан",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1039": {
+    "en": "Charlatan",
+    "ua": "Шарлатанський",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1040": {
+    "en": "Cowardly",
+    "ua": "Боягузливий",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1041": {
+    "en": "Creation of",
+    "ua": "Творіння",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1042": {
+    "en": "Cycle of",
+    "ua": "Цикл",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1043": {
+    "en": "Dance of",
+    "ua": "Танець",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1044": {
+    "en": "Daughter of",
+    "ua": "Донька",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1045": {
+    "en": "Dawning of",
+    "ua": "Світанок",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1046": {
+    "en": "Death of",
+    "ua": "Смерть",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1047": {
+    "en": "Destiny of",
+    "ua": "Доля",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1048": {
+    "en": "Destroyer of",
+    "ua": "Руйнівник",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1049": {
+    "en": "Diabolic",
+    "ua": "Диявольський",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1050": {
+    "en": "Drinker of",
+    "ua": "Пияк",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1051": {
+    "en": "Eater of",
+    "ua": "Пожирач",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1052": {
+    "en": "Exultation of",
+    "ua": "Тріумф",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1053": {
+    "en": "Father of",
+    "ua": "Батько",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1054": {
+    "en": "Forgotten",
+    "ua": "Забутий",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1055": {
+    "en": "Gnashing",
+    "ua": "Скреготливий",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1056": {
+    "en": "Harbinger of",
+    "ua": "Провісник",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1057": {
+    "en": "Host of",
+    "ua": "Воїнство",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1058": {
+    "en": "Incarnation of",
+    "ua": "Втілення",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1059": {
+    "en": "Incoming",
+    "ua": "Прийдешній",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1060": {
+    "en": "Insignificant",
+    "ua": "Нікчемний",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1061": {
+    "en": "Knives of",
+    "ua": "Ножі",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1062": {
+    "en": "Lord of",
+    "ua": "Володар",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1063": {
+    "en": "Mangler of",
+    "ua": "Шматувач",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1064": {
+    "en": "Mid-afternoon's",
+    "ua": "Пообідній",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1065": {
+    "en": "Mockery of",
+    "ua": "Насмішка",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1066": {
+    "en": "Morning's",
+    "ua": "Ранковий",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1067": {
+    "en": "Mother of",
+    "ua": "Мати",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1068": {
+    "en": "Mountain of",
+    "ua": "Гора",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1069": {
+    "en": "Nails of",
+    "ua": "Цвяхи",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1070": {
+    "en": "Night's",
+    "ua": "Нічний",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1071": {
+    "en": "Nordic",
+    "ua": "Нордичний",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1072": {
+    "en": "Opera of",
+    "ua": "Опера",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1073": {
+    "en": "Poetry of",
+    "ua": "Поезія",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1074": {
+    "en": "Portent of",
+    "ua": "Знамення",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1075": {
+    "en": "President of",
+    "ua": "Президент",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1076": {
+    "en": "Prisoner of",
+    "ua": "В'язень",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1077": {
+    "en": "Queen of",
+    "ua": "Королева",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1078": {
+    "en": "Quest of",
+    "ua": "Похід",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1079": {
+    "en": "Saga of",
+    "ua": "Сага",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1080": {
+    "en": "Setting of",
+    "ua": "Захід",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1081": {
+    "en": "Smoker of",
+    "ua": "Курець",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1082": {
+    "en": "Son of",
+    "ua": "Син",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1083": {
+    "en": "Song of",
+    "ua": "Пісня",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1084": {
+    "en": "Sonnets of",
+    "ua": "Сонети",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1085": {
+    "en": "Sufferer of",
+    "ua": "Страдник",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1086": {
+    "en": "Thoughtless",
+    "ua": "Бездумний",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1087": {
+    "en": "Warmaster of",
+    "ua": "Воєначальник",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1088": {
+    "en": "Word of",
+    "ua": "Слово",
+    "ctx": "title"
+  },
+  "game/text.xml::title::1089": {
+    "en": "Zodiacal",
+    "ua": "Зодіакальний",
+    "ctx": "title"
+  },
+  "game/text.xml::wizardname::1090": {
+    "en": "Tobar",
+    "ua": "Тобар",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1091": {
+    "en": "Meatro",
+    "ua": "Мітро",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1092": {
+    "en": "Flindalon",
+    "ua": "Фліндалон",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1093": {
+    "en": "Vesidoe",
+    "ua": "Весідо",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1094": {
+    "en": "Blanbor",
+    "ua": "Бланбор",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1095": {
+    "en": "Digdug",
+    "ua": "Дігдаг",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1096": {
+    "en": "Montag",
+    "ua": "Монтег",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1097": {
+    "en": "Grimgar",
+    "ua": "Грімгар",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1098": {
+    "en": "Wizdov",
+    "ua": "Віздов",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1099": {
+    "en": "Pendor",
+    "ua": "Пендор",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1100": {
+    "en": "Rodan",
+    "ua": "Родан",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1101": {
+    "en": "Minrat",
+    "ua": "Мінрат",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1102": {
+    "en": "Bicklebock",
+    "ua": "Біклбок",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1103": {
+    "en": "Wormlid",
+    "ua": "Вормлід",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1104": {
+    "en": "Sneezy",
+    "ua": "Чихун",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1105": {
+    "en": "Zandoz",
+    "ua": "Зандоз",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1106": {
+    "en": "Sardoriam",
+    "ua": "Сардоріам",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1107": {
+    "en": "Wonkdonkler",
+    "ua": "Вонкдонклер",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1108": {
+    "en": "Rick",
+    "ua": "Рік",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1109": {
+    "en": "Nobfron",
+    "ua": "Нобфрон",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1110": {
+    "en": "Kramfrut",
+    "ua": "Крамфрут",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1111": {
+    "en": "Caladaz",
+    "ua": "Каладаз",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1112": {
+    "en": "Diziet",
+    "ua": "Дізіет",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1113": {
+    "en": "Neckron",
+    "ua": "Некрон",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1114": {
+    "en": "Mordred",
+    "ua": "Мордред",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1115": {
+    "en": "Jeff",
+    "ua": "Джефф",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1116": {
+    "en": "Flimflam",
+    "ua": "Флімфлам",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1117": {
+    "en": "Zardoz",
+    "ua": "Зардоз",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1118": {
+    "en": "Triangulon",
+    "ua": "Тріангулон",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1119": {
+    "en": "Moraivic (not to be confused with Moravic)",
+    "ua": "Мораївік (не плутати з Моравіком)",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardname::1120": {
+    "en": "Moravic (not to be confused with Moraivic)",
+    "ua": "Моравік (не плутати з Мораївіком)",
+    "ctx": "wizardname"
+  },
+  "game/text.xml::wizardtitle::1121": {
+    "en": " the Mad",
+    "ua": " Божевільний",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1122": {
+    "en": " the Bad",
+    "ua": " Лихий",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1123": {
+    "en": " the Rad",
+    "ua": " Крутий",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1124": {
+    "en": " the Sleepy",
+    "ua": " Сонний",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1125": {
+    "en": " BWz., MSc.",
+    "ua": " Б.Чар., М.Н.",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1126": {
+    "en": " the Seer",
+    "ua": " Провидець",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1127": {
+    "en": " the Worldweaver",
+    "ua": " Ткач Світів",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1128": {
+    "en": ", Wandbender",
+    "ua": ", Згинач Жезлів",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1129": {
+    "en": ", Highly Desirable Dinner Guest",
+    "ua": ", Надзвичайно Бажаний Гість на Вечерю",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1130": {
+    "en": ", Patron of the Dark Arts",
+    "ua": ", Меценат Темних Мистецтв",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1131": {
+    "en": ", Master Caseomancer",
+    "ua": ", Майстер Сиромантії",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1132": {
+    "en": ", Runewriter",
+    "ua": ", Рунописець",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1133": {
+    "en": ", Famous Drunk",
+    "ua": ", Знаменитий Пияк",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1134": {
+    "en": ", Chocoholic",
+    "ua": ", Шокоголік",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1135": {
+    "en": " the Octarine",
+    "ua": " Октариновий",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1136": {
+    "en": " the Taupe",
+    "ua": " Сіро-бурий",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1137": {
+    "en": " the Mauve",
+    "ua": " Бузковий",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1138": {
+    "en": ", Saucier",
+    "ua": ", Соусьє",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1139": {
+    "en": ", Mystery Guest #2",
+    "ua": ", Таємничий Гість №2",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1140": {
+    "en": ", the Potions Master",
+    "ua": ", Майстер Зілля",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1141": {
+    "en": ", Master Warlock",
+    "ua": ", Верховний Чорнокнижник",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1142": {
+    "en": " the Fabulous",
+    "ua": " Шикарний",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1143": {
+    "en": " the Glamorous",
+    "ua": " Гламурний",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1144": {
+    "en": " the Maleficent",
+    "ua": " Зловісний",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1145": {
+    "en": " the Senile",
+    "ua": " Маразматичний",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1146": {
+    "en": " the Forkbender",
+    "ua": " Згинач Виделок",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1147": {
+    "en": " the Alchemist",
+    "ua": " Алхімік",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1148": {
+    "en": " the Golemancer",
+    "ua": " Големант",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1149": {
+    "en": " the Fleshsmith",
+    "ua": " Коваль Плоті",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1150": {
+    "en": " the Viking Wizard",
+    "ua": " Чарівник-Вікінг",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1151": {
+    "en": " the Necronomico... er, whatever",
+    "ua": " Некрономіко... е-е, та байдуже",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1152": {
+    "en": " the Astrologer",
+    "ua": " Астролог",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1153": {
+    "en": " the Promethean",
+    "ua": " Прометеїст",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1154": {
+    "en": " the Emomancer",
+    "ua": " Емомант",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1155": {
+    "en": " the Psionicist",
+    "ua": " Псіонік",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1156": {
+    "en": ", Magical Lawyer",
+    "ua": ", Магічний Адвокат",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1157": {
+    "en": ", Magical Lawyer to the Stars",
+    "ua": ", Магічний Адвокат Зірок",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1158": {
+    "en": ", Magical Lawyer to the Diggles",
+    "ua": ", Магічний Адвокат Дігглів",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardtitle::1159": {
+    "en": ", Egyptologist",
+    "ua": ", Єгиптолог",
+    "ctx": "wizardtitle"
+  },
+  "game/text.xml::wizardspiel::1160": {
+    "en": "Available for parties and bar mitzvahs.",
+    "ua": "Доступний для вечірок і бар-міцв.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1161": {
+    "en": "Available for pub crawls and seniors' buffet lunches.",
+    "ua": "Доступний для загулів по пабах і фуршетів для пенсіонерів.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1162": {
+    "en": "Currently lecturing in East Zardonia.",
+    "ua": "Наразі читає лекції у Східній Зардонії.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1163": {
+    "en": "Professionally afraid of spoons.",
+    "ua": "Професійно боїться ложок.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1164": {
+    "en": "Handy with a wand.",
+    "ua": "Вправний із жезлом.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1165": {
+    "en": "Has wands for hands.",
+    "ua": "Має жезли замість рук.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1166": {
+    "en": "Mad with power.",
+    "ua": "Збожеволів від могутності.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1167": {
+    "en": "Why yes, our owl is artificial.",
+    "ua": "Авжеж, наша сова штучна.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1168": {
+    "en": "Obsessed with achieving immortality.",
+    "ua": "Одержимий здобуттям безсмертя.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1169": {
+    "en": "As seen on TV.",
+    "ua": "Як показували по телевізору.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1170": {
+    "en": "Accept no substitutes.",
+    "ua": "Остерігайтеся підробок.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1171": {
+    "en": "Wizardly deeds done.",
+    "ua": "Виконуємо чаклунські справи.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1172": {
+    "en": "Wizardry while you wait.",
+    "ua": "Чаклунство, поки ви чекаєте.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1173": {
+    "en": "Really absurdly tall.",
+    "ua": "Справді до абсурду високий.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1174": {
+    "en": "Wands lengthened.",
+    "ua": "Подовження жезлів.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1175": {
+    "en": "Staffs oiled.",
+    "ua": "Змащування посохів.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1176": {
+    "en": "Orbs polished.",
+    "ua": "Полірування сфер.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1177": {
+    "en": "Amateur wine-tasting enthusiast.",
+    "ua": "Дегустатор вин-аматор.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1178": {
+    "en": "Not allowed to do parties anymore.",
+    "ua": "Більше не допущений до вечірок.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1179": {
+    "en": "Magical drycleaning done in the comfort of your own dungeon.",
+    "ua": "Магічна хімчистка просто в затишку вашого власного підземелля.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardspiel::1180": {
+    "en": "Banned by the Geneva Convention.",
+    "ua": "Заборонений Женевською конвенцією.",
+    "ctx": "wizardspiel"
+  },
+  "game/text.xml::wizardtag::1181": {
+    "en": "Rates reasonable.",
+    "ua": "Ціни помірні.",
+    "ctx": "wizardtag"
+  },
+  "game/text.xml::wizardtag::1182": {
+    "en": "Rates unreasonable.",
+    "ua": "Ціни непомірні.",
+    "ctx": "wizardtag"
+  },
+  "game/text.xml::wizardtag::1183": {
+    "en": "Rates astronomical.",
+    "ua": "Ціни астрономічні.",
+    "ctx": "wizardtag"
+  },
+  "game/text.xml::wizardtag::1184": {
+    "en": "Rates unbounded by conventional mathematics.",
+    "ua": "Ціни не обмежені традиційною математикою.",
+    "ctx": "wizardtag"
+  },
+  "game/text.xml::wizardtag::1185": {
+    "en": "Will work for booze.",
+    "ua": "Працюю за випивку.",
+    "ctx": "wizardtag"
+  },
+  "game/text.xml::wizardtag::1186": {
+    "en": "Specializing in new and used dimensions.",
+    "ua": "Спеціалізація: нові та вживані виміри.",
+    "ctx": "wizardtag"
+  },
+  "game/text.xml::wizardtag::1187": {
+    "en": "Prices so low they're crazy.",
+    "ua": "Ціни настільки низькі, що аж дах зриває.",
+    "ctx": "wizardtag"
+  },
+  "game/text.xml::wizardtag::1188": {
+    "en": "Prices driven mad by eldritch horrors.",
+    "ua": "Ціни, зведені з розуму прадавніми жахіттями.",
+    "ctx": "wizardtag"
+  },
+  "expansion3/game/text.xml::qb_name::0": {
+    "en": "Magic Box Controls Help",
+    "ua": "Довідка: панель керування магічною скринькою",
+    "ctx": "questionblock panel=magicBoxControls"
+  },
+  "expansion3/game/text.xml::qb_text::0": {
+    "en": "This control box allows you to enter an Arcane Address to any dimension in the Wizardlands and travel there through the adjacent gate, without all that tedious messing about with chevrons.",
+    "ua": "Ця панель керування дозволяє ввести Таємну адресу будь-якого виміру Чарівних земель і вирушити туди крізь сусідню браму — без усієї тієї нудної мороки з шевронами.",
+    "ctx": "questionblock panel=magicBoxControls name=Magic Box Controls Help"
+  },
+  "expansion3/game/text.xml::qb_name::1": {
+    "en": "Magic Box Decor Help",
+    "ua": "Довідка: декор магічної скриньки",
+    "ctx": "questionblock panel=magicBoxDecor"
+  },
+  "expansion3/game/text.xml::qb_text::1": {
+    "en": "Use this device to change the surroundings of your pocket dimension. Pick a look that suits you; you are the master of your domain!",
+    "ua": "Скористайтеся цим пристроєм, щоб змінити оздоблення свого кишенькового виміру. Оберіть вигляд собі до смаку — ви ж бо володар своїх володінь!",
+    "ctx": "questionblock panel=magicBoxDecor name=Magic Box Decor Help"
+  },
+  "expansion3/game/text.xml::qb_name::2": {
+    "en": "Magic Box Blocker Help",
+    "ua": "Довідка: перегородка магічної скриньки",
+    "ctx": "questionblock panel=magicBoxBlocker"
+  },
+  "expansion3/game/text.xml::qb_text::2": {
+    "en": "You can change the appearance of this object as you please. It's maaaaaagic!",
+    "ua": "Ви можете змінювати вигляд цього об'єкта як заманеться. Це ж мааааагія!",
+    "ctx": "questionblock panel=magicBoxBlocker name=Magic Box Blocker Help"
+  }
+}

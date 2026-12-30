@@ -1,0 +1,2322 @@
+{
+  "game/itemDB.xml::item_name::Voltaic Potion": {
+    "en": "Voltaic Potion",
+    "ua": "Електричне зілля",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Voltaic Potion": {
+    "en": "Fulminaric energies swirl around and around in this potion. The flask occasionally arcs.",
+    "ua": "Блискавичні енергії без упину вирують у цьому зіллі. Колба час від часу пускає іскри.",
+    "ctx": "item description (Voltaic Potion)"
+  },
+  "game/itemDB.xml::item_name::Spatial Instability Infusion": {
+    "en": "Spatial Instability Infusion",
+    "ua": "Настій просторової нестабільності",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Spatial Instability Infusion": {
+    "en": "After you drink this potion, wherever you go, there you are.",
+    "ua": "Випивши це зілля, куди б ви не пішли — саме там ви й опинитеся.",
+    "ctx": "item description (Spatial Instability Infusion)"
+  },
+  "game/itemDB.xml::item_name::Oil of Vitriol": {
+    "en": "Oil of Vitriol",
+    "ua": "Купоросна олія",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Oil of Vitriol": {
+    "en": "This fluid is foul and largely unappealing.",
+    "ua": "Ця рідина смердюча й загалом вельми неприваблива.",
+    "ctx": "item description (Oil of Vitriol)"
+  },
+  "game/itemDB.xml::item_name::Acidum Salis": {
+    "en": "Acidum Salis",
+    "ua": "Соляна кислота",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Acidum Salis": {
+    "en": "It's the salty acid! Not good on your potatoes.",
+    "ua": "Та сама солона кислота! До картоплі геть не пасує.",
+    "ctx": "item description (Acidum Salis)"
+  },
+  "game/itemDB.xml::item_name::Aqua Fortis": {
+    "en": "Aqua Fortis",
+    "ua": "Міцна вода",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Aqua Fortis": {
+    "en": "This is some -strong- sort of water.",
+    "ua": "Це якась ну дуже -міцна- вода.",
+    "ctx": "item description (Aqua Fortis)"
+  },
+  "game/itemDB.xml::item_name::Aqua Regia": {
+    "en": "Aqua Regia",
+    "ua": "Царська вода",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Aqua Regia": {
+    "en": "Also known as 'The Alchemist's Friend'. It'll do considerably more than rot your teeth if you drink it.",
+    "ua": "Також відома як «Друг алхіміка». Якщо її випити, вона зробить дещо значно гірше, ніж просто роз'їсть зуби.",
+    "ctx": "item description (Aqua Regia)"
+  },
+  "game/itemDB.xml::item_name::Aqua Vitae": {
+    "en": "Aqua Vitae",
+    "ua": "Аква віта",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Aqua Vitae": {
+    "en": "The primary building block of alchemy: 100% pure alcohol.",
+    "ua": "Головний будівельний блок алхімії: 100% чистий спирт.",
+    "ctx": "item description (Aqua Vitae)"
+  },
+  "game/itemDB.xml::item_name::Solution of Gold": {
+    "en": "Solution of Gold",
+    "ua": "Розчин золота",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Solution of Gold": {
+    "en": "Delicious, delicious gold.",
+    "ua": "Смачне, ох яке ж смачне золото.",
+    "ctx": "item description (Solution of Gold)"
+  },
+  "game/itemDB.xml::item_name::Wand of Tesla": {
+    "en": "Wand of Tesla",
+    "ua": "Жезл Тесли",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Wand of Tesla": {
+    "en": "Crafted by the feared Wizard Tesla, this wand tingles with inconceivable power.",
+    "ua": "Створений грізним Чарівником Теслою, цей жезл аж пощипує від незбагненної могутності.",
+    "ctx": "item description (Wand of Tesla)"
+  },
+  "game/itemDB.xml::item_name::Handy Wand": {
+    "en": "Handy Wand",
+    "ua": "Підручний жезл",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Handy Wand": {
+    "en": "Need a hand with magic? Well, here you go.",
+    "ua": "Потрібна рука допомоги в магії? Ну, тримайте.",
+    "ctx": "item description (Handy Wand)"
+  },
+  "game/itemDB.xml::item_name::Bony Wand": {
+    "en": "Bony Wand",
+    "ua": "Кістяний жезл",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Bony Wand": {
+    "en": "This wand is bony, unpleasant, and starts to quiver whenever you point it at a corpse. Hmm.",
+    "ua": "Цей жезл кістлявий, неприємний на дотик і починає тремтіти щоразу, коли ви спрямовуєте його на труп. Гм.",
+    "ctx": "item description (Bony Wand)"
+  },
+  "game/itemDB.xml::item_name::Tentacular Wand": {
+    "en": "Tentacular Wand",
+    "ua": "Щупальцевий жезл",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Tentacular Wand": {
+    "en": "This wand is funny-smelling and it might have just moved a little. ",
+    "ua": "Цей жезл дивно тхне і, здається, щойно трохи ворухнувся.",
+    "ctx": "item description (Tentacular Wand)"
+  },
+  "game/itemDB.xml::item_name::Wand of Bling": {
+    "en": "Wand of Bling",
+    "ua": "Жезл шику",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Wand of Bling": {
+    "en": "The power of bling is not a power to be taken lightly.",
+    "ua": "Силу шику не варто недооцінювати.",
+    "ctx": "item description (Wand of Bling)"
+  },
+  "game/itemDB.xml::item_name::Arcane Wand": {
+    "en": "Arcane Wand",
+    "ua": "Арканний жезл",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Arcane Wand": {
+    "en": "This wand appears to be a piece of arcane machinery graven with magic runes.",
+    "ua": "Схоже, цей жезл є частиною якогось таємничого механізму, вкритого магічними рунами.",
+    "ctx": "item description (Arcane Wand)"
+  },
+  "game/itemDB.xml::item_name::Zodiacal Wand": {
+    "en": "Zodiacal Wand",
+    "ua": "Зодіакальний жезл",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Zodiacal Wand": {
+    "en": "The motions of these tiny spheres reflects the sky somewhere far above. What's your sign?",
+    "ua": "Рух цих крихітних сфер віддзеркалює небо десь далеко вгорі. Хто ви за гороскопом?",
+    "ctx": "item description (Zodiacal Wand)"
+  },
+  "game/itemDB.xml::item_name::Coral Wand": {
+    "en": "Coral Wand",
+    "ua": "Кораловий жезл",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Coral Wand": {
+    "en": "This wand is pretty fabulous, all told. It's also a decent exfoliator.",
+    "ua": "Загалом цей жезл просто неперевершений. А ще він непогано працює як скраб для шкіри.",
+    "ctx": "item description (Coral Wand)"
+  },
+  "game/itemDB.xml::item_name::Fiery Wand": {
+    "en": "Fiery Wand",
+    "ua": "Вогняний жезл",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Fiery Wand": {
+    "en": "It burns with the fires of magical essence imbued deep within.",
+    "ua": "Він палає вогнем магічної есенції, ув'язненої глибоко всередині.",
+    "ctx": "item description (Fiery Wand)"
+  },
+  "game/itemDB.xml::item_name::Stony Wand": {
+    "en": "Stony Wand",
+    "ua": "Кам'янистий жезл",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Stony Wand": {
+    "en": "Not to be confused with the rock wand, this looks like someone snapped off a stalactite and turned it into a wand.",
+    "ua": "Не плутати з кам'яним жезлом: цей виглядає так, ніби хтось відламав сталактит і зробив із нього жезл.",
+    "ctx": "item description (Stony Wand)"
+  },
+  "game/itemDB.xml::item_name::Rock Wand": {
+    "en": "Rock Wand",
+    "ua": "Кам'яний жезл",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Rock Wand": {
+    "en": "Not to be confused with the stony wand, this wand looks like it was dug up out of a quarry.",
+    "ua": "Не плутати з кам'янистим жезлом: цей виглядає так, ніби його викопали просто з кар'єру.",
+    "ctx": "item description (Rock Wand)"
+  },
+  "game/itemDB.xml::item_name::Wand of Laser": {
+    "en": "Wand of Laser",
+    "ua": "Лазерний жезл",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Wand of Laser": {
+    "en": "Aside from some tangential properties, this wand's primary magical power involves distracting cats.",
+    "ua": "Крім кількох побічних властивостей, головна магічна сила цього жезла полягає у відволіканні котів.",
+    "ctx": "item description (Wand of Laser)"
+  },
+  "game/itemDB.xml::item_name::Adventuring Gloves": {
+    "en": "Adventuring Gloves",
+    "ua": "Рукавички шукача пригод",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Adventuring Gloves": {
+    "en": "Wearing these helps avoid unsightly Adventuring Calluses.",
+    "ua": "Їхнє носіння допоможе уникнути неестетичних пригодницьких мозолів.",
+    "ctx": "item description (Adventuring Gloves)"
+  },
+  "game/itemDB.xml::item_name::Supple Leather Gloves": {
+    "en": "Supple Leather Gloves",
+    "ua": "М'які шкіряні рукавички",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Supple Leather Gloves": {
+    "en": "These gloves are eerily supple. Just play along.",
+    "ua": "Ці рукавички аж моторошно м'які. Просто підіграйте.",
+    "ctx": "item description (Supple Leather Gloves)"
+  },
+  "game/itemDB.xml::item_name::Thick Leather Work Gloves": {
+    "en": "Thick Leather Work Gloves",
+    "ua": "Грубі шкіряні робочі рукавиці",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Thick Leather Work Gloves": {
+    "en": "Thick, sturdy gloves. You could just rub bricks all day. If you're into that.",
+    "ua": "Товсті, міцні рукавиці. У таких можна хоч цілий день терти цеглини. Якщо вам таке до вподоби.",
+    "ctx": "item description (Thick Leather Work Gloves)"
+  },
+  "game/itemDB.xml::item_name::Thieving Gloves": {
+    "en": "Thieving Gloves",
+    "ua": "Злодійські рукавички",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Thieving Gloves": {
+    "en": "These are sneaky hand-coats; useful for prying into places you don't belong.",
+    "ua": "Підступна одежина для рук; стане в пригоді, коли треба залізти туди, куди не слід.",
+    "ctx": "item description (Thieving Gloves)"
+  },
+  "game/itemDB.xml::item_name::Battle Mittens": {
+    "en": "Battle Mittens",
+    "ua": "Бойові рукавиці",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Battle Mittens": {
+    "en": "Battle-mittens like these are worn by Kanadian warriors in their sacred war against the hosts of Hyperborea.",
+    "ua": "Такі бойові рукавиці носять канадійські воїни у своїй священній війні проти полчищ Гіпербореї.",
+    "ctx": "item description (Battle Mittens)"
+  },
+  "game/itemDB.xml::item_name::Buccaneer Gloves": {
+    "en": "Buccaneer Gloves",
+    "ua": "Рукавички буканьєра",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Buccaneer Gloves": {
+    "en": "Fit for the most fabulous privateer that ever corsaired, these gloves reek of bounty. And low tide.",
+    "ua": "Гідні найшикарнішого капера з усіх, хто коли-небудь корсарив, ці рукавички тхнуть здобиччю. І відпливом.",
+    "ctx": "item description (Buccaneer Gloves)"
+  },
+  "game/itemDB.xml::item_name::Platemail Gauntlets": {
+    "en": "Platemail Gauntlets",
+    "ua": "Латні рукавиці",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Platemail Gauntlets": {
+    "en": "They're the best hand protection money can buy, but gods help you if you need to tie your shoes.",
+    "ua": "Найкращий захист для рук, який можна купити за гроші, але боги вам у поміч, якщо доведеться зав'язувати шнурівки.",
+    "ctx": "item description (Platemail Gauntlets)"
+  },
+  "game/itemDB.xml::item_name::One Sparkling Glove": {
+    "en": "One Sparkling Glove",
+    "ua": "Одна блискуча рукавичка",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::One Sparkling Glove": {
+    "en": "This glove holds magic in its palm. Yes, just the one.",
+    "ua": "Ця рукавичка тримає магію на долоні. Так, лише одна.",
+    "ctx": "item description (One Sparkling Glove)"
+  },
+  "game/itemDB.xml::item_name::Pyromancer's Gauntlets": {
+    "en": "Pyromancer's Gauntlets",
+    "ua": "Рукавиці піроманта",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Pyromancer's Gauntlets": {
+    "en": "The hottest gloves on the market. (You'll be throwing with fire, see.)",
+    "ua": "Найгарячіші рукавиці на ринку. (Бо ви ж кидатиметеся вогнем, розумієте?)",
+    "ctx": "item description (Pyromancer's Gauntlets)"
+  },
+  "game/itemDB.xml::item_name::Leather Belt": {
+    "en": "Leather Belt",
+    "ua": "Шкіряний пояс",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Leather Belt": {
+    "en": "It's a belt. It helps keep your pants up and provides peace of mind.",
+    "ua": "Це пояс. Він допомагає штаням не спадати й дарує душевний спокій.",
+    "ctx": "item description (Leather Belt)"
+  },
+  "game/itemDB.xml::item_name::Swashbuckling Belt": {
+    "en": "Swashbuckling Belt",
+    "ua": "Пояс шибайголови",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Swashbuckling Belt": {
+    "en": "Avast! This belt be a fine prize fer plunderin'.",
+    "ua": "Свистати всіх нагору! Оце так пасок — файна здобич для грабунку, якорем мені в бік!",
+    "ctx": "item description (Swashbuckling Belt)"
+  },
+  "game/itemDB.xml::item_name::Leather Girdle": {
+    "en": "Leather Girdle",
+    "ua": "Шкіряний пас",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Leather Girdle": {
+    "en": "It girds your meats while accenuating your figure.",
+    "ua": "Він надійно стягує ваші м'яса й водночас підкреслює фігуру.",
+    "ctx": "item description (Leather Girdle)"
+  },
+  "game/itemDB.xml::item_name::Belt of Champions": {
+    "en": "Belt of Champions",
+    "ua": "Пояс чемпіонів",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Belt of Champions": {
+    "en": "The impressive-looking plaque on this belt will thoroughly convince enemies of your combat prowess.",
+    "ua": "Солідна бляха на цьому поясі остаточно переконає ворогів у вашій бойовій звитязі.",
+    "ctx": "item description (Belt of Champions)"
+  },
+  "game/itemDB.xml::item_name::Belt of Iron Plates": {
+    "en": "Belt of Iron Plates",
+    "ua": "Пояс із залізних пластин",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Belt of Iron Plates": {
+    "en": "The rattling of these heavy iron plates should scare away your enemies before you even see them. At least that seems to be the operating notion at work.",
+    "ua": "Брязкіт цих важких залізних пластин має розлякувати ворогів ще до того, як ви їх побачите. Принаймні такою, схоже, була робоча гіпотеза.",
+    "ctx": "item description (Belt of Iron Plates)"
+  },
+  "game/itemDB.xml::item_name::Trapper's Toolbelt": {
+    "en": "Trapper's Toolbelt",
+    "ua": "Пояс майстра пасток",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Trapper's Toolbelt": {
+    "en": "The pouches of this belt are filled with a comprehensive set of traditional Viking hex-wrenches and well-folded parchments illuminated with text-free depictions of the steps required to disarm sundry categories of the most popular dungeon trap designs from the last thousand years.",
+    "ua": "Кишені цього пояса набиті повним набором традиційних вікінгських шестигранних ключів та охайно складеними пергаментами з безтекстовими ілюстраціями покрокового знешкодження найпопулярніших моделей підземних пасток за останню тисячу років.",
+    "ctx": "item description (Trapper's Toolbelt)"
+  },
+  "game/itemDB.xml::item_name::Sash of the Blue Wizards": {
+    "en": "Sash of the Blue Wizards",
+    "ua": "Кушак Синіх Чарівників",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Sash of the Blue Wizards": {
+    "en": "This style of sash features a charming pattern of stars' arrangement in the sky accurate to the particular moment of viewing. (Is that a stain or a comet?)",
+    "ua": "Цей фасон кушака прикрашений чарівним візерунком розташування зірок на небі, точним на мить споглядання. (Це пляма чи комета?)",
+    "ctx": "item description (Sash of the Blue Wizards)"
+  },
+  "game/itemDB.xml::item_name::Girdle of Shiny Steel Plates": {
+    "en": "Girdle of Shiny Steel Plates",
+    "ua": "Пас із блискучих сталевих пластин",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Girdle of Shiny Steel Plates": {
+    "en": "Though it causes restriction of movement and bloodflow to the lower extremities, this girdle of finely polished steel plates serves very nicely to protect the soft and mushy parts that monsters keep trying to bite.",
+    "ua": "Хоча цей пас із дбайливо відполірованих сталевих пластин сковує рухи й перетискає кровообіг у нижніх кінцівках, він пречудово захищає м'які й ніжні місця, за які постійно норовлять вкусити монстри.",
+    "ctx": "item description (Girdle of Shiny Steel Plates)"
+  },
+  "game/itemDB.xml::item_name::Adventuring Pants": {
+    "en": "Adventuring Pants",
+    "ua": "Штани шукача пригод",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Adventuring Pants": {
+    "en": "It's not clear if these pants have ever been washed.",
+    "ua": "Незрозуміло, чи ці штани хоч колись прали.",
+    "ctx": "item description (Adventuring Pants)"
+  },
+  "game/itemDB.xml::item_name::Cutoffs": {
+    "en": "Cutoffs",
+    "ua": "Обрізані джинси",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Cutoffs": {
+    "en": "'It's a real medical condition!'",
+    "ua": "«Це справжній медичний діагноз!»",
+    "ctx": "item description (Cutoffs)"
+  },
+  "game/itemDB.xml::item_name::Pirate Training Breeches": {
+    "en": "Pirate Training Breeches",
+    "ua": "Тренувальні піратські бриджі",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Pirate Training Breeches": {
+    "en": "Proper breeches are the first step on the road to becoming a mighty pirate.",
+    "ua": "Правильні бриджі — перший крок на шляху до того, щоб стати могутнім піратом.",
+    "ctx": "item description (Pirate Training Breeches)"
+  },
+  "game/itemDB.xml::item_name::Lederhosen": {
+    "en": "Lederhosen",
+    "ua": "Ледергозе",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Lederhosen": {
+    "en": "The Germans are a strange people.",
+    "ua": "Німці — дивний народ.",
+    "ctx": "item description (Lederhosen)"
+  },
+  "game/itemDB.xml::item_name::Kilt": {
+    "en": "Kilt",
+    "ua": "Кілт",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Kilt": {
+    "en": "Being able to *breathe* really helps when you're swinging a claymore around.",
+    "ua": "Можливість *дихати* справді виручає, коли розмахуєш клеймором.",
+    "ctx": "item description (Kilt)"
+  },
+  "game/itemDB.xml::item_desc::Parachute Pants": {
+    "en": "Because it is simply impossible to touch these.",
+    "ua": "Бо до них просто неможливо доторкнутися.",
+    "ctx": "item description (Parachute Pants)"
+  },
+  "game/itemDB.xml::item_name::Rubber Pants": {
+    "en": "Rubber Pants",
+    "ua": "Гумові штани",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Rubber Pants": {
+    "en": "You just wear them for the insulation. Really.",
+    "ua": "Ви носите їх виключно заради ізоляції. Чесно.",
+    "ctx": "item description (Rubber Pants)"
+  },
+  "game/itemDB.xml::item_name::Pants of Shiny Steel Plates": {
+    "en": "Pants of Shiny Steel Plates",
+    "ua": "Штани з блискучих сталевих пластин",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Pants of Shiny Steel Plates": {
+    "en": "From awe-inspiring codpiece to hand-sculpted ankle-sockets, these gleaming trousers are a paragon of the Armouring Arts.",
+    "ua": "Від вражаючого гульфіка до викуваних вручну щиколотників — ці блискучі штани є вершиною зброярського мистецтва.",
+    "ctx": "item description (Pants of Shiny Steel Plates)"
+  },
+  "game/itemDB.xml::item_name::Antimagic Field Spewer": {
+    "en": "Antimagic Field Spewer",
+    "ua": "Розпилювач антимагічного поля",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Antimagic Field Spewer": {
+    "en": "The Elves created these traps to prevent the Dwarves from casting magic. The Dwarves just lopped the Elves' knees off.",
+    "ua": "Ельфи створили ці пастки, щоб завадити дворфам чаклувати. Дворфи натомість просто повідрубували ельфам коліна.",
+    "ctx": "item description (Antimagic Field Spewer)"
+  },
+  "game/itemDB.xml::item_desc::Burnt Out Wand": {
+    "en": "Once upon a time, this wand was turgid with power. Now it's just garbage.",
+    "ua": "Колись давно цей жезл аж розпирало від сили. Тепер це просто сміття.",
+    "ctx": "item description (Burnt Out Wand)"
+  },
+  "game/itemDB.xml::item_name::Haematic Phylactery": {
+    "en": "Haematic Phylactery",
+    "ua": "Кров'яна філактерія",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Haematic Phylactery": {
+    "en": "Viscous crimson fluids fill this gleaming vessel.",
+    "ua": "Густі багряні рідини наповнюють цю блискучу посудину.",
+    "ctx": "item description (Haematic Phylactery)"
+  },
+  "game/itemDB.xml::item_name::Potion of Alchemical Inspiration": {
+    "en": "Potion of Alchemical Inspiration",
+    "ua": "Зілля алхімічного натхнення",
+    "ctx": "item name (lvl=10)"
+  },
+  "game/itemDB.xml::item_desc::Potion of Alchemical Inspiration": {
+    "en": "Beyond the stopper atop this flask is a swirling sea of potent alchemical talent in fluid form.",
+    "ua": "За корком цієї колби вирує ціле море потужного алхімічного таланту в рідкій формі.",
+    "ctx": "item description (Potion of Alchemical Inspiration)"
+  },
+  "game/itemDB.xml::item_name::Aetheric Power Cylinder": {
+    "en": "Aetheric Power Cylinder",
+    "ua": "Циліндр етерної сили",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Aetheric Power Cylinder": {
+    "en": "You hold the tingly power of the Aetherial Spheres in this cylinder; the energies rebel tempestuously at their imposed geometry.",
+    "ua": "У цьому циліндрі ув'язнена лоскітна міць Етерних Сфер; енергії буремливо бунтують проти нав'язаної їм геометрії.",
+    "ctx": "item description (Aetheric Power Cylinder)"
+  },
+  "game/itemDB.xml::item_name::Slotted Bronze Discs": {
+    "en": "Slotted Bronze Discs",
+    "ua": "Бронзові диски з прорізами",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Slotted Bronze Discs": {
+    "en": "These are as perfect for imparting variable motion output from rotational sources as they are awful for making necklaces. But fear not: Science marches on!",
+    "ua": "Вони так само ідеальні для передачі змінного руху від обертових джерел, як і жахливі для виготовлення намист. Але не бійтеся: Наука крокує вперед!",
+    "ctx": "item description (Slotted Bronze Discs)"
+  },
+  "game/itemDB.xml::item_name::Self-sealing Stem Bolt": {
+    "en": "Self-sealing Stem Bolt",
+    "ua": "Самоущільнюваний штоковий болт",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Self-sealing Stem Bolt": {
+    "en": "This component is absolutely vital to the proper functioning of an endless list of sundry, vaguely miscellaneous devices.",
+    "ua": "Ця деталь абсолютно життєво необхідна для належної роботи нескінченного переліку різноманітних, невизначено-різнорідних пристроїв.",
+    "ctx": "item description (Self-sealing Stem Bolt)"
+  },
+  "game/itemDB.xml::item_name::The Kronghammer": {
+    "en": "The Kronghammer",
+    "ua": "Кронгомолот",
+    "ctx": "item name (lvl=10)"
+  },
+  "game/itemDB.xml::item_desc::The Kronghammer": {
+    "en": "Crush your enemies and see them driven before you. Show them the true power of Krong's steel.",
+    "ua": "Розтрощ ворогів своїх і змусь їх тікати перед собою. Покажи їм справжню міць сталі Кронга.",
+    "ctx": "item description (The Kronghammer)"
+  },
+  "game/itemDB.xml::item_name::Peasantly Pitchfork": {
+    "en": "Peasantly Pitchfork",
+    "ua": "Селянські вила",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Peasantly Pitchfork": {
+    "en": "Holding this, you feel a strange urge to form a mob and attack scientists and other types of witches.",
+    "ua": "Тримаючи їх, ви відчуваєте дивне бажання зібрати натовп і напасти на вчених та інших різновидів відьом.",
+    "ctx": "item description (Peasantly Pitchfork)"
+  },
+  "game/itemDB.xml::item_name::Rusty Bardiche": {
+    "en": "Rusty Bardiche",
+    "ua": "Іржавий бердиш",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Rusty Bardiche": {
+    "en": "It's like a staff with some kind of sharpened shovel stuck on the end, okay?",
+    "ua": "Це щось на кшталт посоха, на кінець якого причепили якусь загострену лопату, ясно?",
+    "ctx": "item description (Rusty Bardiche)"
+  },
+  "game/itemDB.xml::item_name::Spear": {
+    "en": "Spear",
+    "ua": "Спис",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Spear": {
+    "en": "It's like a staff with a knife stuck on the end, okay?",
+    "ua": "Це щось на кшталт посоха, на кінець якого причепили ніж, ясно?",
+    "ctx": "item description (Spear)"
+  },
+  "game/itemDB.xml::item_name::Very Long Morningstar": {
+    "en": "Very Long Morningstar",
+    "ua": "Дуже довгий моргенштерн",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Very Long Morningstar": {
+    "en": "See your enemies crushed before you from afar!",
+    "ua": "Спостерігайте, як ваші вороги розплющуються перед вами здалеку!",
+    "ctx": "item description (Very Long Morningstar)"
+  },
+  "game/itemDB.xml::item_name::Trident": {
+    "en": "Trident",
+    "ua": "Тризубець",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Trident": {
+    "en": "This weapon has three times the pointiness of a regular spear!",
+    "ua": "Ця зброя втричі колючіша за звичайний спис!",
+    "ctx": "item description (Trident)"
+  },
+  "game/itemDB.xml::item_name::Partizan": {
+    "en": "Partizan",
+    "ua": "Протазан",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Partizan": {
+    "en": "Though rude to bring this to a non-partisan conflict, the effect is certainly striking.",
+    "ua": "Хоча приносити протазан на позапартійний конфлікт і не надто ввічливо, ефект він справляє направду разючий.",
+    "ctx": "item description (Partizan)"
+  },
+  "game/itemDB.xml::item_name::Halberd": {
+    "en": "Halberd",
+    "ua": "Алебарда",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Halberd": {
+    "en": "'Strike now with the power of neutrality!'",
+    "ua": "«Завдай же удару силою нейтралітету!»",
+    "ctx": "item description (Halberd)"
+  },
+  "game/itemDB.xml::item_name::Guan Dao": {
+    "en": "Guan Dao",
+    "ua": "Гуань дао",
+    "ctx": "item name (lvl=9)"
+  },
+  "game/itemDB.xml::item_desc::Guan Dao": {
+    "en": "Run! It's the moon blade!",
+    "ua": "Тікайте! Це ж місячний клинок!",
+    "ctx": "item description (Guan Dao)"
+  },
+  "game/itemDB.xml::item_name::Naginata": {
+    "en": "Naginata",
+    "ua": "Нагіната",
+    "ctx": "item name (lvl=10)"
+  },
+  "game/itemDB.xml::item_desc::Naginata": {
+    "en": "So you just put a katana on the end of a pole - how is this considered honourable?",
+    "ua": "Тобто ви просто прикрутили катану на кінець палиці — і це вважається справою честі?",
+    "ctx": "item description (Naginata)"
+  },
+  "game/itemDB.xml::item_name::Lava Lance": {
+    "en": "Lava Lance",
+    "ua": "Лавова піка",
+    "ctx": "item name (lvl=9)"
+  },
+  "game/itemDB.xml::item_desc::Lava Lance": {
+    "en": "Carved from the tooth of a dragon, one of the ferocious beasts who ruled the world when it was as yet molten and unformed, this lance burns with an unquenchable flame.",
+    "ua": "Вирізьблена із зуба дракона — одного з лютих звірів, що правили світом, коли той ще був розплавленим і несформованим, — ця піка палає невгасимим полум'ям.",
+    "ctx": "item description (Lava Lance)"
+  },
+  "game/itemDB.xml::item_name::Thermite Lance": {
+    "en": "Thermite Lance",
+    "ua": "Термітна піка",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Thermite Lance": {
+    "en": "Not to be confused with the Lava Lance. That one starts fires; this one explodes.",
+    "ua": "Не плутати з Лавовою пікою. Та розпалює пожежі, а ця вибухає.",
+    "ctx": "item description (Thermite Lance)"
+  },
+  "game/itemDB.xml::item_name::Acidspitter": {
+    "en": "Acidspitter",
+    "ua": "Кислотоплюй",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Acidspitter": {
+    "en": "This vicious-looking spear was rebranded as a weapon after the Alchemists' Guild overruled, by unanimous decision, its creator's attempts to market it as a cosmetic device for skin exfoliation.",
+    "ua": "Цей хижий на вигляд спис перекваліфікували на зброю після того, як Гільдія алхіміків одностайно заблокувала спроби його творця просувати виріб як косметичний прилад для пілінгу шкіри.",
+    "ctx": "item description (Acidspitter)"
+  },
+  "game/itemDB.xml::item_name::Dire Halberd": {
+    "en": "Dire Halberd",
+    "ua": "Люта алебарда",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Dire Halberd": {
+    "en": "Sure, it LOOKS awesome... ",
+    "ua": "Звісно, ВИГЛЯДАЄ вона круто...",
+    "ctx": "item description (Dire Halberd)"
+  },
+  "game/itemDB.xml::item_name::Shiv": {
+    "en": "Shiv",
+    "ua": "Заточка",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Shiv": {
+    "en": "Ground from a piece of scrap metal, this weapon isn't even classy enough to stick hors d'oeuvres.",
+    "ua": "Виточена зі шматка металобрухту, ця зброя недостатньо вишукана навіть для того, щоб наколювати канапки.",
+    "ctx": "item description (Shiv)"
+  },
+  "game/itemDB.xml::item_name::Crude Knife": {
+    "en": "Crude Knife",
+    "ua": "Грубий ніж",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Crude Knife": {
+    "en": "Cuts cake just as poorly as it does people.",
+    "ua": "Ріже торт так само кепсько, як і людей.",
+    "ctx": "item description (Crude Knife)"
+  },
+  "game/itemDB.xml::item_name::Iron Dirk": {
+    "en": "Iron Dirk",
+    "ua": "Залізний дірк",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Iron Dirk": {
+    "en": "No, dirk you!",
+    "ua": "Ні, сам ти дірк!",
+    "ctx": "item description (Iron Dirk)"
+  },
+  "game/itemDB.xml::item_name::Bronze Dagger": {
+    "en": "Bronze Dagger",
+    "ua": "Бронзовий кинджал",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Bronze Dagger": {
+    "en": "The Bronze Age was known for its many innovations in the growing fields of metallurgy and murder.",
+    "ua": "Бронзова доба прославилася численними інноваціями у перспективних галузях металургії та душогубства.",
+    "ctx": "item description (Bronze Dagger)"
+  },
+  "game/itemDB.xml::item_name::Whirling Hunter's Dagger": {
+    "en": "Whirling Hunter's Dagger",
+    "ua": "Вихровий мисливський кинджал",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Whirling Hunter's Dagger": {
+    "en": "This whirling blade efficiently turns animals into food and people into corpses.",
+    "ua": "Це вихрове лезо ефективно перетворює звірів на їжу, а людей — на трупи.",
+    "ctx": "item description (Whirling Hunter's Dagger)"
+  },
+  "game/itemDB.xml::item_name::Entropic Icedagger of Hyperborea": {
+    "en": "Entropic Icedagger of Hyperborea",
+    "ua": "Ентропійний крижаний кинджал Гіпербореї",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Entropic Icedagger of Hyperborea": {
+    "en": "The Hyperboreans believe the world will end in frozen darkness, and do what they can to accelerate the process.",
+    "ua": "Гіперборейці вірять, що світ загине в крижаній темряві, й роблять усе можливе, аби прискорити цей процес.",
+    "ctx": "item description (Entropic Icedagger of Hyperborea)"
+  },
+  "game/itemDB.xml::item_name::Ulmish Hospitality Dagger": {
+    "en": "Ulmish Hospitality Dagger",
+    "ua": "Ульмський кинджал гостинності",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Ulmish Hospitality Dagger": {
+    "en": "In the dark and dismal lands of Ulm, it is customary to greet a guest by stabbing them. Honoured guests are stabbed twice.",
+    "ua": "У темних і похмурих землях Ульма заведено вітати гостя ударом ножа. Почесних гостей штрикають двічі.",
+    "ctx": "item description (Ulmish Hospitality Dagger)"
+  },
+  "game/itemDB.xml::item_name::Incandescent Dagger": {
+    "en": "Incandescent Dagger",
+    "ua": "Розжарений кинджал",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Incandescent Dagger": {
+    "en": "Originally designed with a clap-on, clap-off feature, this was later removed due to lost digits and accidental fires.",
+    "ua": "Спершу його спроєктували з функцією вмикання та вимикання плесканням у долоні, але згодом від неї відмовилися через втрачені пальці й випадкові пожежі.",
+    "ctx": "item description (Incandescent Dagger)"
+  },
+  "game/itemDB.xml::item_name::Clockwork Piezoblade": {
+    "en": "Clockwork Piezoblade",
+    "ua": "Заводний п'єзоклинок",
+    "ctx": "item name (lvl=9)"
+  },
+  "game/itemDB.xml::item_desc::Clockwork Piezoblade": {
+    "en": "As long as it is kept wound, this dagger keeps perfect time, even submerged in water up to a depth of 100 feet. It also kills people.",
+    "ua": "Доки він заведений, цей кинджал показує бездоганно точний час, навіть під водою на глибині до 100 футів. А ще він убиває людей.",
+    "ctx": "item description (Clockwork Piezoblade)"
+  },
+  "game/itemDB.xml::item_name::Sacrificial Dagger": {
+    "en": "Sacrificial Dagger",
+    "ua": "Жертовний кинджал",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Sacrificial Dagger": {
+    "en": "What they don't tell you is that it also makes a serviceable breadknife.",
+    "ua": "Про що вам зазвичай не кажуть, то це те, що з нього виходить ще й цілком пристойний ніж для хліба.",
+    "ctx": "item description (Sacrificial Dagger)"
+  },
+  "game/itemDB.xml::item_name::Magical Golden Dagger": {
+    "en": "Magical Golden Dagger",
+    "ua": "Магічний золотий кинджал",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Magical Golden Dagger": {
+    "en": "An ancient despot commissioned this dagger from a dwarven forgemaster as part of a set of flatware, but when he refused to pay, the dagger was cursed. He died later at the dinner table from a spontaneous outbreak of internal wealth.",
+    "ua": "Прадавній деспот замовив цей кинджал у дворфського майстра-коваля як частину столового набору, але коли відмовився заплатити, кинджал прокляли. Згодом він помер просто за обіднім столом від раптового спалаху внутрішнього багатства.",
+    "ctx": "item description (Magical Golden Dagger)"
+  },
+  "game/itemDB.xml::item_desc::Dagger of Akumos": {
+    "en": "Sworn enemy of Pumpkinns, he carved his way to the foot of the Great Pumpkinn's lair before succumbing to clouds of poison and rot.",
+    "ua": "Заклятий ворог Гарбузенів, він прорубав собі шлях до підніжжя лігва Великого Гарбузеня, перш ніж поліг у хмарах отрути та гнилі.",
+    "ctx": "item description (Dagger of Akumos)"
+  },
+  "game/itemDB.xml::item_name::Ockham's Razor": {
+    "en": "Ockham's Razor",
+    "ua": "Бритва Оккама",
+    "ctx": "item name (lvl=11)"
+  },
+  "game/itemDB.xml::item_desc::Ockham's Razor": {
+    "en": "Ockham invented his razor to fight against wizards, obviously.",
+    "ua": "Оккам винайшов свою бритву для боротьби з чарівниками, це ж очевидно.",
+    "ctx": "item description (Ockham's Razor)"
+  },
+  "game/itemDB.xml::item_name::Moravician Bushdagger": {
+    "en": "Moravician Bushdagger",
+    "ua": "Кущовий кинджал Моравіка",
+    "ctx": "item name (lvl=14)"
+  },
+  "game/itemDB.xml::item_desc::Moravician Bushdagger": {
+    "en": "It was indeed the Wizard Moravic who made this dagger to win some sort of boast made in a Wizard Pub; the blade branches and branches and branches down to the smallest possible thaumaturgon-scale. It can stab a thousand, thousand wounds in one thrust. (Moravic is no longer allowed in said pub.)",
+    "ua": "Справді, саме Чарівник Моравік створив цей кинджал, щоб виграти якусь суперечку в Чарівницькому пабі; його лезо розгалужується, розгалужується й розгалужується аж до найменшого можливого масштабу тавматургонів. Одним ударом воно здатне завдати тисячу тисяч ран. (Моравіка до того пабу більше не пускають.)",
+    "ctx": "item description (Moravician Bushdagger)"
+  },
+  "game/itemDB.xml::power_desc::Boot": {
+    "en": "boots your enemies away from you.",
+    "ua": "відкидає ворогів копняком геть від вас.",
+    "ctx": "artifact power phrase after \"This item...\" (Boot)"
+  },
+  "game/itemDB.xml::power_desc::Electrical Strike": {
+    "en": "shocks your enemies with bolts of electrical energy.",
+    "ua": "вражає ворогів розрядами електричної енергії.",
+    "ctx": "artifact power phrase after \"This item...\" (Electrical Strike)"
+  },
+  "game/itemDB.xml::power_desc::Arctic Cold": {
+    "en": "freezes the flesh of your enemies.",
+    "ua": "проморожує плоть ваших ворогів до кісток.",
+    "ctx": "artifact power phrase after \"This item...\" (Arctic Cold)"
+  },
+  "game/itemDB.xml::power_desc::Ignition Bolt": {
+    "en": "sets your enemies on fire.",
+    "ua": "підпалює ваших ворогів.",
+    "ctx": "artifact power phrase after \"This item...\" (Ignition Bolt)"
+  },
+  "game/itemDB.xml::power_desc::Pyrokinesis": {
+    "en": "sets your enemies aflame.",
+    "ua": "огортає ворогів полум'ям.",
+    "ctx": "artifact power phrase after \"This item...\" (Pyrokinesis)"
+  },
+  "game/itemDB.xml::power_desc::Fleshbore": {
+    "en": "bores into the flesh of your enemies.",
+    "ua": "вгризається глибоко в плоть ваших ворогів.",
+    "ctx": "artifact power phrase after \"This item...\" (Fleshbore)"
+  },
+  "game/itemDB.xml::power_desc::Thaumite Infection": {
+    "en": "infects your enemies with ravenous thaumites.",
+    "ua": "заражає ворогів ненажерливими тавмітами.",
+    "ctx": "artifact power phrase after \"This item...\" (Thaumite Infection)"
+  },
+  "game/itemDB.xml::power_desc::Midas": {
+    "en": "transforms the flesh of your enemies into gold.",
+    "ua": "перетворює плоть ваших ворогів на золото.",
+    "ctx": "artifact power phrase after \"This item...\" (Midas)"
+  },
+  "game/itemDB.xml::power_desc::Mini Curse": {
+    "en": "curses your enemies with weakness.",
+    "ua": "насилає на ворогів прокляття слабкості.",
+    "ctx": "artifact power phrase after \"This item...\" (Mini Curse)"
+  },
+  "game/itemDB.xml::power_desc::Sleep": {
+    "en": "puts your enemies to sleep.",
+    "ua": "присипляє ваших ворогів.",
+    "ctx": "artifact power phrase after \"This item...\" (Sleep)"
+  },
+  "game/itemDB.xml::power_desc::Nightmare": {
+    "en": "sends your enemies into a terrible nightmare.",
+    "ua": "занурює ворогів у моторошний кошмар.",
+    "ctx": "artifact power phrase after \"This item...\" (Nightmare)"
+  },
+  "game/itemDB.xml::power_desc::Force Blast": {
+    "en": "blasts away everything in front of you.",
+    "ua": "змітає вибуховою хвилею все перед вами.",
+    "ctx": "artifact power phrase after \"This item...\" (Force Blast)"
+  },
+  "game/itemDB.xml::power_desc::Blinding Flash": {
+    "en": "blinds everyone around you with burning light.",
+    "ua": "засліплює всіх довкола пекучим світлом.",
+    "ctx": "artifact power phrase after \"This item...\" (Blinding Flash)"
+  },
+  "game/itemDB.xml::power_desc::Rockburst": {
+    "en": "pounds your enemies with rocks.",
+    "ua": "засипає ворогів градом каміння.",
+    "ctx": "artifact power phrase after \"This item...\" (Rockburst)"
+  },
+  "game/itemDB.xml::power_desc::Dragon's Breath": {
+    "en": "shoots of burst of flame toward your enemies.",
+    "ua": "випускає в бік ворогів шквал полум'я.",
+    "ctx": "artifact power phrase after \"This item...\" (Dragon's Breath)"
+  },
+  "game/itemDB.xml::power_desc::Root": {
+    "en": "roots your enemies to the ground.",
+    "ua": "приковує ворогів корінням до землі.",
+    "ctx": "artifact power phrase after \"This item...\" (Root)"
+  },
+  "game/itemDB.xml::power_desc::Blast Effect": {
+    "en": "gives you mighty powers of blasting.",
+    "ua": "наділяє вас могутньою вибуховою силою.",
+    "ctx": "artifact power phrase after \"This item...\" (Blast Effect)"
+  },
+  "game/itemDB.xml::power_desc::Fire": {
+    "en": "starts a fire under your enemies.",
+    "ua": "розпалює вогонь просто під ворогами.",
+    "ctx": "artifact power phrase after \"This item...\" (Fire)"
+  },
+  "game/itemDB.xml::power_desc::Acid Burn": {
+    "en": "burns your enemies with acid.",
+    "ua": "обпікає ваших ворогів кислотою.",
+    "ctx": "artifact power phrase after \"This item...\" (Acid Burn)"
+  },
+  "game/itemDB.xml::power_desc::Vampirism Attack": {
+    "en": "allows you to sap the life of your enemies.",
+    "ua": "дозволяє висмоктувати життєву силу з ваших ворогів.",
+    "ctx": "artifact power phrase after \"This item...\" (Vampirism Attack)"
+  },
+  "expansion/game/itemDB.xml::item_name::Little Black Book": {
+    "en": "Little Black Book",
+    "ua": "Чорна книжечка",
+    "ctx": "item name (lvl=)"
+  },
+  "overrideClassName::Tome": {
+    "en": "Tome",
+    "ua": "Фоліант",
+    "ctx": "item class display label"
+  },
+  "expansion/game/itemDB.xml::item_desc::Little Black Book": {
+    "en": "It's filled with quotations from Lord Dredmor on all aspects of daily life. These aren't very useful, but at least there are some helpful necromancy tips writhing through the runed borders of each chapter heading.",
+    "ua": "Вона сповнена цитат Лорда Дредмора про всі аспекти повсякденного життя. Користі з них мало, та принаймні в рунічних орнаментах на полях заголовків розділів звиваються кілька слушних порад із некромантії.",
+    "ctx": "item description (Little Black Book)"
+  },
+  "expansion/game/itemDB.xml::item_name::Burning Tome": {
+    "en": "Burning Tome",
+    "ua": "Палаючий фоліант",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Burning Tome": {
+    "en": "'Contains this season's top-10 hottest invocations!'",
+    "ua": "«Містить десятку найгарячіших закликань цього сезону!»",
+    "ctx": "item description (Burning Tome)"
+  },
+  "expansion/game/itemDB.xml::item_name::Diary of the Whills": {
+    "en": "Diary of the Whills",
+    "ua": "Щоденник Віллів",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Diary of the Whills": {
+    "en": "It looks like the text in this tome was revised many times after the original writing by the original author who appears to have been driven mad by his magical wealth. It's full of contradictions and largely incomprehensible now; what the heck is a 'whill'?",
+    "ua": "Схоже, текст цього фоліанта багаторазово переписував сам автор уже після першої публікації — вочевидь, збожеволівши від свого магічного багатства. Нині книжка кишить суперечностями й майже незбагненна; що за чортівня ті «вілли»?",
+    "ctx": "item description (Diary of the Whills)"
+  },
+  "expansion/game/itemDB.xml::item_name::Universal Principles": {
+    "en": "Universal Principles",
+    "ua": "Універсальні принципи",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Universal Principles": {
+    "en": "The pages are blank. And yet... ",
+    "ua": "Сторінки порожні. І все ж...",
+    "ctx": "item description (Universal Principles)"
+  },
+  "expansion/game/itemDB.xml::item_name::The King in Yellow": {
+    "en": "The King in Yellow",
+    "ua": "Король у Жовтому",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::The King in Yellow": {
+    "en": "Everything you ever wanted to know about Yellow, Kings, and the city of Lost Carcosa. That said, the start is a little boring.",
+    "ua": "Усе, що ви колись хотіли знати про Жовтий колір, Королів і Загублену Каркозу. Щоправда, початок трохи нуднуватий.",
+    "ctx": "item description (The King in Yellow)"
+  },
+  "expansion/game/itemDB.xml::item_name::Tobin's Spirit Guide": {
+    "en": "Tobin's Spirit Guide",
+    "ua": "Путівник по духах Тобіна",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Tobin's Spirit Guide": {
+    "en": "Remember, kids: when confronting spectral horrors from another dimension it is vitally important to not think about anything. At all.",
+    "ua": "Запам'ятайте, діти: зіткнувшись із примарними жахіттями з іншого виміру, життєво важливо взагалі ні про що не думати. Зовсім.",
+    "ctx": "item description (Tobin's Spirit Guide)"
+  },
+  "expansion/game/itemDB.xml::item_name::Malleus Maleficarium": {
+    "en": "Malleus Maleficarium",
+    "ua": "Молот відьом",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Malleus Maleficarium": {
+    "en": "The ultimate guide to witchcraft, its detection, and how to hammer it.",
+    "ua": "Вичерпний посібник із відьмарства, його виявлення та того, як по ньому як слід вгатити молотом.",
+    "ctx": "item description (Malleus Maleficarium)"
+  },
+  "expansion/game/itemDB.xml::item_name::Captain Monkhouse's Table of Rust Rates": {
+    "en": "Captain Monkhouse's Table of Rust Rates",
+    "ua": "Таблиця швидкості іржавіння капітана Монкгауза",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Captain Monkhouse's Table of Rust Rates": {
+    "en": "Sometimes you need to calculate how long it takes for normal, every day household objects to rust. When you do, Captain Monkhouse is there for you.",
+    "ua": "Інколи потрібно вирахувати, за скільки часу заіржавіють звичайні повсякденні побутові предмети. Коли настане та мить, капітан Монкгауз завжди прийде вам на поміч.",
+    "ctx": "item description (Captain Monkhouse's Table of Rust Rates)"
+  },
+  "expansion/game/itemDB.xml::item_name::Cloud Formations and Other Occult Phenomena": {
+    "en": "Cloud Formations and Other Occult Phenomena",
+    "ua": "Хмарні утворення та інші окультні явища",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Cloud Formations and Other Occult Phenomena": {
+    "en": "Cloud magic is extremely powerful, but not all that useful when you're stuck in a windowless dungeon. Ah well...",
+    "ua": "Магія хмар надзвичайно могутня, та не надто корисна, коли сидиш у підземеллі без жодного вікна. Ну що ж...",
+    "ctx": "item description (Cloud Formations and Other Occult Phenomena)"
+  },
+  "expansion/game/itemDB.xml::item_name::Practical Handbook of Bee Culture": {
+    "en": "Practical Handbook of Bee Culture",
+    "ua": "Практичний довідник бджоляра",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Practical Handbook of Bee Culture": {
+    "en": "Unfortunately, the only thing in this book are the words OH NO NOT THE BEES written over, and over, again...",
+    "ua": "На жаль, усе, що є в цій книзі, — це слова «О НІ, ТІЛЬКИ НЕ БДЖОЛИ», написані знову, і знову, і знову...",
+    "ctx": "item description (Practical Handbook of Bee Culture)"
+  },
+  "expansion/game/itemDB.xml::item_name::Tome of Too Much Information": {
+    "en": "Tome of Too Much Information",
+    "ua": "Фоліант надмірної відвертості",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Tome of Too Much Information": {
+    "en": "You really didn't need to read this.",
+    "ua": "Вам справді не варто було цього читати.",
+    "ctx": "item description (Tome of Too Much Information)"
+  },
+  "expansion/game/itemDB.xml::item_name::Eikre's Grimoire": {
+    "en": "Eikre's Grimoire",
+    "ua": "Гримуар Ейкре",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Eikre's Grimoire": {
+    "en": "This tome is filled with drawings, charts, and diagrams that map an utterly depraved consciousness. It takes an act of will to tear your eyes away.",
+    "ua": "Цей фоліант рясніє малюнками, схемами та діаграмами, що картографують до краю розбещену свідомість. Потрібне неабияке зусилля волі, щоб відірвати від нього погляд.",
+    "ctx": "item description (Eikre's Grimoire)"
+  },
+  "expansion/game/itemDB.xml::item_name::Helm of Threepwood": {
+    "en": "Helm of Threepwood",
+    "ua": "Шолом Тріпвуда",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Helm of Threepwood": {
+    "en": "Of the sort used by the mighty pirate himself, a master of improvisation.",
+    "ua": "Саме з таких, якими користувався сам могутній пірат — неперевершений майстер імпровізації.",
+    "ctx": "item description (Helm of Threepwood)"
+  },
+  "expansion/game/itemDB.xml::item_name::Cat Ears": {
+    "en": "Cat Ears",
+    "ua": "Котячі вушка",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Cat Ears": {
+    "en": "Okay, okay; you wanted it, you got it. Just this once.",
+    "ua": "Гаразд, гаразд; ви просили — ви отримали. Але тільки цього разу.",
+    "ctx": "item description (Cat Ears)"
+  },
+  "expansion/game/itemDB.xml::item_name::Gnomish Cap": {
+    "en": "Gnomish Cap",
+    "ua": "Гном'ячий ковпак",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Gnomish Cap": {
+    "en": "It's surprisingly comfortable, provided you don't have to see your own reflection. And don't let the gnomes see you wearing this. No, really. Don't.",
+    "ua": "Він напрочуд зручний, якщо не доводиться бачити власне відображення. І не потрапляйте в ньому на очі гномам. Ні, серйозно. Не треба.",
+    "ctx": "item description (Gnomish Cap)"
+  },
+  "expansion/game/itemDB.xml::item_name::Plague Doctor's Mask": {
+    "en": "Plague Doctor's Mask",
+    "ua": "Маска чумного лікаря",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Plague Doctor's Mask": {
+    "en": "It is thought, perhaps, that this mask will scare the disease away.",
+    "ua": "Вважається, мабуть, що ця маска просто залякає хворобу до смерті.",
+    "ctx": "item description (Plague Doctor's Mask)"
+  },
+  "expansion/game/itemDB.xml::item_name::Wreath of Iron Thorns": {
+    "en": "Wreath of Iron Thorns",
+    "ua": "Вінок із залізного терну",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Wreath of Iron Thorns": {
+    "en": "It feels like pain. (But it'll hurt anyone who tries to hurt you, at that.)",
+    "ua": "На дотик — суцільний біль. (Зате добряче дістанеться кожному, хто спробує вас зачепити.)",
+    "ctx": "item description (Wreath of Iron Thorns)"
+  },
+  "expansion/game/itemDB.xml::item_name::Steel Crown": {
+    "en": "Steel Crown",
+    "ua": "Сталева корона",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Steel Crown": {
+    "en": "This is as was once worn by the Dwarven Lords in years long, long, long, really long past. Nowadays they sit brooding upon thrones wrought of raw plastic, carrying upon their gray brows their crowns wrought of raw plastic, worn by the turning of the ages to the Time of Man.",
+    "ua": "Таку колись носили Дворфські Лорди в часи давні, давні, предавні, ну дуже давні. Нині ж вони похмуро сидять на тронах, вилитих із сирого пластику, увінчавши свої сиві чола коронами із сирого пластику, стертими бігом віків аж до Доби Людей.",
+    "ctx": "item description (Steel Crown)"
+  },
+  "expansion/game/itemDB.xml::item_name::Deathly Skull of Death": {
+    "en": "Deathly Skull of Death",
+    "ua": "Смертоносний череп смерті",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Deathly Skull of Death": {
+    "en": "Once upon a time, Dredmor summoned shadow lords from the land of the dead to lead his armies. Alas, they were more interested in painting their nails black and decorating the dungeon with band posters. Dredmor smote them verily; their now-hollowed helms remain.",
+    "ua": "Одного разу Дредмор призвав тіньових лордів із країни мертвих очолити його армії. На жаль, тих більше цікавило фарбувати нігті в чорний і обклеювати підземелля плакатами рок-гуртів. Дредмор люто їх покарав; від них лишилися тільки ці порожні шоломи.",
+    "ctx": "item description (Deathly Skull of Death)"
+  },
+  "expansion/game/itemDB.xml::item_name::Mask of the Golden God": {
+    "en": "Mask of the Golden God",
+    "ua": "Маска Золотого Бога",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Mask of the Golden God": {
+    "en": "The Golden God walks the mortal realm! (Kinda hard to see in this thing though; it is not easy being a god.)",
+    "ua": "Золотий Бог ступає світом смертних! (Щоправда, крізь цю штуку кепсько видно; нелегко бути богом.)",
+    "ctx": "item description (Mask of the Golden God)"
+  },
+  "expansion/game/itemDB.xml::item_name::Cybercone": {
+    "en": "Cybercone",
+    "ua": "Кіберконус",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Cybercone": {
+    "en": "Wearing a Cybercone on your head ensures that you won't be run over on the information superhighway. What? -- Go hack the Gibson already.",
+    "ua": "Кіберконус на голові гарантує, що вас не переїдуть на інформаційній супермагістралі. Що? Та йдіть уже зламувати Гібсона.",
+    "ctx": "item description (Cybercone)"
+  },
+  "expansion/game/itemDB.xml::item_name::Coat of Denim": {
+    "en": "Coat of Denim",
+    "ua": "Джинсовий плащ",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Coat of Denim": {
+    "en": "This coat of denim is worn by a certain class of bard that roams the hinterlands, spreading song; boffo.",
+    "ua": "Такий джинсовий плащ носить певний різновид бардів, що мандрують глушиною й сіють пісню; шик-блиск.",
+    "ctx": "item description (Coat of Denim)"
+  },
+  "expansion/game/itemDB.xml::item_name::Coat of Denim with Rhinestones": {
+    "en": "Coat of Denim with Rhinestones",
+    "ua": "Джинсовий плащ зі стразами",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Coat of Denim with Rhinestones": {
+    "en": "This coat of denim, covered by the most important export product of the Teutonic People, is worn by bards who dazzle with song and magic.",
+    "ua": "Цей джинсовий плащ, усипаний найголовнішим експортним товаром тевтонського народу, носять барди, які засліплюють піснею та магією.",
+    "ctx": "item description (Coat of Denim with Rhinestones)"
+  },
+  "expansion/game/itemDB.xml::item_name::Robe of the Beige Warlock": {
+    "en": "Robe of the Beige Warlock",
+    "ua": "Мантія Бежевого Чаклуна",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Robe of the Beige Warlock": {
+    "en": "The Beige Warlock is feared - and rightly so - for an awe-inspiring lack of imagination.",
+    "ua": "Бежевого Чаклуна бояться — і цілком слушно — за його приголомшливу відсутність уяви.",
+    "ctx": "item description (Robe of the Beige Warlock)"
+  },
+  "expansion/game/itemDB.xml::item_name::Smuggler's Vest": {
+    "en": "Smuggler's Vest",
+    "ua": "Жилет контрабандиста",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Smuggler's Vest": {
+    "en": "Who's scruffy-looking?",
+    "ua": "Хто це тут неохайний?",
+    "ctx": "item description (Smuggler's Vest)"
+  },
+  "expansion/game/itemDB.xml::item_name::Snazzy Red Vest": {
+    "en": "Snazzy Red Vest",
+    "ua": "Шикарний червоний жилет",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Snazzy Red Vest": {
+    "en": "Is it vermillion, rose, crimson, or lust? Whatever; it's fabu.",
+    "ua": "Це кіновар, троянда, кармазин чи пристрасть? Та байдуже — він просто божественний.",
+    "ctx": "item description (Snazzy Red Vest)"
+  },
+  "expansion/game/itemDB.xml::item_name::Scaly Hauberk of the Fish": {
+    "en": "Scaly Hauberk of the Fish",
+    "ua": "Луската кольчуга риби",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Scaly Hauberk of the Fish": {
+    "en": "It's not unlike being swallowed by a large metal fish that happens to have arm-holes. Not much you can do about the smell though.",
+    "ua": "Відчуття таке, ніби тебе проковтнула здоровенна металева рибина, в якій випадково є дірки для рук. А от із запахом нічого не вдієш.",
+    "ctx": "item description (Scaly Hauberk of the Fish)"
+  },
+  "expansion/game/itemDB.xml::item_name::Magnetronic Plate Armour": {
+    "en": "Magnetronic Plate Armour",
+    "ua": "Магнітронна латна броня",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Magnetronic Plate Armour": {
+    "en": "Some schools of combat teach that it is best to never be hit. This armour reflects the exact opposite philosophy. Its adoption by modern armies has been limited.",
+    "ua": "Деякі школи бою вчать, що найкраще взагалі не підставлятися під удари. Ця броня втілює діаметрально протилежну філософію. В сучасних арміях вона прижилася доволі обмежено.",
+    "ctx": "item description (Magnetronic Plate Armour)"
+  },
+  "expansion/game/itemDB.xml::item_name::Fabulously Striped Pants": {
+    "en": "Fabulously Striped Pants",
+    "ua": "Приголомшливо смугасті штани",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Fabulously Striped Pants": {
+    "en": "Stripes, lovely stripes!",
+    "ua": "Смужки, чарівні смужки!",
+    "ctx": "item description (Fabulously Striped Pants)"
+  },
+  "expansion/game/itemDB.xml::item_name::Pants of Serpentine Plates": {
+    "en": "Pants of Serpentine Plates",
+    "ua": "Штани із серпентинових пластин",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Pants of Serpentine Plates": {
+    "en": "There was once a man (possibly a wo-man) who looked upon the metal of a fallen star and thought 'those would make some nice pants'. Thus.",
+    "ua": "Жив колись чоловік (а може, й жінка), який поглянув на метал упалої зірки й подумав: «Із цього вийшли б файні штани». Ось і маємо.",
+    "ctx": "item description (Pants of Serpentine Plates)"
+  },
+  "expansion/game/itemDB.xml::item_name::Clockwork Gauntlets": {
+    "en": "Clockwork Gauntlets",
+    "ua": "Заводні рукавиці",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Clockwork Gauntlets": {
+    "en": "These clumsy mechanical guantlets enhance your melee attacks with the cold strength of The Machine.",
+    "ua": "Ці незграбні механічні рукавиці підсилюють ваші удари в ближньому бою холодною міццю Машини.",
+    "ctx": "item description (Clockwork Gauntlets)"
+  },
+  "expansion/game/itemDB.xml::item_name::Embossed Serpentine Gauntlets": {
+    "en": "Embossed Serpentine Gauntlets",
+    "ua": "Карбовані серпентинові рукавиці",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Embossed Serpentine Gauntlets": {
+    "en": "These gauntlets may have been hammered from raw star-metal that fell when the celestial spheres were aligned just so, but it's pretty hard to tell in this light. Close enough.",
+    "ua": "Ці рукавиці, можливо, викувані із сирого зоряного металу, що впав саме тоді, коли небесні сфери вишикувалися належним чином, але при такому освітленні годі розібрати. І так зійде.",
+    "ctx": "item description (Embossed Serpentine Gauntlets)"
+  },
+  "expansion/game/itemDB.xml::item_name::Mittens of the Hyperborean Heirophant": {
+    "en": "Mittens of the Hyperborean Heirophant",
+    "ua": "Рукавиці Гіперборейського ієрофанта",
+    "ctx": "item name (lvl=)"
+  },
+  "overrideClassName::Mittens": {
+    "en": "Mittens",
+    "ua": "Рукавиці",
+    "ctx": "item class display label"
+  },
+  "expansion/game/itemDB.xml::item_desc::Mittens of the Hyperborean Heirophant": {
+    "en": "In the Hyperborean war upon the Kanadians, these mittens are worn by the Heirophants of Hyperborean, granting icy attacks of all variety.",
+    "ua": "У війні Гіпербореї проти канадійців такі рукавиці носять Гіперборейські ієрофанти, отримуючи цілий арсенал крижаних атак.",
+    "ctx": "item description (Mittens of the Hyperborean Heirophant)"
+  },
+  "expansion/game/itemDB.xml::item_name::Sneaky Slippers": {
+    "en": "Sneaky Slippers",
+    "ua": "Скрадливі капці",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Sneaky Slippers": {
+    "en": "Steal surreptitiously, slide slyly and surpassingly sneakily and supremely sneakily in these snazzy slippers.",
+    "ua": "Скрадайтеся скрадливо, слизько ковзайте, спритно, сміливо й страшенно скритно ступайте в цих стильних скрадливих капцях.",
+    "ctx": "item description (Sneaky Slippers)"
+  },
+  "expansion/game/itemDB.xml::item_name::Stiletto Boots": {
+    "en": "Stiletto Boots",
+    "ua": "Чоботи-стилети",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Stiletto Boots": {
+    "en": "As any reasonable shoe-connoisseur would expect, these boots have four-inch blades sprouting from the toe.",
+    "ua": "Як і очікував би кожен притомний поціновувач взуття, з носків цих чобіт стирчать чотиридюймові леза.",
+    "ctx": "item description (Stiletto Boots)"
+  },
+  "expansion/game/itemDB.xml::item_name::Serpentine Sabatons": {
+    "en": "Serpentine Sabatons",
+    "ua": "Серпентинові сабатони",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Serpentine Sabatons": {
+    "en": "Clad your feet in mysterious star-metal. Shh -- smell that? It smells like ... the infinite.",
+    "ua": "Взуйте ноги в таємничий зоряний метал. Тсс... відчуваєте запах? Пахне... безмежжям.",
+    "ctx": "item description (Serpentine Sabatons)"
+  },
+  "expansion/game/itemDB.xml::item_name::Bullet Belt": {
+    "en": "Bullet Belt",
+    "ua": "Кульовий пояс",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Bullet Belt": {
+    "en": "Pretty though they may be, these 'bullets' will never catch on, what with the market dominated by the shadowy tentacles of the Bolt Council.",
+    "ua": "Хоч які б гарні вони були, ці «кулі» ніколи не приживуться, поки ринком заправляють тіньові щупальця Ради Болтів.",
+    "ctx": "item description (Bullet Belt)"
+  },
+  "expansion/game/itemDB.xml::item_name::Gloriously Regal Belt": {
+    "en": "Gloriously Regal Belt",
+    "ua": "Велично-королівський пояс",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Gloriously Regal Belt": {
+    "en": "Fit for a king! Well. Helps a king fit his trousers, anyway.",
+    "ua": "Гідний короля! Ну, принаймні допомагає королю втримати штани.",
+    "ctx": "item description (Gloriously Regal Belt)"
+  },
+  "expansion/game/itemDB.xml::item_name::Anemone Belt": {
+    "en": "Anemone Belt",
+    "ua": "Анемоновий пояс",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Anemone Belt": {
+    "en": "This belt bristles of poisonous spines. Anything that tries to bite your soft parts is going to get a face full of pain.",
+    "ua": "Цей пояс наїжачений отруйними голками. Кожен, хто спробує вкусити вас за м'які місця, отримає повну пику болю.",
+    "ctx": "item description (Anemone Belt)"
+  },
+  "expansion/game/itemDB.xml::item_name::Rough Silver Shield": {
+    "en": "Rough Silver Shield",
+    "ua": "Грубий срібний щит",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Rough Silver Shield": {
+    "en": "This shield looks like it was beaten and bruised out of fine silver.",
+    "ua": "Цей щит виглядає так, ніби його відгамселили й пом'яли з добротного срібла.",
+    "ctx": "item description (Rough Silver Shield)"
+  },
+  "expansion/game/itemDB.xml::item_name::Circinated Silver Shield": {
+    "en": "Circinated Silver Shield",
+    "ua": "Спіральний срібний щит",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Circinated Silver Shield": {
+    "en": "The spiralling engraving on the silver disc captures and concentrates free thaumatons from the aether.",
+    "ua": "Спіральне гравіювання на срібному диску вловлює та концентрує вільні тавматони з етеру.",
+    "ctx": "item description (Circinated Silver Shield)"
+  },
+  "expansion/game/itemDB.xml::item_name::Filigreed Silver Shield": {
+    "en": "Filigreed Silver Shield",
+    "ua": "Філігранний срібний щит",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Filigreed Silver Shield": {
+    "en": "The fine silver wires of this shield are woven through somewhere between eight and eleven unseen dimensions (at least that's what the tag on the back says).",
+    "ua": "Тонкі срібні нитки цього щита сплетені десь між вісьмома й одинадцятьма невидимими вимірами (принаймні так написано на бирці зі зворотного боку).",
+    "ctx": "item description (Filigreed Silver Shield)"
+  },
+  "expansion/game/itemDB.xml::item_name::Mirror Shield": {
+    "en": "Mirror Shield",
+    "ua": "Дзеркальний щит",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Mirror Shield": {
+    "en": "You can reflect magic attacks back at their source as well as fix your hair with this stunningly mirrorsome shield.",
+    "ua": "Цим напрочуд дзеркальним щитом можна відбивати магічні атаки назад у нападника, а заразом і поправляти зачіску.",
+    "ctx": "item description (Mirror Shield)"
+  },
+  "expansion/game/itemDB.xml::item_name::Magnetronic Shield": {
+    "en": "Magnetronic Shield",
+    "ua": "Магнітронний щит",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Magnetronic Shield": {
+    "en": "This is a shield you can really count on taking a lot of blows. The desirability of this state of affairs is a question for the wielder.",
+    "ua": "На цей щит справді можна покластися в тому, що він притягне купу ударів. Чи бажаний такий стан речей — питання вже до власника.",
+    "ctx": "item description (Magnetronic Shield)"
+  },
+  "expansion/game/itemDB.xml::item_name::Shield of Black Geometry": {
+    "en": "Shield of Black Geometry",
+    "ua": "Щит чорної геометрії",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Shield of Black Geometry": {
+    "en": "Its angles describe dark thoughts indeed.",
+    "ua": "Його кути справді окреслюють похмурі думки.",
+    "ctx": "item description (Shield of Black Geometry)"
+  },
+  "expansion/game/itemDB.xml::item_name::Cleavus, the Axe of Meatpaste": {
+    "en": "Cleavus, the Axe of Meatpaste",
+    "ua": "Клівус, сокира м'ясного фаршу",
+    "ctx": "item name (lvl=7)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Cleavus, the Axe of Meatpaste": {
+    "en": "Created by a corrupt Vegan, the Axe of Meatpaste renders animals into tiny, delicious piles of meat shavings.",
+    "ua": "Створена зіпсованим веганом, Сокира м'ясного фаршу перетворює тварин на крихітні, смачнющі купки м'ясної стружки.",
+    "ctx": "item description (Cleavus, the Axe of Meatpaste)"
+  },
+  "expansion/game/itemDB.xml::item_name::Axe of Dinglenit": {
+    "en": "Axe of Dinglenit",
+    "ua": "Сокира Дінглніта",
+    "ctx": "item name (lvl=8)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Axe of Dinglenit": {
+    "en": "This is the Axe of Dinglenit, father of Blork. It has cousins in many lands.",
+    "ua": "Це сокира Дінглніта, батька Блорка. У неї є родичі в багатьох землях.",
+    "ctx": "item description (Axe of Dinglenit)"
+  },
+  "expansion/game/itemDB.xml::item_name::The Hexaxe of the Magic Axe Lords": {
+    "en": "The Hexaxe of the Magic Axe Lords",
+    "ua": "Чар-сокира Лордів Магічної Сокири",
+    "ctx": "item name (lvl=12)"
+  },
+  "expansion/game/itemDB.xml::item_desc::The Hexaxe of the Magic Axe Lords": {
+    "en": "The Magic Axe Lords imbued this axe with their mighty Axe Magicks: Whenever this axe tastes victory, it gains power for a mighty, deadly strike.",
+    "ua": "Лорди Магічної Сокири наділили цю сокиру своєю могутньою Сокиромагією: щоразу, скуштувавши перемоги, вона набирається сили для могутнього смертоносного удару.",
+    "ctx": "item description (The Hexaxe of the Magic Axe Lords)"
+  },
+  "expansion/game/itemDB.xml::item_name::Razor Sword": {
+    "en": "Razor Sword",
+    "ua": "Меч-бритва",
+    "ctx": "item name (lvl=3)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Razor Sword": {
+    "en": "Razor sharp; anything that gets away alive is in for a close shave.",
+    "ua": "Гострий, мов бритва; кожному, хто втече живим, забезпечене гладеньке гоління на волосині від смерті.",
+    "ctx": "item description (Razor Sword)"
+  },
+  "expansion/game/itemDB.xml::item_name::Razor Sword For Her": {
+    "en": "Razor Sword For Her",
+    "ua": "Меч-бритва для неї",
+    "ctx": "item name (lvl=4)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Razor Sword For Her": {
+    "en": "Perfectly identical to the Razor Sword except it's pink and costs twice as much.",
+    "ua": "Абсолютно ідентичний Мечу-бритві, тільки рожевий і коштує вдвічі дорожче.",
+    "ctx": "item description (Razor Sword For Her)"
+  },
+  "expansion/game/itemDB.xml::item_name::Double Razor Sword": {
+    "en": "Double Razor Sword",
+    "ua": "Подвійний меч-бритва",
+    "ctx": "item name (lvl=6)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Double Razor Sword": {
+    "en": "Razor sharp; because why cut something just once.",
+    "ua": "Гострий, мов бритва; бо навіщо різати щось лише раз?",
+    "ctx": "item description (Double Razor Sword)"
+  },
+  "expansion/game/itemDB.xml::item_name::Quadruple Razor Sword": {
+    "en": "Quadruple Razor Sword",
+    "ua": "Чотирилезний меч-бритва",
+    "ctx": "item name (lvl=7)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Quadruple Razor Sword": {
+    "en": "Razor sharp; for when you really, really, really, really need to be sure. Contains moisturizing strip.",
+    "ua": "Гострий, мов бритва; на випадок, коли треба бути справді, справді, справді, справді певним. Містить зволожувальну смужку.",
+    "ctx": "item description (Quadruple Razor Sword)"
+  },
+  "expansion/game/itemDB.xml::item_name::Vibrating Quadruple Razor Sword": {
+    "en": "Vibrating Quadruple Razor Sword",
+    "ua": "Вібраційний чотирилезний меч-бритва",
+    "ctx": "item name (lvl=9)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Vibrating Quadruple Razor Sword": {
+    "en": "Razor sharp; oddly satisfying to wield.",
+    "ua": "Гострий, мов бритва; тримати в руках напрочуд приємно.",
+    "ctx": "item description (Vibrating Quadruple Razor Sword)"
+  },
+  "expansion/game/itemDB.xml::item_name::Dwarven Army Sword": {
+    "en": "Dwarven Army Sword",
+    "ua": "Дворфський армійський меч",
+    "ctx": "item name (lvl=11)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Dwarven Army Sword": {
+    "en": "The Dwarven Army Sword is useful for pretty much everything but not especially good for anything in particular.",
+    "ua": "Дворфський армійський меч згодиться майже для всього, але ні для чого конкретного не підходить аж надто добре.",
+    "ctx": "item description (Dwarven Army Sword)"
+  },
+  "expansion/game/itemDB.xml::item_name::Sword of Necropoking": {
+    "en": "Sword of Necropoking",
+    "ua": "Меч некроштрикання",
+    "ctx": "item name (lvl=12)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Sword of Necropoking": {
+    "en": "A grim and osseous blade crafted from the bones of undead, it befouls all it touches.",
+    "ua": "Похмурий кістяний клинок, витесаний із кісток нежиті, він опоганює все, чого торкається.",
+    "ctx": "item description (Sword of Necropoking)"
+  },
+  "expansion/game/itemDB.xml::item_name::Savvarius, Greatsword of the Amusin Clan": {
+    "en": "Savvarius, Greatsword of the Amusin Clan",
+    "ua": "Савварій, дворучний меч клану Амусін",
+    "ctx": "item name (lvl=13)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Savvarius, Greatsword of the Amusin Clan": {
+    "en": "Passed down through the generations from hand to flipper to pseudopod to hand, this sword is well-accustomed to the innards of many a strange beast, from Were-Ocelot to Elder Thing.",
+    "ua": "Переданий крізь покоління з руки в ласт, із ласта в псевдоподію і знову в руку, цей меч добре знайомий із нутрощами багатьох дивовижних істот — від перевертня-оцелота до Прадавньої Тварюки.",
+    "ctx": "item description (Savvarius, Greatsword of the Amusin Clan)"
+  },
+  "expansion/game/itemDB.xml::item_name::Mace of Windu": {
+    "en": "Mace of Windu",
+    "ua": "Булава Вінду",
+    "ctx": "item name (lvl=11)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Mace of Windu": {
+    "en": "This glowing purple mace may only be wielded by a user with the most supreme confidence.",
+    "ua": "Цією сяйливою фіолетовою булавою здатен володіти лише той, хто має найвищий ступінь самовпевненості.",
+    "ctx": "item description (Mace of Windu)"
+  },
+  "expansion/game/itemDB.xml::item_name::Asgaardian Stormhammer": {
+    "en": "Asgaardian Stormhammer",
+    "ua": "Асгардський грозовий молот",
+    "ctx": "item name (lvl=12)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Asgaardian Stormhammer": {
+    "en": "It's the hammer of the gods something, something, Ragnorok. Yep.",
+    "ua": "Це молот богів, щось там, щось там, Рагнарок. Ага.",
+    "ctx": "item description (Asgaardian Stormhammer)"
+  },
+  "expansion/game/itemDB.xml::item_name::Dwarven Wifflemaul": {
+    "en": "Dwarven Wifflemaul",
+    "ua": "Дворфський віфл-молот",
+    "ctx": "item name (lvl=5)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Dwarven Wifflemaul": {
+    "en": "The Dwarves DID lose the last Elven war, you know.",
+    "ua": "Дворфи ТАКИ програли останню Ельфійську війну, знаєте.",
+    "ctx": "item description (Dwarven Wifflemaul)"
+  },
+  "expansion/game/itemDB.xml::item_name::Flashy Staff of Godewijn": {
+    "en": "Flashy Staff of Godewijn",
+    "ua": "Яскравий посох Годевейна",
+    "ctx": "item name (lvl=11)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Flashy Staff of Godewijn": {
+    "en": "A lesser known student of the work of the great wizard Tesla, Godewijn was illuminated by a flash of enlightenment when he created this brilliant staff and it serves to this day as a glowing beacon of magical accomplishment that shines through the darkness of ignorance and ne'er-do-wellery. It's also quite light.",
+    "ua": "Маловідомий учень великого чарівника Тесли, Годевейн пережив спалах осяяння, створивши цей блискучий посох, що й донині слугує сяйливим маяком магічних звершень, прорізаючи темряву невігластва й неробства. А ще він зовсім легенький.",
+    "ctx": "item description (Flashy Staff of Godewijn)"
+  },
+  "expansion/game/itemDB.xml::item_name::Spear of Holy Sacrifice": {
+    "en": "Spear of Holy Sacrifice",
+    "ua": "Спис Святої Жертви",
+    "ctx": "item name (lvl=12)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Spear of Holy Sacrifice": {
+    "en": "Just make sure it's the other fellow doin' the sacrifice, amirite.",
+    "ua": "Тільки простежте, щоб жертвою виявився інший бідолаха, чи не так?",
+    "ctx": "item description (Spear of Holy Sacrifice)"
+  },
+  "expansion/game/itemDB.xml::item_name::Lirpa": {
+    "en": "Lirpa",
+    "ua": "Лірпа",
+    "ctx": "item name (lvl=10)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Lirpa": {
+    "en": "A most rational weapon, though it is said that the reasoning behind its design is not evident to those who are not rational enough to understand why it is a good idea to stick a bucket on one end of a stick and a half-circle blade on the other.",
+    "ua": "Надзвичайно раціональна зброя, хоч і подейкують, ніби логіка її конструкції неочевидна для тих, хто недостатньо раціональний, аби збагнути, чому гарною ідеєю є причепити відро на один кінець палиці, а півкругле лезо — на інший.",
+    "ctx": "item description (Lirpa)"
+  },
+  "expansion/game/itemDB.xml::item_name::Corkscrew Bolt": {
+    "en": "Corkscrew Bolt",
+    "ua": "Штопорний болт",
+    "ctx": "item name (lvl=4)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Corkscrew Bolt": {
+    "en": "You once saw a man open a bottle of port at 50 paces with one of these babies.",
+    "ua": "Ви якось бачили, як один чолов'яга відкоркував пляшку портвейну з 50 кроків таким от красенем.",
+    "ctx": "item description (Corkscrew Bolt)"
+  },
+  "expansion/game/itemDB.xml::item_name::Plague Bolt": {
+    "en": "Plague Bolt",
+    "ua": "Чумний болт",
+    "ctx": "item name (lvl=5)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Plague Bolt": {
+    "en": "Oh gross; it's a plague bolt.",
+    "ua": "Ой, гидота — це ж чумний болт.",
+    "ctx": "item description (Plague Bolt)"
+  },
+  "expansion/game/itemDB.xml::item_name::Stone Bolt": {
+    "en": "Stone Bolt",
+    "ua": "Кам'яний болт",
+    "ctx": "item name (lvl=6)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Stone Bolt": {
+    "en": "It's got a rock on the end like it just flew out of the early ages when humankind was but vermin in the shadows of elder civilizations built upon teeming plateaus in the distant south...",
+    "ua": "На кінці в нього камінь — ніби він щойно вилетів із прадавніх віків, коли людство було лише дрібним шкідником у тіні стародавніх цивілізацій, зведених на велелюдних плато далекого півдня...",
+    "ctx": "item description (Stone Bolt)"
+  },
+  "expansion/game/itemDB.xml::item_name::Eldritch Bolt": {
+    "en": "Eldritch Bolt",
+    "ua": "Потойбічний болт",
+    "ctx": "item name (lvl=7)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Eldritch Bolt": {
+    "en": "It strikes with the force of eldritch horrors.",
+    "ua": "Він б'є з силою потойбічних жахіть.",
+    "ctx": "item description (Eldritch Bolt)"
+  },
+  "expansion/game/itemDB.xml::item_name::Bolt of Doubt": {
+    "en": "Bolt of Doubt",
+    "ua": "Болт сумніву",
+    "ctx": "item name (lvl=9)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Bolt of Doubt": {
+    "en": "It pierces the soul itself.",
+    "ua": "Він пронизує саму душу.",
+    "ctx": "item description (Bolt of Doubt)"
+  },
+  "expansion/game/itemDB.xml::item_name::Solid Shot": {
+    "en": "Solid Shot",
+    "ua": "Чавунне ядро",
+    "ctx": "item name (lvl=3)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Solid Shot": {
+    "en": "Pretend ye arm be a cannon and fire this at ye enemy!",
+    "ua": "Уяви, що твоя рука — це гармата, і пальни цим по ворогові, тисяча чортів!",
+    "ctx": "item description (Solid Shot)"
+  },
+  "expansion/game/itemDB.xml::item_name::Blink Dust": {
+    "en": "Blink Dust",
+    "ua": "Пил телепортації",
+    "ctx": "item name (lvl=4)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Blink Dust": {
+    "en": "Perfect for when you find yourself around someone you don't want to be around.",
+    "ua": "Ідеально підходить на випадок, коли ви опинилися поруч із кимось, поруч із ким бути геть не хочеться.",
+    "ctx": "item description (Blink Dust)"
+  },
+  "expansion/game/itemDB.xml::item_name::Bonzai Bomb": {
+    "en": "Bonzai Bomb",
+    "ua": "Бонсай-бомба",
+    "ctx": "item name (lvl=6)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Bonzai Bomb": {
+    "en": "It's a little tree writhing about in a bottle. I think it really wants to get out.",
+    "ua": "У пляшці звивається маленьке деревце. Здається, воно страшенно хоче на волю.",
+    "ctx": "item description (Bonzai Bomb)"
+  },
+  "expansion/game/itemDB.xml::item_name::Powder of Ibn Ghazi": {
+    "en": "Powder of Ibn Ghazi",
+    "ua": "Порошок Ібн Газі",
+    "ctx": "item name (lvl=8)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Powder of Ibn Ghazi": {
+    "en": "The Powder of Ibn Ghazi lets you see unseen things which almost certainly shouldn't be seen.",
+    "ua": "Порошок Ібн Газі дозволяє бачити незримі речі, яких майже напевно бачити не слід.",
+    "ctx": "item description (Powder of Ibn Ghazi)"
+  },
+  "expansion/game/itemDB.xml::item_name::Tin Ring": {
+    "en": "Tin Ring",
+    "ua": "Олов'яний перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Tin Ring": {
+    "en": "A tin ring. It's ... well, it is what it is. Forms a protective layer over your finger when worn.",
+    "ua": "Олов'яний перстень. Він... ну, такий уже він є. Утворює захисний шар на вашому пальці, коли ви його носите.",
+    "ctx": "item description (Tin Ring)"
+  },
+  "expansion/game/itemDB.xml::item_name::Zinc Ring": {
+    "en": "Zinc Ring",
+    "ua": "Цинковий перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Zinc Ring": {
+    "en": "The zinc ring is rumoured to enhance the health of your finger. Just the finger.",
+    "ua": "Подейкують, що цинковий перстень зміцнює здоров'я вашого пальця. Лише самого пальця.",
+    "ctx": "item description (Zinc Ring)"
+  },
+  "expansion/game/itemDB.xml::item_name::Blocky Tin Ring": {
+    "en": "Blocky Tin Ring",
+    "ua": "Кутастий олов'яний перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Blocky Tin Ring": {
+    "en": "This blocky tin ring is embossed with some very fetching squares.",
+    "ua": "Цей кутастий олов'яний перстень прикрашений вельми привабливими квадратиками.",
+    "ctx": "item description (Blocky Tin Ring)"
+  },
+  "expansion/game/itemDB.xml::item_name::Triangulonic Zinc Ring": {
+    "en": "Triangulonic Zinc Ring",
+    "ua": "Триангулоновий цинковий перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Triangulonic Zinc Ring": {
+    "en": "This ring was designed by the Wizard Triangulon to tessalate his friends and enemies alike. Alas, it simply possesses random magical powers.",
+    "ua": "Цей перстень створив Чарівник Триангулон, щоб замостити мозаїкою як друзів, так і ворогів. На жаль, він просто має випадкові магічні властивості.",
+    "ctx": "item description (Triangulonic Zinc Ring)"
+  },
+  "expansion/game/itemDB.xml::item_name::Elder Ring": {
+    "en": "Elder Ring",
+    "ua": "Прадавній перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Elder Ring": {
+    "en": "What if you wrought a ring from madness itself? That'd be weird. This ring is also kinda spooky.",
+    "ua": "А що, як викувати перстень із самого божевілля? Це було б дивно. А ще цей перстень трохи моторошний.",
+    "ctx": "item description (Elder Ring)"
+  },
+  "expansion/game/itemDB.xml::item_name::Elder Ring of Runes": {
+    "en": "Elder Ring of Runes",
+    "ua": "Прадавній рунічний перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Elder Ring of Runes": {
+    "en": "This eldritch ring is inscribed with runes that whisper your name.",
+    "ua": "На цьому потойбічному персні викарбувані руни, що шепочуть ваше ім'я.",
+    "ctx": "item description (Elder Ring of Runes)"
+  },
+  "expansion/game/itemDB.xml::item_name::The Shrike's Ring": {
+    "en": "The Shrike's Ring",
+    "ua": "Перстень Шрайка",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::The Shrike's Ring": {
+    "en": "This ring crawls with evil iron thorns which, together, call out like some kind of transmitter of pain.",
+    "ua": "Цей перстень обліплений зловісними залізними шипами, що разом волають, мов якийсь передавач болю.",
+    "ctx": "item description (The Shrike's Ring)"
+  },
+  "expansion/game/itemDB.xml::item_name::Spiked Leather Collar": {
+    "en": "Spiked Leather Collar",
+    "ua": "Шкіряний нашийник із шипами",
+    "ctx": "item name (lvl=)"
+  },
+  "overrideClassName::Collar": {
+    "en": "Collar",
+    "ua": "Комір",
+    "ctx": "item class display label"
+  },
+  "expansion/game/itemDB.xml::item_desc::Spiked Leather Collar": {
+    "en": "This makes you look tough and can poke enemies when they get all up in your business.",
+    "ua": "Надає вам суворого вигляду й може вколоти ворогів, коли ті лізуть надто близько не у свої справи.",
+    "ctx": "item description (Spiked Leather Collar)"
+  },
+  "expansion/game/itemDB.xml::item_name::Steel Plate Gorget": {
+    "en": "Steel Plate Gorget",
+    "ua": "Сталевий латний горжет",
+    "ctx": "item name (lvl=)"
+  },
+  "overrideClassName::Gorget": {
+    "en": "Gorget",
+    "ua": "Горжет",
+    "ctx": "item class display label"
+  },
+  "expansion/game/itemDB.xml::item_desc::Steel Plate Gorget": {
+    "en": "If this doesn't keep those bloody vampires off, nothing will.",
+    "ua": "Якщо вже це не віднадить отих клятих вампірів, то ніщо не допоможе.",
+    "ctx": "item description (Steel Plate Gorget)"
+  },
+  "expansion/game/itemDB.xml::item_name::Time Lord Scarf": {
+    "en": "Time Lord Scarf",
+    "ua": "Шарф Володаря Часу",
+    "ctx": "item name (lvl=)"
+  },
+  "overrideClassName::Scarf": {
+    "en": "Scarf",
+    "ua": "Шарф",
+    "ctx": "item class display label"
+  },
+  "expansion/game/itemDB.xml::item_desc::Time Lord Scarf": {
+    "en": "Keeps your neck warm through time and space.",
+    "ua": "Зігріває вашу шию крізь час і простір.",
+    "ctx": "item description (Time Lord Scarf)"
+  },
+  "expansion/game/itemDB.xml::item_name::The Window of Elements": {
+    "en": "The Window of Elements",
+    "ua": "Вікно стихій",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::The Window of Elements": {
+    "en": "Through this window formed of four gems you can see vast elemental vistas marred by imperfections deep in the crystal.",
+    "ua": "Крізь це вікно, складене з чотирьох самоцвітів, видно безкраї краєвиди стихій, зіпсовані вадами в глибині кристала.",
+    "ctx": "item description (The Window of Elements)"
+  },
+  "expansion/game/itemDB.xml::item_name::The Crownstar Addendum": {
+    "en": "The Crownstar Addendum",
+    "ua": "Додаток Коронної Зірки",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::The Crownstar Addendum": {
+    "en": "This is the most valuable piece of jewelry in the entire solar system.",
+    "ua": "Це найдорожча ювелірна прикраса в усій Сонячній системі.",
+    "ctx": "item description (The Crownstar Addendum)"
+  },
+  "expansion/game/itemDB.xml::item_name::The Golden Crossbow": {
+    "en": "The Golden Crossbow",
+    "ua": "Золотий арбалет",
+    "ctx": "item name (lvl=10)"
+  },
+  "expansion/game/itemDB.xml::item_desc::The Golden Crossbow": {
+    "en": "If The Golden Crossbow scores just one hit, doom is inevitable.",
+    "ua": "Якщо Золотий арбалет влучить бодай раз — загибель неминуча.",
+    "ctx": "item description (The Golden Crossbow)"
+  },
+  "expansion/game/itemDB.xml::item_name::Bolt Eruptor": {
+    "en": "Bolt Eruptor",
+    "ua": "Болтовержець",
+    "ctx": "item name (lvl=11)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Bolt Eruptor": {
+    "en": "This hot little number can really slag a target. It's sure that you're sure it's the only way to be really sure.",
+    "ua": "Ця гаряча штучка здатна геть розплавити ціль. Вона певна, що ви певні: це єдиний спосіб бути справді певним.",
+    "ctx": "item description (Bolt Eruptor)"
+  },
+  "expansion/game/itemDB.xml::item_name::Eldritch Crossbow": {
+    "en": "Eldritch Crossbow",
+    "ua": "Потойбічний арбалет",
+    "ctx": "item name (lvl=12)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Eldritch Crossbow": {
+    "en": "This twisted thing taints the bolts fired from it with very small finnicky portals to unimaginable dimensions filled with voracious alien entities.",
+    "ua": "Ця покручена штука заражає випущені з неї болти крихітними примхливими порталами в незбагненні виміри, кишма набиті ненажерливими чужорідними істотами.",
+    "ctx": "item description (Eldritch Crossbow)"
+  },
+  "expansion/game/itemDB.xml::item_name::The Naarwhaand": {
+    "en": "The Naarwhaand",
+    "ua": "Нарважезл",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::The Naarwhaand": {
+    "en": "Tempered in the cold waters of the Northern Ocean, the Naarwhaand channels the fury of the skies of Hyperborea.",
+    "ua": "Загартований у холодних водах Північного океану, Нарважезл спрямовує лють небес Гіпербореї.",
+    "ctx": "item description (The Naarwhaand)"
+  },
+  "expansion/game/itemDB.xml::item_name::Icicly Wand": {
+    "en": "Icicly Wand",
+    "ua": "Бурульковий жезл",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Icicly Wand": {
+    "en": "It's a cold, cold wand.",
+    "ua": "Це дуже-дуже холодний жезл.",
+    "ctx": "item description (Icicly Wand)"
+  },
+  "expansion/game/itemDB.xml::item_name::Gelatinous Wand": {
+    "en": "Gelatinous Wand",
+    "ua": "Желатиновий жезл",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Gelatinous Wand": {
+    "en": "It's rather gooey and seems to eat away at whatever it touches.",
+    "ua": "Він доволі слизький і, здається, роз'їдає все, чого торкається.",
+    "ctx": "item description (Gelatinous Wand)"
+  },
+  "expansion/game/itemDB.xml::item_name::Deciduous Wand": {
+    "en": "Deciduous Wand",
+    "ua": "Листяний жезл",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Deciduous Wand": {
+    "en": "This wand has a lush crop of foliage coming along nicely. It looks a bit like it wants to choke the life out of one of the meat-people...",
+    "ua": "На цьому жезлі пишно буяє листя. І скидається на те, ніби він прагне задушити котрогось із цих м'ясних людців...",
+    "ctx": "item description (Deciduous Wand)"
+  },
+  "expansion/game/itemDB.xml::item_name::The Meatwand": {
+    "en": "The Meatwand",
+    "ua": "М'ясожезл",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::The Meatwand": {
+    "en": "Among the more disgusting wands, the Meatwand's effects are confined largely to meats and certain preserves.",
+    "ua": "Один із найогидніших жезлів, М'ясожезл обмежує свою дію переважно м'ясом і певними консервами.",
+    "ctx": "item description (The Meatwand)"
+  },
+  "expansion/game/itemDB.xml::item_name::Horse Armour": {
+    "en": "Horse Armour",
+    "ua": "Кінська броня",
+    "ctx": "item name (lvl=)"
+  },
+  "overrideClassName::Horse Armour": {
+    "en": "Horse Armour",
+    "ua": "Кінська броня",
+    "ctx": "item class display label"
+  },
+  "expansion/game/itemDB.xml::item_desc::Horse Armour": {
+    "en": "Truly an extravagance for those who can afford to throw their money into oblivion.",
+    "ua": "Справжня розкіш для тих, хто може дозволити собі жбурляти гроші в небуття.",
+    "ctx": "item description (Horse Armour)"
+  },
+  "expansion/game/itemDB.xml::item_name::Inconspicuous Pressure Plate": {
+    "en": "Inconspicuous Pressure Plate",
+    "ua": "Непримітна натискна плита",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Inconspicuous Pressure Plate": {
+    "en": "Take no nottice of this pressure plate. That's right, keep on walking. Go on now. That's right.",
+    "ua": "Не звертайте жодної уваги на цю натискну плиту. Саме так, проходьте далі. Ну ж бо, сміливіше. Ось так.",
+    "ctx": "item description (Inconspicuous Pressure Plate)"
+  },
+  "expansion/game/itemDB.xml::item_name::Toxic Blinding Dart Trap": {
+    "en": "Toxic Blinding Dart Trap",
+    "ua": "Пастка токсичних сліпучих дротиків",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Toxic Blinding Dart Trap": {
+    "en": "A dastardly trap indeed. The Bolt Council provides this trap for display purposes only and does not condone trap poliferation as per applicable treaties, oaths, and geasan.",
+    "ua": "Справді підступна пастка. Рада Болтів надає цю пастку виключно в демонстраційних цілях і не схвалює розповсюдження пасток відповідно до чинних угод, присяг і священних обітниць.",
+    "ctx": "item description (Toxic Blinding Dart Trap)"
+  },
+  "expansion/game/itemDB.xml::item_name::Fiery Surprise Trap": {
+    "en": "Fiery Surprise Trap",
+    "ua": "Пастка «Вогняний сюрприз»",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Fiery Surprise Trap": {
+    "en": "Everything is now on fire. Surprise!",
+    "ua": "Тепер усе палає. Сюрприз!",
+    "ctx": "item description (Fiery Surprise Trap)"
+  },
+  "expansion/game/itemDB.xml::item_name::Very Hot Fiery Surprise Trap": {
+    "en": "Very Hot Fiery Surprise Trap",
+    "ua": "Пастка «Дуже гарячий вогняний сюрприз»",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Very Hot Fiery Surprise Trap": {
+    "en": "Everything is now on fire. Surprise!",
+    "ua": "Тепер усе палає. Сюрприз!",
+    "ctx": "item description (Very Hot Fiery Surprise Trap)"
+  },
+  "expansion/game/itemDB.xml::item_name::Blink Curse Trap": {
+    "en": "Blink Curse Trap",
+    "ua": "Пастка прокляття телепортації",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Blink Curse Trap": {
+    "en": "Sometimes good teleporters go bad and cause all kinds of confusion. At least this one won't unleash the spawn of Shub-Niggurath.",
+    "ua": "Іноді хороші телепорти псуються й спричиняють усіляку плутанину. Принаймні цей не випустить на волю виводок Шуб-Ніггурата.",
+    "ctx": "item description (Blink Curse Trap)"
+  },
+  "expansion/game/itemDB.xml::item_name::Acidic Trail Trap": {
+    "en": "Acidic Trail Trap",
+    "ua": "Пастка кислотного сліду",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_name::A Mirror Darkly Shield": {
+    "en": "A Mirror Darkly Shield",
+    "ua": "Щит тьмяного дзеркала",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::A Mirror Darkly Shield": {
+    "en": "What is seen in this mirror cannot be unseen (because it sets up shop in the back of your eyeballs as a bunch of glowy worms wriggling through seven forgotten dimensions). You can reflect magic attacks back at their source along with a little something more sinister as interest.",
+    "ua": "Побачене в цьому дзеркалі вже неможливо розбачити (бо воно оселяється за вашими очними яблуками у вигляді жмутка сяйливих черв'яків, що звиваються крізь сім забутих вимірів). Ви можете відбивати магічні атаки назад у нападника, додаючи ще й дрібку чогось лиховіснішого як відсотки.",
+    "ctx": "item description (A Mirror Darkly Shield)"
+  },
+  "expansion/game/itemDB.xml::item_name::Aethernaut's Helm": {
+    "en": "Aethernaut's Helm",
+    "ua": "Шолом етернавта",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Aethernaut's Helm": {
+    "en": "Worn by the most elite Order of Celestial Aethernauts, these helms protect their wearer from the ravages of the Void Between The Spheres.",
+    "ua": "Ці шоломи носять найелітніші бійці Ордену Небесних Етернавтів — вони захищають власника від нищівної Порожнечі Між Сферами.",
+    "ctx": "item description (Aethernaut's Helm)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Imperial Boilerplate": {
+    "en": "Armour of this manufacture is worn by the Clockwork Knights of Her Imperial Majesty's First Heavy Infantry Brigade. To its shame, The Brigade was decimated when it attempted to storm the plateau-citadel of worshippers of The Gray Worm That Burrows In The Sky. This should not reflect upon the quality of the armour itself, but rather suggest that a thalassocracy not overextend its land-based supply lines when fighting elder beings.",
+    "ua": "Броню цього виробництва носять Заводні Лицарі Першої важкої піхотної бригади Її Імператорської Величності. На свою ганьбу, Бригада зазнала нищівної поразки при спробі штурмувати плато-цитадель шанувальників Сірого Черв'яка, Що Риє Небеса. Це аж ніяк не кидає тінь на якість самої броні, а лише нагадує, що таласократії не варто надмірно розтягувати сухопутні лінії постачання у війні з прадавніми істотами.",
+    "ctx": "item description (Imperial Boilerplate)"
+  },
+  "expansion/game/itemDB.xml::item_desc::Imperial Boilerplate Helm": {
+    "en": "Helms of this manufacture are worn by the Clockwork Knights of Her Imperial Majesty's First Heavy Infantry Brigade. Long live the Queen! Long live The Empire, may the power of chaos wither in its shadow!",
+    "ua": "Шоломи цього виробництва носять Заводні Лицарі Першої важкої піхотної бригади Її Імператорської Величності. Хай живе Королева! Хай живе Імперія, і нехай міць хаосу зів'яне в її тіні!",
+    "ctx": "item description (Imperial Boilerplate Helm)"
+  },
+  "expansion3/game/itemDB.xml::item_name::The Log": {
+    "en": "The Log",
+    "ua": "Колода",
+    "ctx": "item name (lvl=)"
+  },
+  "overrideClassName::Timber": {
+    "en": "Timber",
+    "ua": "Деревина",
+    "ctx": "item class display label"
+  },
+  "expansion3/game/itemDB.xml::item_desc::The Log": {
+    "en": "The log has a message for you. Are you ready to listen?",
+    "ua": "У колоди є для вас послання. Ви готові слухати?",
+    "ctx": "item description (The Log)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Sickle": {
+    "en": "Sickle",
+    "ua": "Серп",
+    "ctx": "item name (lvl=3)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Sickle": {
+    "en": "The crop you harvest is pain.",
+    "ua": "Урожай, який ви жнете, — це біль.",
+    "ctx": "item description (Sickle)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Hammer": {
+    "en": "Hammer",
+    "ua": "Молот",
+    "ctx": "item name (lvl=3)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Hammer": {
+    "en": "If you had a hammer, what would you do? Let's find out.",
+    "ua": "Якби у вас був молот, що б ви зробили? Нумо дізнаємося.",
+    "ctx": "item description (Hammer)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Communist Ushanka": {
+    "en": "Communist Ushanka",
+    "ua": "Комуністична вушанка",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Communist Ushanka": {
+    "en": "Ushanka to be keeping ears warm during great winter offensive lead by General Winter.",
+    "ua": "Вушанка берегти вуха в теплі під час великого зимового наступу під проводом Генерала Мороза.",
+    "ctx": "item description (Communist Ushanka)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Potato": {
+    "en": "Potato",
+    "ua": "Картоплина",
+    "ctx": "item name (lvl=5)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Potato": {
+    "en": "The humblest of tubers.",
+    "ua": "Найскромніша з бульб.",
+    "ctx": "item description (Potato)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Vodka": {
+    "en": "Vodka",
+    "ua": "Горілка",
+    "ctx": "item name (lvl=7)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Vodka": {
+    "en": "Vodka help keep warm for long winter.",
+    "ua": "Горілка допомагати зігрітися довгою зимою.",
+    "ctx": "item description (Vodka)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::The Bomb": {
+    "en": "They said it couldn't be done, but here in your hands is proof that we can split the thaumaturgon and harness the vast power contained in that tiny particle!",
+    "ua": "Казали, це неможливо, але ось у ваших руках доказ, що ми можемо розщепити тавматургон і приборкати колосальну силу, сховану в цій крихітній частинці!",
+    "ctx": "item description (The Bomb)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Rearden Metal Ingot": {
+    "en": "Rearden Metal Ingot",
+    "ua": "Зливок металу Ріардена",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Rearden Metal Ingot": {
+    "en": "Free of government interference, this is an entreprenuerial wonder metal! Caution: Unregulated Rearden Metal Ingots, free of Government Interference, may explode when exposed to oxygen and/or sunlight.",
+    "ua": "Вільний від державного втручання, цей підприємницький диво-метал творить чудеса! Застереження: неврегульовані зливки металу Ріардена, вільні від державного втручання, можуть вибухнути при контакті з киснем та/або сонячним світлом.",
+    "ctx": "item description (Rearden Metal Ingot)"
+  },
+  "expansion3/game/itemDB.xml::item_name::The Baron's Hat": {
+    "en": "The Baron's Hat",
+    "ua": "Капелюх Барона",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::The Baron's Hat": {
+    "en": "This hat contains a special power that keeps you partying all night long.",
+    "ua": "Цей капелюх приховує особливу силу, що дозволяє гуляти всю ніч безперервно.",
+    "ctx": "item description (The Baron's Hat)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Hat of the Space Wizard": {
+    "en": "Hat of the Space Wizard",
+    "ua": "Капелюх Космічного Чарівника",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Hat of the Space Wizard": {
+    "en": "Space Wizards are not to be trusted; it is known.",
+    "ua": "Космічним Чарівникам довіряти не можна; це відомо.",
+    "ctx": "item description (Hat of the Space Wizard)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Ulmish Blacksteel Platemail": {
+    "en": "Ulmish Blacksteel Platemail",
+    "ua": "Ульмські чорносталеві лати",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Ulmish Blacksteel Platemail": {
+    "en": "Above all the Ulmish love metalworking, compound words, and pickled cabbage. They do not approve of magic (or smiles) so this armour was created to protect their warriors from both.",
+    "ua": "Понад усе жителі Ульма люблять ковальство, складні слова та квашену капусту. Вони не схвалюють магію (як і усмішки), тож цю броню створили, аби захищати їхніх воїнів від обох.",
+    "ctx": "item description (Ulmish Blacksteel Platemail)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Sword in the Stone": {
+    "en": "Sword in the Stone",
+    "ua": "Меч у камені",
+    "ctx": "item name (lvl=11)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Sword in the Stone": {
+    "en": "It's an extremely magical sword meant for the heir to the throne or the destined saviour of the world or something. None of this nonsense applies to you, of course, so it's going to remain stuck in that rock.",
+    "ua": "Надзвичайно магічний меч, призначений спадкоємцю престолу, обраному рятівникові світу чи ще комусь такому. Уся ця нісенітниця вас, звісно, не стосується, тож він так і лишиться застряглим у тій брилі.",
+    "ctx": "item description (Sword in the Stone)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Emerald Sword": {
+    "en": "Emerald Sword",
+    "ua": "Смарагдовий меч",
+    "ctx": "item name (lvl=12)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Emerald Sword": {
+    "en": "Forged by the last Winged Unicorn; wielded by the Swordmaster to defeat ultimate evil, this sword has found its way to YOU.",
+    "ua": "Викуваний останнім Крилатим Єдинорогом і використаний Майстром Меча для перемоги над абсолютним злом, цей меч знайшов шлях саме до ВАС.",
+    "ctx": "item description (Emerald Sword)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Scintillating Ethereal Sword": {
+    "en": "Scintillating Ethereal Sword",
+    "ua": "Мерехтливий етерний меч",
+    "ctx": "item name (lvl=13)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Scintillating Ethereal Sword": {
+    "en": "This sword's blade is a wisp of luminous energy hovering an inch above the hilt. It hums a slightly irritating tune.",
+    "ua": "Лезо цього меча — згусток сяйливої енергії, що завис за дюйм над руків'ям. Він мугикає трохи дратівливу мелодію.",
+    "ctx": "item description (Scintillating Ethereal Sword)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Monofiliment Sword": {
+    "en": "Monofiliment Sword",
+    "ua": "Мононитковий меч",
+    "ctx": "item name (lvl=14)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Monofiliment Sword": {
+    "en": "Favoured by giant cat-aliens and eastern assassins, this sword's blade is nearly invisible and entirely deadly because it is a single thaumaturgon in width.",
+    "ua": "Улюблена зброя велетенських котів-прибульців і східних убивць: лезо цього меча майже невидиме й абсолютно смертоносне, бо його товщина — рівно один тавматургон.",
+    "ctx": "item description (Monofiliment Sword)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Axe of the Lunar Disc": {
+    "en": "Axe of the Lunar Disc",
+    "ua": "Сокира Місячного Диска",
+    "ctx": "item name (lvl=13)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Axe of the Lunar Disc": {
+    "en": "This axe uses chilling celestial tide-powers to tear enemies apart.",
+    "ua": "Ця сокира використовує крижану небесну силу припливів, щоб розривати ворогів на шматки.",
+    "ctx": "item description (Axe of the Lunar Disc)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Axe of the Solar Disc": {
+    "en": "Axe of the Solar Disc",
+    "ua": "Сокира Сонячного Диска",
+    "ctx": "item name (lvl=14)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Axe of the Solar Disc": {
+    "en": "The burning power of the sun is effectively channeled by this axe - just don't look directly at it!",
+    "ua": "Ця сокира вправно спрямовує палючу міць сонця — тільки не дивіться просто на неї!",
+    "ctx": "item description (Axe of the Solar Disc)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Sharur": {
+    "en": "Sharur",
+    "ua": "Шарур",
+    "ctx": "item name (lvl=12)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Sharur": {
+    "en": "This mace is called the 'Smasher of Thousands' and, gross, you can see why.",
+    "ua": "Цю булаву звуть «Трощителем Тисяч» і, фу, одразу видно чому.",
+    "ctx": "item description (Sharur)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Dwarven Atom-smasher": {
+    "en": "Dwarven Atom-smasher",
+    "ua": "Дворфський атомотрощитель",
+    "ctx": "item name (lvl=13)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Dwarven Atom-smasher": {
+    "en": "Used by the Dwarves for one or another of their various projects that tend to result in unintended consequences. (Beware of stray transmutative thaumaturgons that may result from smashing atoms.)",
+    "ua": "Дворфи використовують його для того чи іншого зі своїх численних проєктів, які зазвичай мають непередбачені наслідки. (Стережіться шалених трансмутаційних тавматургонів, що вилітають при розщепленні атомів.)",
+    "ctx": "item description (Dwarven Atom-smasher)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Thyrsus": {
+    "en": "Thyrsus",
+    "ua": "Тирс",
+    "ctx": "item name (lvl=11)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Thyrsus": {
+    "en": "This magical staff handed down from the Gods in days of old offers the tastes of forbidden Wizarding Liquids to any wizard bold enough to grasp it.",
+    "ua": "Цей магічний посох, переданий богами в сиву давнину, дарує смак заборонених Чарівницьких Рідин кожному магу, досить зухвалому, щоб взяти його до рук.",
+    "ctx": "item description (Thyrsus)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Griorarvolr": {
+    "en": "Griorarvolr",
+    "ua": "Грідарволр",
+    "ctx": "item name (lvl=12)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Griorarvolr": {
+    "en": "Be careful with this staff - you could shoot your eye out.",
+    "ua": "Обережно з цим посохом — ще око собі виб'єте.",
+    "ctx": "item description (Griorarvolr)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Caduceus": {
+    "en": "Caduceus",
+    "ua": "Кадуцей",
+    "ctx": "item name (lvl=13)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Caduceus": {
+    "en": "Caduceus, the Kanadian Goddess of Health, created this foul weapon to ward off HMOs and other threats to socialized medicine.",
+    "ua": "Кадуцей, канадійська богиня здоров'я, створила цю мерзенну зброю, аби відганяти приватні страхові компанії та інші загрози соціалізованій медицині.",
+    "ctx": "item description (Caduceus)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Daemonic Diggledagger": {
+    "en": "Daemonic Diggledagger",
+    "ua": "Демонічний дігглокинджал",
+    "ctx": "item name (lvl=12)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Daemonic Diggledagger": {
+    "en": "Don't touch it, it's evil! (And it hates you so much!)",
+    "ua": "Не торкайтеся його, воно зле! (І страшенно вас ненавидить!)",
+    "ctx": "item description (Daemonic Diggledagger)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Amber Ring of Unending Time": {
+    "en": "Amber Ring of Unending Time",
+    "ua": "Бурштиновий перстень нескінченного часу",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Amber Ring of Unending Time": {
+    "en": "Gross little bugs are frozen in this amber ring; it tingles with static.",
+    "ua": "У цьому бурштиновому персні застигли гидкі комашки; він аж поколює від статики.",
+    "ctx": "item description (Amber Ring of Unending Time)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Black Pearl Ring of Sleeping Secrets": {
+    "en": "Black Pearl Ring of Sleeping Secrets",
+    "ua": "Чорноперлинний перстень сплячих таємниць",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Black Pearl Ring of Sleeping Secrets": {
+    "en": "Look not too long into this black pearl ring lest it tell you something you didn't want to know.",
+    "ua": "Не вдивляйтеся надто довго в цей перстень із чорною перлиною, щоб він не розповів вам чогось такого, чого ви знати не хотіли.",
+    "ctx": "item description (Black Pearl Ring of Sleeping Secrets)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Diamond Ring of the Darkest Stars": {
+    "en": "Diamond Ring of the Darkest Stars",
+    "ua": "Діамантовий перстень найтемніших зір",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Diamond Ring of the Darkest Stars": {
+    "en": "There are sharp little pinpoints shining dimly in this diamond ring.",
+    "ua": "У глибині цього діамантового персня тьмяно виблискують гострі крихітні цятки.",
+    "ctx": "item description (Diamond Ring of the Darkest Stars)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Sapphire Ring of the Deepest Skies": {
+    "en": "Sapphire Ring of the Deepest Skies",
+    "ua": "Сапфіровий перстень найглибших небес",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Sapphire Ring of the Deepest Skies": {
+    "en": "Clouds swim and scud around in this sapphire ring; looks like a 30% chance of rain and a good chance that this ring will invigorate your precious bodily fluids and energies.",
+    "ua": "У цьому сапфіровому персні пливуть і кружляють хмари; схоже, ймовірність дощу становить 30%, а також є високий шанс, що цей перстень підбадьорить ваші дорогоцінні тілесні рідини та енергії.",
+    "ctx": "item description (Sapphire Ring of the Deepest Skies)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Daemonic Diggle Skull Helm": {
+    "en": "Daemonic Diggle Skull Helm",
+    "ua": "Шолом із черепа демонічного Діггла",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Daemonic Diggle Skull Helm": {
+    "en": "This helm is either worn, or made from Daemonic Diggle Skulls. Either way, it's pretty disturbing.",
+    "ua": "Цей шолом або носять демонічні Діггли, або зробили з їхніх черепів. Хай там як, виглядає моторошно.",
+    "ctx": "item description (Daemonic Diggle Skull Helm)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Diggle Ring of Digglish Torment": {
+    "en": "Diggle Ring of Digglish Torment",
+    "ua": "Дігглський перстень дігглячих мук",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Diggle Ring of Digglish Torment": {
+    "en": "Into this ring is poured the nightmares of torment of Diggledom. There is only squeaky pain here.",
+    "ua": "У цей перстень улито всі кошмари й тортури Дігглостану. Тут панує лише писклявий біль.",
+    "ctx": "item description (Diggle Ring of Digglish Torment)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Camera": {
+    "en": "Camera",
+    "ua": "Фотоапарат",
+    "ctx": "item name (lvl=)"
+  },
+  "overrideClassName::Camera": {
+    "en": "Camera",
+    "ua": "Камера",
+    "ctx": "item class display label"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Camera": {
+    "en": "Take lovely holiday photos, then subject your friends and relatives to them unwillingly!",
+    "ua": "Робіть чудові відпускні світлини, а потім силоміць показуйте їх друзям і родичам!",
+    "ctx": "item description (Camera)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Communist Power Armour": {
+    "en": "Communist Power Armour",
+    "ua": "Комуністична силова броня",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Communist Power Armour": {
+    "en": "Party demands 'All power armour to the Soviets!' so you have appropriated imperialist-traitor armour technology to forward Revolution (and protect Comrade from General Winter).",
+    "ua": "Партія вимагає: «Всю силову броню — Радам!», тож ви експропріювали технологію броні імперіалістів-зрадників заради просування Революції (і захисту Товариша від Генерала Мороза).",
+    "ctx": "item description (Communist Power Armour)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Communist Power Ushanka": {
+    "en": "Communist Power Ushanka",
+    "ua": "Комуністична силова вушанка",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Communist Power Ushanka": {
+    "en": "Party demands 'All power armour to the Soviets!' so you have appropriated imperialist-traitor hat technology to forward Revolution (and protect Comrade from General Winter).",
+    "ua": "Партія вимагає: «Всю силову броню — Радам!», тож ви експропріювали шапкову технологію імперіалістів-зрадників заради просування Революції (і захисту Товариша від Генерала Мороза).",
+    "ctx": "item description (Communist Power Ushanka)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Helm of Ultimate Knowledge": {
+    "en": "Helm of Ultimate Knowledge",
+    "ua": "Шолом абсолютного знання",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Helm of Ultimate Knowledge": {
+    "en": "This helm is tumescent with knowledge and when you wear it sagacity throbs painfully into your skull.",
+    "ua": "Цей шолом аж набряк від знань, і коли ви його вдягаєте, Мудрість болісно пульсує просто у ваш череп.",
+    "ctx": "item description (Helm of Ultimate Knowledge)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Schrat's Helm": {
+    "en": "Schrat's Helm",
+    "ua": "Шолом Шрата",
+    "ctx": "item name (lvl=)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Schrat's Helm": {
+    "en": "The power of the forest wildmen hides in these leaves. Wearing this helm will give you their powers. It causes you to fly into a rage when you are hit. It wraps your enemies in choking roots.",
+    "ua": "У цьому листі таїться сила лісових дикунів. Вдягнувши цей шолом, ви здобудете їхні чари. Він доводить вас до шалу, коли по вас б'ють, і обплутує ворогів задушливим корінням.",
+    "ctx": "item description (Schrat's Helm)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Invisible Dagger of Invisibility": {
+    "en": "Invisible Dagger of Invisibility",
+    "ua": "Невидимий кинджал невидимості",
+    "ctx": "item name (lvl=9)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Invisible Dagger of Invisibility": {
+    "en": "This extremely difficult to find dagger has a fair chance of making its wielder invisible when in combat. This might be more helpful if it could be counted on better.",
+    "ua": "Цей надзвичайно важкий для пошуку кинджал має непоганий шанс зробити свого власника невидимим у бою. Користі було б більше, якби на нього можна було надійніше покластися.",
+    "ctx": "item description (Invisible Dagger of Invisibility)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Triangulon's Dagger": {
+    "en": "Triangulon's Dagger",
+    "ua": "Кинджал Триангулона",
+    "ctx": "item name (lvl=10)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Triangulon's Dagger": {
+    "en": "Triangulon insisted that it works much better shaped like this - and he can prove it mathemagically.",
+    "ua": "Триангулон наполягав, що в такій формі він працює значно краще — і готовий довести це матемагічно.",
+    "ctx": "item description (Triangulon's Dagger)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Pyrrhic Diamonddagger": {
+    "en": "Pyrrhic Diamonddagger",
+    "ua": "Піррів діамантовий кинджал",
+    "ctx": "item name (lvl=11)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Pyrrhic Diamonddagger": {
+    "en": "With another dagger like this you probably won't live to see the next floor of the dungeon.",
+    "ua": "Із ще одним таким кинджалом ви, мабуть, не доживете до наступного поверху підземелля.",
+    "ctx": "item description (Pyrrhic Diamonddagger)"
+  },
+  "expansion3/game/itemDB.xml::item_name::Dagger of Deadly Imagination": {
+    "en": "Dagger of Deadly Imagination",
+    "ua": "Кинджал смертоносної уяви",
+    "ctx": "item name (lvl=13)"
+  },
+  "expansion3/game/itemDB.xml::item_desc::Dagger of Deadly Imagination": {
+    "en": "Formed from malicious thought itself, this dagger pours some of its wielder's Caddishness, Sagacity, and Savvy into the wounds it creates.",
+    "ua": "Створений із самої злої думки, цей кинджал вливає частку Зухвалості, Мудрості та Кмітливості свого власника просто в завдані ним рани.",
+    "ctx": "item description (Dagger of Deadly Imagination)"
+  },
+  "expansion3/game/itemDB.xml::power_desc::Grenadier": {
+    "en": "explodes violently and without warning.",
+    "ua": "вибухає люто й без попередження.",
+    "ctx": "artifact power phrase after \"This item...\" (Grenadier)"
+  },
+  "expansion3/game/itemDB.xml::power_desc::Bleeding": {
+    "en": "causes profuse bleeding.",
+    "ua": "викликає рясну кровотечу.",
+    "ctx": "artifact power phrase after \"This item...\" (Bleeding)"
+  },
+  "expansion3/game/itemDB.xml::power_desc::Blind": {
+    "en": "dazzles enemies with brilliance.",
+    "ua": "засліплює ворогів яскравим спалахом.",
+    "ctx": "artifact power phrase after \"This item...\" (Blind)"
+  }
+}

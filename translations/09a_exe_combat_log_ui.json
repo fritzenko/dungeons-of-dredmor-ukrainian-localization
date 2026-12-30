@@ -1,0 +1,2207 @@
+{
+  "exe_item::Aged Steak": {
+    "en": "Aged Steak",
+    "ua": "Витриманий стейк",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Apple": {
+    "en": "Apple",
+    "ua": "Яблуко",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Burnt Out Wand": {
+    "en": "Burnt Out Wand",
+    "ua": "Вигорілий жезл",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Cheese": {
+    "en": "Cheese",
+    "ua": "Сир",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Clockwork Bolt-thrower": {
+    "en": "Clockwork Bolt-thrower",
+    "ua": "Заводний болтомет",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=True)"
+  },
+  "exe_item::Clockwork Chainaxe": {
+    "en": "Clockwork Chainaxe",
+    "ua": "Заводна ланцюгова сокира",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=True)"
+  },
+  "exe_item::Clockwork Power-limb": {
+    "en": "Clockwork Power-limb",
+    "ua": "Заводна силова кінцівка",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=True)"
+  },
+  "exe_item::Cruelly Barbed Plastic Bolt": {
+    "en": "Cruelly Barbed Plastic Bolt",
+    "ua": "Жорстоко зазубрений пластиковий болт",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=True)"
+  },
+  "exe_item::Dagger of Akumos": {
+    "en": "Dagger of Akumos",
+    "ua": "Кинджал Акумоса",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=True)"
+  },
+  "exe_item::Deep Omelette": {
+    "en": "Deep Omelette",
+    "ua": "Глибинний омлет",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Diggle Egg": {
+    "en": "Diggle Egg",
+    "ua": "Яйце діггла",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Diggle Nog": {
+    "en": "Diggle Nog",
+    "ua": "Діггл-ног",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=True)"
+  },
+  "exe_item::Dwarven Landmine": {
+    "en": "Dwarven Landmine",
+    "ua": "Дворфська міна",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Elven Ingot Grinder": {
+    "en": "Elven Ingot Grinder",
+    "ua": "Ельфійський млинок для зливків",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Fine Linen Shirt": {
+    "en": "Fine Linen Shirt",
+    "ua": "Тонка лляна сорочка",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Fresh Steak": {
+    "en": "Fresh Steak",
+    "ua": "Свіжий стейк",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Fruitful Staff": {
+    "en": "Fruitful Staff",
+    "ua": "Плодоносний посох",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Green Armor": {
+    "en": "Green Armor",
+    "ua": "Зелена броня",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Grilled Steak": {
+    "en": "Grilled Steak",
+    "ua": "Стейк на грилі",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Horadric Lutefisk Cube": {
+    "en": "Horadric Lutefisk Cube",
+    "ua": "Горадричний куб лютефіску",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=True)"
+  },
+  "exe_item::Imperial Boilerplate": {
+    "en": "Imperial Boilerplate",
+    "ua": "Імперські котлові лати",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Imperial Boilerplate Helm": {
+    "en": "Imperial Boilerplate Helm",
+    "ua": "Імперський котловий шолом",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Leather Cuirass": {
+    "en": "Leather Cuirass",
+    "ua": "Шкіряна кіраса",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Lutefisk": {
+    "en": "Lutefisk",
+    "ua": "Лютефіск",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=True)"
+  },
+  "exe_item::Maple Shield": {
+    "en": "Maple Shield",
+    "ua": "Кленовий щит",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Mud Wen": {
+    "en": "Mud Wen",
+    "ua": "Грязьовий наріст",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::My Little Anvil Junior Smithing Kit": {
+    "en": "My Little Anvil Junior Smithing Kit",
+    "ua": "Дитячий ковальський набір «Моє маленьке ковадло»",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Omnipotent Pork Sword": {
+    "en": "Omnipotent Pork Sword",
+    "ua": "Всемогутній свинячий меч",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=True)"
+  },
+  "exe_item::Parachute Pants": {
+    "en": "Parachute Pants",
+    "ua": "Штани-парашути",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Pear": {
+    "en": "Pear",
+    "ua": "Груша",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Plum": {
+    "en": "Plum",
+    "ua": "Слива",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Porta-Still": {
+    "en": "Porta-Still",
+    "ua": "Порта-дистилятор",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Robe": {
+    "en": "Robe",
+    "ua": "Мантія",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Root of T'Char": {
+    "en": "Root of T'Char",
+    "ua": "Корінь Т'Чара",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Rusty Old Helm": {
+    "en": "Rusty Old Helm",
+    "ua": "Старий іржавий шолом",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Sewer Brew": {
+    "en": "Sewer Brew",
+    "ua": "Каналізаційне вариво",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Shield of Caketown": {
+    "en": "Shield of Caketown",
+    "ua": "Щит Тортограда",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=True)"
+  },
+  "exe_item::Steak": {
+    "en": "Steak",
+    "ua": "Стейк",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=True)"
+  },
+  "exe_item::The Bomb": {
+    "en": "The Bomb",
+    "ua": "Та сама Бомба",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Tinkerer Parts": {
+    "en": "Tinkerer Parts",
+    "ua": "Деталі винахідника",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Toque of Kanada": {
+    "en": "Toque of Kanada",
+    "ua": "Шапка-ток Канади",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::Warhammer": {
+    "en": "Warhammer",
+    "ua": "Бойовий молот",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_item::n-Dimensional Lathe": {
+    "en": "n-Dimensional Lathe",
+    "ua": "n-вимірний токарний верстат",
+    "ctx": "SYNCED item name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_spell::Fallen Vegan": {
+    "en": "Fallen Vegan",
+    "ua": "Занепалий веган",
+    "ctx": "SYNCED spell name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_spell::Lutefisk Paradox": {
+    "en": "Lutefisk Paradox",
+    "ua": "Парадокс лютефіску",
+    "ctx": "SYNCED spell name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_spell::Thaumite Consumption": {
+    "en": "Thaumite Consumption",
+    "ua": "Тавмітне пожирання",
+    "ctx": "SYNCED spell name (exe + XML! max_utf8_bytes=127=True)"
+  },
+  "exe_spell::The Ballmer Peak": {
+    "en": "The Ballmer Peak",
+    "ua": "Пік Балмера",
+    "ctx": "SYNCED spell name (exe + XML! max_utf8_bytes=127=True)"
+  },
+  "exe_spell::This Root Shall Suffer": {
+    "en": "This Root Shall Suffer",
+    "ua": "Цей корінь страждатиме",
+    "ctx": "SYNCED spell name (exe + XML! max_utf8_bytes=127=False)"
+  },
+  "exe_ui::0x1b6340": {
+    "en": "%i zorkmids",
+    "ua": "%i зоркмідів",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1b634c": {
+    "en": "%i zorkmid",
+    "ua": "%i зоркмід",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1af208": {
+    "en": " zorkmids)",
+    "ua": " зоркмідів)",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=True)"
+  },
+  "exe_ui::0x1b6358": {
+    "en": "Lockpick",
+    "ua": "Відмичка",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1b6364": {
+    "en": "Lockpicks ",
+    "ua": "Відмички ",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1b5c9c": {
+    "en": "HP: ",
+    "ua": "ОЗ: ",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1b5c64": {
+    "en": "Your inventory is full!",
+    "ua": "Ваш інвентар переповнений!",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=True)"
+  },
+  "exe_ui::0x1b6318": {
+    "en": "You put ",
+    "ua": "Ви кладете ",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1b6308": {
+    "en": " in your bag.",
+    "ua": " у свою сумку.",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1af1f4": {
+    "en": "Click to Buy Item",
+    "ua": "Клацніть, щоб купити предмет",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1b7358": {
+    "en": "Pull Lever",
+    "ua": "Потягнути важіль",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1af014": {
+    "en": "Search BBQ",
+    "ua": "Оглянути гриль",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1b50dc": {
+    "en": "Raid Fridge",
+    "ua": "Обшукати холодильник",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1aea4c": {
+    "en": "Anvil of Krong",
+    "ua": "Ковадло Кронга",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=True)"
+  },
+  "exe_ui::0x1aea24": {
+    "en": "Perform Feats of Crafting",
+    "ua": "Творити дива ремесла",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1b10a8": {
+    "en": "The ",
+    "ua": " ",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=True)"
+  },
+  "exe_ui::0x1b10b0": {
+    "en": "Something ",
+    "ua": "Щось ",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=True)"
+  },
+  "exe_ui::0x1b10bc": {
+    "en": " the ",
+    "ua": " ",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=True)"
+  },
+  "exe_ui::0x1b10c4": {
+    "en": " something",
+    "ua": " щось",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=True)"
+  },
+  "exe_ui::0x1b1094": {
+    "en": " something!",
+    "ua": " щось!",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=True)"
+  },
+  "exe_ui::0x1b10a0": {
+    "en": " you!",
+    "ua": " вас!",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=True)"
+  },
+  "exe_ui::0x1b10d0": {
+    "en": "You ",
+    "ua": "Ви ",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=True)"
+  },
+  "exe_ui::0x1b11a8": {
+    "en": " shoots",
+    "ua": " стріляє",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=True)"
+  },
+  "exe_ui::0x1b11b0": {
+    "en": "You shoot",
+    "ua": "Ви стріляєте",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=True)"
+  },
+  "exe_ui::0x1ba4c4": {
+    "en": "on Level %i",
+    "ua": "на %i рівні",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1b746c": {
+    "en": "on Floor ",
+    "ua": "на поверсі ",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1ba4fc": {
+    "en": "Killed ",
+    "ua": "Загибель: ",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1ba4d0": {
+    "en": "in a mysterious dimension",
+    "ua": "у таємничому вимірі",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1ba4ec": {
+    "en": "in Diggle Hell",
+    "ua": "у Діггловому пеклі",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=False)"
+  },
+  "exe_ui::0x1ba214": {
+    "en": "Vanquished Lord Dredmor!",
+    "ua": "Лорда Дредмора подолано!",
+    "ctx": "HUD/log fragment (PRESERVE EXACT LEADING/TRAILING SPACES & %i/%s! imm8=True)"
+  },
+  "exe_log::0x1a99b8": {
+    "en": "You do not know anything about this ability yet.",
+    "ua": "Ви ще нічого не знаєте про цю здібність.",
+    "ctx": "exe string @ 0x1a99b8 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1ae898": {
+    "en": "Place your equipment on the Sacred Anvil of Krong...",
+    "ua": "Покладіть спорядження на Священне Ковадло Кронга...",
+    "ctx": "exe string @ 0x1ae898 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1ae8d8": {
+    "en": "The Anvil of Krong sits depleted.  Perhaps if you continue adventuring you will find another.",
+    "ua": "Ковадло Кронга виснажене.  Можливо, в подальших мандрах ви знайдете інше.",
+    "ctx": "exe string @ 0x1ae8d8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1aea60": {
+    "en": "The powers of the Anvil of Krong cannot work on this item. The anvil seems to decay before your eyes.",
+    "ua": "Сили Ковадла Кронга не діють на цей предмет. Ковадло руйнується просто на ваших очах.",
+    "ctx": "exe string @ 0x1aea60 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1aeac8": {
+    "en": "A glowing phantasmal hammer crashes down on your food, and it goes flying everywhere.",
+    "ua": "Сяйнистий примарний молот гепає по вашій їжі, і вона розлітається на всі боки.",
+    "ctx": "exe string @ 0x1aeac8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1aeb20": {
+    "en": "Blessed be you, for Krong has added new powers to your artifact!",
+    "ua": "Благословенні будьте, бо Кронг наділив ваш артефакт новими силами!",
+    "ctx": "exe string @ 0x1aeb20 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1aeb80": {
+    "en": "Woe unto you, for Krong has encrusted your artifact with potent runes of cursing!",
+    "ua": "Горе вам, бо Кронг укрив ваш артефакт могутніми рунами прокляття!",
+    "ctx": "exe string @ 0x1aeb80 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1aebd4": {
+    "en": "It is made of shame and disgrace.",
+    "ua": "Воно зроблене із сорому й ганьби.",
+    "ctx": "exe string @ 0x1aebd4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1aec08": {
+    "en": "The Anvil of Krong sits, depleted, as a testament to your poor crafting ability.",
+    "ua": "Ковадло Кронга стоїть виснажене як пам'ятник вашій убогій ремісничій майстерності.",
+    "ctx": "exe string @ 0x1aec08 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1aec94": {
+    "en": "Encrusted ",
+    "ua": "Інкрустовано: ",
+    "ctx": "exe string @ 0x1aec94 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1aee9c": {
+    "en": "It ",
+    "ua": "Воно ",
+    "ctx": "exe string @ 0x1aee9c (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1aeecc": {
+    "en": "It is studded with ",
+    "ua": "Усипано: ",
+    "ctx": "exe string @ 0x1aeecc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1af02c": {
+    "en": "The grill is empty.",
+    "ua": "Гриль порожній.",
+    "ctx": "exe string @ 0x1af02c (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1af040": {
+    "en": "You find some food in the BBQ.",
+    "ua": "Ви знаходите трохи їжі в грилі.",
+    "ctx": "exe string @ 0x1af040 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1af06c": {
+    "en": "You grill your steaks on the BBQ.",
+    "ua": "Ви смажите свої стейки на грилі.",
+    "ctx": "exe string @ 0x1af06c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1af090": {
+    "en": "You grill your steak on the BBQ.",
+    "ua": "Ви смажите свій стейк на грилі.",
+    "ctx": "exe string @ 0x1af090 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1af510": {
+    "en": "You find nothing of interest in the bookshelf.",
+    "ua": "Ви не знаходите на книжковій полиці нічого цікавого.",
+    "ctx": "exe string @ 0x1af510 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1af54c": {
+    "en": "Bookshelves perused",
+    "ua": "Переглянуто книжкових полиць",
+    "ctx": "exe string @ 0x1af54c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1afe2c": {
+    "en": "Statue of Dredmor",
+    "ua": "Статуя Дредмора",
+    "ctx": "exe string @ 0x1afe2c (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1afe54": {
+    "en": "It's broken.",
+    "ua": "Вона зламана.",
+    "ctx": "exe string @ 0x1afe54 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b010c": {
+    "en": "(You Smashed It Up Good)",
+    "ua": "(Ви добряче її розтрощили)",
+    "ctx": "exe string @ 0x1b010c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b025c": {
+    "en": "The lockpick breaks when you attempt to use it!",
+    "ua": "Відмичка ламається під час спроби нею скористатися!",
+    "ctx": "exe string @ 0x1b025c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b02a4": {
+    "en": "The chest unlocks!",
+    "ua": "Скриня відмикається!",
+    "ctx": "exe string @ 0x1b02a4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b02b8": {
+    "en": "The chest shatters into a million pieces!",
+    "ua": "Скриня розлітається на мільйон друзок!",
+    "ctx": "exe string @ 0x1b02b8 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b02e4": {
+    "en": "The chest flies open!",
+    "ua": "Скриня розчахується!",
+    "ctx": "exe string @ 0x1b02e4 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b02fc": {
+    "en": "The chest is locked! Bash it open?",
+    "ua": "Скриня замкнена! Розбити її?",
+    "ctx": "exe string @ 0x1b02fc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b0348": {
+    "en": "The UberChest is locked!",
+    "ua": "УберСкриня замкнена!",
+    "ctx": "exe string @ 0x1b0348 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b0468": {
+    "en": " It currently is %s and reads %d.",
+    "ua": " Зараз стан — %s, показує %d.",
+    "ctx": "exe string @ 0x1b0468 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b049c": {
+    "en": "The timer ticks down to 0!",
+    "ua": "Таймер доходить до 0!",
+    "ctx": "exe string @ 0x1b049c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b04b8": {
+    "en": "The timer ticks down to %d...",
+    "ua": "Таймер відлічує до %d...",
+    "ctx": "exe string @ 0x1b04b8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b08b4": {
+    "en": "Killed: ",
+    "ua": "Убито: ",
+    "ctx": "exe string @ 0x1b08b4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b0f6c": {
+    "en": "by a ",
+    "ua": "убивця — ",
+    "ctx": "exe string @ 0x1b0f6c (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b0f74": {
+    "en": "by ",
+    "ua": "причина — ",
+    "ctx": "exe string @ 0x1b0f74 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b0f78": {
+    "en": "by the player",
+    "ua": "від рук гравця",
+    "ctx": "exe string @ 0x1b0f78 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b0f90": {
+    "en": "The spell does no damage!",
+    "ua": "Закляття не завдає шкоди!",
+    "ctx": "exe string @ 0x1b0f90 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b0fac": {
+    "en": "Your spell does no damage!",
+    "ua": "Ваше закляття не завдає шкоди!",
+    "ctx": "exe string @ 0x1b0fac (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b0fec": {
+    "en": "The attack has no effect!",
+    "ua": "Атака не має жодного ефекту!",
+    "ctx": "exe string @ 0x1b0fec (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b1008": {
+    "en": "Your weapon has no effect!",
+    "ua": "Ваша зброя не має жодного ефекту!",
+    "ctx": "exe string @ 0x1b1008 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b1040": {
+    "en": "The monster dodges out of the way!",
+    "ua": "Монстр ухиляється від удару!",
+    "ctx": "exe string @ 0x1b1040 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b1064": {
+    "en": "You dodge out of the way!",
+    "ua": "Ви ухиляєтеся від удару!",
+    "ctx": "exe string @ 0x1b1064 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b1100": {
+    "en": "Critical hit - but the monster blocks it!",
+    "ua": "Критичний удар — але монстр його блокує!",
+    "ctx": "exe string @ 0x1b1100 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b112c": {
+    "en": "Critical hit - but you block it!",
+    "ua": "Критичний удар — але ви його блокуєте!",
+    "ctx": "exe string @ 0x1b112c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b1150": {
+    "en": "Critical hit - but the monster counters it!",
+    "ua": "Критичний удар — але монстр контратакує!",
+    "ctx": "exe string @ 0x1b1150 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b117c": {
+    "en": "Critical hit - but you counter it!",
+    "ua": "Критичний удар — але ви контратакуєте!",
+    "ctx": "exe string @ 0x1b117c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b11bc": {
+    "en": "Your shot has no effect!",
+    "ua": "Ваш постріл не має ефекту!",
+    "ctx": "exe string @ 0x1b11bc (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b24f0": {
+    "en": "by the Lutefisk Paradox",
+    "ua": "від Парадоксу лютефіску",
+    "ctx": "exe string @ 0x1b24f0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b2508": {
+    "en": "Well done - you just broke time and space. I hope you're proud of yourself.",
+    "ua": "Браво — ви щойно зламали простір і час. Сподіваюся, ви собою пишаєтеся.",
+    "ctx": "exe string @ 0x1b2508 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b25a4": {
+    "en": "You are not yet crafty enough to craft this craft!",
+    "ua": "Вам ще бракує майстерності, щоб змайструвати цей витвір!",
+    "ctx": "exe string @ 0x1b25a4 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b260c": {
+    "en": "You are not yet crusty enough to encrust this crust!",
+    "ua": "Вам ще бракує інкрустаторського хисту для цієї інкрустації!",
+    "ctx": "exe string @ 0x1b260c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b2644": {
+    "en": "You are missing craftables. Curses!",
+    "ua": "Вам бракує матеріалів для ремесла. Трясця!",
+    "ctx": "exe string @ 0x1b2644 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b2668": {
+    "en": "You are missing a craft tool!",
+    "ua": "Вам бракує ремісничого інструмента!",
+    "ctx": "exe string @ 0x1b2668 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b2688": {
+    "en": "You must drop a suitable item into the encrusting window!",
+    "ua": "Ви повинні покласти придатний предмет у вікно інкрустації!",
+    "ctx": "exe string @ 0x1b2688 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b26c4": {
+    "en": "You can only encrust equipment!",
+    "ua": "Інкрустувати можна лише спорядження!",
+    "ctx": "exe string @ 0x1b26c4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3948": {
+    "en": "You must learn a new skill from your Skill Tome to gain the full effect of your new level.",
+    "ua": "Вивчіть нову навичку у своєму Томі навичок, щоб повною мірою відчути новий рівень.",
+    "ctx": "exe string @ 0x1b3948 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b39a4": {
+    "en": "The Balls Are Inert",
+    "ua": "Кулі інертні",
+    "ctx": "exe string @ 0x1b39a4 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b39b8": {
+    "en": "Four Balls On The Edge Of A Cliff",
+    "ua": "Чотири кулі на краю прірви",
+    "ctx": "exe string @ 0x1b39b8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b39dc": {
+    "en": "The White Lotus",
+    "ua": "Білий Лотос",
+    "ctx": "exe string @ 0x1b39dc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b39ec": {
+    "en": "He Might Be A Giant",
+    "ua": "Можливо, він велетень",
+    "ctx": "exe string @ 0x1b39ec (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3a00": {
+    "en": "Keeper of the Rings of Betazed",
+    "ua": "Хранитель Перснів Бетазеду",
+    "ctx": "exe string @ 0x1b3a00 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3a30": {
+    "en": "Oh Snap",
+    "ua": "Оце так поворот",
+    "ctx": "exe string @ 0x1b3a30 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3a38": {
+    "en": "Licensed To Kill",
+    "ua": "Ліцензія на вбивство",
+    "ctx": "exe string @ 0x1b3a38 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3a4c": {
+    "en": "Fighting Evil By Moonlight",
+    "ua": "Борючись зі злом під місячним сяйвом",
+    "ctx": "exe string @ 0x1b3a4c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3a68": {
+    "en": "The Big Iron On His Hip",
+    "ua": "Великий револьвер на поясі",
+    "ctx": "exe string @ 0x1b3a68 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3a80": {
+    "en": "The Pork Chop Express",
+    "ua": "Експрес «Свиняча відбивна»",
+    "ctx": "exe string @ 0x1b3a80 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3a98": {
+    "en": "Power Level One Million",
+    "ua": "Рівень сили — один мільйон",
+    "ctx": "exe string @ 0x1b3a98 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3ab0": {
+    "en": "The Potato of Justice",
+    "ua": "Картоплина Правосуддя",
+    "ctx": "exe string @ 0x1b3ab0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3ac8": {
+    "en": "The Blue Thunder of Furinkan High",
+    "ua": "Синій Грім школи Фурінкан",
+    "ctx": "exe string @ 0x1b3ac8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3aec": {
+    "en": "Drinking from the Fire Hose",
+    "ua": "Пиття з пожежного шланга",
+    "ctx": "exe string @ 0x1b3aec (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3b08": {
+    "en": "Metaphor for the Atomic Bomb",
+    "ua": "Метафора атомної бомби",
+    "ctx": "exe string @ 0x1b3b08 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3b28": {
+    "en": "Power Level: 1,370",
+    "ua": "Рівень сили: 1 370",
+    "ctx": "exe string @ 0x1b3b28 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3b3c": {
+    "en": "Conan the Librarian",
+    "ua": "Конан-бібліотекар",
+    "ctx": "exe string @ 0x1b3b3c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3b50": {
+    "en": "Your Princess Is In Another Castle",
+    "ua": "Ваша принцеса в іншому замку",
+    "ctx": "exe string @ 0x1b3b50 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3b74": {
+    "en": "Meddling Kid",
+    "ua": "Всюдисущий підліток",
+    "ctx": "exe string @ 0x1b3b74 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3b84": {
+    "en": "It's Dangerous To Go Alone! Take This!",
+    "ua": "Небезпечно йти наодинці! Візьми це!",
+    "ctx": "exe string @ 0x1b3b84 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3be8": {
+    "en": "%s (%i zorkmids)",
+    "ua": "%s (%i зоркмідів)",
+    "ctx": "exe string @ 0x1b3be8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3ecc": {
+    "en": "Statue of the ",
+    "ua": "Статуя: ",
+    "ctx": "exe string @ 0x1b3ecc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3edc": {
+    "en": "Diggle Devil",
+    "ua": "Діггл-Диявол",
+    "ctx": "exe string @ 0x1b3edc (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b3eec": {
+    "en": "by the angry hand of a Diggle God.",
+    "ua": "від гнівної руки Дігглового Бога.",
+    "ctx": "exe string @ 0x1b3eec (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b3f14": {
+    "en": "Pray to the ",
+    "ua": "Помолитися: ",
+    "ctx": "exe string @ 0x1b3f14 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b4008": {
+    "en": "Oh no! Monster zoo!",
+    "ua": "О ні! Звіринець монстрів!",
+    "ctx": "exe string @ 0x1b4008 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b4060": {
+    "en": "You have discovered ",
+    "ua": "Ви відкрили: ",
+    "ctx": "exe string @ 0x1b4060 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b41a0": {
+    "en": "Patch of Dirt",
+    "ua": "Клаптик землі",
+    "ctx": "exe string @ 0x1b41a0 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b41b0": {
+    "en": "The dirt looks at you, dirtily.",
+    "ua": "Земля дивиться на вас брудно.",
+    "ctx": "exe string @ 0x1b41b0 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b42b8": {
+    "en": "Open Door",
+    "ua": "Відчинити двері",
+    "ctx": "exe string @ 0x1b42b8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b42c4": {
+    "en": "Pick Lock",
+    "ua": "Зламати замок",
+    "ctx": "exe string @ 0x1b42c4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b42d0": {
+    "en": "Kick Locked Door",
+    "ua": "Вибити замкнені двері",
+    "ctx": "exe string @ 0x1b42d0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b4300": {
+    "en": "The doorway is blocked!",
+    "ua": "Дверний отвір заблоковано!",
+    "ctx": "exe string @ 0x1b4300 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b4324": {
+    "en": "You shatter the door with your magnificent foot.",
+    "ua": "Ви розтрощуєте двері своєю величною ногою.",
+    "ctx": "exe string @ 0x1b4324 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b4358": {
+    "en": "A nearby monster has woken up as a result of your door kicking!",
+    "ua": "Монстр поблизу прокинувся від вашого вибивання дверей!",
+    "ctx": "exe string @ 0x1b4358 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b43cc": {
+    "en": "by sticking her foot through Death's door",
+    "ua": "пробивши ногою самі ворота Смерті",
+    "ctx": "exe string @ 0x1b43cc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b43f8": {
+    "en": "in an accident of podiatry",
+    "ua": "унаслідок подіатричного інциденту",
+    "ctx": "exe string @ 0x1b43f8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b4414": {
+    "en": "That hurt your foot!",
+    "ua": "Нозі було боляче!",
+    "ctx": "exe string @ 0x1b4414 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b442c": {
+    "en": "You kick the door but it resists your efforts!",
+    "ua": "Ви б'єте двері ногою, та вони не піддаються!",
+    "ctx": "exe string @ 0x1b442c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b4468": {
+    "en": "The door unlocks!",
+    "ua": "Двері відмикаються!",
+    "ctx": "exe string @ 0x1b4468 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b4644": {
+    "en": " (%d zorkmids)",
+    "ua": " (%d зоркмідів)",
+    "ctx": "exe string @ 0x1b4644 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b47b0": {
+    "en": "Chest of Evil",
+    "ua": "Скриня Зла",
+    "ctx": "exe string @ 0x1b47b0 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b47c0": {
+    "en": "You have discovered the dark artifact, ",
+    "ua": "Ви знайшли темний артефакт: ",
+    "ctx": "exe string @ 0x1b47c0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b47f0": {
+    "en": " from its slumber!",
+    "ua": " — просто зі сну!",
+    "ctx": "exe string @ 0x1b47f0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b4804": {
+    "en": "You have accidentally released the monster ",
+    "ua": "Ви випадково випустили монстра: ",
+    "ctx": "exe string @ 0x1b4804 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b4c00": {
+    "en": "You crave the blood of innocents, not this processed cheese of mortals!",
+    "ua": "Ви жадаєте крові невинних, а не цього плавленого сиру смертних!",
+    "ctx": "exe string @ 0x1b4c00 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b4c60": {
+    "en": "The Wizard General strongly recommends against eating or drinking in timeless pocket dimensions.",
+    "ua": "Головний Чарівник наполегливо не радить їсти чи пити в позачасових кишенькових вимірах.",
+    "ctx": "exe string @ 0x1b4c60 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b4cc8": {
+    "en": "Hey, whaddaya think this is, a deli? Pay for your food before eating it!",
+    "ua": "Гей, ти що, думаєш, тут буфет? Спершу заплати за їжу, а тоді їж!",
+    "ctx": "exe string @ 0x1b4cc8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b4f90": {
+    "en": "Empty Fountain",
+    "ua": "Порожній фонтан",
+    "ctx": "exe string @ 0x1b4f90 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b4fa0": {
+    "en": "by ignoring the boil water advisory",
+    "ua": "через ігнорування поради кип'ятити воду",
+    "ctx": "exe string @ 0x1b4fa0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b50f4": {
+    "en": "Mini Fridge",
+    "ua": "Мініхолодильник",
+    "ctx": "exe string @ 0x1b50f4 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b5100": {
+    "en": "You find nothing in the mini-fridge.",
+    "ua": "У мініхолодильнику ви нічого не знаходите.",
+    "ctx": "exe string @ 0x1b5100 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b5128": {
+    "en": "You find a potion in the mini-fridge.",
+    "ua": "Ви знаходите зілля в мініхолодильнику.",
+    "ctx": "exe string @ 0x1b5128 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b5190": {
+    "en": "There has been a real sod up while creating your level. As a consequence, you're not going anywhere.",
+    "ua": "Під час створення вашого рівня сталася неабияка халепа. Тож ви нікуди не йдете.",
+    "ctx": "exe string @ 0x1b5190 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b57ac": {
+    "en": "by losing all his health",
+    "ua": "бо втратив усе своє здоров'я",
+    "ctx": "exe string @ 0x1b57ac (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b57c8": {
+    "en": "by losing all her health",
+    "ua": "бо втратила усе своє здоров'я",
+    "ctx": "exe string @ 0x1b57c8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b5a10": {
+    "en": "Dwarven Mod Launcher",
+    "ua": "Дворфський запускач модів",
+    "ctx": "exe string @ 0x1b5a10 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b5fa0": {
+    "en": "Some Art is Horribly Broken",
+    "ua": "Частина графіки жахливо зламана",
+    "ctx": "exe string @ 0x1b5fa0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b6370": {
+    "en": "Spores",
+    "ua": "Спори",
+    "ctx": "exe string @ 0x1b6370 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b6600": {
+    "en": "and ",
+    "ua": "і ",
+    "ctx": "exe string @ 0x1b6600 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b6608": {
+    "en": "It has a DANGEROUSLY unstable crust of ",
+    "ua": "Має НЕБЕЗПЕЧНО нестабільну кірку: ",
+    "ctx": "exe string @ 0x1b6608 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b6630": {
+    "en": "It has a highly unstable crust of ",
+    "ua": "Має вкрай нестабільну кірку: ",
+    "ctx": "exe string @ 0x1b6630 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b6654": {
+    "en": "It has an unstable crust of ",
+    "ua": "Має нестабільну кірку: ",
+    "ctx": "exe string @ 0x1b6654 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b6674": {
+    "en": "It has a slightly unstable crust of ",
+    "ua": "Має дещо нестабільну кірку: ",
+    "ctx": "exe string @ 0x1b6674 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b669c": {
+    "en": "It is encrusted with ",
+    "ua": "Інкрустовано: ",
+    "ctx": "exe string @ 0x1b669c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b66cc": {
+    "en": "Instability ",
+    "ua": "Нестабільність ",
+    "ctx": "exe string @ 0x1b66cc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b66f0": {
+    "en": "Repeated encrusting of this item has rendered its crust unstable. It has inherited ",
+    "ua": "Багаторазова інкрустація зробила кірку цього предмета нестабільною. Він успадкував ",
+    "ctx": "exe string @ 0x1b66f0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b6748": {
+    "en": ", a terrifying new side-effect which may lead to your death. Yay!",
+    "ua": ", моторошний новий побічний ефект, який може призвести до вашої смерті. Ура!",
+    "ctx": "exe string @ 0x1b6748 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b679c": {
+    "en": "Going Rogue + Permadeath",
+    "ua": "Шлях пройдисвіта + Пермасмерть",
+    "ctx": "exe string @ 0x1b679c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b67b8": {
+    "en": "Going Rogue",
+    "ua": "Шлях пройдисвіта",
+    "ctx": "exe string @ 0x1b67b8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b67c4": {
+    "en": "Dwarven Moderation + Permadeath",
+    "ua": "Дворфська помірність + Пермасмерть",
+    "ctx": "exe string @ 0x1b67c4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b67e4": {
+    "en": "Dwarven Moderation",
+    "ua": "Дворфська помірність",
+    "ctx": "exe string @ 0x1b67e4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b67f8": {
+    "en": "Elvishly Easy + Permadeath",
+    "ua": "Ельфійська легкість + Пермасмерть",
+    "ctx": "exe string @ 0x1b67f8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b6814": {
+    "en": "Elvishly Easy",
+    "ua": "Ельфійська легкість",
+    "ctx": "exe string @ 0x1b6814 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b7158": {
+    "en": "Mysteriously, you cannot use this ability here.",
+    "ua": "Загадковим чином ви не можете застосувати це тут.",
+    "ctx": "exe string @ 0x1b7158 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b71c8": {
+    "en": "The wizards weren't big on vertical contruction. I'm afraid there are no other floors to go to.",
+    "ua": "Чарівники не любили багатоповерхівки — інших поверхів тут немає.",
+    "ctx": "exe string @ 0x1b71c8 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b7228": {
+    "en": "Fool! You think you can escape Diggle Hell that easily?",
+    "ua": "Дурню! Думаєш, із Дігглового пекла так легко втекти?",
+    "ctx": "exe string @ 0x1b7228 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b7370": {
+    "en": "Oh no! Traps have activated!",
+    "ua": "О ні! Пастки спрацювали!",
+    "ctx": "exe string @ 0x1b7370 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b7398": {
+    "en": "You hear the sounds of machinery.",
+    "ua": "Ви чуєте скрегіт механізмів.",
+    "ctx": "exe string @ 0x1b7398 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b73bc": {
+    "en": "The lever is stuck and refuses to move.",
+    "ua": "Важіль заклинило — він не рухається.",
+    "ctx": "exe string @ 0x1b73bc (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b73ec": {
+    "en": "You pull the lever.",
+    "ua": "Ви тягнете важіль.",
+    "ctx": "exe string @ 0x1b73ec (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b7428": {
+    "en": "The Dungeon has rearranged itself...",
+    "ua": "Підземелля перебудувалося...",
+    "ctx": "exe string @ 0x1b7428 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b7718": {
+    "en": "Lutefisk Statue",
+    "ua": "Статуя Лютефіску",
+    "ctx": "exe string @ 0x1b7718 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b7728": {
+    "en": "The Lutefisk God pouts.",
+    "ua": "Бог Лютефіску надувся.",
+    "ctx": "exe string @ 0x1b7728 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b7740": {
+    "en": "The Lutefisk God thinks that this sacrifice would be much better if it was... fishier. And with more lye.",
+    "ua": "Бог Лютефіску вважає, що ця жертва була б значно кращою, якби в ній було більше... риби. І лугу.",
+    "ctx": "exe string @ 0x1b7740 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b77b0": {
+    "en": "The Lutefisk God wonders if you are secretly worshipping Krong. If so, you want the Anvil.",
+    "ua": "Бог Лютефіску підозрює, що ви потай поклоняєтеся Кронгові. Якщо так — вам до Ковадла.",
+    "ctx": "exe string @ 0x1b77b0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b7810": {
+    "en": "The Lutefisk God is secretly enraged by your worthless sacrifice... but he keeps it to himself.",
+    "ua": "Бог Лютефіску потай лютує від вашої нікчемної жертви... але тримає це при собі.",
+    "ctx": "exe string @ 0x1b7810 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b7870": {
+    "en": "The Lutefisk God is not happy with you. He is not unhappy with you, either.",
+    "ua": "Бог Лютефіску вами не задоволений. Але й не незадоволений.",
+    "ctx": "exe string @ 0x1b7870 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b78c0": {
+    "en": "The Statue of the Lutefisk God stares at you with sad, fishy eyes.",
+    "ua": "Статуя Бога Лютефіску дивиться на вас сумними риб'ячими очима.",
+    "ctx": "exe string @ 0x1b78c0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b7904": {
+    "en": "The Lutefisk God is silent.",
+    "ua": "Бог Лютефіску мовчить.",
+    "ctx": "exe string @ 0x1b7904 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b7920": {
+    "en": "It smells mildly of fish.",
+    "ua": "Ледь відчутно тхне рибою.",
+    "ctx": "exe string @ 0x1b7920 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b7b3c": {
+    "en": "Change the environment to suit your liking.",
+    "ua": "Змініть оточення собі до смаку.",
+    "ctx": "exe string @ 0x1b7b3c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b7d14": {
+    "en": "Travel to distant dimensions of danger and wonder.",
+    "ua": "Мандруйте до далеких вимірів небезпеки й див.",
+    "ctx": "exe string @ 0x1b7d14 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b7ed0": {
+    "en": "Lost Wizard Keys",
+    "ua": "Загублені ключі чарівника",
+    "ctx": "exe string @ 0x1b7ed0 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b7ee4": {
+    "en": "Pocket Dimension Controls",
+    "ua": "Керування кишеньковим виміром",
+    "ctx": "exe string @ 0x1b7ee4 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b7f00": {
+    "en": "Portal Control Panel",
+    "ua": "Панель керування порталом",
+    "ctx": "exe string @ 0x1b7f00 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b7f28": {
+    "en": "\" (Click the Dimensional Key widget on your status bar to visit your personal Pocket Dimension.)",
+    "ua": "» (Клацніть значок Вимірного ключа на панелі стану, щоб відвідати свій особистий Кишеньковий вимір.)",
+    "ctx": "exe string @ 0x1b7f28 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b7f8c": {
+    "en": "This dimensional key bears a mysterious legend: \"Property of ",
+    "ua": "На цьому вимірному ключі викарбувано таємничий напис: «Власність: ",
+    "ctx": "exe string @ 0x1b7f8c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b80a4": {
+    "en": "Portal to Distant Dimensions",
+    "ua": "Портал до далеких вимірів",
+    "ctx": "exe string @ 0x1b80a4 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b80cc": {
+    "en": "Nothing. Maybe it needs to be switched on first?",
+    "ua": "Нічого. Можливо, спершу треба його увімкнути?",
+    "ctx": "exe string @ 0x1b80cc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b8100": {
+    "en": "This gate address requires that you enable the extra floors from Realm of the Diggle Gods.",
+    "ua": "Для цієї адреси брами потрібно увімкнути додаткові поверхи з «Царства Дігглових Богів».",
+    "ctx": "exe string @ 0x1b8100 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b8160": {
+    "en": "They say you can never step twice into the same river. The rogue dimensions of the Wizardlands, while typically less damp, are at least identical in that respect.",
+    "ua": "Кажуть, не можна двічі ввійти в ту саму річку. Дикі виміри Чарівних земель, хоч зазвичай і сухіші, у цьому сенсі точнісінько такі ж.",
+    "ctx": "exe string @ 0x1b8160 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b8210": {
+    "en": "On the other hand, maybe we won't go galavanting through any strange dimensions today.",
+    "ua": "А втім, може, сьогодні не будемо тинятися дивними вимірами.",
+    "ctx": "exe string @ 0x1b8210 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b834c": {
+    "en": "Study this to learn of secret dimensions.",
+    "ua": "Вивчіть це, щоб дізнатися про таємні виміри.",
+    "ctx": "exe string @ 0x1b834c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b8378": {
+    "en": "Mystical Graffiti",
+    "ua": "Містичні графіті",
+    "ctx": "exe string @ 0x1b8378 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b83e0": {
+    "en": "This is all there is to this particular pocket dimension.",
+    "ua": "Ось і все, що є в цьому кишеньковому вимірі.",
+    "ctx": "exe string @ 0x1b83e0 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b84f4": {
+    "en": "Change the form of this statue.",
+    "ua": "Змінити форму цієї статуї.",
+    "ctx": "exe string @ 0x1b84f4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b8514": {
+    "en": "Magical Statue",
+    "ua": "Магічна статуя",
+    "ctx": "exe string @ 0x1b8514 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b8524": {
+    "en": "OK, fine, whatever. Here's how it all works...",
+    "ua": "Гаразд, най буде. Ось як усе працює...",
+    "ctx": "exe string @ 0x1b8524 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b8554": {
+    "en": "I have nothing more to say to you.",
+    "ua": "Мені більше нічого тобі сказати.",
+    "ctx": "exe string @ 0x1b8554 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b8578": {
+    "en": "You'd deserve it.",
+    "ua": "Так тобі й треба.",
+    "ctx": "exe string @ 0x1b8578 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b8590": {
+    "en": "I hope you keep that worthless equipment you're carrying forever, and as a result a monster eats you.",
+    "ua": "Бажаю вічно тягати цей мотлох, поки тебе не з'їсть монстр.",
+    "ctx": "exe string @ 0x1b8590 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b85f8": {
+    "en": "You know what? I hope you don't craft anything. Ever.",
+    "ua": "Знаєш що? Бажаю тобі ніколи нічого не змайструвати.",
+    "ctx": "exe string @ 0x1b85f8 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b8630": {
+    "en": "Please, please just craft something.",
+    "ua": "Будь ласка, просто змайструй хоч щось.",
+    "ctx": "exe string @ 0x1b8630 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b8660": {
+    "en": "Did something happen to you in your childhood to give you this unreasonable fear of crafting?",
+    "ua": "Тобі в дитинстві прищепили цей дикий страх перед ремеслом?",
+    "ctx": "exe string @ 0x1b8660 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b86c0": {
+    "en": "I'm starting to think you have a problem. A crafting problem.",
+    "ua": "Здається, у тебе проблема. Проблема з ремеслом.",
+    "ctx": "exe string @ 0x1b86c0 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b8700": {
+    "en": "Look, are you SURE you wouldn't rather just craft something?",
+    "ua": "Слухай, ТОЧНО не хочеш просто щось змайструвати?",
+    "ctx": "exe string @ 0x1b8700 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b8740": {
+    "en": "But have you considered the sense of ownership and personal satisfaction that comes from producing a finely crafted item?",
+    "ua": "А як же гордість і втіха від власноруч змайстрованої речі?",
+    "ctx": "exe string @ 0x1b8740 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b87bc": {
+    "en": "No, I'm not trying to change the subject.",
+    "ua": "Ні, я не намагаюся змінити тему.",
+    "ctx": "exe string @ 0x1b87bc (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b87e8": {
+    "en": "Who ever heard of a cruller with sprinkles? Anyway, what's your favourite thing to craft?",
+    "ua": "Хто бачив пончик із посипкою? То що ти любиш майструвати?",
+    "ctx": "exe string @ 0x1b87e8 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b8848": {
+    "en": "What kind of donut? I don't know: a cruller? No, it definitely doesn't have sprinkles.",
+    "ua": "Який пончик? Ну, завиванець? Ні, точно без посипки.",
+    "ctx": "exe string @ 0x1b8848 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b88a0": {
+    "en": "And the yolk is you. Or... no, you're more like the... look, suppose the universe is like a giant donut.",
+    "ua": "А жовток — це ти. Ні, ти... Уяви всесвіт великим пончиком.",
+    "ctx": "exe string @ 0x1b88a0 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b8910": {
+    "en": "OK, imagine for a second the universe is like an egg, but it's a ten-dimensional egg.",
+    "ua": "Уяви на мить, що всесвіт — це яйце, але десятимірне яйце.",
+    "ctx": "exe string @ 0x1b8910 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b8968": {
+    "en": "Look, do you want a lecture on temporal mechanics, or will you just accept that you can't do that here already?",
+    "ua": "Хочеш лекцію з темпоральної механіки чи просто змиришся?",
+    "ctx": "exe string @ 0x1b8968 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1b89d8": {
+    "en": "No, you can only craft here. And really, don't ask why.",
+    "ua": "Ні, тут можна лише майструвати. І справді, не питай чому.",
+    "ctx": "exe string @ 0x1b89d8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b8a10": {
+    "en": "Time does not flow in this dimension, which prevents actions... besides crafting (don't ask).",
+    "ua": "Час тут не плине, тож не можна нічого... крім ремесла (не питай).",
+    "ctx": "exe string @ 0x1b8a10 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1ba230": {
+    "en": "Evil sleeps for now, but soon, very soon, another identical hero must be called upon to enter the Dungeons of Dredmor...",
+    "ua": "Зло поки що спить, але скоро, дуже скоро інший точнісінько такий герой муситиме спуститися в Підземелля Дредмора...",
+    "ctx": "exe string @ 0x1ba230 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1ba2b0": {
+    "en": "Yet no evil ever truly lies vanquished. You may rest, hero, for your work is done.",
+    "ua": "Та жодне зло не буває подолане навіки. Відпочивай, герою, бо твій труд завершено.",
+    "ctx": "exe string @ 0x1ba2b0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1ba308": {
+    "en": "Triumphant, you ascend out of the Dungeon, to await the gratitude of a populace that can now live in a land without fear, free to go about generally being nasty to each other.",
+    "ua": "Тріумфально ви підіймаєтеся з Підземелля назустріч вдячності люду, який тепер може жити без страху й вільно гидити одне одному.",
+    "ctx": "exe string @ 0x1ba308 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1ba3b8": {
+    "en": "With your last blow, Lord Dredmor collapses to the ground... a crumbling, withered pile of bones and cloth, his evil has been sealed away.",
+    "ua": "Від вашого останнього удару Лорд Дредмор падає на підлогу... розсипаючись на суху купу кісток і ганчір'я; його зло запечатано.",
+    "ctx": "exe string @ 0x1ba3b8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1ba618": {
+    "en": "Don't Think You Can Get Out Of Naming The Expansion Pack.",
+    "ua": "Не думай, що зможеш ухилитися від назви для доповнення.",
+    "ctx": "exe string @ 0x1ba618 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1ba66c": {
+    "en": "MainMenu loading",
+    "ua": "Завантаження головного меню",
+    "ctx": "exe string @ 0x1ba66c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1ba680": {
+    "en": "%i.%i.%i %s",
+    "ua": "%i.%i.%i %s",
+    "ctx": "exe string @ 0x1ba680 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc098": {
+    "en": "You have run out of throwing weaponry!",
+    "ua": "У вас скінчилася метальна зброя!",
+    "ctx": "exe string @ 0x1bc098 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc0fc": {
+    "en": "It is dead. ",
+    "ua": "Воно мертве. ",
+    "ctx": "exe string @ 0x1bc0fc (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc10c": {
+    "en": "It is lightly injured. ",
+    "ua": "Воно злегка поранене. ",
+    "ctx": "exe string @ 0x1bc10c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc124": {
+    "en": "It is somewhat injured. ",
+    "ua": "Воно помітно поранене. ",
+    "ctx": "exe string @ 0x1bc124 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc184": {
+    "en": "This monster is the commander of ",
+    "ua": "Цей монстр командує загоном: ",
+    "ctx": "exe string @ 0x1bc184 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc1a8": {
+    "en": "This monster is paralyzed and unable to move or act. ",
+    "ua": "Цей монстр паралізований і не може рухатися чи діяти. ",
+    "ctx": "exe string @ 0x1bc1a8 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc1e0": {
+    "en": "This monster is rooted to the ground. ",
+    "ua": "Цей монстр прикутий корінням до землі. ",
+    "ctx": "exe string @ 0x1bc1e0 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc208": {
+    "en": "This monster is asleep. ",
+    "ua": "Цей монстр спить. ",
+    "ctx": "exe string @ 0x1bc208 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc224": {
+    "en": "This monster is afraid and running in fear. ",
+    "ua": "Цей монстр наляканий і тікає зі страху. ",
+    "ctx": "exe string @ 0x1bc224 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc254": {
+    "en": "This monster is blinded. ",
+    "ua": "Цей монстр осліплений. ",
+    "ctx": "exe string @ 0x1bc254 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc270": {
+    "en": "This monster is bleeding. ",
+    "ua": "Цей монстр стікає кров'ю. ",
+    "ctx": "exe string @ 0x1bc270 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc28c": {
+    "en": "This monster is on fire. ",
+    "ua": "Цей монстр палає. ",
+    "ctx": "exe string @ 0x1bc28c (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc2a8": {
+    "en": "This monster is confused. ",
+    "ua": "Цей монстр спантеличений. ",
+    "ctx": "exe string @ 0x1bc2a8 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc2c4": {
+    "en": "This monster is trying to kill you! ",
+    "ua": "Цей монстр намагається вас убити! ",
+    "ctx": "exe string @ 0x1bc2c4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc2ec": {
+    "en": "This monster has not noticed your presence. ",
+    "ua": "Цей монстр не помітив вашої присутності. ",
+    "ctx": "exe string @ 0x1bc2ec (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc31c": {
+    "en": "This monster is a tame monster, and fights alongside you. ",
+    "ua": "Цей монстр приручений і б'ється на вашому боці. ",
+    "ctx": "exe string @ 0x1bc31c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc358": {
+    "en": "Oh, no! This monster is insolent! ",
+    "ua": "О ні! Цей монстр зухвалий! ",
+    "ctx": "exe string @ 0x1bc358 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc37c": {
+    "en": "It is peaceful and not attacking you at the moment. ",
+    "ua": "Воно миролюбне й зараз на вас не нападає. ",
+    "ctx": "exe string @ 0x1bc37c (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc3b4": {
+    "en": "by running into something",
+    "ua": "урізавшись у щось",
+    "ctx": "exe string @ 0x1bc3b4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc408": {
+    "en": "It is drizzled with blood. ",
+    "ua": "Воно забризкане кров'ю. ",
+    "ctx": "exe string @ 0x1bc408 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc424": {
+    "en": "It drips with blood. ",
+    "ua": "З нього крапає кров. ",
+    "ctx": "exe string @ 0x1bc424 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc43c": {
+    "en": "It is covered in blood! Oh, that's just nasty. ",
+    "ua": "Воно все в крові! Фу, яка гидота. ",
+    "ctx": "exe string @ 0x1bc43c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc46c": {
+    "en": "It is covered in blood and ichor. ",
+    "ua": "Воно вкрите кров'ю та іхором. ",
+    "ctx": "exe string @ 0x1bc46c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc490": {
+    "en": "It is covered in the blood of the monsters you have slain. ",
+    "ua": "Воно вкрите кров'ю вбитих вами монстрів. ",
+    "ctx": "exe string @ 0x1bc490 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc544": {
+    "en": " flee in fear!",
+    "ua": " утікають у паніці!",
+    "ctx": "exe string @ 0x1bc544 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc554": {
+    "en": "The remaining members of ",
+    "ua": "Решта бійців загону ",
+    "ctx": "exe string @ 0x1bc554 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc570": {
+    "en": "You have defeated the Commander of ",
+    "ua": "Ви здолали командира загону ",
+    "ctx": "exe string @ 0x1bc570 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc594": {
+    "en": "A nearby monster has woken up as a result of the fighting!",
+    "ua": "Монстр поблизу прокинувся від звуків бою!",
+    "ctx": "exe string @ 0x1bc594 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc620": {
+    "en": "boss mob XP scaler",
+    "ua": "множник досвіду босів",
+    "ctx": "exe string @ 0x1bc620 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc66c": {
+    "en": " wakes up!",
+    "ua": " прокидається!",
+    "ctx": "exe string @ 0x1bc66c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc6a4": {
+    "en": " is no longer afraid, and turns to fight!",
+    "ua": " більше не боїться і кидається в бій!",
+    "ctx": "exe string @ 0x1bc6a4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc6d0": {
+    "en": "You hear a distant snoring.",
+    "ua": "Ви чуєте віддалене хропіння.",
+    "ctx": "exe string @ 0x1bc6d0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc6ec": {
+    "en": "by blood loss",
+    "ua": "від крововтрати",
+    "ctx": "exe string @ 0x1bc6ec (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc6fc": {
+    "en": "by fire",
+    "ua": "від вогню",
+    "ctx": "exe string @ 0x1bc6fc (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc844": {
+    "en": " from your belt!",
+    "ua": " прямо з вашого пояса!",
+    "ctx": "exe string @ 0x1bc844 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc858": {
+    "en": "A creature has stolen a ",
+    "ua": "Якась істота поцупила предмет: ",
+    "ctx": "exe string @ 0x1bc858 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bc874": {
+    "en": "You block an attempted theft!",
+    "ua": "Ви заблокували спробу крадіжки!",
+    "ctx": "exe string @ 0x1bc874 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc894": {
+    "en": "You avoid having something stolen from you!",
+    "ua": "Вам вдалося вберегти свої речі від крадіжки!",
+    "ctx": "exe string @ 0x1bc894 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bc8d4": {
+    "en": "Poison Golem",
+    "ua": "Отруйний голем",
+    "ctx": "exe string @ 0x1bc8d4 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bca08": {
+    "en": "Right Click to Eat Mushroom",
+    "ua": "ПКМ — з'їсти гриб",
+    "ctx": "exe string @ 0x1bca08 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bccc4": {
+    "en": "new Level",
+    "ua": "новий рівень",
+    "ctx": "exe string @ 0x1bccc4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bce14": {
+    "en": "Read Book",
+    "ua": "Прочитати книгу",
+    "ctx": "exe string @ 0x1bce14 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bcf10": {
+    "en": "Mysterious Book",
+    "ua": "Таємнича книга",
+    "ctx": "exe string @ 0x1bcf10 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bcf20": {
+    "en": "This space unintentionally left blank.",
+    "ua": "Це місце випадково залишено порожнім.",
+    "ctx": "exe string @ 0x1bcf20 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bed88": {
+    "en": "by a Monstrous Demon Diggle",
+    "ua": "від Жахливого діггла-демона",
+    "ctx": "exe string @ 0x1bed88 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1beda4": {
+    "en": "by an Impish Diggle",
+    "ua": "від Діггла-бісеняти",
+    "ctx": "exe string @ 0x1beda4 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bedb8": {
+    "en": "by a Thirsty Diggle",
+    "ua": "від Спраглого діггла",
+    "ctx": "exe string @ 0x1bedb8 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bedcc": {
+    "en": "by a Hungry Diggle",
+    "ua": "від Голодного діггла",
+    "ctx": "exe string @ 0x1bedcc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bede0": {
+    "en": "by a Muscle Diggle",
+    "ua": "від Діггла-качка",
+    "ctx": "exe string @ 0x1bede0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bedf4": {
+    "en": "by a Arch Diggle",
+    "ua": "від Архідіггла",
+    "ctx": "exe string @ 0x1bedf4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bee08": {
+    "en": "by a Diggle Commando",
+    "ua": "від Діггла-командоса",
+    "ctx": "exe string @ 0x1bee08 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bee20": {
+    "en": "by Lord Dredmor",
+    "ua": "від Лорда Дредмора",
+    "ctx": "exe string @ 0x1bee20 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bee30": {
+    "en": "by a Thrusty",
+    "ua": "від Штрикуна",
+    "ctx": "exe string @ 0x1bee30 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bee40": {
+    "en": "by an Enraged Diggle",
+    "ua": "від Розлюченого діггла",
+    "ctx": "exe string @ 0x1bee40 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bee58": {
+    "en": "by a Enraged Diggle",
+    "ua": "від Розлюченого діггла",
+    "ctx": "exe string @ 0x1bee58 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bee6c": {
+    "en": "by a Dread Collector",
+    "ua": "від Жахливого Колектора",
+    "ctx": "exe string @ 0x1bee6c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bee84": {
+    "en": "by Brax",
+    "ua": "від Бракса",
+    "ctx": "exe string @ 0x1bee84 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bee8c": {
+    "en": "by a Sickly Diggle",
+    "ua": "від Хворобливого діггла",
+    "ctx": "exe string @ 0x1bee8c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1beea0": {
+    "en": "by a Diggle",
+    "ua": "від Діггла",
+    "ctx": "exe string @ 0x1beea0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1beeac": {
+    "en": "You wake up!",
+    "ua": "Ви прокидаєтеся!",
+    "ctx": "exe string @ 0x1beeac (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bef50": {
+    "en": "Your pocketbook saved you from damage. Damn it feels good to be a bankster!",
+    "ua": "Гаманець врятував тебе від шкоди. Кайф бути банкір-гангстером!",
+    "ctx": "exe string @ 0x1bef50 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1befe4": {
+    "en": "by suddenly regaining his human form and drowning",
+    "ua": "раптово повернувши людську подобу й потонувши",
+    "ctx": "exe string @ 0x1befe4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf018": {
+    "en": "by suddenly regaining her human form and drowning",
+    "ua": "раптово повернувши людську подобу й потонувши",
+    "ctx": "exe string @ 0x1bf018 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf0e0": {
+    "en": "when his Water Walking spell ran out",
+    "ua": "коли його закляття Ходіння по воді вичерпалося",
+    "ctx": "exe string @ 0x1bf0e0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf108": {
+    "en": "when her Water Walking spell ran out",
+    "ua": "коли її закляття Ходіння по воді вичерпалося",
+    "ctx": "exe string @ 0x1bf108 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf29c": {
+    "en": "You have drunk alcohol and will regenerate MP. (",
+    "ua": "Ви випили алкоголю й відновлюєте ОМ. (",
+    "ctx": "exe string @ 0x1bf29c (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bf2f0": {
+    "en": "Fuelled by Booze",
+    "ua": "Під градусом",
+    "ctx": "exe string @ 0x1bf2f0 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bf318": {
+    "en": "You have eaten food and will regenerate HP. (",
+    "ua": "Ви поїли й відновлюєте ОЗ. (",
+    "ctx": "exe string @ 0x1bf318 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bf370": {
+    "en": "Well Fed",
+    "ua": "Ситість",
+    "ctx": "exe string @ 0x1bf370 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bf380": {
+    "en": "You aren't ambidextrous enough to be able to wield a weapon in each hand. Your attacks will be less effective until you let go of one weapon!",
+    "ua": "Вам бракує дворучної вправності, щоб орудувати зброєю в кожній руці. Ваші атаки будуть слабшими, доки ви не випустите одну зброю!",
+    "ctx": "exe string @ 0x1bf380 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf430": {
+    "en": "Hands Full!",
+    "ua": "Руки зайняті!",
+    "ctx": "exe string @ 0x1bf430 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1bf470": {
+    "en": "You have stolen merchandise from a shop! You're in trouble now...",
+    "ua": "Ви вкрали товар із крамниці! Тепер у вас будуть неприємності...",
+    "ctx": "exe string @ 0x1bf470 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf4b4": {
+    "en": "You must be next to your target to use this ability!",
+    "ua": "Щоб застосувати цю здібність, потрібно стояти поруч із ціллю!",
+    "ctx": "exe string @ 0x1bf4b4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf4ec": {
+    "en": "You %s the %s.\n",
+    "ua": "Ви %s: %s.\n",
+    "ctx": "exe string @ 0x1bf4ec (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf514": {
+    "en": "You aren't carrying that toolkit!\n",
+    "ua": "У вас немає цього набору інструментів!\n",
+    "ctx": "exe string @ 0x1bf514 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf58c": {
+    "en": "Hey! No funny business.",
+    "ua": "Гей! Без витівок.",
+    "ctx": "exe string @ 0x1bf58c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf5c0": {
+    "en": "Hey, whaddaya think you're doing! Stop playing with that! That's for sale!",
+    "ua": "Гей, ти що там витворяєш! Припини цим бавитися! Це на продаж!",
+    "ctx": "exe string @ 0x1bf5c0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf6a8": {
+    "en": "Hidden 2x UI",
+    "ua": "Приховано: 2x інтерфейс",
+    "ctx": "exe string @ 0x1bf6a8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf6b8": {
+    "en": "Hidden Walk To Cursor",
+    "ua": "Приховано: йти до курсора",
+    "ctx": "exe string @ 0x1bf6b8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf6d0": {
+    "en": "Hidden Take Screenshot",
+    "ua": "Приховано: зробити знімок екрана",
+    "ctx": "exe string @ 0x1bf6d0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf6e8": {
+    "en": "Hidden Level Boost",
+    "ua": "Приховано: підвищити рівень",
+    "ctx": "exe string @ 0x1bf6e8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf6fc": {
+    "en": "Hidden Reveal Map",
+    "ua": "Приховано: відкрити мапу",
+    "ctx": "exe string @ 0x1bf6fc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf710": {
+    "en": "Hidden Fill Inventory",
+    "ua": "Приховано: заповнити інвентар",
+    "ctx": "exe string @ 0x1bf710 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf728": {
+    "en": "Hidden Trapdoor Up",
+    "ua": "Приховано: люк угору",
+    "ctx": "exe string @ 0x1bf728 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf73c": {
+    "en": "Hidden Trapdoor Down",
+    "ua": "Приховано: люк униз",
+    "ctx": "exe string @ 0x1bf73c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf754": {
+    "en": "Hidden Magic Box",
+    "ua": "Приховано: магічна скринька",
+    "ctx": "exe string @ 0x1bf754 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf774": {
+    "en": "Halve Animation Speed",
+    "ua": "Сповільнити анімацію вдвічі",
+    "ctx": "exe string @ 0x1bf774 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf78c": {
+    "en": "Double Animation Speed",
+    "ua": "Прискорити анімацію вдвічі",
+    "ctx": "exe string @ 0x1bf78c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf7a4": {
+    "en": "Skill 9",
+    "ua": "Навичка 9",
+    "ctx": "exe string @ 0x1bf7a4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf7ac": {
+    "en": "Skill 8",
+    "ua": "Навичка 8",
+    "ctx": "exe string @ 0x1bf7ac (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf7b4": {
+    "en": "Skill 7",
+    "ua": "Навичка 7",
+    "ctx": "exe string @ 0x1bf7b4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf7bc": {
+    "en": "Skill 6",
+    "ua": "Навичка 6",
+    "ctx": "exe string @ 0x1bf7bc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf7c4": {
+    "en": "Skill 5",
+    "ua": "Навичка 5",
+    "ctx": "exe string @ 0x1bf7c4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf7cc": {
+    "en": "Skill 4",
+    "ua": "Навичка 4",
+    "ctx": "exe string @ 0x1bf7cc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf7d4": {
+    "en": "Skill 3",
+    "ua": "Навичка 3",
+    "ctx": "exe string @ 0x1bf7d4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf7dc": {
+    "en": "Skill 2",
+    "ua": "Навичка 2",
+    "ctx": "exe string @ 0x1bf7dc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf7e4": {
+    "en": "Skill 1",
+    "ua": "Навичка 1",
+    "ctx": "exe string @ 0x1bf7e4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf7ec": {
+    "en": "Belt 9",
+    "ua": "Пояс 9",
+    "ctx": "exe string @ 0x1bf7ec (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf7f4": {
+    "en": "Belt 8",
+    "ua": "Пояс 8",
+    "ctx": "exe string @ 0x1bf7f4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf7fc": {
+    "en": "Belt 7",
+    "ua": "Пояс 7",
+    "ctx": "exe string @ 0x1bf7fc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf804": {
+    "en": "Belt 6",
+    "ua": "Пояс 6",
+    "ctx": "exe string @ 0x1bf804 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf80c": {
+    "en": "Belt 5",
+    "ua": "Пояс 5",
+    "ctx": "exe string @ 0x1bf80c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf814": {
+    "en": "Belt 4",
+    "ua": "Пояс 4",
+    "ctx": "exe string @ 0x1bf814 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf81c": {
+    "en": "Belt 3",
+    "ua": "Пояс 3",
+    "ctx": "exe string @ 0x1bf81c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf824": {
+    "en": "Belt 2",
+    "ua": "Пояс 2",
+    "ctx": "exe string @ 0x1bf824 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf82c": {
+    "en": "Belt 1",
+    "ua": "Пояс 1",
+    "ctx": "exe string @ 0x1bf82c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf834": {
+    "en": "Toggle Tinkerer Parts",
+    "ua": "Відкрити деталі винахідника",
+    "ctx": "exe string @ 0x1bf834 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf84c": {
+    "en": "Toggle Porta-Still",
+    "ua": "Відкрити порта-дистилятор",
+    "ctx": "exe string @ 0x1bf84c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf860": {
+    "en": "Toggle Junior Smithing Kit",
+    "ua": "Відкрити дитячий ковальський набір",
+    "ctx": "exe string @ 0x1bf860 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf87c": {
+    "en": "Toggle Horadric Lutefisk Cube",
+    "ua": "Відкрити Горадричний куб лютефіску",
+    "ctx": "exe string @ 0x1bf87c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf89c": {
+    "en": "Toggle Disposable Ingot Press",
+    "ua": "Відкрити одноразовий прес для зливків",
+    "ctx": "exe string @ 0x1bf89c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf8bc": {
+    "en": "Toggle Elven Ingot Grinder",
+    "ua": "Відкрити ельфійський млинок для зливків",
+    "ctx": "exe string @ 0x1bf8bc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1bf8d8": {
+    "en": "Toggle Modular Alchemy Box",
+    "ua": "Відкрити модульну алхімічну скриньку",
+    "ctx": "exe string @ 0x1bf8d8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c01f0": {
+    "en": "Hey, whaddaya think this is, an open bar? Pay for your potion before you drink it!",
+    "ua": "Гей, ти що, думаєш, тут безкоштовний бар? Спершу заплати за зілля, а тоді пий!",
+    "ctx": "exe string @ 0x1c01f0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c0378": {
+    "en": "Pick Up Potion",
+    "ua": "Підібрати зілля",
+    "ctx": "exe string @ 0x1c0378 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c0388": {
+    "en": "Right Click to Drink Potion",
+    "ua": "ПКМ — випити зілля",
+    "ctx": "exe string @ 0x1c0388 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c05f0": {
+    "en": "Mellow Shrine",
+    "ua": "Лагідне святилище",
+    "ctx": "exe string @ 0x1c05f0 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1c0614": {
+    "en": "! It vanishes in a puff of smoke!",
+    "ua": "! Воно зникає в клубку диму!",
+    "ctx": "exe string @ 0x1c0614 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c0644": {
+    "en": "You have transported the item ",
+    "ua": "Ви телепортували предмет: ",
+    "ctx": "exe string @ 0x1c0644 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c06b8": {
+    "en": "You have annihilated ",
+    "ua": "Ви знищили: ",
+    "ctx": "exe string @ 0x1c06b8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c06d0": {
+    "en": "You have defeated ",
+    "ua": "Ви здолали: ",
+    "ctx": "exe string @ 0x1c06d0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c06e4": {
+    "en": "You have found the item, ",
+    "ua": "Ви знайшли предмет: ",
+    "ctx": "exe string @ 0x1c06e4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c0e38": {
+    "en": "%i monsters left in zoo",
+    "ua": "У звіринці лишилося монстрів: %i",
+    "ctx": "exe string @ 0x1c0e38 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c0e50": {
+    "en": "LEVEL %i",
+    "ua": "РІВЕНЬ %i",
+    "ctx": "exe string @ 0x1c0e50 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c1220": {
+    "en": "Your currently selected item or skill goes here. To select an item from your belt (to your left), right-click it. To select a spell from the spell belt (to your right), left-click it. To use your currently active item or skill, right-click on a target.",
+    "ua": "Тут відображається ваш поточний вибраний предмет або навичка. Щоб вибрати предмет із пояса (ліворуч), клацніть по ньому правою кнопкою. Щоб вибрати закляття з пояса заклять (праворуч), клацніть лівою. Щоб застосувати активний предмет чи навичку, клацніть правою кнопкою по цілі.",
+    "ctx": "exe string @ 0x1c1220 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c6d50": {
+    "en": "by a very poorly chosen switcheroo.",
+    "ua": "через украй невдалу рокіровку.",
+    "ctx": "exe string @ 0x1c6d50 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c6d74": {
+    "en": "by a poorly chosen switcheroo.",
+    "ua": "через невдалу рокіровку.",
+    "ctx": "exe string @ 0x1c6d74 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c6db4": {
+    "en": " has been corrupted!",
+    "ua": " було спаплюжено!",
+    "ctx": "exe string @ 0x1c6db4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c6dcc": {
+    "en": "Oh no! Your ",
+    "ua": "О ні! Ваш предмет ",
+    "ctx": "exe string @ 0x1c6dcc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c6ddc": {
+    "en": "Sadly, you are now lost in your own museum.",
+    "ua": "На жаль, ви щойно заблукали у власному музеї.",
+    "ctx": "exe string @ 0x1c6ddc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c6e08": {
+    "en": "Send for Marcus Brody?",
+    "ua": "Послати по Маркуса Броуді?",
+    "ctx": "exe string @ 0x1c6e08 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c6e4c": {
+    "en": "Are you sure you want to send this to the warehouse?",
+    "ua": "Ви впевнені, що хочете відправити це на склад?",
+    "ctx": "exe string @ 0x1c6e4c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c6eb0": {
+    "en": "The Ancient Kronian Ritual has already been performed on this Anvil.",
+    "ua": "Давній кронгійський ритуал уже було проведено на цьому Ковадлі.",
+    "ctx": "exe string @ 0x1c6eb0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c6f0c": {
+    "en": "You've been caught!",
+    "ua": "Вас упіймали!",
+    "ctx": "exe string @ 0x1c6f0c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c6f2c": {
+    "en": " from your inventory!",
+    "ua": " з вашого інвентарю!",
+    "ctx": "exe string @ 0x1c6f2c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7044": {
+    "en": "You have insufficient magic to cast that spell!",
+    "ua": "Вам бракує магії, щоб чаклувати це закляття!",
+    "ctx": "exe string @ 0x1c7044 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c70d8": {
+    "en": "You have insufficient zorkmids to use that ability. You need a bailout!",
+    "ua": "Вам бракує зоркмідів для цієї здібності. Потрібна фінансова допомога!",
+    "ctx": "exe string @ 0x1c70d8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7120": {
+    "en": "You are prevented from casting spells!",
+    "ua": "Вам заборонено чаклувати!",
+    "ctx": "exe string @ 0x1c7120 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1c741c": {
+    "en": "Mysterious Portal",
+    "ua": "Таємничий портал",
+    "ctx": "exe string @ 0x1c741c (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1c7570": {
+    "en": "Statue of Inconsequentia",
+    "ua": "Статуя Інконсеквенції",
+    "ctx": "exe string @ 0x1c7570 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1c7590": {
+    "en": " [Level ",
+    "ua": " [Рівень ",
+    "ctx": "exe string @ 0x1c7590 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c759c": {
+    "en": ", and defeat them!",
+    "ua": ", а потім здолайте їх!",
+    "ctx": "exe string @ 0x1c759c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c75b0": {
+    "en": ", and defeat it!",
+    "ua": ", а потім здолайте його!",
+    "ctx": "exe string @ 0x1c75b0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c75d0": {
+    "en": "Summon ",
+    "ua": "Прикличте: ",
+    "ctx": "exe string @ 0x1c75d0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c762c": {
+    "en": "Find ",
+    "ua": "Знайдіть: ",
+    "ctx": "exe string @ 0x1c762c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7670": {
+    "en": "Eliminate ",
+    "ua": "Ліквідуйте: ",
+    "ctx": "exe string @ 0x1c7670 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c76c8": {
+    "en": "Use ",
+    "ua": "Застосуйте: ",
+    "ctx": "exe string @ 0x1c76c8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c76d0": {
+    "en": "Find the magical artifact ",
+    "ua": "Знайдіть магічний артефакт: ",
+    "ctx": "exe string @ 0x1c76d0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c76ec": {
+    "en": "Defeat ",
+    "ua": "Здолайте: ",
+    "ctx": "exe string @ 0x1c76ec (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c76f4": {
+    "en": "Defeat the monstrous horde ",
+    "ua": "Здолайте жахливу орду: ",
+    "ctx": "exe string @ 0x1c76f4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7740": {
+    "en": "You must use the item %s on the %s, to unseal the great treasure hidden therein!",
+    "ua": "Ви повинні застосувати предмет «%s» на «%s», щоб відімкнути захований там великий скарб!",
+    "ctx": "exe string @ 0x1c7740 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7798": {
+    "en": "You must use the item %s on the %s - only then can %s, be summoned and defeated!",
+    "ua": "Ви повинні застосувати предмет «%s» на «%s» — лише тоді вдасться прикликати й здолати %s!",
+    "ctx": "exe string @ 0x1c7798 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c77f0": {
+    "en": "You must use the item %s on the %s - only then can Lord Dredmor's servant, %s, be summoned and defeated!",
+    "ua": "Ви повинні застосувати предмет «%s» на «%s» — лише тоді вдасться прикликати й здолати слугу Лорда Дредмора, %s!",
+    "ctx": "exe string @ 0x1c77f0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c785c": {
+    "en": "You must find the item %s and take it to the %s!",
+    "ua": "Ви повинні знайти предмет «%s» і віднести його до «%s»!",
+    "ctx": "exe string @ 0x1c785c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7890": {
+    "en": "You must find the item %s - but be warned, it is guarded by Lord Dredmor's trusted servant, %s!",
+    "ua": "Ви повинні знайти предмет «%s» — але стережіться: його охороняє вірний слуга Лорда Дредмора, %s!",
+    "ctx": "exe string @ 0x1c7890 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c78f0": {
+    "en": "You must find the item %s - but be warned, it is guarded by %s!",
+    "ua": "Ви повинні знайти предмет «%s» — але стережіться: його охороняє %s!",
+    "ctx": "exe string @ 0x1c78f0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7930": {
+    "en": "The monstrous regiment, %s, has recently claimed possession of the artifact %s. Too powerful for any man, it must be taken to the %s to be destroyed!",
+    "ua": "Жахливий полк «%s» нещодавно заволодів артефактом «%s». Надто могутній для будь-якого смертного, він має бути доправлений до «%s» і знищений!",
+    "ctx": "exe string @ 0x1c7930 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c79c8": {
+    "en": "The monstrous regiment, %s, has recently come into possession of the artifact %s and must be stopped!",
+    "ua": "Жахливий полк «%s» нещодавно заволодів артефактом «%s», і його треба зупинити!",
+    "ctx": "exe string @ 0x1c79c8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7a30": {
+    "en": "The monstrous regiment, %s, and their commander, the vile %s, must be stopped at all costs!",
+    "ua": "Жахливий полк «%s» та його командир, мерзенний %s, мають бути зупинені за будь-яку ціну!",
+    "ctx": "exe string @ 0x1c7a30 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7a90": {
+    "en": "The monster %s must be defeated, and the artifact %s must be used on %s!",
+    "ua": "Монстр %s має бути здоланий, а артефакт «%s» — застосований на «%s»!",
+    "ctx": "exe string @ 0x1c7a90 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7ae0": {
+    "en": "The monster %s must be defeated, and the artifact %s must be recovered!",
+    "ua": "Монстр %s має бути здоланий, а артефакт «%s» — повернений!",
+    "ctx": "exe string @ 0x1c7ae0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7b28": {
+    "en": "The monster %s, and his horde of underlings, %s, must be defeated!",
+    "ua": "Монстр %s і його орда прихвоснів «%s» мають бути здолані!",
+    "ctx": "exe string @ 0x1c7b28 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7b6c": {
+    "en": "The magical artifact, %s, must be found and used on the %s!",
+    "ua": "Магічний артефакт «%s» треба знайти й застосувати на «%s»!",
+    "ctx": "exe string @ 0x1c7b6c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7ba8": {
+    "en": "The magical artifact, %s, has been lost! Will you take on the challenge of finding it, for the glory of Inconsequentia?",
+    "ua": "Магічний артефакт «%s» загублено! Чи приймете ви виклик знайти його во славу Інконсеквенції?",
+    "ctx": "exe string @ 0x1c7ba8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7c20": {
+    "en": "The magical artifact, %s, has been lost! Will you seek it?",
+    "ua": "Магічний артефакт «%s» загублено! Чи вирушите ви на його пошуки?",
+    "ctx": "exe string @ 0x1c7c20 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7c5c": {
+    "en": "The vile monster, %s, has seized control of the Dungeons!",
+    "ua": "Мерзенний монстр %s захопив владу в Підземеллях!",
+    "ctx": "exe string @ 0x1c7c5c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7c98": {
+    "en": "The monstrous horde, %s, must be stopped!",
+    "ua": "Жахливу орду «%s» треба зупинити!",
+    "ctx": "exe string @ 0x1c7c98 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1c7cc4": {
+    "en": "Pray to Inconsequentia, the Goddess of Sidequests?",
+    "ua": "Помолитися Інконсеквенції, Богині Побічних Квестів?",
+    "ctx": "exe string @ 0x1c7cc4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1ca424": {
+    "en": "You disarm the trap!",
+    "ua": "Ви знешкоджуєте пастку!",
+    "ctx": "exe string @ 0x1ca424 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1ca6a0": {
+    "en": "You will use the default key bindings and autoloot will be turned off while you are learning about the horrors that await you in the Dungeon.  Don't worry, you can take all your customizations with you at the end of the school day.",
+    "ua": "Поки ви знайомитеся з жахіттями, що чатують у Підземеллі, діятиме стандартне керування, а автозбір буде вимкнено.  Не хвилюйтеся — наприкінці навчального дня всі ваші налаштування повернуться.",
+    "ctx": "exe string @ 0x1ca6a0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1ca788": {
+    "en": "Hero In Training",
+    "ua": "Герой-початківець",
+    "ctx": "exe string @ 0x1ca788 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
+  },
+  "exe_log::0x1ca9dc": {
+    "en": "The wand burns out!",
+    "ua": "Жезл вигорає!",
+    "ctx": "exe string @ 0x1ca9dc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1ca9f0": {
+    "en": "Hey, it's a store not a firing range - buy before you try... and all sales are final!",
+    "ua": "Гей, тут крамниця, а не тир — спершу купи, а потім пробуй... і товар поверненню не підлягає!",
+    "ctx": "exe string @ 0x1ca9f0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1caa78": {
+    "en": "You have run out of ammunition!",
+    "ua": "У вас скінчилися боєприпаси!",
+    "ctx": "exe string @ 0x1caa78 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1cab18": {
+    "en": "You have no crossbow!",
+    "ua": "У вас немає арбалета!",
+    "ctx": "exe string @ 0x1cab18 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_log::0x1b0ae0": {
+    "en": "Log in to Steam to view your achievements",
+    "ua": "Увійдіть у Steam, щоб переглянути досягнення",
+    "ctx": "exe string @ 0x1b0ae0 (offline Steam achievements screen)"
+  }
+}

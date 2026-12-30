@@ -1,0 +1,3072 @@
+{
+  "game/text.xml::noun_plural::514": {
+    "en": "Taverns",
+    "ua": "Таверни",
+    "ctx": "noun plural of Tavern"
+  },
+  "game/text.xml::noun_text::515": {
+    "en": "Tentacle",
+    "ua": "Щупальце",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::515": {
+    "en": "Tentacles",
+    "ua": "Щупальця",
+    "ctx": "noun plural of Tentacle"
+  },
+  "game/text.xml::noun_text::516": {
+    "en": "Testament",
+    "ua": "Заповіт",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::516": {
+    "en": "Testaments",
+    "ua": "Заповіти",
+    "ctx": "noun plural of Testament"
+  },
+  "game/text.xml::noun_text::517": {
+    "en": "Throne",
+    "ua": "Трон",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::517": {
+    "en": "Thrones",
+    "ua": "Трони",
+    "ctx": "noun plural of Throne"
+  },
+  "game/text.xml::noun_text::518": {
+    "en": "Tongue",
+    "ua": "Язик",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::518": {
+    "en": "Tongues",
+    "ua": "Язики",
+    "ctx": "noun plural of Tongue"
+  },
+  "game/text.xml::noun_text::519": {
+    "en": "Tonic",
+    "ua": "Тонік",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::519": {
+    "en": "Tonics",
+    "ua": "Тоніки",
+    "ctx": "noun plural of Tonic"
+  },
+  "game/text.xml::noun_text::520": {
+    "en": "Torrent",
+    "ua": "Потік",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::520": {
+    "en": "Torrents",
+    "ua": "Потоки",
+    "ctx": "noun plural of Torrent"
+  },
+  "game/text.xml::noun_text::521": {
+    "en": "Torso",
+    "ua": "Торс",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::521": {
+    "en": "Torsos",
+    "ua": "Торси",
+    "ctx": "noun plural of Torso"
+  },
+  "game/text.xml::noun_text::522": {
+    "en": "Trousers",
+    "ua": "Штани",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::522": {
+    "en": "Trousers",
+    "ua": "Штани",
+    "ctx": "noun plural of Trousers"
+  },
+  "game/text.xml::noun_text::523": {
+    "en": "Trunk",
+    "ua": "Стовбур",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::523": {
+    "en": "Trunks",
+    "ua": "Стовбури",
+    "ctx": "noun plural of Trunk"
+  },
+  "game/text.xml::noun_text::524": {
+    "en": "Turnip",
+    "ua": "Ріпа",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::524": {
+    "en": "Turnips",
+    "ua": "Ріпи",
+    "ctx": "noun plural of Turnip"
+  },
+  "game/text.xml::noun_text::525": {
+    "en": "Tweezer",
+    "ua": "Пінцет",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::525": {
+    "en": "Tweezers",
+    "ua": "Пінцети",
+    "ctx": "noun plural of Tweezer"
+  },
+  "game/text.xml::noun_text::526": {
+    "en": "Usurper",
+    "ua": "Узурпатор",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::526": {
+    "en": "Usurpers",
+    "ua": "Узурпатори",
+    "ctx": "noun plural of Usurper"
+  },
+  "game/text.xml::noun_text::527": {
+    "en": "Vainglory",
+    "ua": "Марнославство",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::527": {
+    "en": "Vainglories",
+    "ua": "Марнославства",
+    "ctx": "noun plural of Vainglory"
+  },
+  "game/text.xml::noun_text::528": {
+    "en": "Vein",
+    "ua": "Жила",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::528": {
+    "en": "Veins",
+    "ua": "Жили",
+    "ctx": "noun plural of Vein"
+  },
+  "game/text.xml::noun_text::529": {
+    "en": "Vessel",
+    "ua": "Посудина",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::529": {
+    "en": "Vessels",
+    "ua": "Посудини",
+    "ctx": "noun plural of Vessel"
+  },
+  "game/text.xml::noun_text::530": {
+    "en": "Vomit",
+    "ua": "Блювота",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::530": {
+    "en": "Vomit",
+    "ua": "Блювота",
+    "ctx": "noun plural of Vomit"
+  },
+  "game/text.xml::noun_text::531": {
+    "en": "Waffle",
+    "ua": "Вафля",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::531": {
+    "en": "Waffles",
+    "ua": "Вафлі",
+    "ctx": "noun plural of Waffle"
+  },
+  "game/text.xml::noun_text::532": {
+    "en": "Warlock",
+    "ua": "Чорнокнижник",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::532": {
+    "en": "Warlocks",
+    "ua": "Чорнокнижники",
+    "ctx": "noun plural of Warlock"
+  },
+  "game/text.xml::noun_text::533": {
+    "en": "Whale",
+    "ua": "Кит",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::533": {
+    "en": "Whales",
+    "ua": "Кити",
+    "ctx": "noun plural of Whale"
+  },
+  "game/text.xml::noun_text::534": {
+    "en": "Wheel",
+    "ua": "Колесо",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::534": {
+    "en": "Wheels",
+    "ua": "Колеса",
+    "ctx": "noun plural of Wheel"
+  },
+  "game/text.xml::noun_text::535": {
+    "en": "Will",
+    "ua": "Воля",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::535": {
+    "en": "Wills",
+    "ua": "Волі",
+    "ctx": "noun plural of Will"
+  },
+  "game/text.xml::noun_text::536": {
+    "en": "Wisdom",
+    "ua": "Мудрість",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::536": {
+    "en": "Wisdom",
+    "ua": "Мудрість",
+    "ctx": "noun plural of Wisdom"
+  },
+  "game/text.xml::noun_text::537": {
+    "en": "Worm",
+    "ua": "Хробак",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::537": {
+    "en": "Worms",
+    "ua": "Хробаки",
+    "ctx": "noun plural of Worm"
+  },
+  "game/text.xml::noun_text::538": {
+    "en": "Wrath",
+    "ua": "Гнів",
+    "ctx": "noun singular"
+  },
+  "game/text.xml::noun_plural::538": {
+    "en": "Wrath",
+    "ua": "Гнів",
+    "ctx": "noun plural of Wrath"
+  },
+  "game/text.xml::adjective::539": {
+    "en": "Abhuman",
+    "ua": "Позалюдський",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::540": {
+    "en": "Abnormal",
+    "ua": "Ненормальний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::541": {
+    "en": "Absconded",
+    "ua": "Утеклий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::542": {
+    "en": "Abyssal",
+    "ua": "Бездонний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::543": {
+    "en": "Adorable",
+    "ua": "Премилий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::544": {
+    "en": "Aesthetically Pleasing",
+    "ua": "Естетично приємний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::545": {
+    "en": "Algebraic",
+    "ua": "Алгебраїчний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::546": {
+    "en": "Amorphous",
+    "ua": "Аморфний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::547": {
+    "en": "Antique",
+    "ua": "Антикварний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::548": {
+    "en": "Arboreal",
+    "ua": "Деревний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::549": {
+    "en": "Arcane",
+    "ua": "Потаємний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::550": {
+    "en": "Awkward",
+    "ua": "Незграбний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::551": {
+    "en": "Beknighted",
+    "ua": "Олицарений",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::552": {
+    "en": "Bewitched",
+    "ua": "Зачарований",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::553": {
+    "en": "Bilious",
+    "ua": "Жовчний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::554": {
+    "en": "Bitter",
+    "ua": "Гіркий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::555": {
+    "en": "Bloated",
+    "ua": "Роздутий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::556": {
+    "en": "Bloody",
+    "ua": "Кривавий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::557": {
+    "en": "Brined",
+    "ua": "Засолений",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::558": {
+    "en": "Briney",
+    "ua": "Розсільний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::559": {
+    "en": "Brooding",
+    "ua": "Похмурий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::560": {
+    "en": "Calming",
+    "ua": "Заспокійливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::561": {
+    "en": "Canadian",
+    "ua": "Канадський",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::562": {
+    "en": "Cantankerous",
+    "ua": "Сварливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::563": {
+    "en": "Charitable",
+    "ua": "Доброчинний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::564": {
+    "en": "Charnel",
+    "ua": "Трупний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::565": {
+    "en": "Cheese-based",
+    "ua": "Сироосновний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::566": {
+    "en": "Choleric",
+    "ua": "Холеричний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::567": {
+    "en": "Confused",
+    "ua": "Спантеличений",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::568": {
+    "en": "Corpulent",
+    "ua": "Огрядний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::569": {
+    "en": "Cosmopolitan",
+    "ua": "Космополітичний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::570": {
+    "en": "Covetous",
+    "ua": "Захланний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::571": {
+    "en": "Crab-Like",
+    "ua": "Крабоподібний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::572": {
+    "en": "Creative",
+    "ua": "Творчий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::573": {
+    "en": "Crepuscular",
+    "ua": "Сутінковий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::574": {
+    "en": "Crushing",
+    "ua": "Нищівний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::575": {
+    "en": "Cthonic",
+    "ua": "Хтонічний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::576": {
+    "en": "Curt",
+    "ua": "Різкий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::577": {
+    "en": "Cyclopean",
+    "ua": "Циклопічний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::578": {
+    "en": "Daemoniac",
+    "ua": "Демонічний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::579": {
+    "en": "Dancing",
+    "ua": "Танцюючий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::580": {
+    "en": "Dank",
+    "ua": "Вогкий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::581": {
+    "en": "Disquieting",
+    "ua": "Тривожний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::582": {
+    "en": "Effulgent",
+    "ua": "Осяйний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::583": {
+    "en": "Elder",
+    "ua": "Прадавній",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::584": {
+    "en": "Enormous",
+    "ua": "Величезний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::585": {
+    "en": "Epic",
+    "ua": "Епічний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::586": {
+    "en": "Extra-planar",
+    "ua": "Позапланарний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::587": {
+    "en": "Feline",
+    "ua": "Котячий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::588": {
+    "en": "Fertile",
+    "ua": "Родючий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::589": {
+    "en": "Festering",
+    "ua": "Гнійний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::590": {
+    "en": "Flaky",
+    "ua": "Облуплений",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::591": {
+    "en": "Fleeting",
+    "ua": "Швидкоплинний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::592": {
+    "en": "Foetid",
+    "ua": "Смердючий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::593": {
+    "en": "Fruity",
+    "ua": "Фруктовий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::594": {
+    "en": "Fungoid",
+    "ua": "Грибоподібний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::595": {
+    "en": "Generic",
+    "ua": "Шаблонний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::596": {
+    "en": "Gibbous",
+    "ua": "Горбатий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::597": {
+    "en": "Glimmering",
+    "ua": "Мерехтливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::598": {
+    "en": "Gnarled",
+    "ua": "Вузлуватий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::599": {
+    "en": "Greedy",
+    "ua": "Жадібний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::600": {
+    "en": "Harmful",
+    "ua": "Шкідливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::601": {
+    "en": "Heirloom",
+    "ua": "Фамільний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::602": {
+    "en": "Hidden",
+    "ua": "Прихований",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::603": {
+    "en": "Holy",
+    "ua": "Святий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::604": {
+    "en": "Ignoble",
+    "ua": "Нешляхетний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::605": {
+    "en": "Ill-conceived",
+    "ua": "Непродуманий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::606": {
+    "en": "Immeasurable",
+    "ua": "Незмірний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::607": {
+    "en": "Immemorial",
+    "ua": "Споконвічний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::608": {
+    "en": "Imperial",
+    "ua": "Імперський",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::609": {
+    "en": "Impotent",
+    "ua": "Безсилий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::610": {
+    "en": "Incandescent",
+    "ua": "Розжарений",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::611": {
+    "en": "Inefficient",
+    "ua": "Неефективний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::612": {
+    "en": "Ingrained",
+    "ua": "Вкорінений",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::613": {
+    "en": "Irradiated",
+    "ua": "Опромінений",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::614": {
+    "en": "Jittery",
+    "ua": "Знервований",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::615": {
+    "en": "Jocular",
+    "ua": "Жартівливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::616": {
+    "en": "Kelpish",
+    "ua": "Водоростевий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::617": {
+    "en": "Lachrymose",
+    "ua": "Сльозливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::618": {
+    "en": "Laughing",
+    "ua": "Реготливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::619": {
+    "en": "Lengthy",
+    "ua": "Довжелезний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::620": {
+    "en": "Loathsome",
+    "ua": "Огидний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::621": {
+    "en": "Lonely",
+    "ua": "Самотній",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::622": {
+    "en": "Lugubrious",
+    "ua": "Скорботний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::623": {
+    "en": "Lusty",
+    "ua": "Хтивий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::624": {
+    "en": "Maddening",
+    "ua": "Несамовитий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::625": {
+    "en": "Magical",
+    "ua": "Магічний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::626": {
+    "en": "Magisterial",
+    "ua": "Владний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::627": {
+    "en": "Martial",
+    "ua": "Войовничий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::628": {
+    "en": "Mathematical",
+    "ua": "Математичний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::629": {
+    "en": "Mechanistic",
+    "ua": "Механістичний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::630": {
+    "en": "Melancholic",
+    "ua": "Меланхолійний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::631": {
+    "en": "Memorial",
+    "ua": "Меморіальний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::632": {
+    "en": "Mercurial",
+    "ua": "Мінливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::633": {
+    "en": "Miscalibrated",
+    "ua": "Розкалібрований",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::634": {
+    "en": "Monstrous",
+    "ua": "Монструозний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::635": {
+    "en": "Mordant",
+    "ua": "Уїдливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::636": {
+    "en": "Murderous",
+    "ua": "Убивчий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::637": {
+    "en": "Musical",
+    "ua": "Музичний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::638": {
+    "en": "Mysterious",
+    "ua": "Таємничий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::639": {
+    "en": "Mystic",
+    "ua": "Сокровенний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::640": {
+    "en": "Mystical",
+    "ua": "Містичний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::641": {
+    "en": "Natural",
+    "ua": "Природний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::642": {
+    "en": "Nebulous",
+    "ua": "Туманний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::643": {
+    "en": "Neo-Cubist",
+    "ua": "Неокубістський",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::644": {
+    "en": "Neptunian",
+    "ua": "Нептуновий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::645": {
+    "en": "Non-Euclidean",
+    "ua": "Неевклідовий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::646": {
+    "en": "Oblong",
+    "ua": "Довгастий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::647": {
+    "en": "Off-balance",
+    "ua": "Неврівноважений",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::648": {
+    "en": "Oncoming",
+    "ua": "Прийдешній",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::649": {
+    "en": "Oozing",
+    "ua": "Слизоточивий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::650": {
+    "en": "Outcast",
+    "ua": "Вигнаний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::651": {
+    "en": "Overworked",
+    "ua": "Перевтомлений",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::652": {
+    "en": "Pelagic",
+    "ua": "Пелагічний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::653": {
+    "en": "Phantasmagoric",
+    "ua": "Фантасмагоричний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::654": {
+    "en": "Phlegmatic",
+    "ua": "Флегматичний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::655": {
+    "en": "Pickled",
+    "ua": "Маринований",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::656": {
+    "en": "Pitiful",
+    "ua": "Жалюгідний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::657": {
+    "en": "Plutonic",
+    "ua": "Плутонічний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::658": {
+    "en": "Ponderous",
+    "ua": "Громіздкий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::659": {
+    "en": "Portly",
+    "ua": "Пузатий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::660": {
+    "en": "Postmodern",
+    "ua": "Постмодерний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::661": {
+    "en": "Potent",
+    "ua": "Потужний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::662": {
+    "en": "Proud",
+    "ua": "Гордий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::663": {
+    "en": "Provocative",
+    "ua": "Провокаційний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::664": {
+    "en": "Puny",
+    "ua": "Хирлявий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::665": {
+    "en": "Radiant",
+    "ua": "Променистий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::666": {
+    "en": "Rampant",
+    "ua": "Нестримний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::667": {
+    "en": "Restful",
+    "ua": "Затишний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::668": {
+    "en": "Reverant",
+    "ua": "Шанобливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::669": {
+    "en": "Revered",
+    "ua": "Шанований",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::670": {
+    "en": "Rhomboid",
+    "ua": "Ромбоподібний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::671": {
+    "en": "Rotten",
+    "ua": "Гнилий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::672": {
+    "en": "Rumbustious",
+    "ua": "Бешкетний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::673": {
+    "en": "Sandy",
+    "ua": "Піщаний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::674": {
+    "en": "Sanguine",
+    "ua": "Сангвінічний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::675": {
+    "en": "Saturnine",
+    "ua": "Понурий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::676": {
+    "en": "Scuttling",
+    "ua": "Метушливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::677": {
+    "en": "Shadowy",
+    "ua": "Тіньовий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::678": {
+    "en": "Shockingly Small",
+    "ua": "Приголомшливо малий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::679": {
+    "en": "Slothful",
+    "ua": "Лінивий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::680": {
+    "en": "Small",
+    "ua": "Малий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::681": {
+    "en": "Sobering",
+    "ua": "Протверезливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::682": {
+    "en": "Somnambulant",
+    "ua": "Сомнамбулічний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::683": {
+    "en": "Spectral",
+    "ua": "Примарний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::684": {
+    "en": "Spicy",
+    "ua": "Пряний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::685": {
+    "en": "Spongiferous",
+    "ua": "Губкоподібний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::686": {
+    "en": "Squamous",
+    "ua": "Лускатий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::687": {
+    "en": "Stately",
+    "ua": "Величний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::688": {
+    "en": "Stout",
+    "ua": "Дебелий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::689": {
+    "en": "Striking",
+    "ua": "Разючий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::690": {
+    "en": "Stygian",
+    "ua": "Стігійський",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::691": {
+    "en": "Swarthy",
+    "ua": "Смаглявий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::692": {
+    "en": "Tainted",
+    "ua": "Осквернений",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::693": {
+    "en": "Tenebrous",
+    "ua": "Морочний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::694": {
+    "en": "Tentacular",
+    "ua": "Щупальчастий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::695": {
+    "en": "Teutonic",
+    "ua": "Тевтонський",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::696": {
+    "en": "Thoughtful",
+    "ua": "Вдумливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::697": {
+    "en": "Thoughtless",
+    "ua": "Бездумний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::698": {
+    "en": "Tingly",
+    "ua": "Лоскотливий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::699": {
+    "en": "Tributory",
+    "ua": "Данницький",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::700": {
+    "en": "Tropical",
+    "ua": "Тропічний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::701": {
+    "en": "Twisted",
+    "ua": "Покручений",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::702": {
+    "en": "Unappetizing",
+    "ua": "Неапетитний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::703": {
+    "en": "Unbridled",
+    "ua": "Неприборканий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::704": {
+    "en": "Undone",
+    "ua": "Згублений",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::705": {
+    "en": "Unholy",
+    "ua": "Нечестивий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::706": {
+    "en": "Unimpressive",
+    "ua": "Непоказний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::707": {
+    "en": "Unsettling",
+    "ua": "Моторошний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::708": {
+    "en": "Untouchable",
+    "ua": "Недоторканний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::709": {
+    "en": "Unwanted",
+    "ua": "Небажаний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::710": {
+    "en": "Upright",
+    "ua": "Доброчесний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::711": {
+    "en": "Valiant",
+    "ua": "Доблесний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::712": {
+    "en": "Vile",
+    "ua": "Мерзенний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::713": {
+    "en": "Violent",
+    "ua": "Жорстокий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::714": {
+    "en": "Waiting",
+    "ua": "Вичікувальний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::715": {
+    "en": "Warped",
+    "ua": "Спотворений",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::716": {
+    "en": "Wizardly",
+    "ua": "Чарівницький",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::717": {
+    "en": "Wrathful",
+    "ua": "Гнівний",
+    "ctx": "adjective"
+  },
+  "game/text.xml::adjective::718": {
+    "en": "Wrinkly",
+    "ua": "Зморшкуватий",
+    "ctx": "adjective"
+  },
+  "game/text.xml::ichor::719": {
+    "en": "barf",
+    "ua": "блювотина",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::720": {
+    "en": "bile",
+    "ua": "жовч",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::721": {
+    "en": "bits",
+    "ua": "шматочки",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::722": {
+    "en": "blood",
+    "ua": "кров",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::723": {
+    "en": "bone chips",
+    "ua": "кістяні скалки",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::724": {
+    "en": "boogers",
+    "ua": "шмарклі",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::725": {
+    "en": "chunks",
+    "ua": "шматки",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::726": {
+    "en": "chunky chunks",
+    "ua": "шматкуваті шматки",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::727": {
+    "en": "crust",
+    "ua": "кірка",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::728": {
+    "en": "dead",
+    "ua": "мертвечина",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::729": {
+    "en": "defeat",
+    "ua": "поразка",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::730": {
+    "en": "dung",
+    "ua": "послід",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::731": {
+    "en": "fail",
+    "ua": "провал",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::732": {
+    "en": "flatulence",
+    "ua": "метеоризм",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::733": {
+    "en": "flecks",
+    "ua": "цяточки",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::734": {
+    "en": "flek",
+    "ua": "фляк",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::735": {
+    "en": "fluid",
+    "ua": "рідина",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::736": {
+    "en": "flutz",
+    "ua": "флюц",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::737": {
+    "en": "gack",
+    "ua": "гидь",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::738": {
+    "en": "gibs",
+    "ua": "тельбухи",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::739": {
+    "en": "guano",
+    "ua": "гуано",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::740": {
+    "en": "ichor",
+    "ua": "іхор",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::741": {
+    "en": "ketchup",
+    "ua": "кетчуп",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::742": {
+    "en": "love filled with pain",
+    "ua": "любов, сповнена болю",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::743": {
+    "en": "miasma",
+    "ua": "міазми",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::744": {
+    "en": "murk",
+    "ua": "каламуть",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::745": {
+    "en": "pain filled with love",
+    "ua": "біль, сповнений любові",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::746": {
+    "en": "pewl",
+    "ua": "пюль",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::747": {
+    "en": "phlegm",
+    "ua": "мокротиння",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::748": {
+    "en": "pus",
+    "ua": "гній",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::749": {
+    "en": "quanta",
+    "ua": "кванти",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::750": {
+    "en": "red mist",
+    "ua": "червоний туман",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::751": {
+    "en": "sewer brew",
+    "ua": "каналізаційне вариво",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::752": {
+    "en": "slime",
+    "ua": "слиз",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::753": {
+    "en": "spew",
+    "ua": "ригачка",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::754": {
+    "en": "sprecht",
+    "ua": "шпрехт",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::755": {
+    "en": "squirts of squirt",
+    "ua": "бризки бризків",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::756": {
+    "en": "vomit",
+    "ua": "блювота",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::757": {
+    "en": "win",
+    "ua": "перемога",
+    "ctx": "ichor"
+  },
+  "game/text.xml::ichor::758": {
+    "en": "yuk",
+    "ua": "бека",
+    "ctx": "ichor"
+  },
+  "game/text.xml::verb_text::847": {
+    "en": "Blaspheme",
+    "ua": "Богохульствувати",
+    "ctx": "verb text (base=Blaspheme)"
+  },
+  "game/text.xml::verb_past::847": {
+    "en": "Blasphemed",
+    "ua": "Богохульствував",
+    "ctx": "verb past (base=Blaspheme)"
+  },
+  "game/text.xml::verb_continuous::847": {
+    "en": "Blaspheming",
+    "ua": "Богохульствування",
+    "ctx": "verb continuous (base=Blaspheme)"
+  },
+  "game/text.xml::verb_text::848": {
+    "en": "Choke",
+    "ua": "Душити",
+    "ctx": "verb text (base=Choke)"
+  },
+  "game/text.xml::verb_past::848": {
+    "en": "Choked",
+    "ua": "Душив",
+    "ctx": "verb past (base=Choke)"
+  },
+  "game/text.xml::verb_continuous::848": {
+    "en": "Choking",
+    "ua": "Душіння",
+    "ctx": "verb continuous (base=Choke)"
+  },
+  "game/text.xml::verb_text::849": {
+    "en": "Conquer",
+    "ua": "Завойовувати",
+    "ctx": "verb text (base=Conquer)"
+  },
+  "game/text.xml::verb_past::849": {
+    "en": "Conquered",
+    "ua": "Завоював",
+    "ctx": "verb past (base=Conquer)"
+  },
+  "game/text.xml::verb_continuous::849": {
+    "en": "Conquering",
+    "ua": "Завоювання",
+    "ctx": "verb continuous (base=Conquer)"
+  },
+  "game/text.xml::verb_text::850": {
+    "en": "Cope",
+    "ua": "Давати раду",
+    "ctx": "verb text (base=Cope)"
+  },
+  "game/text.xml::verb_past::850": {
+    "en": "Coped",
+    "ua": "Давав раду",
+    "ctx": "verb past (base=Cope)"
+  },
+  "game/text.xml::verb_continuous::850": {
+    "en": "Coping",
+    "ua": "Давання ради",
+    "ctx": "verb continuous (base=Cope)"
+  },
+  "game/text.xml::verb_text::851": {
+    "en": "Crunch",
+    "ua": "Хрумтіти",
+    "ctx": "verb text (base=Crunch)"
+  },
+  "game/text.xml::verb_past::851": {
+    "en": "Crunched",
+    "ua": "Хрумтів",
+    "ctx": "verb past (base=Crunch)"
+  },
+  "game/text.xml::verb_continuous::851": {
+    "en": "Crunching",
+    "ua": "Хрумтіння",
+    "ctx": "verb continuous (base=Crunch)"
+  },
+  "game/text.xml::verb_text::852": {
+    "en": "Crush",
+    "ua": "Трощити",
+    "ctx": "verb text (base=Crush)"
+  },
+  "game/text.xml::verb_past::852": {
+    "en": "Crushed",
+    "ua": "Трощив",
+    "ctx": "verb past (base=Crush)"
+  },
+  "game/text.xml::verb_continuous::852": {
+    "en": "Crushing",
+    "ua": "Трощення",
+    "ctx": "verb continuous (base=Crush)"
+  },
+  "game/text.xml::verb_text::853": {
+    "en": "Curse",
+    "ua": "Проклинати",
+    "ctx": "verb text (base=Curse)"
+  },
+  "game/text.xml::verb_past::853": {
+    "en": "Cursed",
+    "ua": "Проклинав",
+    "ctx": "verb past (base=Curse)"
+  },
+  "game/text.xml::verb_continuous::853": {
+    "en": "Cursing",
+    "ua": "Проклинання",
+    "ctx": "verb continuous (base=Curse)"
+  },
+  "game/text.xml::verb_text::854": {
+    "en": "Dance",
+    "ua": "Танцювати",
+    "ctx": "verb text (base=Dance)"
+  },
+  "game/text.xml::verb_past::854": {
+    "en": "Danced",
+    "ua": "Танцював",
+    "ctx": "verb past (base=Dance)"
+  },
+  "game/text.xml::verb_continuous::854": {
+    "en": "Dancing",
+    "ua": "Танцювання",
+    "ctx": "verb continuous (base=Dance)"
+  },
+  "game/text.xml::verb_text::855": {
+    "en": "Delve",
+    "ua": "Заглиблюватися",
+    "ctx": "verb text (base=Delve)"
+  },
+  "game/text.xml::verb_past::855": {
+    "en": "Delved",
+    "ua": "Заглибився",
+    "ctx": "verb past (base=Delve)"
+  },
+  "game/text.xml::verb_continuous::855": {
+    "en": "Delving",
+    "ua": "Заглиблення",
+    "ctx": "verb continuous (base=Delve)"
+  },
+  "game/text.xml::verb_text::856": {
+    "en": "Dig",
+    "ua": "Копати",
+    "ctx": "verb text (base=Dig)"
+  },
+  "game/text.xml::verb_past::856": {
+    "en": "Dug",
+    "ua": "Копав",
+    "ctx": "verb past (base=Dig)"
+  },
+  "game/text.xml::verb_continuous::856": {
+    "en": "Digging",
+    "ua": "Копання",
+    "ctx": "verb continuous (base=Dig)"
+  },
+  "game/text.xml::verb_text::857": {
+    "en": "Diggle",
+    "ua": "Дігглити",
+    "ctx": "verb text (base=Diggle)"
+  },
+  "game/text.xml::verb_past::857": {
+    "en": "Diggled",
+    "ua": "Дігглив",
+    "ctx": "verb past (base=Diggle)"
+  },
+  "game/text.xml::verb_continuous::857": {
+    "en": "Diggling",
+    "ua": "Діггління",
+    "ctx": "verb continuous (base=Diggle)"
+  },
+  "game/text.xml::verb_text::858": {
+    "en": "Dread",
+    "ua": "Жахатися",
+    "ctx": "verb text (base=Dread)"
+  },
+  "game/text.xml::verb_past::858": {
+    "en": "Dreaded",
+    "ua": "Жахався",
+    "ctx": "verb past (base=Dread)"
+  },
+  "game/text.xml::verb_continuous::858": {
+    "en": "Dreading",
+    "ua": "Жахання",
+    "ctx": "verb continuous (base=Dread)"
+  },
+  "game/text.xml::verb_text::859": {
+    "en": "Eat",
+    "ua": "Їсти",
+    "ctx": "verb text (base=Eat)"
+  },
+  "game/text.xml::verb_past::859": {
+    "en": "Ate",
+    "ua": "З'їв",
+    "ctx": "verb past (base=Eat)"
+  },
+  "game/text.xml::verb_continuous::859": {
+    "en": "Eating",
+    "ua": "Поїдання",
+    "ctx": "verb continuous (base=Eat)"
+  },
+  "game/text.xml::verb_text::860": {
+    "en": "Faff",
+    "ua": "Вовтузитися",
+    "ctx": "verb text (base=Faff)"
+  },
+  "game/text.xml::verb_past::860": {
+    "en": "Faffed",
+    "ua": "Вовтузився",
+    "ctx": "verb past (base=Faff)"
+  },
+  "game/text.xml::verb_continuous::860": {
+    "en": "Faffing",
+    "ua": "Вовтузіння",
+    "ctx": "verb continuous (base=Faff)"
+  },
+  "game/text.xml::verb_text::861": {
+    "en": "Fail",
+    "ua": "Провалюватися",
+    "ctx": "verb text (base=Fail)"
+  },
+  "game/text.xml::verb_past::861": {
+    "en": "Failed",
+    "ua": "Провалився",
+    "ctx": "verb past (base=Fail)"
+  },
+  "game/text.xml::verb_continuous::861": {
+    "en": "Failing",
+    "ua": "Провалювання",
+    "ctx": "verb continuous (base=Fail)"
+  },
+  "game/text.xml::verb_text::862": {
+    "en": "Faint",
+    "ua": "Мліти",
+    "ctx": "verb text (base=Faint)"
+  },
+  "game/text.xml::verb_past::862": {
+    "en": "Fainted",
+    "ua": "Зомлів",
+    "ctx": "verb past (base=Faint)"
+  },
+  "game/text.xml::verb_continuous::862": {
+    "en": "Fainting",
+    "ua": "Зомління",
+    "ctx": "verb continuous (base=Faint)"
+  },
+  "game/text.xml::verb_text::863": {
+    "en": "Fight",
+    "ua": "Воювати",
+    "ctx": "verb text (base=Fight)"
+  },
+  "game/text.xml::verb_past::863": {
+    "en": "Fought",
+    "ua": "Воював",
+    "ctx": "verb past (base=Fight)"
+  },
+  "game/text.xml::verb_continuous::863": {
+    "en": "Fighting",
+    "ua": "Воювання",
+    "ctx": "verb continuous (base=Fight)"
+  },
+  "game/text.xml::verb_text::864": {
+    "en": "Leap",
+    "ua": "Стрибати",
+    "ctx": "verb text (base=Leap)"
+  },
+  "game/text.xml::verb_past::864": {
+    "en": "Leapt",
+    "ua": "Стрибнув",
+    "ctx": "verb past (base=Leap)"
+  },
+  "game/text.xml::verb_continuous::864": {
+    "en": "Leaping",
+    "ua": "Стрибання",
+    "ctx": "verb continuous (base=Leap)"
+  },
+  "game/text.xml::verb_text::865": {
+    "en": "Loathe",
+    "ua": "Гидувати",
+    "ctx": "verb text (base=Loathe)"
+  },
+  "game/text.xml::verb_past::865": {
+    "en": "Loathed",
+    "ua": "Гидував",
+    "ctx": "verb past (base=Loathe)"
+  },
+  "game/text.xml::verb_continuous::865": {
+    "en": "Loathing",
+    "ua": "Гидування",
+    "ctx": "verb continuous (base=Loathe)"
+  },
+  "game/text.xml::verb_text::866": {
+    "en": "Love",
+    "ua": "Кохати",
+    "ctx": "verb text (base=Love)"
+  },
+  "game/text.xml::verb_past::866": {
+    "en": "Loved",
+    "ua": "Кохав",
+    "ctx": "verb past (base=Love)"
+  },
+  "game/text.xml::verb_continuous::866": {
+    "en": "Loving",
+    "ua": "Кохання",
+    "ctx": "verb continuous (base=Love)"
+  },
+  "game/text.xml::verb_text::867": {
+    "en": "Masticate",
+    "ua": "Пережовувати",
+    "ctx": "verb text (base=Masticate)"
+  },
+  "game/text.xml::verb_past::867": {
+    "en": "Masticated",
+    "ua": "Пережовував",
+    "ctx": "verb past (base=Masticate)"
+  },
+  "game/text.xml::verb_continuous::867": {
+    "en": "Masticating",
+    "ua": "Пережовування",
+    "ctx": "verb continuous (base=Masticate)"
+  },
+  "game/text.xml::verb_text::868": {
+    "en": "Mince",
+    "ua": "Шаткувати",
+    "ctx": "verb text (base=Mince)"
+  },
+  "game/text.xml::verb_past::868": {
+    "en": "Minced",
+    "ua": "Шаткував",
+    "ctx": "verb past (base=Mince)"
+  },
+  "game/text.xml::verb_continuous::868": {
+    "en": "Mincing",
+    "ua": "Шаткування",
+    "ctx": "verb continuous (base=Mince)"
+  },
+  "game/text.xml::verb_text::869": {
+    "en": "Mine",
+    "ua": "Видобувати",
+    "ctx": "verb text (base=Mine)"
+  },
+  "game/text.xml::verb_past::869": {
+    "en": "Mined",
+    "ua": "Видобував",
+    "ctx": "verb past (base=Mine)"
+  },
+  "game/text.xml::verb_continuous::869": {
+    "en": "Mining",
+    "ua": "Видобування",
+    "ctx": "verb continuous (base=Mine)"
+  },
+  "game/text.xml::verb_text::870": {
+    "en": "Ponder",
+    "ua": "Міркувати",
+    "ctx": "verb text (base=Ponder)"
+  },
+  "game/text.xml::verb_past::870": {
+    "en": "Pondered",
+    "ua": "Міркував",
+    "ctx": "verb past (base=Ponder)"
+  },
+  "game/text.xml::verb_continuous::870": {
+    "en": "Pondering",
+    "ua": "Міркування",
+    "ctx": "verb continuous (base=Ponder)"
+  },
+  "game/text.xml::verb_text::871": {
+    "en": "Pounce",
+    "ua": "Наскакувати",
+    "ctx": "verb text (base=Pounce)"
+  },
+  "game/text.xml::verb_past::871": {
+    "en": "Pounced",
+    "ua": "Наскочив",
+    "ctx": "verb past (base=Pounce)"
+  },
+  "game/text.xml::verb_continuous::871": {
+    "en": "Pouncing",
+    "ua": "Наскакування",
+    "ctx": "verb continuous (base=Pounce)"
+  },
+  "game/text.xml::verb_text::872": {
+    "en": "Pound",
+    "ua": "Товкти",
+    "ctx": "verb text (base=Pound)"
+  },
+  "game/text.xml::verb_past::872": {
+    "en": "Pounded",
+    "ua": "Товк",
+    "ctx": "verb past (base=Pound)"
+  },
+  "game/text.xml::verb_continuous::872": {
+    "en": "Pounding",
+    "ua": "Товчіння",
+    "ctx": "verb continuous (base=Pound)"
+  },
+  "game/text.xml::verb_text::873": {
+    "en": "Process",
+    "ua": "Обробляти",
+    "ctx": "verb text (base=Process)"
+  },
+  "game/text.xml::verb_past::873": {
+    "en": "Processed",
+    "ua": "Обробив",
+    "ctx": "verb past (base=Process)"
+  },
+  "game/text.xml::verb_continuous::873": {
+    "en": "Processing",
+    "ua": "Оброблення",
+    "ctx": "verb continuous (base=Process)"
+  },
+  "game/text.xml::verb_text::874": {
+    "en": "Pulse",
+    "ua": "Пульсувати",
+    "ctx": "verb text (base=Pulse)"
+  },
+  "game/text.xml::verb_past::874": {
+    "en": "Pulsed",
+    "ua": "Пульсував",
+    "ctx": "verb past (base=Pulse)"
+  },
+  "game/text.xml::verb_continuous::874": {
+    "en": "Pulsating",
+    "ua": "Пульсування",
+    "ctx": "verb continuous (base=Pulse)"
+  },
+  "game/text.xml::verb_text::875": {
+    "en": "Shiver",
+    "ua": "Тремтіти",
+    "ctx": "verb text (base=Shiver)"
+  },
+  "game/text.xml::verb_past::875": {
+    "en": "Shivered",
+    "ua": "Тремтів",
+    "ctx": "verb past (base=Shiver)"
+  },
+  "game/text.xml::verb_continuous::875": {
+    "en": "Shivering",
+    "ua": "Тремтіння",
+    "ctx": "verb continuous (base=Shiver)"
+  },
+  "game/text.xml::verb_text::876": {
+    "en": "Shoot",
+    "ua": "Стріляти",
+    "ctx": "verb text (base=Shoot)"
+  },
+  "game/text.xml::verb_past::876": {
+    "en": "Shot",
+    "ua": "Вистрілив",
+    "ctx": "verb past (base=Shoot)"
+  },
+  "game/text.xml::verb_continuous::876": {
+    "en": "Shooting",
+    "ua": "Стріляння",
+    "ctx": "verb continuous (base=Shoot)"
+  },
+  "game/text.xml::verb_text::877": {
+    "en": "Soar",
+    "ua": "Ширяти",
+    "ctx": "verb text (base=Soar)"
+  },
+  "game/text.xml::verb_past::877": {
+    "en": "Soared",
+    "ua": "Ширяв",
+    "ctx": "verb past (base=Soar)"
+  },
+  "game/text.xml::verb_continuous::877": {
+    "en": "Soaring",
+    "ua": "Ширяння",
+    "ctx": "verb continuous (base=Soar)"
+  },
+  "game/text.xml::verb_text::878": {
+    "en": "Spin",
+    "ua": "Обертатися",
+    "ctx": "verb text (base=Spin)"
+  },
+  "game/text.xml::verb_past::878": {
+    "en": "Spun",
+    "ua": "Обертався",
+    "ctx": "verb past (base=Spin)"
+  },
+  "game/text.xml::verb_continuous::878": {
+    "en": "Spinning",
+    "ua": "Обертання",
+    "ctx": "verb continuous (base=Spin)"
+  },
+  "game/text.xml::verb_text::879": {
+    "en": "Stomp",
+    "ua": "Тупотіти",
+    "ctx": "verb text (base=Stomp)"
+  },
+  "game/text.xml::verb_past::879": {
+    "en": "Stomped",
+    "ua": "Тупотів",
+    "ctx": "verb past (base=Stomp)"
+  },
+  "game/text.xml::verb_continuous::879": {
+    "en": "Stomping",
+    "ua": "Тупотіння",
+    "ctx": "verb continuous (base=Stomp)"
+  },
+  "game/text.xml::verb_text::880": {
+    "en": "Tear",
+    "ua": "Роздирати",
+    "ctx": "verb text (base=Tear)"
+  },
+  "game/text.xml::verb_past::880": {
+    "en": "Tore",
+    "ua": "Розірвав",
+    "ctx": "verb past (base=Tear)"
+  },
+  "game/text.xml::verb_continuous::880": {
+    "en": "Tearing",
+    "ua": "Роздирання",
+    "ctx": "verb continuous (base=Tear)"
+  },
+  "game/text.xml::verb_text::881": {
+    "en": "Venture",
+    "ua": "Наважуватися",
+    "ctx": "verb text (base=Venture)"
+  },
+  "game/text.xml::verb_past::881": {
+    "en": "Ventured",
+    "ua": "Наважився",
+    "ctx": "verb past (base=Venture)"
+  },
+  "game/text.xml::verb_continuous::881": {
+    "en": "Venturing",
+    "ua": "Наважування",
+    "ctx": "verb continuous (base=Venture)"
+  },
+  "game/text.xml::architecture_text::882": {
+    "en": "Abattoir",
+    "ua": "Бійня",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::882": {
+    "en": "Abattoirs",
+    "ua": "Бійні",
+    "ctx": "architecture plural of Abattoir"
+  },
+  "game/text.xml::architecture_text::883": {
+    "en": "Amphitheatre",
+    "ua": "Амфітеатр",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::883": {
+    "en": "Amphitheatres",
+    "ua": "Амфітеатри",
+    "ctx": "architecture plural of Amphitheatre"
+  },
+  "game/text.xml::architecture_text::884": {
+    "en": "Annex",
+    "ua": "Прибудова",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::884": {
+    "en": "Annexes",
+    "ua": "Прибудови",
+    "ctx": "architecture plural of Annex"
+  },
+  "game/text.xml::architecture_text::885": {
+    "en": "Anvil",
+    "ua": "Ковадло",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::885": {
+    "en": "Anvils",
+    "ua": "Ковадла",
+    "ctx": "architecture plural of Anvil"
+  },
+  "game/text.xml::architecture_text::886": {
+    "en": "Apse",
+    "ua": "Апсида",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::886": {
+    "en": "Apses",
+    "ua": "Апсиди",
+    "ctx": "architecture plural of Apse"
+  },
+  "game/text.xml::architecture_text::887": {
+    "en": "Arcade",
+    "ua": "Аркада",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::887": {
+    "en": "Arcades",
+    "ua": "Аркади",
+    "ctx": "architecture plural of Arcade"
+  },
+  "game/text.xml::architecture_text::888": {
+    "en": "Arena",
+    "ua": "Арена",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::888": {
+    "en": "Arenas",
+    "ua": "Арени",
+    "ctx": "architecture plural of Arena"
+  },
+  "game/text.xml::architecture_text::889": {
+    "en": "Armory",
+    "ua": "Зброярня",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::889": {
+    "en": "Armories",
+    "ua": "Зброярні",
+    "ctx": "architecture plural of Armory"
+  },
+  "game/text.xml::architecture_text::890": {
+    "en": "Arsenal",
+    "ua": "Арсенал",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::890": {
+    "en": "Arsenals",
+    "ua": "Арсенали",
+    "ctx": "architecture plural of Arsenal"
+  },
+  "game/text.xml::architecture_text::891": {
+    "en": "Bakery",
+    "ua": "Пекарня",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::891": {
+    "en": "Bakeries",
+    "ua": "Пекарні",
+    "ctx": "architecture plural of Bakery"
+  },
+  "game/text.xml::architecture_text::892": {
+    "en": "Bank",
+    "ua": "Банк",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::892": {
+    "en": "Banks",
+    "ua": "Банки",
+    "ctx": "architecture plural of Bank"
+  },
+  "game/text.xml::architecture_text::893": {
+    "en": "Barracks",
+    "ua": "Казарма",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::893": {
+    "en": "Barracks",
+    "ua": "Казарми",
+    "ctx": "architecture plural of Barracks"
+  },
+  "game/text.xml::architecture_text::894": {
+    "en": "Bath",
+    "ua": "Лазня",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::894": {
+    "en": "Baths",
+    "ua": "Лазні",
+    "ctx": "architecture plural of Bath"
+  },
+  "game/text.xml::architecture_text::895": {
+    "en": "Bawdy House",
+    "ua": "Будинок розпусти",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::895": {
+    "en": "Bawdy Houses",
+    "ua": "Будинки розпусти",
+    "ctx": "architecture plural of Bawdy House"
+  },
+  "game/text.xml::architecture_text::896": {
+    "en": "Bay",
+    "ua": "Затока",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::896": {
+    "en": "Bays",
+    "ua": "Затоки",
+    "ctx": "architecture plural of Bay"
+  },
+  "game/text.xml::architecture_text::897": {
+    "en": "Binary Space Partition",
+    "ua": "Бінарне розбиття простору",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::897": {
+    "en": "Binary Space Partitions",
+    "ua": "Бінарні розбиття простору",
+    "ctx": "architecture plural of Binary Space Partition"
+  },
+  "game/text.xml::architecture_text::898": {
+    "en": "Block",
+    "ua": "Блок",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::898": {
+    "en": "Blocks",
+    "ua": "Блоки",
+    "ctx": "architecture plural of Block"
+  },
+  "game/text.xml::architecture_text::899": {
+    "en": "Bog",
+    "ua": "Драговина",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::899": {
+    "en": "Bogs",
+    "ua": "Драговини",
+    "ctx": "architecture plural of Bog"
+  },
+  "game/text.xml::architecture_text::900": {
+    "en": "Bordello",
+    "ua": "Бордель",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::900": {
+    "en": "Bordellos",
+    "ua": "Борделі",
+    "ctx": "architecture plural of Bordello"
+  },
+  "game/text.xml::architecture_text::901": {
+    "en": "Bowel",
+    "ua": "Нутро",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::901": {
+    "en": "Bowels",
+    "ua": "Нутрощі",
+    "ctx": "architecture plural of Bowel"
+  },
+  "game/text.xml::architecture_text::902": {
+    "en": "Brewery",
+    "ua": "Броварня",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::902": {
+    "en": "Breweries",
+    "ua": "Броварні",
+    "ctx": "architecture plural of Brewery"
+  },
+  "game/text.xml::architecture_text::903": {
+    "en": "Buttress",
+    "ua": "Контрфорс",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::903": {
+    "en": "Buttresses",
+    "ua": "Контрфорси",
+    "ctx": "architecture plural of Buttress"
+  },
+  "game/text.xml::architecture_text::904": {
+    "en": "Capitol",
+    "ua": "Капітолій",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::904": {
+    "en": "Capitols",
+    "ua": "Капітолії",
+    "ctx": "architecture plural of Capitol"
+  },
+  "game/text.xml::architecture_text::905": {
+    "en": "Casino",
+    "ua": "Казино",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::905": {
+    "en": "Casinos",
+    "ua": "Казино",
+    "ctx": "architecture plural of Casino"
+  },
+  "game/text.xml::architecture_text::906": {
+    "en": "Castle",
+    "ua": "Замок",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::906": {
+    "en": "Castles",
+    "ua": "Замки",
+    "ctx": "architecture plural of Castle"
+  },
+  "game/text.xml::architecture_text::907": {
+    "en": "Cathouse",
+    "ua": "Дім утіх",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::907": {
+    "en": "Cathouses",
+    "ua": "Доми утіх",
+    "ctx": "architecture plural of Cathouse"
+  },
+  "game/text.xml::architecture_text::908": {
+    "en": "Cavern",
+    "ua": "Печера",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::908": {
+    "en": "Caverns",
+    "ua": "Печери",
+    "ctx": "architecture plural of Cavern"
+  },
+  "game/text.xml::architecture_text::909": {
+    "en": "Cellar",
+    "ua": "Льох",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::909": {
+    "en": "Cellars",
+    "ua": "Льохи",
+    "ctx": "architecture plural of Cellar"
+  },
+  "game/text.xml::architecture_text::910": {
+    "en": "Chamber",
+    "ua": "Палата",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::910": {
+    "en": "Chambers",
+    "ua": "Палати",
+    "ctx": "architecture plural of Chamber"
+  },
+  "game/text.xml::architecture_text::911": {
+    "en": "Chasm",
+    "ua": "Прірва",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::911": {
+    "en": "Chasms",
+    "ua": "Прірви",
+    "ctx": "architecture plural of Chasm"
+  },
+  "game/text.xml::architecture_text::912": {
+    "en": "Citadel",
+    "ua": "Цитадель",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::912": {
+    "en": "Citadels",
+    "ua": "Цитаделі",
+    "ctx": "architecture plural of Citadel"
+  },
+  "game/text.xml::architecture_text::913": {
+    "en": "Clerestory",
+    "ua": "Клересторій",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::913": {
+    "en": "Clerestories",
+    "ua": "Клересторії",
+    "ctx": "architecture plural of Clerestory"
+  },
+  "game/text.xml::architecture_text::914": {
+    "en": "Coffer",
+    "ua": "Скарбниця",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::914": {
+    "en": "Coffers",
+    "ua": "Скарбниці",
+    "ctx": "architecture plural of Coffer"
+  },
+  "game/text.xml::architecture_text::915": {
+    "en": "Concordat",
+    "ua": "Конкордат",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::915": {
+    "en": "Concordats",
+    "ua": "Конкордати",
+    "ctx": "architecture plural of Concordat"
+  },
+  "game/text.xml::architecture_text::916": {
+    "en": "Confessional",
+    "ua": "Сповідальня",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::916": {
+    "en": "Confessionals",
+    "ua": "Сповідальні",
+    "ctx": "architecture plural of Confessional"
+  },
+  "game/text.xml::architecture_text::917": {
+    "en": "Corner",
+    "ua": "Куток",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::917": {
+    "en": "Corners",
+    "ua": "Кутки",
+    "ctx": "architecture plural of Corner"
+  },
+  "game/text.xml::architecture_text::918": {
+    "en": "Corridor",
+    "ua": "Коридор",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::918": {
+    "en": "Corridors",
+    "ua": "Коридори",
+    "ctx": "architecture plural of Corridor"
+  },
+  "game/text.xml::architecture_text::919": {
+    "en": "Crack",
+    "ua": "Тріщина",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::919": {
+    "en": "Cracks",
+    "ua": "Тріщини",
+    "ctx": "architecture plural of Crack"
+  },
+  "game/text.xml::architecture_text::920": {
+    "en": "Crescent",
+    "ua": "Півмісяць",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::920": {
+    "en": "Crescents",
+    "ua": "Півмісяці",
+    "ctx": "architecture plural of Crescent"
+  },
+  "game/text.xml::architecture_text::921": {
+    "en": "Crux",
+    "ua": "Хрестовина",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::921": {
+    "en": "Cruces",
+    "ua": "Хрестовини",
+    "ctx": "architecture plural of Crux"
+  },
+  "game/text.xml::architecture_text::922": {
+    "en": "Crypt",
+    "ua": "Склеп",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::922": {
+    "en": "Crypts",
+    "ua": "Склепи",
+    "ctx": "architecture plural of Crypt"
+  },
+  "game/text.xml::architecture_text::923": {
+    "en": "Cube",
+    "ua": "Куб",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::923": {
+    "en": "Cubes",
+    "ua": "Куби",
+    "ctx": "architecture plural of Cube"
+  },
+  "game/text.xml::architecture_text::924": {
+    "en": "Den",
+    "ua": "Лігво",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::924": {
+    "en": "Dens",
+    "ua": "Лігва",
+    "ctx": "architecture plural of Den"
+  },
+  "game/text.xml::architecture_text::925": {
+    "en": "Dome",
+    "ua": "Купол",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::925": {
+    "en": "Domes",
+    "ua": "Куполи",
+    "ctx": "architecture plural of Dome"
+  },
+  "game/text.xml::architecture_text::926": {
+    "en": "Dry Dock",
+    "ua": "Сухий док",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::926": {
+    "en": "Dry Docks",
+    "ua": "Сухі доки",
+    "ctx": "architecture plural of Dry Dock"
+  },
+  "game/text.xml::architecture_text::927": {
+    "en": "Eave",
+    "ua": "Стріха",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::927": {
+    "en": "Eaves",
+    "ua": "Стріхи",
+    "ctx": "architecture plural of Eave"
+  },
+  "game/text.xml::architecture_text::928": {
+    "en": "Fjord",
+    "ua": "Фіорд",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::928": {
+    "en": "Fjords",
+    "ua": "Фіорди",
+    "ctx": "architecture plural of Fjord"
+  },
+  "game/text.xml::architecture_text::929": {
+    "en": "Floggery",
+    "ua": "Шмагальня",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::929": {
+    "en": "Floggeries",
+    "ua": "Шмагальні",
+    "ctx": "architecture plural of Floggery"
+  },
+  "game/text.xml::architecture_text::930": {
+    "en": "Folly",
+    "ua": "Примха",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::930": {
+    "en": "Follies",
+    "ua": "Примхи",
+    "ctx": "architecture plural of Folly"
+  },
+  "game/text.xml::architecture_text::931": {
+    "en": "Forest",
+    "ua": "Ліс",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::931": {
+    "en": "Forests",
+    "ua": "Ліси",
+    "ctx": "architecture plural of Forest"
+  },
+  "game/text.xml::architecture_text::932": {
+    "en": "Forge",
+    "ua": "Кузня",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::932": {
+    "en": "Forges",
+    "ua": "Кузні",
+    "ctx": "architecture plural of Forge"
+  },
+  "game/text.xml::architecture_text::933": {
+    "en": "Fortress",
+    "ua": "Фортеця",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::933": {
+    "en": "Fortresses",
+    "ua": "Фортеці",
+    "ctx": "architecture plural of Fortress"
+  },
+  "game/text.xml::architecture_text::934": {
+    "en": "Fountain",
+    "ua": "Фонтан",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::934": {
+    "en": "Fountains",
+    "ua": "Фонтани",
+    "ctx": "architecture plural of Fountain"
+  },
+  "game/text.xml::architecture_text::935": {
+    "en": "Gentlemen's Club",
+    "ua": "Клуб джентльменів",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::935": {
+    "en": "Gentlemen's Clubs",
+    "ua": "Клуби джентльменів",
+    "ctx": "architecture plural of Gentlemen's Club"
+  },
+  "game/text.xml::architecture_text::936": {
+    "en": "Glacier",
+    "ua": "Льодовик",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::936": {
+    "en": "Glaciers",
+    "ua": "Льодовики",
+    "ctx": "architecture plural of Glacier"
+  },
+  "game/text.xml::architecture_text::937": {
+    "en": "Grove",
+    "ua": "Гай",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::937": {
+    "en": "Groves",
+    "ua": "Гаї",
+    "ctx": "architecture plural of Grove"
+  },
+  "game/text.xml::architecture_text::938": {
+    "en": "Gymnasium",
+    "ua": "Спортзала",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::938": {
+    "en": "Gymnasiums",
+    "ua": "Спортзали",
+    "ctx": "architecture plural of Gymnasium"
+  },
+  "game/text.xml::architecture_text::939": {
+    "en": "Hall",
+    "ua": "Зала",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::939": {
+    "en": "Halls",
+    "ua": "Зали",
+    "ctx": "architecture plural of Hall"
+  },
+  "game/text.xml::architecture_text::940": {
+    "en": "Haus",
+    "ua": "Гаус",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::940": {
+    "en": "Hausen",
+    "ua": "Гаузени",
+    "ctx": "architecture plural of Haus"
+  },
+  "game/text.xml::architecture_text::941": {
+    "en": "Heart",
+    "ua": "Серце",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::941": {
+    "en": "Hearts",
+    "ua": "Серця",
+    "ctx": "architecture plural of Heart"
+  },
+  "game/text.xml::architecture_text::942": {
+    "en": "Hole",
+    "ua": "Діра",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::942": {
+    "en": "Holes",
+    "ua": "Діри",
+    "ctx": "architecture plural of Hole"
+  },
+  "game/text.xml::architecture_text::943": {
+    "en": "Hollow",
+    "ua": "Улоговина",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::943": {
+    "en": "Hollows",
+    "ua": "Улоговини",
+    "ctx": "architecture plural of Hollow"
+  },
+  "game/text.xml::architecture_text::944": {
+    "en": "Home",
+    "ua": "Оселя",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::944": {
+    "en": "Homes",
+    "ua": "Оселі",
+    "ctx": "architecture plural of Home"
+  },
+  "game/text.xml::architecture_text::945": {
+    "en": "House",
+    "ua": "Будинок",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::945": {
+    "en": "Houses",
+    "ua": "Будинки",
+    "ctx": "architecture plural of House"
+  },
+  "game/text.xml::architecture_text::946": {
+    "en": "Jail",
+    "ua": "В'язниця",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::946": {
+    "en": "Jails",
+    "ua": "В'язниці",
+    "ctx": "architecture plural of Jail"
+  },
+  "game/text.xml::architecture_text::947": {
+    "en": "Kitchen",
+    "ua": "Кухня",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::947": {
+    "en": "Kitchens",
+    "ua": "Кухні",
+    "ctx": "architecture plural of Kitchen"
+  },
+  "game/text.xml::architecture_text::948": {
+    "en": "Laboratory",
+    "ua": "Лабораторія",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::948": {
+    "en": "Laboratories",
+    "ua": "Лабораторії",
+    "ctx": "architecture plural of Laboratory"
+  },
+  "game/text.xml::architecture_text::949": {
+    "en": "Legislature",
+    "ua": "Парламент",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::949": {
+    "en": "Legislatures",
+    "ua": "Парламенти",
+    "ctx": "architecture plural of Legislature"
+  },
+  "game/text.xml::architecture_text::950": {
+    "en": "Little Shed",
+    "ua": "Сарайчик",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::950": {
+    "en": "Little Sheds",
+    "ua": "Сарайчики",
+    "ctx": "architecture plural of Little Shed"
+  },
+  "game/text.xml::architecture_text::951": {
+    "en": "Manse",
+    "ua": "Маєток",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::951": {
+    "en": "Manses",
+    "ua": "Маєтки",
+    "ctx": "architecture plural of Manse"
+  },
+  "game/text.xml::architecture_text::952": {
+    "en": "Marsh",
+    "ua": "Трясовина",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::952": {
+    "en": "Marshes",
+    "ua": "Трясовини",
+    "ctx": "architecture plural of Marsh"
+  },
+  "game/text.xml::architecture_text::953": {
+    "en": "Maw",
+    "ua": "Паща",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::953": {
+    "en": "Maws",
+    "ua": "Пащі",
+    "ctx": "architecture plural of Maw"
+  },
+  "game/text.xml::architecture_text::954": {
+    "en": "Maze",
+    "ua": "Лабіринт",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::954": {
+    "en": "Mazes",
+    "ua": "Лабіринти",
+    "ctx": "architecture plural of Maze"
+  },
+  "game/text.xml::architecture_text::955": {
+    "en": "Mine",
+    "ua": "Копальня",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::955": {
+    "en": "Mines",
+    "ua": "Копальні",
+    "ctx": "architecture plural of Mine"
+  },
+  "game/text.xml::architecture_text::956": {
+    "en": "Moat",
+    "ua": "Рів",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::956": {
+    "en": "Moats",
+    "ua": "Рови",
+    "ctx": "architecture plural of Moat"
+  },
+  "game/text.xml::architecture_text::957": {
+    "en": "Motel",
+    "ua": "Мотель",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::957": {
+    "en": "Motels",
+    "ua": "Мотелі",
+    "ctx": "architecture plural of Motel"
+  },
+  "game/text.xml::architecture_text::958": {
+    "en": "Mouth",
+    "ua": "Рот",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::958": {
+    "en": "Mouths",
+    "ua": "Роти",
+    "ctx": "architecture plural of Mouth"
+  },
+  "game/text.xml::architecture_text::959": {
+    "en": "Nook",
+    "ua": "Закуток",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::959": {
+    "en": "Nooks",
+    "ua": "Закутки",
+    "ctx": "architecture plural of Nook"
+  },
+  "game/text.xml::architecture_text::960": {
+    "en": "Orbit",
+    "ua": "Орбіта",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::960": {
+    "en": "Orbits",
+    "ua": "Орбіти",
+    "ctx": "architecture plural of Orbit"
+  },
+  "game/text.xml::architecture_text::961": {
+    "en": "Oubliette",
+    "ua": "Ублієт",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::961": {
+    "en": "Oubliettes",
+    "ua": "Ублієти",
+    "ctx": "architecture plural of Oubliette"
+  },
+  "game/text.xml::architecture_text::962": {
+    "en": "Passage",
+    "ua": "Прохід",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::962": {
+    "en": "Passages",
+    "ua": "Проходи",
+    "ctx": "architecture plural of Passage"
+  },
+  "game/text.xml::architecture_text::963": {
+    "en": "Pillar",
+    "ua": "Колона",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::963": {
+    "en": "Pillars",
+    "ua": "Колони",
+    "ctx": "architecture plural of Pillar"
+  },
+  "game/text.xml::architecture_text::964": {
+    "en": "Pit",
+    "ua": "Яма",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::964": {
+    "en": "Pits",
+    "ua": "Ями",
+    "ctx": "architecture plural of Pit"
+  },
+  "game/text.xml::architecture_text::965": {
+    "en": "Place",
+    "ua": "Місце",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::965": {
+    "en": "Places",
+    "ua": "Місця",
+    "ctx": "architecture plural of Place"
+  },
+  "game/text.xml::architecture_text::966": {
+    "en": "Portico",
+    "ua": "Портик",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::966": {
+    "en": "Porticos",
+    "ua": "Портики",
+    "ctx": "architecture plural of Portico"
+  },
+  "game/text.xml::architecture_text::967": {
+    "en": "Processing Plant",
+    "ua": "Переробний завод",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::967": {
+    "en": "Processing Plants",
+    "ua": "Переробні заводи",
+    "ctx": "architecture plural of Processing Plant"
+  },
+  "game/text.xml::architecture_text::968": {
+    "en": "Quadrangle",
+    "ua": "Чотирикутник",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::968": {
+    "en": "Quadrangles",
+    "ua": "Чотирикутники",
+    "ctx": "architecture plural of Quadrangle"
+  },
+  "game/text.xml::architecture_text::969": {
+    "en": "Redoubt",
+    "ua": "Редут",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::969": {
+    "en": "Redoubts",
+    "ua": "Редути",
+    "ctx": "architecture plural of Redoubt"
+  },
+  "game/text.xml::architecture_text::970": {
+    "en": "Reservoir",
+    "ua": "Резервуар",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::970": {
+    "en": "Reservoirs",
+    "ua": "Резервуари",
+    "ctx": "architecture plural of Reservoir"
+  },
+  "game/text.xml::architecture_text::971": {
+    "en": "Resting-place",
+    "ua": "Спочивальня",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::971": {
+    "en": "Resting-places",
+    "ua": "Спочивальні",
+    "ctx": "architecture plural of Resting-place"
+  },
+  "game/text.xml::architecture_text::972": {
+    "en": "Rhombus",
+    "ua": "Ромб",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::972": {
+    "en": "Rhombi",
+    "ua": "Ромби",
+    "ctx": "architecture plural of Rhombus"
+  },
+  "game/text.xml::architecture_text::973": {
+    "en": "River",
+    "ua": "Ріка",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::973": {
+    "en": "Rivers",
+    "ua": "Ріки",
+    "ctx": "architecture plural of River"
+  },
+  "game/text.xml::architecture_text::974": {
+    "en": "Room",
+    "ua": "Кімната",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::974": {
+    "en": "Rooms",
+    "ua": "Кімнати",
+    "ctx": "architecture plural of Room"
+  },
+  "game/text.xml::architecture_text::975": {
+    "en": "Root",
+    "ua": "Корінь",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::975": {
+    "en": "Roots",
+    "ua": "Корені",
+    "ctx": "architecture plural of Root"
+  },
+  "game/text.xml::architecture_text::976": {
+    "en": "Rotunda",
+    "ua": "Ротонда",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::976": {
+    "en": "Rotundas",
+    "ua": "Ротонди",
+    "ctx": "architecture plural of Rotunda"
+  },
+  "game/text.xml::architecture_text::977": {
+    "en": "Sanctum",
+    "ua": "Святилище",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::977": {
+    "en": "Sanctums",
+    "ua": "Святилища",
+    "ctx": "architecture plural of Sanctum"
+  },
+  "game/text.xml::architecture_text::978": {
+    "en": "Sewer",
+    "ua": "Каналізація",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::978": {
+    "en": "Sewers",
+    "ua": "Каналізації",
+    "ctx": "architecture plural of Sewer"
+  },
+  "game/text.xml::architecture_text::979": {
+    "en": "Shaft",
+    "ua": "Шахта",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::979": {
+    "en": "Shafts",
+    "ua": "Шахти",
+    "ctx": "architecture plural of Shaft"
+  },
+  "game/text.xml::architecture_text::980": {
+    "en": "Shore",
+    "ua": "Берег",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::980": {
+    "en": "Shores",
+    "ua": "Береги",
+    "ctx": "architecture plural of Shore"
+  },
+  "game/text.xml::architecture_text::981": {
+    "en": "Sitting Room",
+    "ua": "Вітальня",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::981": {
+    "en": "Sitting Room",
+    "ua": "Вітальні",
+    "ctx": "architecture plural of Sitting Room"
+  },
+  "game/text.xml::architecture_text::982": {
+    "en": "Sphere",
+    "ua": "Сфера",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::982": {
+    "en": "Spheres",
+    "ua": "Сфери",
+    "ctx": "architecture plural of Sphere"
+  },
+  "game/text.xml::architecture_text::983": {
+    "en": "Stack",
+    "ua": "Стіс",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::983": {
+    "en": "Stacks",
+    "ua": "Стоси",
+    "ctx": "architecture plural of Stack"
+  },
+  "game/text.xml::architecture_text::984": {
+    "en": "Stash",
+    "ua": "Сховок",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::984": {
+    "en": "Stashes",
+    "ua": "Сховки",
+    "ctx": "architecture plural of Stash"
+  },
+  "game/text.xml::architecture_text::985": {
+    "en": "Stockade",
+    "ua": "Частокіл",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::985": {
+    "en": "Stockades",
+    "ua": "Частоколи",
+    "ctx": "architecture plural of Stockade"
+  },
+  "game/text.xml::architecture_text::986": {
+    "en": "Swamp",
+    "ua": "Болото",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::986": {
+    "en": "Swamps",
+    "ua": "Болота",
+    "ctx": "architecture plural of Swamp"
+  },
+  "game/text.xml::architecture_text::987": {
+    "en": "Test Chamber",
+    "ua": "Випробувальна камера",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::987": {
+    "en": "Test Chambers",
+    "ua": "Випробувальні камери",
+    "ctx": "architecture plural of Test Chamber"
+  },
+  "game/text.xml::architecture_text::988": {
+    "en": "Theatre",
+    "ua": "Театр",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::988": {
+    "en": "Theatres",
+    "ua": "Театри",
+    "ctx": "architecture plural of Theatre"
+  },
+  "game/text.xml::architecture_text::989": {
+    "en": "Throne Room",
+    "ua": "Тронна зала",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::989": {
+    "en": "Throne Rooms",
+    "ua": "Тронні зали",
+    "ctx": "architecture plural of Throne Room"
+  },
+  "game/text.xml::architecture_text::990": {
+    "en": "Tomb",
+    "ua": "Гробниця",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::990": {
+    "en": "Tombs",
+    "ua": "Гробниці",
+    "ctx": "architecture plural of Tomb"
+  },
+  "game/text.xml::architecture_text::991": {
+    "en": "Tower",
+    "ua": "Вежа",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::991": {
+    "en": "Towers",
+    "ua": "Вежі",
+    "ctx": "architecture plural of Tower"
+  },
+  "game/text.xml::architecture_text::992": {
+    "en": "Trench",
+    "ua": "Траншея",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::992": {
+    "en": "Trenches",
+    "ua": "Траншеї",
+    "ctx": "architecture plural of Trench"
+  },
+  "game/text.xml::architecture_text::993": {
+    "en": "Triangle",
+    "ua": "Трикутник",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::993": {
+    "en": "Triangles",
+    "ua": "Трикутники",
+    "ctx": "architecture plural of Triangle"
+  },
+  "game/text.xml::architecture_text::994": {
+    "en": "Tube",
+    "ua": "Труба",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::994": {
+    "en": "Tubes",
+    "ua": "Труби",
+    "ctx": "architecture plural of Tube"
+  },
+  "game/text.xml::architecture_text::995": {
+    "en": "Valley",
+    "ua": "Долина",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::995": {
+    "en": "Valleys",
+    "ua": "Долини",
+    "ctx": "architecture plural of Valley"
+  },
+  "game/text.xml::architecture_text::996": {
+    "en": "Vessel",
+    "ua": "Судно",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::996": {
+    "en": "Vessels",
+    "ua": "Судна",
+    "ctx": "architecture plural of Vessel"
+  },
+  "game/text.xml::architecture_text::997": {
+    "en": "Vestibule",
+    "ua": "Вестибюль",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::997": {
+    "en": "Vestibules",
+    "ua": "Вестибюлі",
+    "ctx": "architecture plural of Vestibule"
+  },
+  "game/text.xml::architecture_text::998": {
+    "en": "Well",
+    "ua": "Криниця",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::998": {
+    "en": "Wells",
+    "ua": "Криниці",
+    "ctx": "architecture plural of Well"
+  },
+  "game/text.xml::architecture_text::999": {
+    "en": "Workshop",
+    "ua": "Майстерня",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::999": {
+    "en": "Workshops",
+    "ua": "Майстерні",
+    "ctx": "architecture plural of Workshop"
+  },
+  "game/text.xml::architecture_text::1000": {
+    "en": "Wormhole",
+    "ua": "Червоточина",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::1000": {
+    "en": "Wormholes",
+    "ua": "Червоточини",
+    "ctx": "architecture plural of Wormhole"
+  },
+  "game/text.xml::architecture_text::1001": {
+    "en": "Yurt",
+    "ua": "Юрта",
+    "ctx": "architecture singular"
+  },
+  "game/text.xml::architecture_plural::1001": {
+    "en": "Yurts",
+    "ua": "Юрти",
+    "ctx": "architecture plural of Yurt"
+  }
+}

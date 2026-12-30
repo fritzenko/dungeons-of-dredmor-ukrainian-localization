@@ -1,0 +1,892 @@
+{
+  "game/tutorial.xml::info_name::0": {
+    "en": "Movement",
+    "ua": "Пересування",
+    "ctx": "tutorial title"
+  },
+  "game/tutorial.xml::info_desc::0": {
+    "en": "Learn how to move your character around.",
+    "ua": "Навчіться пересувати свого персонажа.",
+    "ctx": "tutorial description"
+  },
+  "game/tutorial.xml::script::0::0": {
+    "en": "Welcome to Dungeons of Dredmor! We've got a lot to cover today, so let's get started.",
+    "ua": "Ласкаво просимо до Підземелля Дредмора! Сьогодні нам треба багато чого пройти, тож берімося до справи.",
+    "ctx": "tutorial 0 script"
+  },
+  "game/tutorial.xml::script::0::1": {
+    "en": "The object of Dungeons of Dredmor is not necessarily to beat the game. Beating the game is very, very, very, hard. Instead, go into the game seeing if you can do just a little bit better than you did last time. Eventually, you will win!",
+    "ua": "Мета Підземелля Дредмора — зовсім не обов'язково пройти гру. Пройти її дуже, дуже, дуже важко. Натомість заходьте з думкою, чи вдасться цього разу протриматися бодай трохи краще, ніж минулого. Зрештою ви переможете!",
+    "ctx": "tutorial 0 script"
+  },
+  "game/tutorial.xml::script::0::2": {
+    "en": "First, however, the Hero Certification Board requires us to explain to you how to play the game so that you can die appropriately at the hands of your enemies. First, let's learn how to move the hero.",
+    "ua": "Утім, спершу Атестаційна комісія героїв зобов'язує нас пояснити вам, як грати, щоб ви могли гідно загинути від рук своїх ворогів. Для початку навчімося рухати героя.",
+    "ctx": "tutorial 0 script"
+  },
+  "game/tutorial.xml::script::0::3": {
+    "en": "Moving in Dungeons of Dredmor is easy. The W, A, S, and D keys on the keyboard will move your hero up, left, down, and right respectively.",
+    "ua": "Пересуватися в Підземеллі Дредмора просто. Клавіші W, A, S та D на клавіатурі рухають вашого героя вгору, ліворуч, униз і праворуч відповідно.",
+    "ctx": "tutorial 0 script"
+  },
+  "game/tutorial.xml::script::0::4": {
+    "en": "Try walking over to the first lever and flipping it. To activate an object in Dungeons of Dredmor, simply click on it.",
+    "ua": "Спробуйте підійти до першого важеля та смикнути його. Щоб активувати об'єкт у Підземеллі Дредмора, просто клацніть по ньому.",
+    "ctx": "tutorial 0 script"
+  },
+  "game/tutorial.xml::script::0::6": {
+    "en": "Very good - the Dwarven Educational Grate has opened, and you may now proceed to the Very Small Watery Maze section of the tutorial.",
+    "ua": "Пречудово — Дворфська навчальна решітка відчинилася, і тепер ви можете перейти до секції «Дуже маленький водяний лабіринт» цього навчання.",
+    "ctx": "tutorial 0 script"
+  },
+  "game/tutorial.xml::script::0::7": {
+    "en": "If you don't want to use the keyboard, you can also click on the floor. Your hero will then move to the appropriate square.",
+    "ua": "Якщо не хочете користуватися клавіатурою, можна просто клацнути по підлозі — і ваш герой перейде на відповідну клітинку.",
+    "ctx": "tutorial 0 script"
+  },
+  "game/tutorial.xml::script::0::8": {
+    "en": "Try using the mouse to move your way through the watery maze below. Note that you can just click on an object, like the lever, to move directly to it.",
+    "ua": "Спробуйте провести героя мишею крізь водяний лабіринт унизу. Зауважте, що можна просто клацнути по об'єкту — наприклад, по важелю, — щоб підійти прямо до нього.",
+    "ctx": "tutorial 0 script"
+  },
+  "game/tutorial.xml::script::0::9": {
+    "en": "Well done! This completes the first tutorial.",
+    "ua": "Молодець! На цьому перше навчання завершено.",
+    "ctx": "tutorial 0 script"
+  },
+  "game/tutorial.xml::info_name::1": {
+    "en": "Combat",
+    "ua": "Бій",
+    "ctx": "tutorial title"
+  },
+  "game/tutorial.xml::info_desc::1": {
+    "en": "Beat the ever-lovin' poop out of a Diggle.",
+    "ua": "Вибийте з Діггла геть усі какашки.",
+    "ctx": "tutorial description"
+  },
+  "game/tutorial.xml::script::1::0": {
+    "en": "Every time you move or perform an action in Dungeons of Dredmor, you and the monsters alternate taking turns. You move, then they move, then you can move, et cetera.",
+    "ua": "Щоразу, коли ви рухаєтеся або виконуєте дію в Підземеллі Дредмора, ви з монстрами ходите по черзі. Спершу ходите ви, потім вони, потім знову ви і так далі.",
+    "ctx": "tutorial 1 script"
+  },
+  "game/tutorial.xml::script::1::1": {
+    "en": "To demonstrate this principle, let's kill something. This little fellow here is the Tutorial Diggle, one of many Diggles that you will encounter. Let's kill it, quick.",
+    "ua": "Щоб проілюструвати цей принцип, нумо когось уб'ємо. Ось цей малий — Навчальний Діггл, один із безлічі Дігглів, яких ви ще зустрінете. Швиденько прикінчімо його.",
+    "ctx": "tutorial 1 script"
+  },
+  "game/tutorial.xml::script::1::2": {
+    "en": "To attack a monster, simply move next to it - either with the WASD buttons, or with the mouse - and click on him to attack.",
+    "ua": "Щоб атакувати монстра, просто підійдіть до нього впритул — клавішами WASD або мишею — і клацніть по ньому.",
+    "ctx": "tutorial 1 script"
+  },
+  "game/tutorial.xml::script::1::3": {
+    "en": "Well, you sure beat him into a bloody pulp. Congratulations!",
+    "ua": "Оце ви його добряче розквасили в криваву кашу! Вітаємо!",
+    "ctx": "tutorial 1 script"
+  },
+  "game/tutorial.xml::info_name::2": {
+    "en": "Combat Skills",
+    "ua": "Бойові навички",
+    "ctx": "tutorial title"
+  },
+  "game/tutorial.xml::info_desc::2": {
+    "en": "Learn to solve the Riddle of Steel with our easy home-study course.",
+    "ua": "Навчіться розгадувати Загадку Сталі за нашим легким курсом домашнього навчання.",
+    "ctx": "tutorial description"
+  },
+  "game/tutorial.xml::script::2::0": {
+    "en": "No man ever became a great warrior by merely clicking on his enemy. You must apply combat skills and magic if you wish to survive the dungeon.",
+    "ua": "Ще жоден воїн не став великим, лише клацаючи по ворогах. Якщо хочете вижити в підземеллі, доведеться застосовувати бойові навички та магію.",
+    "ctx": "tutorial 2 script"
+  },
+  "game/tutorial.xml::script::2::1": {
+    "en": "This level contains four mighty Diggle Warriors. Look at them thirsting for your blood. If you simply charge in and try clicking on them, you'll get slaughtered!",
+    "ua": "На цьому рівні чекають четверо могутніх Дігглів-воїнів. Погляньте, як вони прагнуть вашої крові. Якщо просто кинетеся вперед і почнете по них клацати — вас посічуть на капусту!",
+    "ctx": "tutorial 2 script"
+  },
+  "game/tutorial.xml::script::2::2": {
+    "en": "Fortunately, there is an easier way. In your skill belt, on the right hand side of the screen, you have access to a skill. The skills you can access depend on your initial career choices that you make at the start of the game.",
+    "ua": "На щастя, є простіший шлях. На поясі навичок праворуч на екрані у вас є доступна навичка. Набір ваших навичок залежить від обраної спеціалізації на початку гри.",
+    "ctx": "tutorial 2 script"
+  },
+  "game/tutorial.xml::script::2::3": {
+    "en": "In this case, you are a mighty Axe wielder, and as such have access to the mighty Norwegian Axenado. Click on the Axenado icon to equip it.",
+    "ua": "У цьому випадку ви — могутній майстер сокири, тож володієте грізним Норвезьким Сокиронадо. Клацніть на іконку Сокиронадо, щоб обрати його.",
+    "ctx": "tutorial 2 script"
+  },
+  "game/tutorial.xml::script::2::5": {
+    "en": "Excellent. Now, we can kill some Diggles.",
+    "ua": "Чудово. Тепер можна перебити трохи Дігглів.",
+    "ctx": "tutorial 2 script"
+  },
+  "game/tutorial.xml::script::2::6": {
+    "en": "Notice how the Axenado icon now appears in the small gold box at the bottom of the screen. This means that it is active, and can be executed by RIGHT-clicking on a square with your mouse.",
+    "ua": "Зверніть увагу: іконка Сокиронадо з'явилася в маленькій золотій рамці внизу екрана. Це означає, що навичка активна і її можна застосувати, клацнувши ПРАВОЮ кнопкою миші по клітинці.",
+    "ctx": "tutorial 2 script"
+  },
+  "game/tutorial.xml::script::2::7": {
+    "en": "Move up to the Diggle. Hold down RIGHT-click to see the squares that you can target. Release RIGHT-click to fire the Axenado. Now go kill that Diggle.",
+    "ua": "Підійдіть до Діггла. Затисніть ПРАВУ кнопку миші, щоб побачити клітинки, у які можна поцілити. Відпустіть ПРАВУ кнопку миші, щоб запустити Сокиронадо. А тепер ідіть і прикінчіть того Діггла.",
+    "ctx": "tutorial 2 script"
+  },
+  "game/tutorial.xml::script::2::8": {
+    "en": "You do your Viking ancestors proud! Notice that some numbers have now appeared on top of the skill, and how it appears to be disabled. This is because your skill has a cooldown period, and you must wait before you can use it again.",
+    "ua": "Ваші предки-вікінги пишалися б вами! Помітьте, що поверх іконки навички з'явилися цифри, а сама вона стала неактивною. Це тому, що навичка перезаряджається, і доведеться зачекати, перш ніж застосувати її знову.",
+    "ctx": "tutorial 2 script"
+  },
+  "game/tutorial.xml::script::2::10": {
+    "en": "We've opened up a chamber to the Diggle Nests. You can hit SPACE to pass your turn, and they will advance on your position. Wait for them to have you surrounded, then attack with your Norwegian Axenado!",
+    "ua": "Ми відчинили прохід до залу з Гніздами Дігглів. Можете натискати SPACE, щоб пропускати хід, поки вони наближаються до вас. Дочекайтеся, доки вони вас оточать, а тоді вдарте Норвезьким Сокиронадо!",
+    "ctx": "tutorial 2 script"
+  },
+  "game/tutorial.xml::script::2::14": {
+    "en": "This completes the Combat ability section of the tutorial. Combat abilities do different things - try them and find out!",
+    "ua": "На цьому завершується розділ навчання про бойові здібності. Вони бувають дуже різними — експериментуйте й дізнавайтеся самі!",
+    "ctx": "tutorial 2 script"
+  },
+  "game/tutorial.xml::info_name::3": {
+    "en": "Food",
+    "ua": "Їжа",
+    "ctx": "tutorial title"
+  },
+  "game/tutorial.xml::info_desc::3": {
+    "en": "Food, the wonder food!",
+    "ua": "Їжа — просто диво-їжа!",
+    "ctx": "tutorial description"
+  },
+  "game/tutorial.xml::script::3::0": {
+    "en": "Let's start by killing a Diggle. You should be old hat at this by now.",
+    "ua": "Почнімо з убивства Діггла. Для вас це вже має бути звична справа.",
+    "ctx": "tutorial 3 script"
+  },
+  "game/tutorial.xml::script::3::2": {
+    "en": "Look how well you're doing at killing Diggles! There's blood everywhere, bless your little heart.",
+    "ua": "Гляньте, як вправно у вас виходить убивати Дігглів! Крові по коліна — золотко ти наше.",
+    "ctx": "tutorial 3 script"
+  },
+  "game/tutorial.xml::script::3::3": {
+    "en": "You may have noticed at this point that your health is low. Health is represented by the RED bar at the bottom of the screen. If your health falls to zero, you will die. This ends the current game.",
+    "ua": "Мабуть, ви вже помітили, що ваше здоров'я на межі. Його показує ЧЕРВОНА шкала внизу екрана. Якщо здоров'я впаде до нуля, ви помрете, і поточна гра завершиться.",
+    "ctx": "tutorial 3 script"
+  },
+  "game/tutorial.xml::script::3::4": {
+    "en": "You can regain health in a few ways. First, you can simply wait, either by moving around the dungeon or by hitting SPACE. This waits a turn. Your hero will regain health slowly on his own.",
+    "ua": "Відновити здоров'я можна кількома способами. По-перше, можна просто зачекати — ходячи підземеллям або натискаючи SPACE, щоб пропустити хід. Так ваш герой потроху відновлюватиме сили самотужки.",
+    "ctx": "tutorial 3 script"
+  },
+  "game/tutorial.xml::script::3::5": {
+    "en": "If your hero eats food, he will regain health more quickly - one point of health every turn. We've left some in the dungeon for you - go pick it up and eat it.",
+    "ua": "Якщо герой поїсть, здоров'я відновлюватиметься швидше — по одній одиниці за кожен хід. Ми залишили для вас трохи харчів у підземеллі — підберіть їх і перекусіть.",
+    "ctx": "tutorial 3 script"
+  },
+  "game/tutorial.xml::script::3::6": {
+    "en": "To eat food, pick it up and drop it in your belt. Then press RIGHT-CLICK to eat.",
+    "ua": "Щоб з'їсти їжу, підберіть її та покладіть на пояс, а потім натисніть ПРАВУ КНОПКУ МИШІ.",
+    "ctx": "tutorial 3 script"
+  },
+  "game/tutorial.xml::script::3::8": {
+    "en": "Now go kill the other Diggle.",
+    "ua": "А тепер ідіть і прикінчіть іншого Діггла.",
+    "ctx": "tutorial 3 script"
+  },
+  "game/tutorial.xml::info_name::4": {
+    "en": "Item Use",
+    "ua": "Використання предметів",
+    "ctx": "tutorial title"
+  },
+  "game/tutorial.xml::info_desc::4": {
+    "en": "Let's drop some acid together!",
+    "ua": "Нумо разом закинемося кислотою!",
+    "ctx": "tutorial description"
+  },
+  "game/tutorial.xml::script::4::0": {
+    "en": "One of the fun things about Dungeons of Dredmor is that you never know what items will do. You are encouraged to learn by experimentation, death, and starting a new game.",
+    "ua": "Одна з принад Підземелля Дредмора в тому, що ніколи не знаєш наперед, як спрацює предмет. Ми щиро заохочуємо вчитися методом експериментів, смертей і початку нової гри.",
+    "ctx": "tutorial 4 script"
+  },
+  "game/tutorial.xml::script::4::1": {
+    "en": "Press i to open your inventory, or click on the inventory button.",
+    "ua": "Натисніть i, щоб відкрити інвентар, або клацніть по кнопці інвентарю.",
+    "ctx": "tutorial 4 script"
+  },
+  "game/tutorial.xml::script::4::2": {
+    "en": "This is your backpack. You can store items in it. Clicking the inventory button again, or pressing i, will close it. You can also close it by hitting the little gold X.",
+    "ua": "Це ваш рюкзак. Тут можна зберігати предмети. Повторне натискання кнопки інвентарю або клавіші i закриє його. Також його можна закрити, клацнувши по маленькому золотому X.",
+    "ctx": "tutorial 4 script"
+  },
+  "game/tutorial.xml::script::4::3": {
+    "en": "You can also drag the backpack around by clicking the top of it and dragging it to where you want to move it.",
+    "ua": "Ви також можете пересувати вікно рюкзака, затиснувши його верхню частину та перетягнувши туди, куди зручно.",
+    "ctx": "tutorial 4 script"
+  },
+  "game/tutorial.xml::script::4::4": {
+    "en": "Try picking up that potion of Aqua Regia and putting it in your inventory.",
+    "ua": "Спробуйте підібрати оте зілля Царської води та покласти його до інвентарю.",
+    "ctx": "tutorial 4 script"
+  },
+  "game/tutorial.xml::script::4::5": {
+    "en": "Now try right-clicking on the potion to drink it.",
+    "ua": "Тепер спробуйте клацнути правою кнопкою миші по зіллю, щоб випити його.",
+    "ctx": "tutorial 4 script"
+  },
+  "game/tutorial.xml::script::4::6": {
+    "en": "The acid burns through your body, propelling you from this world and onto the next tutorial.",
+    "ua": "Кислота пропалює ваше тіло наскрізь, переносячи вас із цього світу просто до наступного навчання.",
+    "ctx": "tutorial 4 script"
+  },
+  "game/tutorial.xml::info_name::5": {
+    "en": "Equipment Maintenance",
+    "ua": "Догляд за спорядженням",
+    "ctx": "tutorial title"
+  },
+  "game/tutorial.xml::info_desc::5": {
+    "en": "Do not wear boots on your head. After all, where would you put the traffic cone?",
+    "ua": "Не надягайте чоботи на голову. Зрештою, куди ж тоді подіти дорожній конус?",
+    "ctx": "tutorial description"
+  },
+  "game/tutorial.xml::script::5::0": {
+    "en": "While journeying through the dungeon, you may encounter a variety of weapons and armour. Many of these weapons and armour are better than what you start off with, and a key to success is upgrading your equipment whenever possible.",
+    "ua": "Мандруючи підземеллям, ви натраплятимете на найрізноманітнішу зброю та броню. Чимало з цих знахідок кращі за ваше початкове спорядження, тож запорука успіху — оновлювати екіпірування за першої ж нагоди.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::1": {
+    "en": "Next to you is a mace. Pick that up.",
+    "ua": "Поруч із вами лежить булава. Підберіть її.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::2": {
+    "en": "Now that you have a mace, we need to put it into your equipment. You can open up the character panel by pressing C or by clicking the Character button on the bottom of the screen with your mouse.",
+    "ua": "Тепер, коли булава у вас, її треба спорядити. Відкрити панель персонажа можна клавішею C або клацнувши мишею по кнопці «Персонаж» унизу екрана.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::3": {
+    "en": "This is the character panel, where you can see your character's attributes and can also equip weapons and armour. You can equip weapons and armour by depositing them in the appropriate slot.",
+    "ua": "Це панель персонажа: тут відображаються характеристики героя, а також можна одягати зброю й броню. Щоб спорядити предмет, просто перетягніть його у відповідний слот.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::4": {
+    "en": "On the bottom of the panel, you can see your statistics. You have two types of statistics: primary attributes and secondary attributes.",
+    "ua": "У нижній частині панелі показано ваші показники. Вони поділяються на два типи: основні та вторинні характеристики.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::5": {
+    "en": "Primary attributes - burliness, sagacity, caddishness, nimbleness, stubbornness and savvy - do not directly affect your performance. They are, however, used to calculate your secondary statistics. For instance, your counterattack percentage is calculated from your Nimbleness and your Caddishness.",
+    "ua": "Основні характеристики — Кремезність, Мудрість, Зухвалість, Спритність, Впертість і Кмітливість — не впливають на бій безпосередньо. Проте саме з них обчислюються ваші вторинні показники. Наприклад, відсоток контратаки розраховується на основі Спритності та Зухвалості.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::6": {
+    "en": "Your secondary attributes include... all sorts of stuff. Run the mouse cursor over any attribute to see what it does.",
+    "ua": "До вторинних характеристик належить... усяка всячина. Наведіть курсор миші на будь-яку характеристику, щоб дізнатися, за що вона відповідає.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::7": {
+    "en": "That said, you don't really need to know what everything does. Simply understand that higher numbers in the panel are better numbers. You want things to go up, not down.",
+    "ua": "Та якщо чесно, вам не обов'язково знати, що саме робить кожна з них. Достатньо пам'ятати: чим більші числа на панелі, тим краще. Вам треба, щоб вони росли, а не падали.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::8": {
+    "en": "Now, equip that mace by depositing it in an appropriate slot.",
+    "ua": "А тепер спорядіть ту булаву, перетягнувши її у відповідний слот.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::9": {
+    "en": "Remove the iron mace from your equipment. It has served its purpose.",
+    "ua": "Зніміть залізну булаву зі спорядження. Вона вже виконала свою роль.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::11": {
+    "en": "When we created this character for you, we chose swords and axes. Go see if you can find something more appropriate.",
+    "ua": "Коли ми створювали для вас цього персонажа, то обрали мечі та сокири. Пошукайте щось більш підходяще.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::12": {
+    "en": "Excellent! Now equip the wooden sword.",
+    "ua": "Чудово! Тепер спорядіть дерев'яний меч.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::14": {
+    "en": "Now you just need some armour. Go find something appropriate.",
+    "ua": "Тепер вам бракує лише броні. Підіть знайдіть щось пристойне.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::15": {
+    "en": "This is a traffic cone. It's a very poor helmet, but we spent all our money for this tutorial on that Iron Mace you can't use... so it will have to do. Equip it on your head.",
+    "ua": "Це дорожній конус. Шолом із нього нікудишній, але весь бюджет цього навчання ми спустили на ту Залізну булаву, якою ви не можете користуватися... тож згодиться і це. Надягніть його на голову.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::17": {
+    "en": "You're ready to go. Now go kill that monster.",
+    "ua": "Усе готово. Тепер ідіть і прикінчіть того монстра.",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::script::5::18": {
+    "en": "Another Diggle dead, another Tutorial complete. You're making short work of these - well done!",
+    "ua": "Ще один мертвий Діггл — ще одне завершене навчання. Ви розправляєтеся з ними на раз-два — так тримати!",
+    "ctx": "tutorial 5 script"
+  },
+  "game/tutorial.xml::info_name::6": {
+    "en": "Crossbows",
+    "ua": "Арбалети",
+    "ctx": "tutorial title"
+  },
+  "game/tutorial.xml::info_desc::6": {
+    "en": "Shoot yourself in the foot.",
+    "ua": "Вистріліть собі в ногу.",
+    "ctx": "tutorial description"
+  },
+  "game/tutorial.xml::script::6::0": {
+    "en": "You know what's fun? Killing Diggles. Unfortunately, they're getting craftier. This one has surrounded himself with a body of water, and only one of you is leaving this tutorial alive.",
+    "ua": "Знаєте, що весело? Убивати Дігглів. На жаль, вони стають дедалі хитрішими. Цей от відгородився водоймою, а живим із цього навчання вийде лише хтось один із вас.",
+    "ctx": "tutorial 6 script"
+  },
+  "game/tutorial.xml::script::6::1": {
+    "en": "Crossbows can be used to shoot monsters from a long ways away. You need two things to use a crossbow: a crossbow, and some bolts. First let's look around for some bolts.",
+    "ua": "Арбалети дозволяють відстрілювати монстрів із далекої відстані. Для стрільби з арбалета потрібні дві речі: власне арбалет і болти. Спершу пошукаймо трохи болтів.",
+    "ctx": "tutorial 6 script"
+  },
+  "game/tutorial.xml::script::6::3": {
+    "en": "Now that we have some bolts, we need to find a crossbow.",
+    "ua": "Болти вже є — тепер треба знайти арбалет.",
+    "ctx": "tutorial 6 script"
+  },
+  "game/tutorial.xml::script::6::4": {
+    "en": "Excellent. Now open your character panel by pressing C, or by clicking on the Character button. Let's put this crossbow somewhere.",
+    "ua": "Чудово. Тепер відкрийте панель персонажа клавішею C або клацнувши по кнопці «Персонаж». Треба кудись прилаштувати цей арбалет.",
+    "ctx": "tutorial 6 script"
+  },
+  "game/tutorial.xml::script::6::5": {
+    "en": "The character panel has a slot for crossbows. Pick up the crossbow from your inventory by clicking in it, then place the crossbow in your inventory by placing it in the equipment slot.",
+    "ua": "На панелі персонажа є слот для арбалета. Візьміть арбалет з інвентарю, клацнувши по ньому, а потім вставте його у відповідний слот спорядження.",
+    "ctx": "tutorial 6 script"
+  },
+  "game/tutorial.xml::script::6::6": {
+    "en": "To fire bolts, RIGHT-click the bolts to equip them. The bolts will appear in the gold square at the bottom of the screen to indicate that they are the active item.",
+    "ua": "Щоб стріляти болтами, клацніть по них ПРАВОЮ кнопкою миші, щоб обрати. Вони з'являться в золотому квадраті внизу екрана — це означає, що саме цей предмет зараз активний.",
+    "ctx": "tutorial 6 script"
+  },
+  "game/tutorial.xml::script::6::7": {
+    "en": "You can now shoot bolts at the Diggle by targeting it with the mouse and pressing RIGHT-click.",
+    "ua": "Тепер ви можете випустити болт у Діггла, навівши на нього курсор миші та натиснувши ПРАВУ кнопку миші.",
+    "ctx": "tutorial 6 script"
+  },
+  "game/tutorial.xml::info_name::7": {
+    "en": "Thrown Weapons",
+    "ua": "Метальна зброя",
+    "ctx": "tutorial title"
+  },
+  "game/tutorial.xml::info_desc::7": {
+    "en": "Bombs! Who doesn't love bombs? You love bombs. They love you too.",
+    "ua": "Бомби! Хто ж не любить бомби? Ви любите бомби. А вони люблять вас.",
+    "ctx": "tutorial description"
+  },
+  "game/tutorial.xml::script::7::0": {
+    "en": "This Diggle has surrounded himself with a charming moat of lava, and we left our crossbow in the previous tutorial. Fortunately, we have explosives.",
+    "ua": "Цей Діггл оточив себе чарівним ровом із лави, а свій арбалет ми забули в попередньому навчанні. На щастя, у нас є вибухівка.",
+    "ctx": "tutorial 7 script"
+  },
+  "game/tutorial.xml::script::7::1": {
+    "en": "Find the pile of bombs and put them in your belt.",
+    "ua": "Знайдіть купу бомб і покладіть їх на пояс.",
+    "ctx": "tutorial 7 script"
+  },
+  "game/tutorial.xml::script::7::2": {
+    "en": "Thrown weaponry - bombs, softballs, boomerangs, shuriken, and so forth - operate in the same way as crossbow bolts do. The main difference is that you don't need a crossbow to use them.",
+    "ua": "Метальна зброя — бомби, софтбольні м'ячі, бумеранги, сюрікени тощо — працює так само, як арбалетні болти. Головна відмінність у тому, що арбалет для неї не потрібен.",
+    "ctx": "tutorial 7 script"
+  },
+  "game/tutorial.xml::script::7::3": {
+    "en": "Equip the makeshift bombs by RIGHT-clicking on them in your belt.",
+    "ua": "Оберіть саморобні бомби, клацнувши по них на поясі ПРАВОЮ кнопкою миші.",
+    "ctx": "tutorial 7 script"
+  },
+  "game/tutorial.xml::script::7::4": {
+    "en": "You can tell that the bomb has been activated by looking at the gold box at the bottom of your screen that represents the currently active item. Now right click on the Diggle to blow it to kingdom come.",
+    "ua": "Про те, що бомба активована, підкаже золота рамка внизу екрана, де показано поточний активний предмет. Тепер клацніть правою кнопкою миші по Дігглу, щоб рознести його на друзки.",
+    "ctx": "tutorial 7 script"
+  },
+  "game/tutorial.xml::info_name::8": {
+    "en": "Resistances",
+    "ua": "Опори",
+    "ctx": "tutorial title"
+  },
+  "game/tutorial.xml::info_desc::8": {
+    "en": "Resistance is futile!",
+    "ua": "Опір марний!",
+    "ctx": "tutorial description"
+  },
+  "game/tutorial.xml::script::8::0": {
+    "en": "The room next to yours contains a Thermoblobby, who will do his best to kill you with his fiery, gooey attacks. Before you go in there and deliver a Heroic Beatdown, you need to find protection.",
+    "ua": "У сусідній кімнаті сидить Термоблоббі, який з усіх сил намагатиметься прикінчити вас своїми вогняно-слизькими атаками. Перш ніж увірватися туди й влаштувати Героїчну Прочуханку, вам знадобиться захист.",
+    "ctx": "tutorial 8 script"
+  },
+  "game/tutorial.xml::script::8::1": {
+    "en": "Open the equipment panel by clicking on the Character button, or by pressing C.",
+    "ua": "Відкрийте панель спорядження, клацнувши по кнопці «Персонаж» або натиснувши C.",
+    "ctx": "tutorial 8 script"
+  },
+  "game/tutorial.xml::script::8::2": {
+    "en": "Various types of monsters and spells do various types of damages. You can find magical equipment and skills that will help you resist these effects. Not surprisingly, these are called resistances.",
+    "ua": "Різні монстри та закляття завдають різних видів шкоди. Ви можете знайти магічне спорядження й навички, які допомагають протистояти цим ефектам. Не дивно, що вони називаються опорами.",
+    "ctx": "tutorial 8 script"
+  },
+  "game/tutorial.xml::script::8::4": {
+    "en": "Go pick up the Ring of Ash.",
+    "ua": "Підіть і підберіть Перстень Попелу.",
+    "ctx": "tutorial 8 script"
+  },
+  "game/tutorial.xml::script::8::5": {
+    "en": "You will see two slots for rings on the left hand side of the character panel. Equip the Ring of Ash in your equipment screen.",
+    "ua": "Ліворуч на панелі персонажа ви побачите два слоти для перснів. Спорядіть Перстень Попелу на екрані спорядження.",
+    "ctx": "tutorial 8 script"
+  },
+  "game/tutorial.xml::script::8::6": {
+    "en": "You can see that a small fiery circle has appeared in the Resistances panel of the character sheet. Equipping the ring has given you two points of Conflagratory resistance. This means that you can absorb two points of Conflagratory damage before it starts to affect you.",
+    "ua": "Бачите, на панелі опорів у картці персонажа з'явилося маленьке вогняне кружальце? Одягнувши перстень, ви отримали 2 одиниці опору вогняній шкоді. Це означає, що ви поглинаєте дві одиниці вогняної шкоди, перш ніж вона почне завдавати вам болю.",
+    "ctx": "tutorial 8 script"
+  },
+  "game/tutorial.xml::script::8::7": {
+    "en": "For instance, suppose a monster hits you for two crushing, and two conflagratory damage. With the Ring of Ash equipped, you would only receive the two points of crushing damage. That's a 50 percent savings!",
+    "ua": "Наприклад, припустімо, монстр ударив вас на 2 одиниці дробильної та 2 одиниці вогняної шкоди. Із надітим Перснем Попелу ви отримаєте лише 2 одиниці дробильної шкоди. Цілих 50 відсотків економії!",
+    "ctx": "tutorial 8 script"
+  },
+  "game/tutorial.xml::script::8::9": {
+    "en": "Go kill that Thermoblobby! Show it who's boss.",
+    "ua": "А тепер прикінчіть того Термоблоббі! Покажіть йому, хто тут головний.",
+    "ctx": "tutorial 8 script"
+  },
+  "game/tutorial.xml::script::8::10": {
+    "en": "It is important to understand that normal armour only protects you against crushing, slashing, and blasting damage. Most monsters do one of these three types of damage, but they may have additional special damages on top of that.",
+    "ua": "Важливо розуміти, що звичайна броня захищає лише від дробильної, рубальної та вибухової шкоди. Більшість монстрів завдають один із цих трьох видів шкоди, проте зверху вони можуть додавати ще й особливі типи шкоди.",
+    "ctx": "tutorial 8 script"
+  },
+  "game/tutorial.xml::script::8::11": {
+    "en": "Managing your resistances - specifically, getting as much of it as you can - is essential to surviving the Dungeon.",
+    "ua": "Управління опорами — а точніше, накопичення їх якомога більше — критично важливе для виживання в Підземеллі.",
+    "ctx": "tutorial 8 script"
+  },
+  "game/tutorial.xml::info_name::9": {
+    "en": "Potions",
+    "ua": "Зілля",
+    "ctx": "tutorial title"
+  },
+  "game/tutorial.xml::info_desc::9": {
+    "en": "Tasty beverages, brewed in unclean wizarding stills.",
+    "ua": "Смачні напої, зварені в брудних чаклунських перегінних кубах.",
+    "ctx": "tutorial description"
+  },
+  "game/tutorial.xml::script::9::0": {
+    "en": "Ah, potions. Magic liquids, sorcerous fluids, wizard juices, whatever you want to call them, they're powerful items that you can find in the Dungeons of Dredmor and store in your belt or inventory in case of emergency.",
+    "ua": "Ах, зілля. Магічні рідини, чарівні настої, чаклунські соки — називайте як заманеться, але це могутні предмети, які можна знайти в Підземеллі Дредмора та тримати на поясі або в інвентарі про всяк пожежний.",
+    "ctx": "tutorial 9 script"
+  },
+  "game/tutorial.xml::script::9::2": {
+    "en": "Various potions do different things. You may already have encountered Aqua Regia in a previous tutorial, but most potions are more useful than that. Let's start by finding the Potion of Invisibility.",
+    "ua": "Різні зілля діють по-різному. У попередньому навчанні ви вже могли натрапити на Царську воду, але більшість зілль усе ж корисніші за неї. Почнімо з пошуків Зілля невидимості.",
+    "ctx": "tutorial 9 script"
+  },
+  "game/tutorial.xml::script::9::3": {
+    "en": "The Potion of Invisibility makes you invisible. Place it in your belt, and RIGHT-click to drink it.",
+    "ua": "Зілля невидимості робить вас невидимим. Покладіть його на пояс і клацніть ПРАВОЮ кнопкою миші, щоб випити.",
+    "ctx": "tutorial 9 script"
+  },
+  "game/tutorial.xml::script::9::4": {
+    "en": "Excellent! You will notice that an icon has appeared in the left hand corner of the screen. This is an example of a Buff - an active ability that makes you stronger or weaker. In this case, it makes you invisible.",
+    "ua": "Чудово! Зверніть увагу, що в лівому кутку екрана з'явилася іконка. Це приклад бафа — активного ефекту, який робить вас сильнішим або слабшим. У цьому випадку він робить вас невидимим.",
+    "ctx": "tutorial 9 script"
+  },
+  "game/tutorial.xml::script::9::5": {
+    "en": "Note that there is a timer in one corner of the icon. When the timer goes to zero, the effect of the potion wears off. In this case, you will return to visibility.",
+    "ua": "Помітьте таймер у куточку іконки. Щойно він добіжить нуля, дія зілля закінчиться. У цьому випадку ви знову станете видимим.",
+    "ctx": "tutorial 9 script"
+  },
+  "game/tutorial.xml::script::9::7": {
+    "en": "Proceed to the second room and kill the Diggle.",
+    "ua": "Переходьте до другої кімнати й прикінчіть Діггла.",
+    "ctx": "tutorial 9 script"
+  },
+  "game/tutorial.xml::script::9::9": {
+    "en": "As you may have noticed, invisibility also wears off when you hit a monster. Proceed to the northern chamber, where you will find a second potion.",
+    "ua": "Як ви, мабуть, помітили, невидимість також зникає, коли ви вдаряєте монстра. Пройдіть до північної зали — там на вас чекає друге зілля.",
+    "ctx": "tutorial 9 script"
+  },
+  "game/tutorial.xml::script::9::10": {
+    "en": "The Voltaic potion imbues your body with electrical energy, granting you resistance to voltaic attacks and shocking your foes with Deadly Lightning. RIGHT-click it to drink.",
+    "ua": "Електричне зілля насичує ваше тіло електричною енергією, даруючи опір електричним атакам і вражаючи ворогів Смертоносною Блискавкою. Клацніть ПРАВОЮ кнопкою миші, щоб випити.",
+    "ctx": "tutorial 9 script"
+  },
+  "game/tutorial.xml::script::9::12": {
+    "en": "Excellent. Prooced to the third room, and kill the Electroblobby.",
+    "ua": "Чудово. Переходьте до третьої кімнати й прикінчіть Електроблоббі.",
+    "ctx": "tutorial 9 script"
+  },
+  "game/tutorial.xml::script::9::14": {
+    "en": "You're looking pretty beat up after those battles, hero. Why not enjoy a delicious potion of healing?",
+    "ua": "Після цих боїв ви маєте досить побитий вигляд, герою. Чом би не поласувати смачним зіллям зцілення?",
+    "ctx": "tutorial 9 script"
+  },
+  "game/tutorial.xml::info_name::10": {
+    "en": "Magic",
+    "ua": "Магія",
+    "ctx": "tutorial title"
+  },
+  "game/tutorial.xml::info_desc::10": {
+    "en": "If you're the Sorceror of Light, why are you casting magic missile?",
+    "ua": "Якщо ви Чарівник Світла, навіщо чаклуєте магічну стрілу?",
+    "ctx": "tutorial description"
+  },
+  "game/tutorial.xml::script::10::0": {
+    "en": "Some heroes choose to fight with steel - or, when times are tough, weapons of wood and occasionally spaghetti. Others have chosen the cerebral, sagely art of magic - and this is the subject of today's tutorial.",
+    "ua": "Одні герої обирають бій на сталі — або, у скрутні часи, дерев'яну зброю й інколи навіть спагеті. Інші ж присвячують себе інтелектуальному, мудрому мистецтву магії — саме йому й присвячене сьогоднішнє навчання.",
+    "ctx": "tutorial 10 script"
+  },
+  "game/tutorial.xml::script::10::1": {
+    "en": "Magic spells are used in the same way as you use combat skills. Magic can summon pets, transport you in and out of danger, and generally make your life better.",
+    "ua": "Магічні закляття застосовуються так само, як і бойові навички. Магія здатна прикликати супутників, переносити вас у небезпеку й геть із неї та загалом робити ваше життя кращим.",
+    "ctx": "tutorial 10 script"
+  },
+  "game/tutorial.xml::script::10::2": {
+    "en": "For instance, consider the giant moat blocking your progress. By using Xeuclid's Translation, you can move to the other side of the moat.",
+    "ua": "Ось, наприклад, погляньте на величезний рів, що перепиняє вам шлях. За допомогою Перенесення Ксевкліда ви зможете перебратися на інший бік.",
+    "ctx": "tutorial 10 script"
+  },
+  "game/tutorial.xml::script::10::3": {
+    "en": "First, equip the spell by clicking on it in your skill belt.",
+    "ua": "Спершу оберіть закляття, клацнувши по ньому на поясі навичок.",
+    "ctx": "tutorial 10 script"
+  },
+  "game/tutorial.xml::script::10::4": {
+    "en": "Now RIGHT-click on the other side of the moat to teleport, and pull the lever to continue the tutorial.",
+    "ua": "Тепер клацніть ПРАВОЮ кнопкою миші по іншому боці рову, щоб телепортуватися, і смикайте важіль, аби продовжити навчання.",
+    "ctx": "tutorial 10 script"
+  },
+  "game/tutorial.xml::script::10::6": {
+    "en": "Spells consume mana. The amount of mana consumed is highlighted on the blue Mana bar at the bottom of the screen.",
+    "ua": "Закляття витрачають ману. Кількість витраченої мани підсвічується на синій шкалі мани внизу екрана.",
+    "ctx": "tutorial 10 script"
+  },
+  "game/tutorial.xml::script::10::7": {
+    "en": "To regain mana, you can either wait by hitting SPACE, or you can drink booze. Go find the Sewer Brew, then place it in your belt and RIGHT-click to drink it.",
+    "ua": "Щоб відновити ману, можна або зачекати, натискаючи SPACE, або хильнути спиртного. Знайдіть «Sewer Brew» (каналізаційне вариво), покладіть його на пояс і клацніть ПРАВОЮ кнопкою миші, щоб випити.",
+    "ctx": "tutorial 10 script"
+  },
+  "game/tutorial.xml::script::10::8": {
+    "en": "Sewer Brew is not a high-quality form of alcohol. However, every turn that you still have booze in your system, you will regain mana at a faster rate than you would normally - specifically, one point of mana every turn.",
+    "ua": "«Sewer Brew» (каналізаційне вариво) — алкоголь не найвищого ґатунку. Утім, щоходу, поки в крові ще гуляє спиртне, ви відновлюватимете ману швидше, ніж зазвичай — а саме по одній одиниці мани за хід.",
+    "ctx": "tutorial 10 script"
+  },
+  "game/tutorial.xml::script::10::9": {
+    "en": "The Fuelled by Booze icon indicates how long you will remain refreshed.",
+    "ua": "Іконка «На спиртній тязі» показує, як довго ще триватиме ваш піднесений стан.",
+    "ctx": "tutorial 10 script"
+  },
+  "game/tutorial.xml::script::10::10": {
+    "en": "The next room contains a Diggle. As a wizard, you are weak and puny, and would not survive a direct confrontation. Instead, blow him up with your magical powers.",
+    "ua": "У наступній кімнаті чекає Діггл. Як чарівник, ви слабкі й хирляві, тож прямого зіткнення не переживете. Краще підірвіть його своєю магічною силою.",
+    "ctx": "tutorial 10 script"
+  },
+  "game/tutorial.xml::script::10::11": {
+    "en": "First, equip the Pyrokinesis spell in your skill belt by clicking on it.",
+    "ua": "Спершу оберіть закляття «Пірокінез» на поясі навичок, клацнувши по ньому.",
+    "ctx": "tutorial 10 script"
+  },
+  "game/tutorial.xml::script::10::13": {
+    "en": "Next, blow up that Diggle by RIGHT-clicking on it with the mouse.",
+    "ua": "Далі підірвіть того Діггла, клацнувши по ньому ПРАВОЮ кнопкою миші.",
+    "ctx": "tutorial 10 script"
+  },
+  "game/tutorial.xml::info_name::11": {
+    "en": "Buffs",
+    "ua": "Бафи",
+    "ctx": "tutorial title"
+  },
+  "game/tutorial.xml::info_desc::11": {
+    "en": "Let's get powered up.",
+    "ua": "Час зарядитися на повну.",
+    "ctx": "tutorial description"
+  },
+  "game/tutorial.xml::script::11::0": {
+    "en": "Some heroes choose to combine magic and weaponry for potent effects. These wizards often choose to use spells to make their attacks more powerful. These are called 'Buffs'.",
+    "ua": "Деякі герої поєднують магію зі зброєю заради нищівного ефекту. Такі чаклуни часто використовують закляття, що посилюють їхні атаки. Такі ефекти називаються «бафами».",
+    "ctx": "tutorial 11 script"
+  },
+  "game/tutorial.xml::script::11::1": {
+    "en": "For instance, the Power of Magic Steel spell, from the school of Viking Magic, infuses your weapon with potent voltaic energies. Click on the Power of Magic Steel spell in your spell belt.",
+    "ua": "Наприклад, закляття «Сила магічної сталі» зі школи магії вікінгів насичує вашу зброю могутньою електричною енергією. Клацніть по закляттю «Сила магічної сталі» на поясі заклять.",
+    "ctx": "tutorial 11 script"
+  },
+  "game/tutorial.xml::script::11::2": {
+    "en": "Now right-click to cast.",
+    "ua": "Тепер клацніть правою кнопкою миші, щоб накласти закляття.",
+    "ctx": "tutorial 11 script"
+  },
+  "game/tutorial.xml::script::11::3": {
+    "en": "The Power of Magic Steel has now infused your weapon with voltaic energy. This spell stays active for up to five attacks, but it also consumes magic as long as it is in effect. If you run out of mana, the spell will dissolve.",
+    "ua": "«Сила магічної сталі» наповнила вашу зброю електричною енергією. Це закляття діє до п'яти атак поспіль, проте весь час підтримання воно споживає ману. Якщо мана скінчиться, чари розвіються.",
+    "ctx": "tutorial 11 script"
+  },
+  "game/tutorial.xml::script::11::4": {
+    "en": "You can also cancel the spell at any time by pressing the gold X in the buff icon on the left hand side of the screen.",
+    "ua": "Ви також можете будь-коли скасувати закляття, натиснувши золотий X на іконці бафа ліворуч на екрані.",
+    "ctx": "tutorial 11 script"
+  },
+  "game/tutorial.xml::script::11::6": {
+    "en": "Now that you are full of lightning, why not take it out on the Enraged Diggle in the other room?",
+    "ua": "Тепер, коли ви аж іскритеся від блискавок, чом би не вимістити це на Розлюченому Дігглі в сусідній кімнаті?",
+    "ctx": "tutorial 11 script"
+  },
+  "game/speech.xml::speech::0::0": {
+    "en": "i am so bored right now",
+    "ua": "мені зараз так нудно",
+    "ctx": "monster speech type=idle"
+  },
+  "game/speech.xml::speech::0::1": {
+    "en": "this isn't as good as their first album",
+    "ua": "це вже не те, що їхній перший альбом",
+    "ctx": "monster speech type=idle"
+  },
+  "game/speech.xml::speech::0::2": {
+    "en": "i don't understand magnets",
+    "ua": "я не розумію, як працюють магніти",
+    "ctx": "monster speech type=idle"
+  },
+  "game/speech.xml::speech::0::3": {
+    "en": "i'm looking for you...",
+    "ua": "я тебе шукаю...",
+    "ctx": "monster speech type=search"
+  },
+  "game/speech.xml::speech::0::4": {
+    "en": "i know where you live...",
+    "ua": "я знаю, де ти живеш...",
+    "ctx": "monster speech type=search"
+  },
+  "game/speech.xml::speech::0::5": {
+    "en": "you dress funny",
+    "ua": "ти смішно вдягаєшся",
+    "ctx": "monster speech type=insult"
+  },
+  "game/speech.xml::speech::0::6": {
+    "en": "your mother was a radish",
+    "ua": "твоя мати була редискою",
+    "ctx": "monster speech type=insult"
+  },
+  "game/speech.xml::speech::0::7": {
+    "en": "your father was a quivering lump of man-beef",
+    "ua": "твій батько був тремтячим шматком людино-яловичини",
+    "ctx": "monster speech type=insult"
+  },
+  "game/speech.xml::speech::0::8": {
+    "en": "you have a terrible disease",
+    "ua": "у тебе жахлива хвороба",
+    "ctx": "monster speech type=insult"
+  },
+  "game/speech.xml::speech::0::9": {
+    "en": "you are a hateful little sneak and a murderer",
+    "ua": "ти мерзенний дрібний нишпорка і вбивця",
+    "ctx": "monster speech type=insult"
+  },
+  "game/speech.xml::speech::0::10": {
+    "en": "you have killed so many of us",
+    "ua": "ти вбив стількох із нас",
+    "ctx": "monster speech type=insult"
+  },
+  "game/speech.xml::speech::0::11": {
+    "en": "you are a quivering pile of spew",
+    "ua": "ти тремтяча купа блювотиння",
+    "ctx": "monster speech type=insult"
+  },
+  "game/speech.xml::speech::0::12": {
+    "en": "you are a tiny, tiny potato",
+    "ua": "ти манюсінька, крихітна картоплинка",
+    "ctx": "monster speech type=insult"
+  },
+  "game/speech.xml::speech::0::13": {
+    "en": "we will hack you into tiny pieces",
+    "ua": "ми порубаємо тебе на дрібні шматочки",
+    "ctx": "monster speech type=insult"
+  },
+  "game/speech.xml::speech::0::14": {
+    "en": "that hurt",
+    "ua": "це було боляче",
+    "ctx": "monster speech type=injured"
+  },
+  "game/speech.xml::speech::0::15": {
+    "en": "oww, my head",
+    "ua": "айй, моя голова",
+    "ctx": "monster speech type=injured"
+  },
+  "game/speech.xml::speech::0::16": {
+    "en": "i can't believe you hit me",
+    "ua": "не вірю, що ти мене вдарив",
+    "ctx": "monster speech type=injured"
+  },
+  "game/speech.xml::speech::0::17": {
+    "en": "i see the colors",
+    "ua": "я бачу кольори",
+    "ctx": "monster speech type=dead"
+  },
+  "game/speech.xml::speech::0::18": {
+    "en": "i go now to a better place",
+    "ua": "я відходжу тепер у кращий світ",
+    "ctx": "monster speech type=dead"
+  },
+  "game/speech.xml::speech::0::19": {
+    "en": "my dead relatives are beckoning",
+    "ua": "мої покійні родичі кличуть мене",
+    "ctx": "monster speech type=dead"
+  },
+  "game/speech.xml::speech::1::0": {
+    "en": "*squelch*",
+    "ua": "*хлюп*",
+    "ctx": "monster speech type=insult"
+  },
+  "game/speech.xml::speech::1::1": {
+    "en": "*slrrp*",
+    "ua": "*сьоррб*",
+    "ctx": "monster speech type=insult"
+  },
+  "game/speech.xml::speech::1::2": {
+    "en": "*ooze*",
+    "ua": "*сочиться*",
+    "ctx": "monster speech type=insult"
+  },
+  "game/speech.xml::speech::1::3": {
+    "en": "*slime*",
+    "ua": "*слизиться*",
+    "ctx": "monster speech type=insult"
+  },
+  "game/speech.xml::speech::1::4": {
+    "en": "*squish*",
+    "ua": "*чавк*",
+    "ctx": "monster speech type=injured"
+  },
+  "game/speech.xml::speech::1::5": {
+    "en": "*sblrrp*",
+    "ua": "*шльоорб*",
+    "ctx": "monster speech type=injured"
+  },
+  "game/speech.xml::speech::1::6": {
+    "en": "*slllllssssh*",
+    "ua": "*шшшшшшлюп*",
+    "ctx": "monster speech type=dead"
+  },
+  "game/quests.xml::item_name::0": {
+    "en": "Wad of Stuff",
+    "ua": "Жмуток усякої всячини",
+    "ctx": "quest item name"
+  },
+  "game/quests.xml::item_name::1": {
+    "en": "Sigil",
+    "ua": "Сигіл",
+    "ctx": "quest item name"
+  },
+  "game/quests.xml::item_name::2": {
+    "en": "Timelord Scarf",
+    "ua": "Шарф Володаря Часу",
+    "ctx": "quest item name"
+  },
+  "game/quests.xml::item_name::3": {
+    "en": "Tiny, Adorable Kitten",
+    "ua": "Крихітне, чарівне кошеня",
+    "ctx": "quest item name"
+  },
+  "game/quests.xml::item_name::4": {
+    "en": "Goat Figurine",
+    "ua": "Фігурка козла",
+    "ctx": "quest item name"
+  },
+  "game/quests.xml::item_name::5": {
+    "en": "Single Glove",
+    "ua": "Самотня рукавичка",
+    "ctx": "quest item name"
+  },
+  "game/quests.xml::item_name::6": {
+    "en": "Brain",
+    "ua": "Мозок",
+    "ctx": "quest item name"
+  },
+  "game/quests.xml::item_name::7": {
+    "en": "Wizards' Sleeve",
+    "ua": "Рукав чарівників",
+    "ctx": "quest item name"
+  },
+  "game/quests.xml::item_name::8": {
+    "en": "Fell Lutefisk",
+    "ua": "Зловісний Лютефіск",
+    "ctx": "quest item name"
+  },
+  "game/quests.xml::item_name::9": {
+    "en": "Cravat",
+    "ua": "Шийна хустка",
+    "ctx": "quest item name"
+  },
+  "game/quests.xml::item_name::10": {
+    "en": "Crystal Candle",
+    "ua": "Кришталева свічка",
+    "ctx": "quest item name"
+  },
+  "game/quests.xml::blocker_text::11": {
+    "en": "The monolith glares at you, ominously.",
+    "ua": "Моноліт зловісно витріщається на вас.",
+    "ctx": "quest blocker (Monolith) description"
+  },
+  "game/quests.xml::blocker_text::12": {
+    "en": "The eyeball shrine stares at you with millions of creepy little eyeballs.",
+    "ua": "Вівтар очних яблук пильно дивиться на вас мільйонами моторошних маленьких оченят.",
+    "ctx": "quest blocker (Eyeball Shrine) description"
+  },
+  "game/quests.xml::blocker_text::13": {
+    "en": "The mellow shrine makes you want to, like, chill out and stuff.",
+    "ua": "Умиротворений вівтар викликає бажання, типу, розслабитися і все таке.",
+    "ctx": "quest blocker (Mellow Shrine) description"
+  },
+  "game/scrollDB.xml::scroll_name::0": {
+    "en": "Scroll of Massive Corpse Explosion",
+    "ua": "Сувій масового вибуху трупів",
+    "ctx": "scroll name"
+  },
+  "game/scrollDB.xml::scroll_desc::0": {
+    "en": "This scroll seems energized with runes writhing with magical energy.  Do you dare read it?",
+    "ua": "Цей сувій пульсує рунами, що звиваються від магічної енергії. Чи наважитеся ви його прочитати?",
+    "ctx": "scroll description"
+  },
+  "game/scrollDB.xml::scroll_name::1": {
+    "en": "Scroll of Ancient Folly",
+    "ua": "Сувій давнього глупства",
+    "ctx": "scroll name"
+  },
+  "game/scrollDB.xml::scroll_desc::1": {
+    "en": "This scroll seems energized with runes writhing with magical energy.  Do you dare read it?",
+    "ua": "Цей сувій пульсує рунами, що звиваються від магічної енергії. Чи наважитеся ви його прочитати?",
+    "ctx": "scroll description"
+  },
+  "game/scrollDB.xml::scroll_name::2": {
+    "en": "Scroll of Aristea",
+    "ua": "Сувій Арістеї",
+    "ctx": "scroll name"
+  },
+  "game/scrollDB.xml::scroll_desc::2": {
+    "en": "This scroll seems energized with runes writhing with magical energy.  Do you dare read it?",
+    "ua": "Цей сувій пульсує рунами, що звиваються від магічної енергії. Чи наважитеся ви його прочитати?",
+    "ctx": "scroll description"
+  },
+  "game/scrollDB.xml::scroll_name::3": {
+    "en": "Scroll of Brimstone",
+    "ua": "Сувій пекельної сірки",
+    "ctx": "scroll name"
+  },
+  "game/scrollDB.xml::scroll_desc::3": {
+    "en": "This scroll seems energized with runes writhing with magical energy.  Do you dare read it?",
+    "ua": "Цей сувій пульсує рунами, що звиваються від магічної енергії. Чи наважитеся ви його прочитати?",
+    "ctx": "scroll description"
+  },
+  "game/scrollDB.xml::scroll_name::4": {
+    "en": "Scroll of Darkness",
+    "ua": "Сувій темряви",
+    "ctx": "scroll name"
+  },
+  "game/scrollDB.xml::scroll_desc::4": {
+    "en": "This scroll seems energized with runes writhing with magical energy.  Do you dare read it?",
+    "ua": "Цей сувій пульсує рунами, що звиваються від магічної енергії. Чи наважитеся ви його прочитати?",
+    "ctx": "scroll description"
+  }
+}

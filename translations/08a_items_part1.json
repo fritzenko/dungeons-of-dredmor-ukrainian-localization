@@ -1,0 +1,2317 @@
+{
+  "game/itemDB.xml::item_desc::Lutefisk": {
+    "en": "Lutefisk, a traditional Norwegian fish product, was invented by the Vikings as an easier way of instilling fear in their enemies than raiding and pillaging. It is traditionally inflicted upon young Norwegians by their grandparents, and is described by one famous author as 'the world's largest chunk of phlegm.'",
+    "ua": "Лютефіск, традиційна норвезька рибна страва, був винайдений вікінгами як простіший спосіб наганяти жах на ворогів, ніж набіги й грабунки. За традицією бабусі й дідусі нав'язують його юним норвежцям, а один відомий письменник описав його як «найбільший у світі шмат харкотиння».",
+    "ctx": "item description (Lutefisk)"
+  },
+  "game/itemDB.xml::item_name::Tofu": {
+    "en": "Tofu",
+    "ua": "Тофу",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Tofu": {
+    "en": "It's whatever you want it to be. Just close your eyes and imagine.",
+    "ua": "Воно буде чим завгодно, чого забажаєш. Просто заплющ очі й уяви.",
+    "ctx": "item description (Tofu)"
+  },
+  "game/itemDB.xml::item_desc::Fresh Steak": {
+    "en": "It looks like it's been cut right from the steak-beast.",
+    "ua": "Скидається на те, що його зрізали просто зі стейкозвіра.",
+    "ctx": "item description (Fresh Steak)"
+  },
+  "game/itemDB.xml::item_desc::Steak": {
+    "en": "This steak is dripping with thick, rich suffering.",
+    "ua": "Із цього стейка стікають густі, наваристі страждання.",
+    "ctx": "item description (Steak)"
+  },
+  "game/itemDB.xml::item_desc::Aged Steak": {
+    "en": "A little age brings out the flavor, right?",
+    "ua": "Трохи витримки лише розкриває смак, еге ж?",
+    "ctx": "item description (Aged Steak)"
+  },
+  "game/itemDB.xml::item_desc::Grilled Steak": {
+    "en": "Tastes like juicy, delicious, burnt murder.",
+    "ua": "На смак як соковите, апетитне, підсмажене вбивство.",
+    "ctx": "item description (Grilled Steak)"
+  },
+  "game/itemDB.xml::item_name::Offal": {
+    "en": "Offal",
+    "ua": "Потрухи",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Offal": {
+    "en": "Another triumph of amateur butchery!",
+    "ua": "Черговий тріумф аматорського м'ясництва!",
+    "ctx": "item description (Offal)"
+  },
+  "game/itemDB.xml::item_name::Cube of Flesh": {
+    "en": "Cube of Flesh",
+    "ua": "Куб плоті",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Cube of Flesh": {
+    "en": "It is gross but at least it stacks nicely.",
+    "ua": "Огидний, зате як гарненько складається у стосик.",
+    "ctx": "item description (Cube of Flesh)"
+  },
+  "game/itemDB.xml::item_name::Ground Meat": {
+    "en": "Ground Meat",
+    "ua": "Фарш",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Ground Meat": {
+    "en": "This is an ur-mass of undifferentiated flesh to which we all one day return.",
+    "ua": "Це першомаса недиференційованої плоті, у яку всі ми колись повернемося.",
+    "ctx": "item description (Ground Meat)"
+  },
+  "game/itemDB.xml::item_name::Danish": {
+    "en": "Danish",
+    "ua": "Данська слойка",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Danish": {
+    "en": "This pastry is alarmingly unhealthy. Can't you find anything better?",
+    "ua": "Ця випічка тривожно шкідлива для здоров'я. Невже не можна знайти нічого кращого?",
+    "ctx": "item description (Danish)"
+  },
+  "game/itemDB.xml::item_name::Sliced Bread": {
+    "en": "Sliced Bread",
+    "ua": "Нарізний хліб",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Sliced Bread": {
+    "en": "The best thing since itself.",
+    "ua": "Найкраще, що вигадали від часів нього самого.",
+    "ctx": "item description (Sliced Bread)"
+  },
+  "game/itemDB.xml::item_desc::Apple": {
+    "en": "It keeps those creepy doctors away.",
+    "ua": "Відлякує отих моторошних лікарів.",
+    "ctx": "item description (Apple)"
+  },
+  "game/itemDB.xml::item_desc::Plum": {
+    "en": "Juicy!",
+    "ua": "Соковита!",
+    "ctx": "item description (Plum)"
+  },
+  "game/itemDB.xml::item_desc::Pear": {
+    "en": "Amongst the more deceptive of fruits, the pear is not to be trusted.",
+    "ua": "Один із найпідступніших фруктів; груші не можна довіряти.",
+    "ctx": "item description (Pear)"
+  },
+  "game/itemDB.xml::item_desc::Diggle Egg": {
+    "en": "Watch out for salmonella!",
+    "ua": "Стережися сальмонели!",
+    "ctx": "item description (Diggle Egg)"
+  },
+  "game/itemDB.xml::item_desc::Cheese": {
+    "en": "This is what happens when someone leaves the milk out.",
+    "ua": "Ось що буває, коли хтось забуває сховати молоко.",
+    "ctx": "item description (Cheese)"
+  },
+  "game/itemDB.xml::item_name::Aged Cheese": {
+    "en": "Aged Cheese",
+    "ua": "Витриманий сир",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Aged Cheese": {
+    "en": "This cheese is from ages long past.",
+    "ua": "Цей сир походить із сивої давнини.",
+    "ctx": "item description (Aged Cheese)"
+  },
+  "game/itemDB.xml::item_name::Aged Blue Cheese": {
+    "en": "Aged Blue Cheese",
+    "ua": "Витриманий блакитний сир",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Aged Blue Cheese": {
+    "en": "This cheese is from ages long past. Also blue.",
+    "ua": "Цей сир походить із сивої давнини. А ще він блакитний.",
+    "ctx": "item description (Aged Blue Cheese)"
+  },
+  "game/itemDB.xml::item_name::Cheese Round": {
+    "en": "Cheese Round",
+    "ua": "Головка сиру",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Cheese Round": {
+    "en": "A well-rounded cheese.",
+    "ua": "Усебічно округлий сир.",
+    "ctx": "item description (Cheese Round)"
+  },
+  "game/itemDB.xml::item_name::Brie Cheese": {
+    "en": "Brie Cheese",
+    "ua": "Сир брі",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Brie Cheese": {
+    "en": "Allegedly 'one of the best cheeses in existence'.",
+    "ua": "Нібито «один із найкращих сирів у світі».",
+    "ctx": "item description (Brie Cheese)"
+  },
+  "game/itemDB.xml::item_name::Parmigiano Reggiano Cheese": {
+    "en": "Parmigiano Reggiano Cheese",
+    "ua": "Сир Парміджано Реджано",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Parmigiano Reggiano Cheese": {
+    "en": "Yes, it's legit.",
+    "ua": "Так, він справжній.",
+    "ctx": "item description (Parmigiano Reggiano Cheese)"
+  },
+  "game/itemDB.xml::item_name::Smoked Applewood Cheddar Cheese": {
+    "en": "Smoked Applewood Cheddar Cheese",
+    "ua": "Копчений на яблуні чеддер",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Smoked Applewood Cheddar Cheese": {
+    "en": "Not a cheese to be trifled with.",
+    "ua": "Із цим сиром жарти кепські.",
+    "ctx": "item description (Smoked Applewood Cheddar Cheese)"
+  },
+  "game/itemDB.xml::item_name::Mini Gouda Cheese": {
+    "en": "Mini Gouda Cheese",
+    "ua": "Міні-гауда",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Mini Gouda Cheese": {
+    "en": "An adorable little cheese.",
+    "ua": "Який же милий сирок!",
+    "ctx": "item description (Mini Gouda Cheese)"
+  },
+  "game/itemDB.xml::item_name::Chevre Log Cheese": {
+    "en": "Chevre Log Cheese",
+    "ua": "Полінце сиру шевр",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Chevre Log Cheese": {
+    "en": "It's like a forest of cheese was felled just for you.",
+    "ua": "Немовби цілий сирний ліс вирубали спеціально для тебе.",
+    "ctx": "item description (Chevre Log Cheese)"
+  },
+  "game/itemDB.xml::item_name::Havarti": {
+    "en": "Havarti",
+    "ua": "Гаварті",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Havarti": {
+    "en": "It's a blob of cheese.",
+    "ua": "Просто грудка сиру.",
+    "ctx": "item description (Havarti)"
+  },
+  "game/itemDB.xml::item_name::Grated Cheese": {
+    "en": "Grated Cheese",
+    "ua": "Тертий сир",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Grated Cheese": {
+    "en": "A homogenized mass of expired dairy product. One hopes you didn't ruin a good cheese for this.",
+    "ua": "Гомогенізована маса простроченого молочного продукту. Хочеться вірити, що ти не зіпсував заради цього добрий сир.",
+    "ctx": "item description (Grated Cheese)"
+  },
+  "game/itemDB.xml::item_desc::Deep Omelette": {
+    "en": "Born of the the bowels of the earth, this omelette quivers chthonically at you.",
+    "ua": "Народжений у надрах землі, цей омлет хтонічно тремтить перед тобою.",
+    "ctx": "item description (Deep Omelette)"
+  },
+  "game/itemDB.xml::item_name::Cheesy Omelette": {
+    "en": "Cheesy Omelette",
+    "ua": "Сирний омлет",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Cheesy Omelette": {
+    "en": "Born of the gooey union of pre-born broodspawn from the stygian depths and befouled milk, this omelette slouches churlishly, just daring you to taste it.",
+    "ua": "Народжений у тягучому союзі ненародженого виводка зі стигійських глибин та зіпсутого молока, цей омлет похмуро розвалився, зухвало викликаючи тебе скуштувати його.",
+    "ctx": "item description (Cheesy Omelette)"
+  },
+  "game/itemDB.xml::item_name::Grilled Cheese Sandwich": {
+    "en": "Grilled Cheese Sandwich",
+    "ua": "Гарячий сирний сендвіч",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Grilled Cheese Sandwich": {
+    "en": "This is the greasy offspring of an unnatural union of cheese and bread conducted in a high-temperature environment.",
+    "ua": "Масне породження протиприродного союзу сиру та хліба, укладеного в умовах високих температур.",
+    "ctx": "item description (Grilled Cheese Sandwich)"
+  },
+  "game/itemDB.xml::item_desc::Root of T'Char": {
+    "en": "Ia ia! This root shall suffer! D'hol nor KLOU FNA'GRU AR KA-LACH OX XIM YALA (et cetera.)",
+    "ua": "Іа, іа! Цей корінь страждатиме! Д'хол нор КЛОУ ФНА'ҐРУ АР КА-ЛАХ ОКС КСІМ ЯЛА (і так далі).",
+    "ctx": "item description (Root of T'Char)"
+  },
+  "game/itemDB.xml::item_name::Dire Sandwich": {
+    "en": "Dire Sandwich",
+    "ua": "Лютий сендвіч",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Dire Sandwich": {
+    "en": "This sandwich is of great stature; It has unmanned better heroes than you. Dare you feed upon its glory?",
+    "ua": "Цей сендвіч має воістину величну поставу; він позбавив мужності куди кращих героїв за тебе. Чи наважишся ти причаститися його славою?",
+    "ctx": "item description (Dire Sandwich)"
+  },
+  "game/itemDB.xml::item_desc::Sewer Brew": {
+    "en": "When a dwarf must drink in the depths of a sewer, Sewer Brew is there to ease his soul.",
+    "ua": "Коли дворфу кортить випити в глибинах каналізації, Каналізаційне вариво завжди поруч, щоб розрадити його душу.",
+    "ctx": "item description (Sewer Brew)"
+  },
+  "game/itemDB.xml::item_name::Dr. Sanin's New-style Pilsner": {
+    "en": "Dr. Sanin's New-style Pilsner",
+    "ua": "Новомодний пілснер доктора Саніна",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Dr. Sanin's New-style Pilsner": {
+    "en": "Light and crisp, this brew puts no 'flavor' or 'body' between a man and his alcohol.",
+    "ua": "Легке й свіже, це пиво не ставить жодного «смаку» чи «насиченості» між людиною та її алкоголем.",
+    "ctx": "item description (Dr. Sanin's New-style Pilsner)"
+  },
+  "game/itemDB.xml::item_name::Grog": {
+    "en": "Grog",
+    "ua": "Грог",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Grog": {
+    "en": "Piratical swill. Ingredients: kerosene, propylene glycol, artificial sweeteners, sulphuric acid, rum, acetone, red dye no. 2, scumm, axle grease, battery acid.",
+    "ua": "Піратська бовтанка. Склад: гас, пропіленгліколь, штучні підсолоджувачі, сірчана кислота, ром, ацетон, червоний барвник №2, скамм, мастило для осей, акумуляторна кислота.",
+    "ctx": "item description (Grog)"
+  },
+  "game/itemDB.xml::item_name::Hard Cider": {
+    "en": "Hard Cider",
+    "ua": "Міцний сидр",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Hard Cider": {
+    "en": "It's cider, it's hard.",
+    "ua": "Це сидр. І він міцний.",
+    "ctx": "item description (Hard Cider)"
+  },
+  "game/itemDB.xml::item_name::Pear Wine": {
+    "en": "Pear Wine",
+    "ua": "Грушеве вино",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Pear Wine": {
+    "en": "It's wine, it's fruity.",
+    "ua": "Це вино. І воно фруктове.",
+    "ctx": "item description (Pear Wine)"
+  },
+  "game/itemDB.xml::item_name::Merlot": {
+    "en": "Merlot",
+    "ua": "Мерло",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Merlot": {
+    "en": "From all accounts, 734 was a very good year.",
+    "ua": "За всіма свідченнями, 734-й був дуже врожайним роком.",
+    "ctx": "item description (Merlot)"
+  },
+  "game/itemDB.xml::item_name::Pinot Noir": {
+    "en": "Pinot Noir",
+    "ua": "Піно Нуар",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Pinot Noir": {
+    "en": "A woodsy nose with a fruitful finish. Tip-top.",
+    "ua": "Деревні нотки в ароматі та фруктовий посмак. Вищий клас.",
+    "ctx": "item description (Pinot Noir)"
+  },
+  "game/itemDB.xml::item_name::Dwarven Gut Rot": {
+    "en": "Dwarven Gut Rot",
+    "ua": "Дворфський кишкодер",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Dwarven Gut Rot": {
+    "en": "God only knows how they stomach this stuff.",
+    "ua": "Одному Богові відомо, як їхні шлунки це витримують.",
+    "ctx": "item description (Dwarven Gut Rot)"
+  },
+  "game/itemDB.xml::item_name::Colonel Miz Stizzix's Old-Time Country-style Bourbon": {
+    "en": "Colonel Miz Stizzix's Old-Time Country-style Bourbon",
+    "ua": "Старовинний сільський бурбон полковника Міза Стіззікса",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Colonel Miz Stizzix's Old-Time Country-style Bourbon": {
+    "en": "It'll put hair on your chest.",
+    "ua": "Від нього аж волосся на грудях виросте.",
+    "ctx": "item description (Colonel Miz Stizzix's Old-Time Country-style Bourbon)"
+  },
+  "game/itemDB.xml::item_name::Brandy": {
+    "en": "Brandy",
+    "ua": "Бренді",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Brandy": {
+    "en": "Comte Du Fromage Brandy, for the aristocratic drunk.",
+    "ua": "Бренді «Конт дю Фромаж» — для аристократичних п'яниць.",
+    "ctx": "item description (Brandy)"
+  },
+  "game/itemDB.xml::item_name::Applejack": {
+    "en": "Applejack",
+    "ua": "Еплджек",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Applejack": {
+    "en": "Finally something good to make from apples.",
+    "ua": "Нарешті з яблук зробили щось путнє.",
+    "ctx": "item description (Applejack)"
+  },
+  "game/itemDB.xml::item_name::Pear Brandy": {
+    "en": "Pear Brandy",
+    "ua": "Грушевий бренді",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Pear Brandy": {
+    "en": "Fruity!",
+    "ua": "Фруктовий!",
+    "ctx": "item description (Pear Brandy)"
+  },
+  "game/itemDB.xml::item_name::Slivovitz": {
+    "en": "Slivovitz",
+    "ua": "Сливовиця",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Slivovitz": {
+    "en": "Fine plum brandy from a kingdom that keeps changing names.",
+    "ua": "Добірний сливовий бренді з королівства, яке повсякчас змінює назву.",
+    "ctx": "item description (Slivovitz)"
+  },
+  "game/itemDB.xml::item_name::Pan-Galactic Gargle Blaster": {
+    "en": "Pan-Galactic Gargle Blaster",
+    "ua": "Пангалактичний гризлодер",
+    "ctx": "item name (lvl=9)"
+  },
+  "game/itemDB.xml::item_desc::Pan-Galactic Gargle Blaster": {
+    "en": "It's like having your brain smashed out with a slice of lemon wrapped around a large gold brick.",
+    "ua": "Відчуття таке, ніби тобі вибили мізки скибкою лимона, обгорнутою навколо великої золотої цеглини.",
+    "ctx": "item description (Pan-Galactic Gargle Blaster)"
+  },
+  "game/itemDB.xml::item_name::Absinthe": {
+    "en": "Absinthe",
+    "ua": "Абсент",
+    "ctx": "item name (lvl=9)"
+  },
+  "game/itemDB.xml::item_desc::Absinthe": {
+    "en": "Do you know the Green Muse?",
+    "ua": "Чи знайомий ти із Зеленою Музою?",
+    "ctx": "item description (Absinthe)"
+  },
+  "game/itemDB.xml::item_desc::Diggle Nog": {
+    "en": "It's a big ol' mug of Diggle Nog. If you didn't feel it before, this will fill you up with holiday cheer for sure.",
+    "ua": "Здорова кружка Діггл-ногу. Якщо ти й раніше не відчував святкового настрою, після цього точно наповнишся ним по вінця.",
+    "ctx": "item description (Diggle Nog)"
+  },
+  "game/itemDB.xml::item_name::Crude Iron Sword": {
+    "en": "Crude Iron Sword",
+    "ua": "Грубий залізний меч",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Crude Iron Sword": {
+    "en": "This crude iron sword was wrought from raw iron and was obviously uncooperative in the operation.",
+    "ua": "Цей грубий залізний меч викували із сирого заліза, причому воно явно чинило опір усьому процесу.",
+    "ctx": "item description (Crude Iron Sword)"
+  },
+  "game/itemDB.xml::item_name::Rough Iron Sword": {
+    "en": "Rough Iron Sword",
+    "ua": "Неотесаний залізний меч",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Rough Iron Sword": {
+    "en": "This sword is made of roughly-finished iron, mediocre at best. C+.",
+    "ua": "Цей меч виготовлено з абияк обробленого заліза — у найкращому разі посередньо. Три з плюсом.",
+    "ctx": "item description (Rough Iron Sword)"
+  },
+  "game/itemDB.xml::item_name::Iron Sword": {
+    "en": "Iron Sword",
+    "ua": "Залізний меч",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Iron Sword": {
+    "en": "A sturdy example of iron swordwork.",
+    "ua": "Надійний взірець залізного мечокування.",
+    "ctx": "item description (Iron Sword)"
+  },
+  "game/itemDB.xml::item_name::Fine Iron Sword": {
+    "en": "Fine Iron Sword",
+    "ua": "Добірний залізний меч",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Fine Iron Sword": {
+    "en": "A fine example of cutting-edge iron bladework.",
+    "ua": "Добірний взірець гостросучасного залізного клинкоробства.",
+    "ctx": "item description (Fine Iron Sword)"
+  },
+  "game/itemDB.xml::item_name::Crude Steel Sword": {
+    "en": "Crude Steel Sword",
+    "ua": "Грубий сталевий меч",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Crude Steel Sword": {
+    "en": "This crude steel sword looks like it was pulled rather begrudgingly from a lump of raw steel.",
+    "ua": "Цей грубий сталевий меч має такий вигляд, наче його силоміць і дуже неохоче витягли зі шматка сирої сталі.",
+    "ctx": "item description (Crude Steel Sword)"
+  },
+  "game/itemDB.xml::item_name::Rough Steel Sword": {
+    "en": "Rough Steel Sword",
+    "ua": "Неотесаний сталевий меч",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Rough Steel Sword": {
+    "en": "This sword is made of roughly-finished steel, just passable in poor light. From a distance. On choppy seas.",
+    "ua": "Цей меч виготовлено з абияк обробленої сталі — зійде хіба що в поганому освітленні. Здалеку. У штормовому морі.",
+    "ctx": "item description (Rough Steel Sword)"
+  },
+  "game/itemDB.xml::item_name::Steel Sword": {
+    "en": "Steel Sword",
+    "ua": "Сталевий меч",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Steel Sword": {
+    "en": "A sturdy steel sword, nothing more.",
+    "ua": "Надійний сталевий меч, і нічого зайвого.",
+    "ctx": "item description (Steel Sword)"
+  },
+  "game/itemDB.xml::item_name::Fine Steel Sword": {
+    "en": "Fine Steel Sword",
+    "ua": "Добірний сталевий меч",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Fine Steel Sword": {
+    "en": "A bleeding-edge specimen of steelsmithing.",
+    "ua": "Криваво-передовий взірець сталевого ковальства.",
+    "ctx": "item description (Fine Steel Sword)"
+  },
+  "game/itemDB.xml::item_name::Wooden Sword": {
+    "en": "Wooden Sword",
+    "ua": "Дерев'яний меч",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Wooden Sword": {
+    "en": "This wooden sword is alarmingly undeadly. Can't you find anything better?",
+    "ua": "Цей дерев'яний меч тривожно несмертельний. Невже не можна знайти нічого кращого?",
+    "ctx": "item description (Wooden Sword)"
+  },
+  "game/itemDB.xml::item_name::Rusty Sword": {
+    "en": "Rusty Sword",
+    "ua": "Іржавий меч",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Rusty Sword": {
+    "en": "This sword is very, very rusty. Your enemies just might die of tetanus.",
+    "ua": "Цей меч дуже, дуже іржавий. Твої вороги цілком можуть померти від правця.",
+    "ctx": "item description (Rusty Sword)"
+  },
+  "game/itemDB.xml::item_name::Sword of Glass": {
+    "en": "Sword of Glass",
+    "ua": "Скляний меч",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Sword of Glass": {
+    "en": "This is just a shard of glass awkwardly wrapped up in some string. Don't drop it!",
+    "ua": "Та це просто уламок скла, неоковирно обмотаний мотузкою. Не впусти!",
+    "ctx": "item description (Sword of Glass)"
+  },
+  "game/itemDB.xml::item_name::Macuahuitl": {
+    "en": "Macuahuitl",
+    "ua": "Макуауїтль",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Macuahuitl": {
+    "en": "Forged in the maw of a volcano, this 'sword' is edged with obsidian prismatic blades.",
+    "ua": "Викуваний у пащі вулкана, цей «меч» оправлено призматичними обсидіановими лезами.",
+    "ctx": "item description (Macuahuitl)"
+  },
+  "game/itemDB.xml::item_name::Piratical Cutlass": {
+    "en": "Piratical Cutlass",
+    "ua": "Піратська шабля",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Piratical Cutlass": {
+    "en": "This blade is fit for most rotten, villainous buccaneer that ever did plunder booty.",
+    "ua": "Цей клинок гідний наймерзеннішого, найпідлішого буканьєра з усіх, хто будь-коли грабував здобич.",
+    "ctx": "item description (Piratical Cutlass)"
+  },
+  "game/itemDB.xml::item_name::Gladius": {
+    "en": "Gladius",
+    "ua": "Гладіус",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Gladius": {
+    "en": "This sword is perfect for conflict resolution methods which are based largely around pit-fighting.",
+    "ua": "Цей меч ідеально підходить для методів вирішення конфліктів, що здебільшого ґрунтуються на боях у ямі.",
+    "ctx": "item description (Gladius)"
+  },
+  "game/itemDB.xml::item_name::Dao": {
+    "en": "Dao",
+    "ua": "Дао",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Dao": {
+    "en": "It may be called The General Of All Weapons, but its actual rank is something like Lieutenant Colonel.",
+    "ua": "Його, може, й величають Генералом Усієї Зброї, та за фактом його звання — десь так підполковник.",
+    "ctx": "item description (Dao)"
+  },
+  "game/itemDB.xml::item_name::Handy Sword": {
+    "en": "Handy Sword",
+    "ua": "Зручний меч",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Handy Sword": {
+    "en": "For those of you with very manly hands - extra grip!",
+    "ua": "Для тих, у кого дуже мужні долоні — додатковий хват!",
+    "ctx": "item description (Handy Sword)"
+  },
+  "game/itemDB.xml::item_name::Falx": {
+    "en": "Falx",
+    "ua": "Фалькс",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Falx": {
+    "en": "Perfect for chopping up Romans.",
+    "ua": "Ідеально підходить, щоб сікти римлян.",
+    "ctx": "item description (Falx)"
+  },
+  "game/itemDB.xml::item_name::Broadsword": {
+    "en": "Broadsword",
+    "ua": "Широкий меч",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Broadsword": {
+    "en": "Just don't call it a fatsword.",
+    "ua": "Тільки не називай його товстим мечем.",
+    "ctx": "item description (Broadsword)"
+  },
+  "game/itemDB.xml::item_name::Blue Steel Sword": {
+    "en": "Blue Steel Sword",
+    "ua": "Меч із синьої сталі",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Blue Steel Sword": {
+    "en": "This totally cool blade will serve you well - in style.",
+    "ua": "Цей неймовірно крутий клинок послужить тобі вірою і правдою — ще й зі стилем.",
+    "ctx": "item description (Blue Steel Sword)"
+  },
+  "game/itemDB.xml::item_name::Knightly Sword": {
+    "en": "Knightly Sword",
+    "ua": "Лицарський меч",
+    "ctx": "item name (lvl=9)"
+  },
+  "game/itemDB.xml::item_desc::Knightly Sword": {
+    "en": "The foundations of chivalry are a good tailor and a long sword.",
+    "ua": "Основа лицарства — хороший кравець і довгий меч.",
+    "ctx": "item description (Knightly Sword)"
+  },
+  "game/itemDB.xml::item_name::Katana": {
+    "en": "Katana",
+    "ua": "Катана",
+    "ctx": "item name (lvl=10)"
+  },
+  "game/itemDB.xml::item_desc::Katana": {
+    "en": "All the best stuff is made in Japan.",
+    "ua": "Усе найкраще зроблено в Японії.",
+    "ctx": "item description (Katana)"
+  },
+  "game/itemDB.xml::item_name::Orcslasher, Slasher of Orcs": {
+    "en": "Orcslasher, Slasher of Orcs",
+    "ua": "Оркоріз, Різак Орків",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Orcslasher, Slasher of Orcs": {
+    "en": "The best axe that was ever a sword.",
+    "ua": "Найкраща сокира, яка коли-небудь була мечем.",
+    "ctx": "item description (Orcslasher, Slasher of Orcs)"
+  },
+  "game/itemDB.xml::item_name::The Fatblade": {
+    "en": "The Fatblade",
+    "ua": "Товстоклин",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::The Fatblade": {
+    "en": "Slasho!",
+    "ua": "Рубасо!",
+    "ctx": "item description (The Fatblade)"
+  },
+  "game/itemDB.xml::item_name::Timberbane the All-Natural Blade": {
+    "en": "Timberbane the All-Natural Blade",
+    "ua": "Лісогуб, цілком натуральний клинок",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Timberbane the All-Natural Blade": {
+    "en": "Lumberjacks tremble when they whisper 'The Tale Of Timberbane'.",
+    "ua": "Лісоруби тремтять, пошепки переказуючи «Сказання про Лісогуба».",
+    "ctx": "item description (Timberbane the All-Natural Blade)"
+  },
+  "game/itemDB.xml::item_name::Self-Righteous Sword of White Lies": {
+    "en": "Self-Righteous Sword of White Lies",
+    "ua": "Самоправедний меч благочестивої брехні",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Self-Righteous Sword of White Lies": {
+    "en": "Really, it's for their own good.",
+    "ua": "Та це ж справді їм на благо.",
+    "ctx": "item description (Self-Righteous Sword of White Lies)"
+  },
+  "game/itemDB.xml::item_name::Angsty Blade of the Anti-Hero": {
+    "en": "Angsty Blade of the Anti-Hero",
+    "ua": "Стражденний клинок антигероя",
+    "ctx": "item name (lvl=9)"
+  },
+  "game/itemDB.xml::item_desc::Angsty Blade of the Anti-Hero": {
+    "en": "No one understands you, but still you must fight the darkness ... the darkness within.",
+    "ua": "Ніхто тебе не розуміє, але ти все одно мусиш боротися з темрявою... темрявою всередині.",
+    "ctx": "item description (Angsty Blade of the Anti-Hero)"
+  },
+  "game/itemDB.xml::item_name::Doul's Possible Sword": {
+    "en": "Doul's Possible Sword",
+    "ua": "Можливий меч Доула",
+    "ctx": "item name (lvl=10)"
+  },
+  "game/itemDB.xml::item_desc::Doul's Possible Sword": {
+    "en": "This sword always strikes in every way it possibly would. Battery operated.",
+    "ua": "Цей меч завжди завдає удару в усі можливі способи водночас. Працює на батарейках.",
+    "ctx": "item description (Doul's Possible Sword)"
+  },
+  "game/itemDB.xml::item_name::Three-Pronged Sword": {
+    "en": "Three-Pronged Sword",
+    "ua": "Трилезовий меч",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Three-Pronged Sword": {
+    "en": "The three-pronged sword is designed so that if one blade falls off, you still have two left. That's redundancy. That's safety. Don't drink and slay.",
+    "ua": "Трилезовий меч сконструйовано так, що коли одне лезо відпаде, у тебе все одно лишиться ще два. Це — дублювання систем. Це — безпека. Не рубай ворогів напідпитку.",
+    "ctx": "item description (Three-Pronged Sword)"
+  },
+  "game/itemDB.xml::item_desc::Omnipotent Pork Sword": {
+    "en": "The least kosher sword in the dungeon, the Omnipotent Pork Sword sweats with the sweet juices of tasty pig. Ladies love the omnipotent pork sword.",
+    "ua": "Найменш кошерний меч у підземеллі — Всемогутній Свинячий Меч — аж пітніє солодкими соками смачної свининки. Дамам дуже до вподоби всемогутній свинячий меч.",
+    "ctx": "item description (Omnipotent Pork Sword)"
+  },
+  "game/itemDB.xml::item_name::The Sword of Blork, Son of Dinglenit": {
+    "en": "The Sword of Blork, Son of Dinglenit",
+    "ua": "Меч Блорка, сина Дінґлніта",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::The Sword of Blork, Son of Dinglenit": {
+    "en": "The actual genealogy of this sword is too complicated to think about.",
+    "ua": "Справжній родовід цього меча надто заплутаний, щоб узагалі про нього думати.",
+    "ctx": "item description (The Sword of Blork, Son of Dinglenit)"
+  },
+  "game/itemDB.xml::item_name::Crude Iron Axe": {
+    "en": "Crude Iron Axe",
+    "ua": "Груба залізна сокира",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Crude Iron Axe": {
+    "en": "This crudely crafted caricature of an iron axe was ruggedly wrought from raw iron. ",
+    "ua": "Цю грубо змайстровану карикатуру на залізну сокиру суворо викували із сирого заліза. ",
+    "ctx": "item description (Crude Iron Axe)"
+  },
+  "game/itemDB.xml::item_name::Rough Iron Axe": {
+    "en": "Rough Iron Axe",
+    "ua": "Неотесана залізна сокира",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Rough Iron Axe": {
+    "en": "This roughly-finished axe is made of iron, roughly.",
+    "ua": "Ця неотесана сокира зроблена із заліза. Орієнтовно.",
+    "ctx": "item description (Rough Iron Axe)"
+  },
+  "game/itemDB.xml::item_name::Iron Axe": {
+    "en": "Iron Axe",
+    "ua": "Залізна сокира",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Iron Axe": {
+    "en": "A sturdy example of iron axework.",
+    "ua": "Надійний взірець залізного сокирокування.",
+    "ctx": "item description (Iron Axe)"
+  },
+  "game/itemDB.xml::item_name::Fine Iron Axe": {
+    "en": "Fine Iron Axe",
+    "ua": "Добірна залізна сокира",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Fine Iron Axe": {
+    "en": "A fine example of cutting-edge iron axecraft.",
+    "ua": "Добірний взірець гостросучасного залізного сокироробства.",
+    "ctx": "item description (Fine Iron Axe)"
+  },
+  "game/itemDB.xml::item_name::Crude Steel Axe": {
+    "en": "Crude Steel Axe",
+    "ua": "Груба сталева сокира",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Crude Steel Axe": {
+    "en": "This crude steel axe looks like it was pounded quite unceremoniously from a hunk of raw steel.",
+    "ua": "Ця груба сталева сокира має такий вигляд, наче її без зайвих церемоній виклепали зі шматка сирої сталі.",
+    "ctx": "item description (Crude Steel Axe)"
+  },
+  "game/itemDB.xml::item_name::Rough Steel Axe": {
+    "en": "Rough Steel Axe",
+    "ua": "Неотесана сталева сокира",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Rough Steel Axe": {
+    "en": "This axe is made of roughly-finished steel. It should get the job done, but it won't earn you any friends in the Axe Fanciers Society.",
+    "ua": "Цю сокиру виготовлено з абияк обробленої сталі. Свою справу вона зробить, але друзів у Товаристві поціновувачів сокир ти з нею не заведеш.",
+    "ctx": "item description (Rough Steel Axe)"
+  },
+  "game/itemDB.xml::item_name::Steel Axe": {
+    "en": "Steel Axe",
+    "ua": "Сталева сокира",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Steel Axe": {
+    "en": "A sturdy steel axe good for cutting down sturdy steeled enemies.",
+    "ua": "Надійна сталева сокира, чудова для того, щоб рубати надійних загартованих ворогів.",
+    "ctx": "item description (Steel Axe)"
+  },
+  "game/itemDB.xml::item_name::Fine Steel Axe": {
+    "en": "Fine Steel Axe",
+    "ua": "Добірна сталева сокира",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Fine Steel Axe": {
+    "en": "A bleeding-edge specimen of steelsmithing. Truly a cut above.",
+    "ua": "Криваво-передовий взірець сталевого ковальства. Справді на голову краща.",
+    "ctx": "item description (Fine Steel Axe)"
+  },
+  "game/itemDB.xml::item_name::Crude Stone Axe": {
+    "en": "Crude Stone Axe",
+    "ua": "Груба кам'яна сокира",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Crude Stone Axe": {
+    "en": "By paleolithic standards this axe is a high tech terror-weapon. By yours, however, it belongs in a museum.",
+    "ua": "За мірками палеоліту ця сокира — високотехнологічна зброя терору. А за твоїми мірками її місце в музеї.",
+    "ctx": "item description (Crude Stone Axe)"
+  },
+  "game/itemDB.xml::item_name::Simple Hatchet": {
+    "en": "Simple Hatchet",
+    "ua": "Простий топірець",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Simple Hatchet": {
+    "en": "Best used only for cutting off very small limbs.",
+    "ua": "Найкраще годиться лише для відрубування дуже дрібних кінцівок.",
+    "ctx": "item description (Simple Hatchet)"
+  },
+  "game/itemDB.xml::item_name::Woodsman's Axe": {
+    "en": "Woodsman's Axe",
+    "ua": "Сокира дроворуба",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Woodsman's Axe": {
+    "en": "A practical axe, suitable for every day hacking and hewing.",
+    "ua": "Практична сокира, придатна для повсякденного рубання й тесання.",
+    "ctx": "item description (Woodsman's Axe)"
+  },
+  "game/itemDB.xml::item_name::Interdimensional Axe": {
+    "en": "Interdimensional Axe",
+    "ua": "Міжвимірна сокира",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Interdimensional Axe": {
+    "en": "Though caked with the putrid blood of demons from many dimensions, this axe otherwise possesses no particular interdimensional powers.",
+    "ua": "Хоча ця сокира й закіптюжена гнилою кров'ю демонів із багатьох вимірів, жодних особливих міжвимірних властивостей вона не має.",
+    "ctx": "item description (Interdimensional Axe)"
+  },
+  "game/itemDB.xml::item_name::Fancy Hatchet": {
+    "en": "Fancy Hatchet",
+    "ua": "Вишуканий топірець",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Fancy Hatchet": {
+    "en": "Primarily employed in the cutting of ornamental hedges.",
+    "ua": "Здебільшого використовується для підстригання декоративних живоплотів.",
+    "ctx": "item description (Fancy Hatchet)"
+  },
+  "game/itemDB.xml::item_name::Samurai Axe": {
+    "en": "Samurai Axe",
+    "ua": "Самурайська сокира",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Samurai Axe": {
+    "en": "The mighty Samurai Axe! It may not have been used by actual samurai.",
+    "ua": "Могутня самурайська сокира! Цілком можливо, що справжні самураї нею ніколи не користувалися.",
+    "ctx": "item description (Samurai Axe)"
+  },
+  "game/itemDB.xml::item_name::Double-Bladed Axe": {
+    "en": "Double-Bladed Axe",
+    "ua": "Дволезова сокира",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Double-Bladed Axe": {
+    "en": "Sometimes axes are like razors: The more blades, the better. (The three-bladed axe is stuck in development, following a tragic field test.)",
+    "ua": "Іноді сокири — як бритви: що більше лез, то краще. (Трилезова сокира застрягла на етапі розробки після трагічних польових випробувань.)",
+    "ctx": "item description (Double-Bladed Axe)"
+  },
+  "game/itemDB.xml::item_name::Die Kohlaxt": {
+    "en": "Die Kohlaxt",
+    "ua": "Ді Кольакст",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Die Kohlaxt": {
+    "en": "Heft well this weapon of teutonic might! It smells oddly of cabbage.",
+    "ua": "Тримай міцно цю зброю тевтонської могутності! Вона дивним чином тхне капустою.",
+    "ctx": "item description (Die Kohlaxt)"
+  },
+  "game/itemDB.xml::item_name::Bearded Axe": {
+    "en": "Bearded Axe",
+    "ua": "Бородата сокира",
+    "ctx": "item name (lvl=9)"
+  },
+  "game/itemDB.xml::item_desc::Bearded Axe": {
+    "en": "It's like if an axe neglected to shave for a month.",
+    "ua": "Неначе сокира забула поголитися протягом місяця.",
+    "ctx": "item description (Bearded Axe)"
+  },
+  "game/itemDB.xml::item_name::Broader Axe": {
+    "en": "Broader Axe",
+    "ua": "Ще ширша сокира",
+    "ctx": "item name (lvl=10)"
+  },
+  "game/itemDB.xml::item_desc::Broader Axe": {
+    "en": "This axe is appallingly broad to even the most broad-minded Europeans.",
+    "ua": "Ця сокира приголомшливо широка навіть для європейців із найширшими поглядами.",
+    "ctx": "item description (Broader Axe)"
+  },
+  "game/itemDB.xml::item_name::Axetar": {
+    "en": "Axetar",
+    "ua": "Сокитара",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Axetar": {
+    "en": "Wielded by awesome bards that journey the lands, this axetar will totally shred your enemies with sharp-feeling rocks.",
+    "ua": "Ця сокитара, якою володіли крутезні мандрівні барди, геть пошматує твоїх ворогів гострими на дотик брилами року.",
+    "ctx": "item description (Axetar)"
+  },
+  "game/itemDB.xml::item_name::The Axekeytar": {
+    "en": "The Axekeytar",
+    "ua": "Сокирокейтара",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::The Axekeytar": {
+    "en": "Wielded by the mighty Bard Danieb, this axekeytar will totally shred your enemies with dangerous-looking rocks.",
+    "ua": "Ця сокирокейтара, якою володів могутній бард Данієб, геть пошматує твоїх ворогів небезпечними на вигляд брилами року.",
+    "ctx": "item description (The Axekeytar)"
+  },
+  "game/itemDB.xml::item_name::Golden Axe": {
+    "en": "Golden Axe",
+    "ua": "Золота сокира",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Golden Axe": {
+    "en": "Your enemies are in for some 24 carat dismemberment! And yes, gold is an extremely soft metal entirely unsuited for axecraft. We're just going to go ahead say that it's magic that keeps the thing sharp. Seriously, you should be chopping baddies up, not worrying about plausible metallurgical practices.",
+    "ua": "На твоїх ворогів чекає розчленування у 24 карати! І так, золото — вкрай м'який метал, абсолютно непридатний для сокир. Просто домовимося, що гострою її тримає магія. Серйозно, ти маєш рубати поганців, а не перейматися правдоподібністю металургійних практик.",
+    "ctx": "item description (Golden Axe)"
+  },
+  "game/itemDB.xml::item_name::Bony Axe": {
+    "en": "Bony Axe",
+    "ua": "Кістяна сокира",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Bony Axe": {
+    "en": "When you've got a bone to pick with a monster, pick this weapon because then you've got an axe.",
+    "ua": "Коли захочеш перемити кісточки якомусь монстру, хапай цю зброю — бо тоді в тебе в руках буде сокира.",
+    "ctx": "item description (Bony Axe)"
+  },
+  "game/itemDB.xml::item_desc::Clockwork Chainaxe": {
+    "en": "Clockwork mechanisms power the running teeth of this mechanical terror.",
+    "ua": "Годинникові механізми приводять у рух біжучі зубці цього механічного жахіття.",
+    "ctx": "item description (Clockwork Chainaxe)"
+  },
+  "game/itemDB.xml::item_name::Rift Axe": {
+    "en": "Rift Axe",
+    "ua": "Сокира Розлому",
+    "ctx": "item name (lvl=10)"
+  },
+  "game/itemDB.xml::item_desc::Rift Axe": {
+    "en": "The blade of this axe cuts both time and space. It should suffice to say that if you tried to split firewood with it, terrible, lumber-related things would happen to other worlds.",
+    "ua": "Лезо цієї сокири розтинає і час, і простір. Досить сказати: якби ти спробував нарубати нею дров, в інших світах сталися б жахливі події, пов'язані з деревиною.",
+    "ctx": "item description (Rift Axe)"
+  },
+  "game/itemDB.xml::item_name::Crude Iron Mace": {
+    "en": "Crude Iron Mace",
+    "ua": "Груба залізна булава",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Crude Iron Mace": {
+    "en": "This crudely crafted caricature of an iron mace was ruggedly wrought from raw iron. ",
+    "ua": "Цю грубо змайстровану карикатуру на залізну булаву суворо викували із сирого заліза. ",
+    "ctx": "item description (Crude Iron Mace)"
+  },
+  "game/itemDB.xml::item_name::Rough Iron Mace": {
+    "en": "Rough Iron Mace",
+    "ua": "Неотесана залізна булава",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Rough Iron Mace": {
+    "en": "This roughly-finished mace is made of iron, roughly.",
+    "ua": "Ця неотесана булава зроблена із заліза. Орієнтовно.",
+    "ctx": "item description (Rough Iron Mace)"
+  },
+  "game/itemDB.xml::item_name::Iron Mace": {
+    "en": "Iron Mace",
+    "ua": "Залізна булава",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Iron Mace": {
+    "en": "A sturdy example of iron macework.",
+    "ua": "Надійний взірець залізного булавокування.",
+    "ctx": "item description (Iron Mace)"
+  },
+  "game/itemDB.xml::item_name::Fine Iron Mace": {
+    "en": "Fine Iron Mace",
+    "ua": "Добірна залізна булава",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Fine Iron Mace": {
+    "en": "A fine example of cutting-edge iron macecraft.",
+    "ua": "Добірний взірець гостросучасного залізного булаворобства.",
+    "ctx": "item description (Fine Iron Mace)"
+  },
+  "game/itemDB.xml::item_name::Crude Steel Mace": {
+    "en": "Crude Steel Mace",
+    "ua": "Груба сталева булава",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Crude Steel Mace": {
+    "en": "This crude steel mace looks like it was pounded quite unceremoniously from a hunk of raw steel.",
+    "ua": "Ця груба сталева булава має такий вигляд, наче її без зайвих церемоній виклепали зі шматка сирої сталі.",
+    "ctx": "item description (Crude Steel Mace)"
+  },
+  "game/itemDB.xml::item_name::Rough Steel Mace": {
+    "en": "Rough Steel Mace",
+    "ua": "Неотесана сталева булава",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Rough Steel Mace": {
+    "en": "This mace is made of roughly-finished steel. It should crush most opposition.",
+    "ua": "Цю булаву виготовлено з абияк обробленої сталі. Більшість супротивників вона має розтрощити.",
+    "ctx": "item description (Rough Steel Mace)"
+  },
+  "game/itemDB.xml::item_name::Steel Mace": {
+    "en": "Steel Mace",
+    "ua": "Сталева булава",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Steel Mace": {
+    "en": "A sturdy steel mace good for smashing down sturdy steeled enemies.",
+    "ua": "Надійна сталева булава, чудова для того, щоб трощити надійних загартованих ворогів.",
+    "ctx": "item description (Steel Mace)"
+  },
+  "game/itemDB.xml::item_name::Fine Steel Mace": {
+    "en": "Fine Steel Mace",
+    "ua": "Добірна сталева булава",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Fine Steel Mace": {
+    "en": "A bleeding-edge specimen of steelsmithing. Pounds away the competition.",
+    "ua": "Криваво-передовий взірець сталевого ковальства. Розбиває конкурентів ущент.",
+    "ctx": "item description (Fine Steel Mace)"
+  },
+  "game/itemDB.xml::item_name::Gnarled Club": {
+    "en": "Gnarled Club",
+    "ua": "Сучкуватий кийок",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Gnarled Club": {
+    "en": "This club is essentially a malformed stick. Gnarly.",
+    "ua": "Цей кийок — по суті, просто покручена палиця. Круто-покручено.",
+    "ctx": "item description (Gnarled Club)"
+  },
+  "game/itemDB.xml::item_name::Aluminum Tube": {
+    "en": "Aluminum Tube",
+    "ua": "Алюмінієва трубка",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Aluminum Tube": {
+    "en": "This is irrefutable evidence of Dredmor's nefarious plans.",
+    "ua": "Це неспростовний доказ підступних планів Дредмора.",
+    "ctx": "item description (Aluminum Tube)"
+  },
+  "game/itemDB.xml::item_name::Bone Club": {
+    "en": "Bone Club",
+    "ua": "Кістяний кийок",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Bone Club": {
+    "en": "Giant black rectangles just make you SO. ANGRY.",
+    "ua": "Велетенські чорні прямокутники тебе просто ТАК. БІСЯТЬ.",
+    "ctx": "item description (Bone Club)"
+  },
+  "game/itemDB.xml::item_name::Nailboard(tm)": {
+    "en": "Nailboard(tm)",
+    "ua": "Цвяходошка(тм)",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Nailboard(tm)": {
+    "en": "It's Nailboard(tm), the finest in Boards-in-Nails technology. Also functions as a holepunch.",
+    "ua": "Це Цвяходошка(тм) — вершина технології «Дошка-в-Цвяхах». Також виконує функцію діркопробивача.",
+    "ctx": "item description (Nailboard(tm))"
+  },
+  "game/itemDB.xml::item_name::Brutal Club": {
+    "en": "Brutal Club",
+    "ua": "Брутальний кийок",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Brutal Club": {
+    "en": "This is what you get when a branch off the Ugly Tree has a run-in with a sack of nails.",
+    "ua": "Ось що виходить, коли гілка Дерева Потворності стикається з мішком цвяхів.",
+    "ctx": "item description (Brutal Club)"
+  },
+  "game/itemDB.xml::item_name::Enormous Wrench": {
+    "en": "Enormous Wrench",
+    "ua": "Велетенський гайковий ключ",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Enormous Wrench": {
+    "en": "This wrench is good for both tightening nuts and bashing skulls.",
+    "ua": "Цей ключ чудово підходить і для закручування гайок, і для розбивання черепів.",
+    "ctx": "item description (Enormous Wrench)"
+  },
+  "game/itemDB.xml::item_name::Giant Stone Club": {
+    "en": "Giant Stone Club",
+    "ua": "Гігантський кам'яний кийок",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Giant Stone Club": {
+    "en": "Gives your opponents the last lesson in practical geology they'll ever need.",
+    "ua": "Дасть твоїм супротивникам останній урок практичної геології в їхньому житті.",
+    "ctx": "item description (Giant Stone Club)"
+  },
+  "game/itemDB.xml::item_name::Spiky Mace": {
+    "en": "Spiky Mace",
+    "ua": "Шипаста булава",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Spiky Mace": {
+    "en": "It's a mace, eminently suitable for beating your enemies' heads in.",
+    "ua": "Це булава, незрівнянно придатна для проломлювання ворожих голів.",
+    "ctx": "item description (Spiky Mace)"
+  },
+  "game/itemDB.xml::item_name::Flail": {
+    "en": "Flail",
+    "ua": "Кістень",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Flail": {
+    "en": "It's a flail, suitable as a conversation-starter and awkwardly hitting people with great force.",
+    "ua": "Це кістень, придатний і як привід зав'язати розмову, і щоб неоковирно лупити людей із величезною силою.",
+    "ctx": "item description (Flail)"
+  },
+  "game/itemDB.xml::item_desc::Warhammer": {
+    "en": "Stop. It's that time again.",
+    "ua": "Стій. Знову час молота.",
+    "ctx": "item description (Warhammer)"
+  },
+  "game/itemDB.xml::item_name::Employee Wage Transfrobulator": {
+    "en": "Employee Wage Transfrobulator",
+    "ua": "Трансфробулятор зарплатні працівників",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Employee Wage Transfrobulator": {
+    "en": "The Employee Wage Transfrobulator was created by Lord Dredmor to deal with union disagreements.",
+    "ua": "Трансфробулятор зарплатні працівників створив Лорд Дредмор для врегулювання профспілкових суперечок.",
+    "ctx": "item description (Employee Wage Transfrobulator)"
+  },
+  "game/itemDB.xml::item_name::Slinky Flail": {
+    "en": "Slinky Flail",
+    "ua": "Пружинистий кістень",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Slinky Flail": {
+    "en": "Small and unassuming, this flail has a way of lodging itself in unexpected craniums.",
+    "ua": "Малий і непоказний, цей кістень має звичку застрягати в найнесподіваніших черепах.",
+    "ctx": "item description (Slinky Flail)"
+  },
+  "game/itemDB.xml::item_name::The Ugly Stick": {
+    "en": "The Ugly Stick",
+    "ua": "Палиця Потворності",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::The Ugly Stick": {
+    "en": "It's not a pretty sight, but it gets the job done.",
+    "ua": "Видовище не з приємних, але свою справу робить.",
+    "ctx": "item description (The Ugly Stick)"
+  },
+  "game/itemDB.xml::item_name::Great Warhammer": {
+    "en": "Great Warhammer",
+    "ua": "Великий бойовий молот",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Great Warhammer": {
+    "en": "This'll knock your enemy into the next dungeon over.",
+    "ua": "Цим можна закинути ворога аж у сусіднє підземелля.",
+    "ctx": "item description (Great Warhammer)"
+  },
+  "game/itemDB.xml::item_name::Triple Flail": {
+    "en": "Triple Flail",
+    "ua": "Потрійний кістень",
+    "ctx": "item name (lvl=9)"
+  },
+  "game/itemDB.xml::item_desc::Triple Flail": {
+    "en": "Mind boggling to use, this flail can prove highly effective in the hands of a skilled operator.",
+    "ua": "Запаморочливий у користуванні, цей кістень може виявитися вкрай ефективним у руках вправного оператора.",
+    "ctx": "item description (Triple Flail)"
+  },
+  "game/itemDB.xml::item_name::The Royal Beatdown": {
+    "en": "The Royal Beatdown",
+    "ua": "Королівська прочуханка",
+    "ctx": "item name (lvl=10)"
+  },
+  "game/itemDB.xml::item_desc::The Royal Beatdown": {
+    "en": "For when you need to distribute a first-class pummeling.",
+    "ua": "На випадок, коли треба роздати першокласних стусанів.",
+    "ctx": "item description (The Royal Beatdown)"
+  },
+  "game/itemDB.xml::item_name::Mace of Lobster": {
+    "en": "Mace of Lobster",
+    "ua": "Булава Омара",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Mace of Lobster": {
+    "en": "It's the Mace of Lobster. It dishes out violence in the traditional crustacean manner.",
+    "ua": "Це Булава Омара. Вона вершить насильство в традиційній ракоподібній манері.",
+    "ctx": "item description (Mace of Lobster)"
+  },
+  "game/itemDB.xml::item_name::Magma Mace": {
+    "en": "Magma Mace",
+    "ua": "Магмова булава",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Magma Mace": {
+    "en": "This mace is imbued with burning, gut-wrenching power drawn from the fiery bowels of the earth.",
+    "ua": "Ця булава просякнута пекучою, нутровивертальною силою, витягнутою з вогненних надр землі.",
+    "ctx": "item description (Magma Mace)"
+  },
+  "game/itemDB.xml::item_name::Flail of Pleiades": {
+    "en": "Flail of Pleiades",
+    "ua": "Кістень Плеяд",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Flail of Pleiades": {
+    "en": "This flail is imbued with burning, mind-bending power drawn from the shining stars of the sky.",
+    "ua": "Цей кістень просякнутий пекучою, розумоломною силою, витягнутою із сяйливих зір небесних.",
+    "ctx": "item description (Flail of Pleiades)"
+  },
+  "game/itemDB.xml::item_name::Mace of The Misunderstood Warlord": {
+    "en": "Mace of The Misunderstood Warlord",
+    "ua": "Булава незрозумілого воєначальника",
+    "ctx": "item name (lvl=9)"
+  },
+  "game/itemDB.xml::item_desc::Mace of The Misunderstood Warlord": {
+    "en": "Sometimes people cannot distinguish between a leader who solves problems efficiently and a leader who is evil. These people are efficaciously silenced through the application of this mace.",
+    "ua": "Іноді люди не здатні відрізнити лідера, який ефективно вирішує проблеми, від лідера, який просто злий. Таких людей результативно змушують замовкнути за допомогою цієї булави.",
+    "ctx": "item description (Mace of The Misunderstood Warlord)"
+  },
+  "game/itemDB.xml::item_name::Nailboard (TM) Mark II prototype": {
+    "en": "Nailboard (TM) Mark II prototype",
+    "ua": "Цвяходошка (ТМ), прототип Марк II",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Nailboard (TM) Mark II prototype": {
+    "en": "The Nailboard(TM) Mark II is revolutionizing combat woodwork. This prototype is not certified for field use.",
+    "ua": "Цвяходошка(ТМ) Марк II здійснює революцію в бойовій деревообробці. Цей прототип не сертифіковано для польового використання.",
+    "ctx": "item description (Nailboard (TM) Mark II prototype)"
+  },
+  "game/itemDB.xml::item_name::Plastic Bolt": {
+    "en": "Plastic Bolt",
+    "ua": "Пластиковий болт",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Plastic Bolt": {
+    "en": "When the Dwarves ran out of iron, they made bone bolts. When they ran out of bone, they made wood bolts. When they ran out of wood, they made these.",
+    "ua": "Коли у дворфів скінчилося залізо, вони робили кістяні болти. Коли скінчилася кістка — дерев'яні. Коли скінчилося дерево, вони зробили це.",
+    "ctx": "item description (Plastic Bolt)"
+  },
+  "game/itemDB.xml::item_name::Copper Bolt": {
+    "en": "Copper Bolt",
+    "ua": "Мідний болт",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Copper Bolt": {
+    "en": "It's an exceptionally standard bolt constructed below Bolt Council standards. An impressive feat!",
+    "ua": "Надзвичайно стандартний болт, виготовлений нижче за стандарти Ради Болтів. Вражаюче досягнення!",
+    "ctx": "item description (Copper Bolt)"
+  },
+  "game/itemDB.xml::item_name::Barbed Copper Bolt": {
+    "en": "Barbed Copper Bolt",
+    "ua": "Зазубрений мідний болт",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Barbed Copper Bolt": {
+    "en": "Crafted of copper, this bolt has some nasty barbs. Too bad it's copper.",
+    "ua": "Викуваний із міді, цей болт має кілька паскудних зазубрин. Шкода, що він мідний.",
+    "ctx": "item description (Barbed Copper Bolt)"
+  },
+  "game/itemDB.xml::item_name::Cruelly Barbed Copper Bolt": {
+    "en": "Cruelly Barbed Copper Bolt",
+    "ua": "Жорстоко зазубрений мідний болт",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Cruelly Barbed Copper Bolt": {
+    "en": "A cruel and crafty mind was behind the manufacture of these copper bolts. Too bad they're made of copper, which is pretty useless for this sort of thing.",
+    "ua": "За виробництвом цих мідних болтів стояв жорстокий і хитромудрий розум. Шкода, що вони з міді, яка для таких справ геть нікудишня.",
+    "ctx": "item description (Cruelly Barbed Copper Bolt)"
+  },
+  "game/itemDB.xml::item_name::Bronze Bolt": {
+    "en": "Bronze Bolt",
+    "ua": "Бронзовий болт",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Bronze Bolt": {
+    "en": "It's an exceptionally standard bolt constructed with a loose interpretation of Bolt Council standards.",
+    "ua": "Надзвичайно стандартний болт, виготовлений із дуже вільним тлумаченням стандартів Ради Болтів.",
+    "ctx": "item description (Bronze Bolt)"
+  },
+  "game/itemDB.xml::item_name::Barbed Bronze Bolt": {
+    "en": "Barbed Bronze Bolt",
+    "ua": "Зазубрений бронзовий болт",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Barbed Bronze Bolt": {
+    "en": "Crafted of bronze, this bolt has some nasty barbs.",
+    "ua": "Викуваний із бронзи, цей болт має кілька паскудних зазубрин.",
+    "ctx": "item description (Barbed Bronze Bolt)"
+  },
+  "game/itemDB.xml::item_name::Cruelly Barbed Bronze Bolt": {
+    "en": "Cruelly Barbed Bronze Bolt",
+    "ua": "Жорстоко зазубрений бронзовий болт",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Cruelly Barbed Bronze Bolt": {
+    "en": "A cruel and crafty mind was behind the manufacture of these bronze bolts.",
+    "ua": "За виробництвом цих бронзових болтів стояв жорстокий і хитромудрий розум.",
+    "ctx": "item description (Cruelly Barbed Bronze Bolt)"
+  },
+  "game/itemDB.xml::item_name::Iron Bolt": {
+    "en": "Iron Bolt",
+    "ua": "Залізний болт",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Iron Bolt": {
+    "en": "It's an exceptionally standard bolt constructed to meet Bolt Council specifications.",
+    "ua": "Надзвичайно стандартний болт, виготовлений згідно зі специфікаціями Ради Болтів.",
+    "ctx": "item description (Iron Bolt)"
+  },
+  "game/itemDB.xml::item_name::Barbed Iron Bolt": {
+    "en": "Barbed Iron Bolt",
+    "ua": "Зазубрений залізний болт",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Barbed Iron Bolt": {
+    "en": "Crafted of iron, this bolt has some nasty barbs.",
+    "ua": "Викуваний із заліза, цей болт має кілька паскудних зазубрин.",
+    "ctx": "item description (Barbed Iron Bolt)"
+  },
+  "game/itemDB.xml::item_name::Cruelly Barbed Iron Bolt": {
+    "en": "Cruelly Barbed Iron Bolt",
+    "ua": "Жорстоко зазубрений залізний болт",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Cruelly Barbed Iron Bolt": {
+    "en": "A cruel and crafty mind was behind the manufacture of these iron bolts.",
+    "ua": "За виробництвом цих залізних болтів стояв жорстокий і хитромудрий розум.",
+    "ctx": "item description (Cruelly Barbed Iron Bolt)"
+  },
+  "game/itemDB.xml::item_name::Steel Bolt": {
+    "en": "Steel Bolt",
+    "ua": "Сталевий болт",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Steel Bolt": {
+    "en": "It's an exceptionally standard bolt constructed to meet Bolt Council specifications.",
+    "ua": "Надзвичайно стандартний болт, виготовлений згідно зі специфікаціями Ради Болтів.",
+    "ctx": "item description (Steel Bolt)"
+  },
+  "game/itemDB.xml::item_name::Barbed Steel Bolt": {
+    "en": "Barbed Steel Bolt",
+    "ua": "Зазубрений сталевий болт",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Barbed Steel Bolt": {
+    "en": "Crafted of steel, this bolt has some nasty barbs.",
+    "ua": "Викуваний зі сталі, цей болт має кілька паскудних зазубрин.",
+    "ctx": "item description (Barbed Steel Bolt)"
+  },
+  "game/itemDB.xml::item_name::Cruelly Barbed Steel Bolt": {
+    "en": "Cruelly Barbed Steel Bolt",
+    "ua": "Жорстоко зазубрений сталевий болт",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Cruelly Barbed Steel Bolt": {
+    "en": "A cruel and crafty mind was behind the manufacture of these steel bolts.",
+    "ua": "За виробництвом цих сталевих болтів стояв жорстокий і хитромудрий розум.",
+    "ctx": "item description (Cruelly Barbed Steel Bolt)"
+  },
+  "game/itemDB.xml::item_name::Tesla's Bolt": {
+    "en": "Tesla's Bolt",
+    "ua": "Болт Тесли",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Tesla's Bolt": {
+    "en": "Invented by the Wizard Tesla, these bolts shocked the crossbowing world upon their introduction.",
+    "ua": "Винайдені чарівником Теслою, ці болти справді шокували світ арбалетників своєю появою.",
+    "ctx": "item description (Tesla's Bolt)"
+  },
+  "game/itemDB.xml::item_name::Clockwork Drill Bolt": {
+    "en": "Clockwork Drill Bolt",
+    "ua": "Годинниковий болт-свердло",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Clockwork Drill Bolt": {
+    "en": "Originally invented to assist in long-range carpentry, the tragic prototype test results spurred unintended breakthroughs in weapon technologies.",
+    "ua": "Початково винайдений для допомоги в далекобійному теслярстві, цей пристрій після трагічних випробувань прототипу спричинив непередбачений прорив у збройових технологіях.",
+    "ctx": "item description (Clockwork Drill Bolt)"
+  },
+  "game/itemDB.xml::item_desc::Cruelly Barbed Plastic Bolt": {
+    "en": "In the darkest days of the Third Elven War this barbarous device was unveiled by the Undermountain Clans to terrible effect.",
+    "ua": "У найтемніші дні Третьої Ельфійської війни Підгірні Клани застосували цей варварський виріб із жахливими наслідками.",
+    "ctx": "item description (Cruelly Barbed Plastic Bolt)"
+  },
+  "game/itemDB.xml::item_name::Ingeniously Scythed Plastic Bolt": {
+    "en": "Ingeniously Scythed Plastic Bolt",
+    "ua": "Вигадливо серпастий пластиковий болт",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Ingeniously Scythed Plastic Bolt": {
+    "en": "'Who would make such things?' the conscript pleaded, his life draining from horrible wounds. 'The Dwarves' replied the watch-captain, 'Those bastards.'",
+    "ua": "«Хто здатен таке створити?» — благав новобранець, стікаючи кров'ю від моторошних ран. «Дворфи», — відповів сотник варти. — «Оті покидьки».",
+    "ctx": "item description (Ingeniously Scythed Plastic Bolt)"
+  },
+  "game/itemDB.xml::item_name::Ingeniously Scythed Copper Bolt": {
+    "en": "Ingeniously Scythed Copper Bolt",
+    "ua": "Вигадливо серпастий мідний болт",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Ingeniously Scythed Copper Bolt": {
+    "en": "The deadly potential of copper brazenly flows from the end of this bolt.",
+    "ua": "Смертоносний потенціал міді зухвало вихлюпується з вістря цього болта.",
+    "ctx": "item description (Ingeniously Scythed Copper Bolt)"
+  },
+  "game/itemDB.xml::item_name::Ingeniously Scythed Bronze Bolt": {
+    "en": "Ingeniously Scythed Bronze Bolt",
+    "ua": "Вигадливо серпастий бронзовий болт",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Ingeniously Scythed Bronze Bolt": {
+    "en": "The deadly potential of bronze is draped resplendently on the end of this bolt.",
+    "ua": "Смертоносний потенціал бронзи пишно вкриває вістря цього болта.",
+    "ctx": "item description (Ingeniously Scythed Bronze Bolt)"
+  },
+  "game/itemDB.xml::item_name::Ingeniously Scythed Iron Bolt": {
+    "en": "Ingeniously Scythed Iron Bolt",
+    "ua": "Вигадливо серпастий залізний болт",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Ingeniously Scythed Iron Bolt": {
+    "en": "The deadly potential of iron blossoms curiously on the end of this bolt.",
+    "ua": "Смертоносний потенціал заліза химерно розквітає на вістрі цього болта.",
+    "ctx": "item description (Ingeniously Scythed Iron Bolt)"
+  },
+  "game/itemDB.xml::item_name::Ingeniously Scythed Steel Bolt": {
+    "en": "Ingeniously Scythed Steel Bolt",
+    "ua": "Вигадливо серпастий сталевий болт",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Ingeniously Scythed Steel Bolt": {
+    "en": "The deadly potential of steel blooms artfully at the end of this bolt.",
+    "ua": "Смертоносний потенціал сталі майстерно розпускається на вістрі цього болта.",
+    "ctx": "item description (Ingeniously Scythed Steel Bolt)"
+  },
+  "game/itemDB.xml::item_name::Wooden Bolt": {
+    "en": "Wooden Bolt",
+    "ua": "Дерев'яний болт",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Wooden Bolt": {
+    "en": "Best used for practice. And for killing vampires. But don't be silly, vampires aren't real.",
+    "ua": "Найкраще годиться для тренувань. І для вбивства вампірів. Та годі верзти дурниці, вампірів не існує.",
+    "ctx": "item description (Wooden Bolt)"
+  },
+  "game/itemDB.xml::item_name::Bolt Classic": {
+    "en": "Bolt Classic",
+    "ua": "Болт Класик",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Bolt Classic": {
+    "en": "Due to popular demand Bolt Classic has been brought back. It's the bolt you love, the bolt you take home, the bolt you grew up with. Bolt Classic. (This message funded by the Bolt Council.)",
+    "ua": "На численні прохання «Болт Класик» повернули у продаж. Це болт, який ти любиш, болт, який приносиш додому, болт, із яким ти виріс. Болт Класик. (Це повідомлення профінансовано Радою Болтів.)",
+    "ctx": "item description (Bolt Classic)"
+  },
+  "game/itemDB.xml::item_name::New Bolt": {
+    "en": "New Bolt",
+    "ua": "Новий Болт",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::New Bolt": {
+    "en": "The product of a misguided marketing campaign, 'New Bolt' failed spectacularly to capture the urban demographic and so was dumped on hinterland markets.",
+    "ua": "Продукт провальної маркетингової кампанії, «Новий Болт» із тріском провалився серед міської аудиторії, тож його збагрили на провінційні ринки.",
+    "ctx": "item description (New Bolt)"
+  },
+  "game/itemDB.xml::item_name::Broadhead Bolt": {
+    "en": "Broadhead Bolt",
+    "ua": "Широколезий болт",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Broadhead Bolt": {
+    "en": "These bolts have a wider cutting surface which, through subtle magic, do not get caught in the crossbow's frame.",
+    "ua": "Ці болти мають ширшу ріжучу поверхню, яка завдяки тонкій магії не застрягає в ложі арбалета.",
+    "ctx": "item description (Broadhead Bolt)"
+  },
+  "game/itemDB.xml::item_name::Fire Bolt": {
+    "en": "Fire Bolt",
+    "ua": "Вогняний болт",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Fire Bolt": {
+    "en": "The fire bolt is good for igniting thatched-roof cottages.",
+    "ua": "Вогняний болт чудово підходить для підпалювання хат із солом'яною стріхою.",
+    "ctx": "item description (Fire Bolt)"
+  },
+  "game/itemDB.xml::item_name::Bone Bolt": {
+    "en": "Bone Bolt",
+    "ua": "Кістяний болт",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Bone Bolt": {
+    "en": "From the dark and icy north come these bolts carved by Dwarven bone-crafters from the still-twitching remains of fearsome undead skeletal elk. They still thirst for the blood of the living.",
+    "ua": "Із темної й крижаної півночі походять ці болти, вирізьблені дворфськими косторізами з досі сіпких решток моторошних нежиттєвих лосів-скелетів. Вони й досі прагнуть крові живих.",
+    "ctx": "item description (Bone Bolt)"
+  },
+  "game/itemDB.xml::item_name::Poison Ampoule Bolt": {
+    "en": "Poison Ampoule Bolt",
+    "ua": "Болт з ампулою отрути",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Poison Ampoule Bolt": {
+    "en": "An ampoule of poison has been placed on the end of this bolt.",
+    "ua": "На вістря цього болта прикріплено ампулу з отрутою.",
+    "ctx": "item description (Poison Ampoule Bolt)"
+  },
+  "game/itemDB.xml::item_name::Poison Bottle Bolt": {
+    "en": "Poison Bottle Bolt",
+    "ua": "Болт із пляшкою отрути",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Poison Bottle Bolt": {
+    "en": "These bolts are perfect for the adventurer of supple morals. It has one (1) bottle of vile poison attached to the business end which, upon impact, shatters and sends poisonous shards of eco-friendly low-phosphorous glass flying willy-nilly and hither-thither.",
+    "ua": "Ці болти ідеальні для шукача пригод із гнучкою мораллю. На бойовому кінці прикріплена одна (1) пляшка гидкої отрути, яка при влучанні розбивається, розкидаючи отруйні скалки екологічного безфосфорного скла абияк і навсібіч.",
+    "ctx": "item description (Poison Bottle Bolt)"
+  },
+  "game/itemDB.xml::item_name::Acid Ampoule Bolt": {
+    "en": "Acid Ampoule Bolt",
+    "ua": "Болт з ампулою кислоти",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Acid Ampoule Bolt": {
+    "en": "Acid: Make a splash!",
+    "ua": "Кислота: влаштуй яскравий сплеск!",
+    "ctx": "item description (Acid Ampoule Bolt)"
+  },
+  "game/itemDB.xml::item_name::Acid Bottle Bolt": {
+    "en": "Acid Bottle Bolt",
+    "ua": "Болт із пляшкою кислоти",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Acid Bottle Bolt": {
+    "en": "Acid: Make a splash!",
+    "ua": "Кислота: влаштуй яскравий сплеск!",
+    "ctx": "item description (Acid Bottle Bolt)"
+  },
+  "game/itemDB.xml::item_name::Bolt Moderne": {
+    "en": "Bolt Moderne",
+    "ua": "Болт Модерн",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Bolt Moderne": {
+    "en": "Sleek. Fresh. The Bolt of the Future. Bolt Moderne.",
+    "ua": "Стрімкий. Свіжий. Болт Майбутнього. Болт Модерн.",
+    "ctx": "item description (Bolt Moderne)"
+  },
+  "game/itemDB.xml::item_name::Skull Bolt": {
+    "en": "Skull Bolt",
+    "ua": "Болт із черепом",
+    "ctx": "item name (lvl=9)"
+  },
+  "game/itemDB.xml::item_desc::Skull Bolt": {
+    "en": "These bolts have little skulls on the end. Creepy!",
+    "ua": "На кінцях цих болтів — маленькі черепки. Моторошно!",
+    "ctx": "item description (Skull Bolt)"
+  },
+  "game/itemDB.xml::item_name::Bolt of Squid": {
+    "en": "Bolt of Squid",
+    "ua": "Болт Кальмара",
+    "ctx": "item name (lvl=10)"
+  },
+  "game/itemDB.xml::item_desc::Bolt of Squid": {
+    "en": "Where lesser bolts have failed, a Bolt of Squid will deliver tentacled, inky, cephalopodic doom. Ia!",
+    "ua": "Там, де менші болти зазнали невдачі, Болт Кальмара принесе щупальцеву, чорнильну, головоногу погибель. Іа!",
+    "ctx": "item description (Bolt of Squid)"
+  },
+  "game/itemDB.xml::item_name::Bolt of Mass Destruction": {
+    "en": "Bolt of Mass Destruction",
+    "ua": "Болт масового ураження",
+    "ctx": "item name (lvl=10)"
+  },
+  "game/itemDB.xml::item_desc::Bolt of Mass Destruction": {
+    "en": "This bolt contains terrible energies. You are become death, destroyer of dungeons!",
+    "ua": "Цей болт містить жахливу енергію. Тепер ти став смертю, руйнівником підземель!",
+    "ctx": "item description (Bolt of Mass Destruction)"
+  },
+  "game/itemDB.xml::item_name::Softball": {
+    "en": "Softball",
+    "ua": "Софтбольний м'яч",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Softball": {
+    "en": "Getting hit with one of these hurts more than you might imagine.",
+    "ua": "Влучання таким м'ячем болить сильніше, ніж можна собі уявити.",
+    "ctx": "item description (Softball)"
+  },
+  "game/itemDB.xml::item_name::Dwarven Boomerang": {
+    "en": "Dwarven Boomerang",
+    "ua": "Дворфський бумеранг",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Dwarven Boomerang": {
+    "en": "This doesn't return to you after you throw it. Dwarves never could master boomerang-crafting.",
+    "ua": "Він не повертається до тебе після кидка. Дворфам так і не вдалося опанувати бумерангоробство.",
+    "ctx": "item description (Dwarven Boomerang)"
+  },
+  "game/itemDB.xml::item_name::Bolas": {
+    "en": "Bolas",
+    "ua": "Болас",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Bolas": {
+    "en": "Try explaining these to the customs officer.",
+    "ua": "Спробуй пояснити митникові, що це таке.",
+    "ctx": "item description (Bolas)"
+  },
+  "game/itemDB.xml::item_name::Throwing Knife": {
+    "en": "Throwing Knife",
+    "ua": "Метальний ніж",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Throwing Knife": {
+    "en": "You're going to put someone's eye out with this.",
+    "ua": "Ти комусь цим око виб'єш.",
+    "ctx": "item description (Throwing Knife)"
+  },
+  "game/itemDB.xml::item_name::Kunai": {
+    "en": "Kunai",
+    "ua": "Кунай",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Kunai": {
+    "en": "These are probably a lot less cool than you think they are, being little more than glorified gardening tools, but popular demand is what it is.",
+    "ua": "Насправді вони, мабуть, значно менш круті, ніж ти думаєш, адже це не набагато більше за причепурені садові інструменти — та що поробиш, попит є попит.",
+    "ctx": "item description (Kunai)"
+  },
+  "game/itemDB.xml::item_name::Dart": {
+    "en": "Dart",
+    "ua": "Дротик",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Dart": {
+    "en": "Not just for the pub anymore!",
+    "ua": "Тепер не лише для пабу!",
+    "ctx": "item description (Dart)"
+  },
+  "game/itemDB.xml::item_name::Throwing Star": {
+    "en": "Throwing Star",
+    "ua": "Метальна зірка",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Throwing Star": {
+    "en": "You're a ninja!",
+    "ua": "Ти — ніндзя!",
+    "ctx": "item description (Throwing Star)"
+  },
+  "game/itemDB.xml::item_name::Javelin": {
+    "en": "Javelin",
+    "ua": "Метальний спис",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Javelin": {
+    "en": "It's not unlike a long-range kebab.",
+    "ua": "Щось на кшталт далекобійного шашлику.",
+    "ctx": "item description (Javelin)"
+  },
+  "game/itemDB.xml::item_name::Throwing Axe": {
+    "en": "Throwing Axe",
+    "ua": "Метальна сокира",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Throwing Axe": {
+    "en": "These are the happy by-product of a failed long-range lumberjack initiative.",
+    "ua": "Щасливий побічний продукт провальної ініціативи з далекобійної лісозаготівлі.",
+    "ctx": "item description (Throwing Axe)"
+  },
+  "game/itemDB.xml::item_name::Nzappa Zap": {
+    "en": "Nzappa Zap",
+    "ua": "Нзаппа-зап",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Nzappa Zap": {
+    "en": "An odd sort of throwing axe.",
+    "ua": "Химерний різновид метальної сокири.",
+    "ctx": "item description (Nzappa Zap)"
+  },
+  "game/itemDB.xml::item_name::Puffball": {
+    "en": "Puffball",
+    "ua": "Гриб-порхавка",
+    "ctx": "item name (lvl=0)"
+  },
+  "game/itemDB.xml::item_desc::Puffball": {
+    "en": "Though very soft, this puffball also creates a cloud of highly-confusing toxic spores upon impact.",
+    "ua": "Хоча й дуже м'яка, ця порхавка при ударі також створює хмару вкрай спантеличувальних токсичних спор.",
+    "ctx": "item description (Puffball)"
+  },
+  "game/itemDB.xml::item_name::Noxious Brimstone Flask": {
+    "en": "Noxious Brimstone Flask",
+    "ua": "Колба їдкої сірки",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Noxious Brimstone Flask": {
+    "en": "Put it on your salad for a delicious dish, or dump it on your enemies for fiery vengeance.",
+    "ua": "Полий нею салат — і вийде смакота, або ж вихлюпни на ворогів задля вогненної помсти.",
+    "ctx": "item description (Noxious Brimstone Flask)"
+  },
+  "game/itemDB.xml::item_name::Acid Flask": {
+    "en": "Acid Flask",
+    "ua": "Колба з кислотою",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Acid Flask": {
+    "en": "Wear your goggles when handling this one.",
+    "ua": "Надягай захисні окуляри, коли маєш із цим справу.",
+    "ctx": "item description (Acid Flask)"
+  },
+  "game/itemDB.xml::item_name::Poison Flask": {
+    "en": "Poison Flask",
+    "ua": "Колба з отрутою",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Poison Flask": {
+    "en": "Poison gas - don't breathe this.",
+    "ua": "Отруйний газ — не вдихайте це.",
+    "ctx": "item description (Poison Flask)"
+  },
+  "game/itemDB.xml::item_name::Mosolov Cocktail": {
+    "en": "Mosolov Cocktail",
+    "ua": "Коктейль Мосолова",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Mosolov Cocktail": {
+    "en": "A potent nearly-potable fiery bomb. Don't spill.",
+    "ua": "Потужна, майже питна вогняна бомба. Не розлий.",
+    "ctx": "item description (Mosolov Cocktail)"
+  },
+  "game/itemDB.xml::item_name::Makeshift Bomb": {
+    "en": "Makeshift Bomb",
+    "ua": "Саморобна бомба",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Makeshift Bomb": {
+    "en": "This is the sort of thing you'd construct in the free time which comes from living alone in a shack out in the middle of the woods. ",
+    "ua": "Таку штуковину майструють у вільний час, коли живеш самотньо в халупі посеред лісу. ",
+    "ctx": "item description (Makeshift Bomb)"
+  },
+  "game/itemDB.xml::item_name::Concussion Bomb": {
+    "en": "Concussion Bomb",
+    "ua": "Контузійна бомба",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Concussion Bomb": {
+    "en": "Have a blast with the Concussion Bomb! It stuns and pushes enemies.",
+    "ua": "Влаштуй вибухові веселощі з Контузійною бомбою! Вона приголомшує й відкидає ворогів.",
+    "ctx": "item description (Concussion Bomb)"
+  },
+  "game/itemDB.xml::item_name::Thermite Bomb": {
+    "en": "Thermite Bomb",
+    "ua": "Термітна бомба",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Thermite Bomb": {
+    "en": "Start a flame which can burn through steel and can't be snuffed.",
+    "ua": "Запали полум'я, що пропалює сталь і не піддається гасінню.",
+    "ctx": "item description (Thermite Bomb)"
+  },
+  "game/itemDB.xml::item_name::Iron Bomb": {
+    "en": "Iron Bomb",
+    "ua": "Залізна бомба",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Iron Bomb": {
+    "en": "Let's go out with a bang.",
+    "ua": "Влаштуймо гучний фінал.",
+    "ctx": "item description (Iron Bomb)"
+  },
+  "game/itemDB.xml::item_name::Frag Bomb": {
+    "en": "Frag Bomb",
+    "ua": "Осколкова бомба",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Frag Bomb": {
+    "en": "Point the sharp end at the enemy.",
+    "ua": "Спрямуй гострий кінець на ворога.",
+    "ctx": "item description (Frag Bomb)"
+  },
+  "game/itemDB.xml::item_name::Hand Grenade": {
+    "en": "Hand Grenade",
+    "ua": "Ручна граната",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Hand Grenade": {
+    "en": "You're going to blow someone's eye up with this.",
+    "ua": "Ти комусь цим око підірвеш.",
+    "ctx": "item description (Hand Grenade)"
+  },
+  "game/itemDB.xml::item_name::Holy Hand Grenade": {
+    "en": "Holy Hand Grenade",
+    "ua": "Свята ручна граната",
+    "ctx": "item name (lvl=10)"
+  },
+  "game/itemDB.xml::item_desc::Holy Hand Grenade": {
+    "en": "'O Lord, bless this, thy hand grenade.'",
+    "ua": "«О Господи, благослови цю Твою ручну гранату».",
+    "ctx": "item description (Holy Hand Grenade)"
+  },
+  "game/itemDB.xml::item_name::Crude Iron Crossbow": {
+    "en": "Crude Iron Crossbow",
+    "ua": "Грубий залізний арбалет",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Crude Iron Crossbow": {
+    "en": "Though tough, this unsophisticated iron crossbow only just barely manages to hit targets.",
+    "ua": "Хоча й міцний, цей нехитрий залізний арбалет заледве здатний бодай кудись влучити.",
+    "ctx": "item description (Crude Iron Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Simple Iron Crossbow": {
+    "en": "Simple Iron Crossbow",
+    "ua": "Простий залізний арбалет",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Simple Iron Crossbow": {
+    "en": "This hardy iron crossbow lands a solid bolt.",
+    "ua": "Цей витривалий залізний арбалет посилає добротний болт.",
+    "ctx": "item description (Simple Iron Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Iron Lever Crossbow": {
+    "en": "Iron Lever Crossbow",
+    "ua": "Залізний важільний арбалет",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Iron Lever Crossbow": {
+    "en": "This clever iron lever crossbow lands a solid bolt indeed.",
+    "ua": "Цей хитромудрий залізний важільний арбалет посилає направду добротний болт.",
+    "ctx": "item description (Iron Lever Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Iron Ratchet Crossbow": {
+    "en": "Iron Ratchet Crossbow",
+    "ua": "Залізний храповий арбалет",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Iron Ratchet Crossbow": {
+    "en": "This complicated iron rachet crossbow drives a bolt home with fearsome power.",
+    "ua": "Цей складний залізний храповий арбалет заганяє болт у ціль із грізною силою.",
+    "ctx": "item description (Iron Ratchet Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Crude Steel Crossbow": {
+    "en": "Crude Steel Crossbow",
+    "ua": "Грубий сталевий арбалет",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Crude Steel Crossbow": {
+    "en": "Though tough, this unsophisticated steel crossbow only just barely manages to hit targets.",
+    "ua": "Хоча й міцний, цей нехитрий сталевий арбалет заледве здатний бодай кудись влучити.",
+    "ctx": "item description (Crude Steel Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Simple Steel Crossbow": {
+    "en": "Simple Steel Crossbow",
+    "ua": "Простий сталевий арбалет",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Simple Steel Crossbow": {
+    "en": "This hardy steel crossbow lands a solid bolt.",
+    "ua": "Цей витривалий сталевий арбалет посилає добротний болт.",
+    "ctx": "item description (Simple Steel Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Steel Lever Crossbow": {
+    "en": "Steel Lever Crossbow",
+    "ua": "Сталевий важільний арбалет",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Steel Lever Crossbow": {
+    "en": "This clever steel lever crossbow lands a solid bolt indeed.",
+    "ua": "Цей хитромудрий сталевий важільний арбалет посилає направду добротний болт.",
+    "ctx": "item description (Steel Lever Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Steel Ratchet Crossbow": {
+    "en": "Steel Ratchet Crossbow",
+    "ua": "Сталевий храповий арбалет",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Steel Ratchet Crossbow": {
+    "en": "This complicated steel rachet crossbow drives a bolt home with fearsome power.",
+    "ua": "Цей складний сталевий храповий арбалет заганяє болт у ціль із грізною силою.",
+    "ctx": "item description (Steel Ratchet Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Small Crossbow": {
+    "en": "Small Crossbow",
+    "ua": "Малий арбалет",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Small Crossbow": {
+    "en": "It's like a kid's toy. Adorable, sure, but you may as well just throw the bolts at bad guys.",
+    "ua": "Неначе дитяча іграшка. Мило, звісно, але з таким самим успіхом можна просто жбурляти болти в поганців руками.",
+    "ctx": "item description (Small Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Wood Crossbow": {
+    "en": "Wood Crossbow",
+    "ua": "Дерев'яний арбалет",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Wood Crossbow": {
+    "en": "Those who cross you while you wield this piece of hardware will wish you didn't have a crossbow.",
+    "ua": "Ті, хто перейде тобі дорогу, коли ти озброєний цією штуковиною, дуже пошкодують, що в тебе є арбалет.",
+    "ctx": "item description (Wood Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Cranky Crossbow": {
+    "en": "Cranky Crossbow",
+    "ua": "Буркотливий арбалет",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Cranky Crossbow": {
+    "en": "The patented Mr. Cranky(tm) crossbow reloading crank system means that even the most languorous aristocrat can reload this heavy steel crossbow with ease.",
+    "ua": "Запатентована система корбового перезаряджання «Пан Буркун(тм)» означає, що навіть найбільш млявий аристократ зможе легко перезарядити цей важкий сталевий арбалет.",
+    "ctx": "item description (Cranky Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Wind-up Doubleplus Crossbow": {
+    "en": "Wind-up Doubleplus Crossbow",
+    "ua": "Заводний арбалет «Двоплюс»",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Wind-up Doubleplus Crossbow": {
+    "en": "This spring steel double bowed crossbow comes in handy when you need to double your armor-piercing punch. Comes with handy crossbow crank for Liquid Smooth(tm) reloading.",
+    "ua": "Цей дводугий арбалет із пружинної сталі стане в пригоді, коли треба подвоїти бронебійну міць. У комплекті — зручна корба для Рідкоплавного(тм) перезаряджання.",
+    "ctx": "item description (Wind-up Doubleplus Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Sneaky Assassin's Crossbow": {
+    "en": "Sneaky Assassin's Crossbow",
+    "ua": "Арбалет потайного асасина",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Sneaky Assassin's Crossbow": {
+    "en": "This crossbow is of the sort commonly used by agents of the Bolt Council to assassinate kings who outlaw crossbows. Suppressor attachment not pictured.",
+    "ua": "Такі арбалети зазвичай використовують агенти Ради Болтів, щоб убивати королів, які забороняють арбалети. Глушник на зображенні не показано.",
+    "ctx": "item description (Sneaky Assassin's Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Gem-encrusted Crossbow": {
+    "en": "Gem-encrusted Crossbow",
+    "ua": "Інкрустований самоцвітами арбалет",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Gem-encrusted Crossbow": {
+    "en": "Hunt monsters with this fetishized commodity -- because you're worth it.",
+    "ua": "Полюй на монстрів із цим фетишизованим товаром — адже ти цього вартий.",
+    "ctx": "item description (Gem-encrusted Crossbow)"
+  },
+  "game/itemDB.xml::item_name::Steel Recurve Crossbow": {
+    "en": "Steel Recurve Crossbow",
+    "ua": "Сталевий рекурсивний арбалет",
+    "ctx": "item name (lvl=9)"
+  },
+  "game/itemDB.xml::item_desc::Steel Recurve Crossbow": {
+    "en": "Pew pew!",
+    "ua": "Піу-піу!",
+    "ctx": "item description (Steel Recurve Crossbow)"
+  },
+  "game/itemDB.xml::item_desc::Clockwork Bolt-thrower": {
+    "en": "And they said that the march of technology would never replace the crossbow! (Keep moving parts well oiled. Do not operate in humid to semi-humid conditions. Excessive jostling may void warranty.)",
+    "ua": "А ще казали, що хода технологій ніколи не замінить арбалет! (Тримайте рухомі деталі добре змащеними. Не використовуйте у вологих або напіввологих умовах. Надмірна тряска може анулювати гарантію.)",
+    "ctx": "item description (Clockwork Bolt-thrower)"
+  },
+  "game/itemDB.xml::item_name::Hefty Stick": {
+    "en": "Hefty Stick",
+    "ua": "Важка палиця",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Hefty Stick": {
+    "en": "This stick from a moderately tough tree is useful for hitting people.",
+    "ua": "Ця палиця з помірно міцного дерева чудово підходить для того, щоб лупцювати людей.",
+    "ctx": "item description (Hefty Stick)"
+  },
+  "game/itemDB.xml::item_name::Double Staff": {
+    "en": "Double Staff",
+    "ua": "Подвійний посох",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Double Staff": {
+    "en": "Why use one staff when you can haphazardly use two at the same time? (Because it's really awkward.)",
+    "ua": "Навіщо користуватися одним посохом, якщо можна абияк розмахувати двома одночасно? (Бо це страшенно незручно.)",
+    "ctx": "item description (Double Staff)"
+  },
+  "game/itemDB.xml::item_name::Refurbished Staff": {
+    "en": "Refurbished Staff",
+    "ua": "Відновлений посох",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Refurbished Staff": {
+    "en": "This staff belongs in a seedy magical pawn shop.",
+    "ua": "Цьому посоху місце в сумнівному магічному ломбарді.",
+    "ctx": "item description (Refurbished Staff)"
+  },
+  "game/itemDB.xml::item_name::Bo Staff": {
+    "en": "Bo Staff",
+    "ua": "Посох бо",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Bo Staff": {
+    "en": "This staff is purpose-made for hitting people.",
+    "ua": "Цей посох спеціально створений для того, щоб лупцювати людей.",
+    "ctx": "item description (Bo Staff)"
+  },
+  "game/itemDB.xml::item_name::Bent Staff": {
+    "en": "Bent Staff",
+    "ua": "Зігнутий посох",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Bent Staff": {
+    "en": "It looks like someone bent this staff trying to pry open the void which binds the world-spheres together.",
+    "ua": "Схоже, хтось зігнув цей посох, намагаючись підважити порожнечу, що скріплює світові сфери.",
+    "ctx": "item description (Bent Staff)"
+  },
+  "game/itemDB.xml::item_name::Knobbly Staff": {
+    "en": "Knobbly Staff",
+    "ua": "Ґулястий посох",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Knobbly Staff": {
+    "en": "For the wizard of classical taste. Must be polished daily.",
+    "ua": "Для чарівника з класичним смаком. Потребує щоденного полірування.",
+    "ctx": "item description (Knobbly Staff)"
+  },
+  "game/itemDB.xml::item_name::Metal Orby Staff": {
+    "en": "Metal Orby Staff",
+    "ua": "Металевий посох зі сферою",
+    "ctx": "item name (lvl=7)"
+  },
+  "game/itemDB.xml::item_desc::Metal Orby Staff": {
+    "en": "Wow, how do they get that orb to just hover there? It's like magic!",
+    "ua": "Ого, як вони змусили ту сферу просто висіти в повітрі? Наче магія якась!",
+    "ctx": "item description (Metal Orby Staff)"
+  },
+  "game/itemDB.xml::item_name::Staff of Immaculate Conceptualization": {
+    "en": "Staff of Immaculate Conceptualization",
+    "ua": "Посох Непорочної Концептуалізації",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Staff of Immaculate Conceptualization": {
+    "en": "Using this staff will give you ideas you had no idea you had.",
+    "ua": "Користуючись цим посохом, ти матимеш ідеї, про існування яких навіть не підозрював.",
+    "ctx": "item description (Staff of Immaculate Conceptualization)"
+  },
+  "game/itemDB.xml::item_desc::Fruitful Staff": {
+    "en": "This staff is both a device for channeling magical energy and a dispenser of nature's tasty treats: fruit.",
+    "ua": "Цей посох водночас слугує і провідником магічної енергії, і дозатором смачних дарів природи — фруктів.",
+    "ctx": "item description (Fruitful Staff)"
+  },
+  "game/itemDB.xml::item_name::Jingly Jangly Staff of Crystals": {
+    "en": "Jingly Jangly Staff of Crystals",
+    "ua": "Дзенько-брязкітливий кришталевий посох",
+    "ctx": "item name (lvl=10)"
+  },
+  "game/itemDB.xml::item_desc::Jingly Jangly Staff of Crystals": {
+    "en": "It's like a broom ran into a chandelier.",
+    "ua": "Неначе мітла врізалася в люстру.",
+    "ctx": "item description (Jingly Jangly Staff of Crystals)"
+  },
+  "game/itemDB.xml::item_name::Lugubrious Staff": {
+    "en": "Lugubrious Staff",
+    "ua": "Скорботний посох",
+    "ctx": "item name (lvl=8)"
+  },
+  "game/itemDB.xml::item_desc::Lugubrious Staff": {
+    "en": "Brood with the gloomiest necromancer with this spooky stick.",
+    "ua": "Посумуй із найпохмурішим некромантом за допомогою цієї моторошної палиці.",
+    "ctx": "item description (Lugubrious Staff)"
+  },
+  "game/itemDB.xml::item_name::Triangulon's Staff of Greater Tessellation": {
+    "en": "Triangulon's Staff of Greater Tessellation",
+    "ua": "Посох Великої Теселяції Тріангулона",
+    "ctx": "item name (lvl=9)"
+  },
+  "game/itemDB.xml::item_desc::Triangulon's Staff of Greater Tessellation": {
+    "en": "Triangulon The Magniloquent iterated through many versions of this staff before constructing one that worked as intended. This one is powerful, if of dubious character.",
+    "ua": "Тріангулон Пишномовний перебрав чимало версій цього посоха, перш ніж створив той, що працює як задумано. Цей — могутній, хоча й сумнівної вдачі.",
+    "ctx": "item description (Triangulon's Staff of Greater Tessellation)"
+  },
+  "game/itemDB.xml::item_name::Staff of Moravic": {
+    "en": "Staff of Moravic",
+    "ua": "Посох Моравіка",
+    "ctx": "item name (lvl=10)"
+  },
+  "game/itemDB.xml::item_desc::Staff of Moravic": {
+    "en": "They say that the power of The Wizard Moravic doubles every year. This staff was one of his earlier designs.",
+    "ua": "Кажуть, могутність чарівника Моравіка подвоюється щороку. Цей посох — одна з його ранніх розробок.",
+    "ctx": "item description (Staff of Moravic)"
+  },
+  "game/itemDB.xml::item_name::Staff of Lekon": {
+    "en": "Staff of Lekon",
+    "ua": "Посох Лекона",
+    "ctx": "item name (lvl=12)"
+  },
+  "game/itemDB.xml::item_desc::Staff of Lekon": {
+    "en": "This staff was used by Lekon in his travels to project distracting humorous images at his enemies.",
+    "ua": "Цим посохом Лекон користувався у своїх мандрах, щоб проєктувати на ворогів кумедні зображення, які відвертають увагу.",
+    "ctx": "item description (Staff of Lekon)"
+  },
+  "game/itemDB.xml::item_name::Spectacles": {
+    "en": "Spectacles",
+    "ua": "Окуляри",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Spectacles": {
+    "en": "Wait, you mean everything ISN'T supposed to be all blurry?",
+    "ua": "Стривай, то все довкола НЕ МАЄ бути розмитим?",
+    "ctx": "item description (Spectacles)"
+  },
+  "game/itemDB.xml::item_name::Crude Iron Helm": {
+    "en": "Crude Iron Helm",
+    "ua": "Грубий залізний шолом",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Crude Iron Helm": {
+    "en": "A crudely-crafted iron helm.",
+    "ua": "Грубо викуваний залізний шолом.",
+    "ctx": "item description (Crude Iron Helm)"
+  },
+  "game/itemDB.xml::item_name::Rough Iron Hjalmr": {
+    "en": "Rough Iron Hjalmr",
+    "ua": "Неотесаний залізний г'яльмр",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Rough Iron Hjalmr": {
+    "en": "A roughly-crafted iron helm for a roughly-crafted Viking warrior.",
+    "ua": "Неотесаний залізний шолом для неотесаного воїна-вікінга.",
+    "ctx": "item description (Rough Iron Hjalmr)"
+  },
+  "game/itemDB.xml::item_name::Iron Hjalmr": {
+    "en": "Iron Hjalmr",
+    "ua": "Залізний г'яльмр",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Iron Hjalmr": {
+    "en": "This is the helm of a Viking warrior. Where's the mead?",
+    "ua": "Це шолом воїна-вікінга. Де мед?",
+    "ctx": "item description (Iron Hjalmr)"
+  },
+  "game/itemDB.xml::item_name::Runed Iron Hjalmr": {
+    "en": "Runed Iron Hjalmr",
+    "ua": "Рунічний залізний г'яльмр",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Runed Iron Hjalmr": {
+    "en": "This helm is fit for a warrior from the great sagas!",
+    "ua": "Цей шолом гідний воїна з великих саг!",
+    "ctx": "item description (Runed Iron Hjalmr)"
+  },
+  "game/itemDB.xml::item_name::Fine Aluminum Helm": {
+    "en": "Fine Aluminum Helm",
+    "ua": "Добірний алюмінієвий шолом",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Fine Aluminum Helm": {
+    "en": "This excellent aluminum helm, when worn, makes you both sound and look like robot.",
+    "ua": "Цей чудовий алюмінієвий шолом, коли його надягнути, робить так, що ти і звучиш, і виглядаєш як робот.",
+    "ctx": "item description (Fine Aluminum Helm)"
+  },
+  "game/itemDB.xml::item_name::Traffic Cone": {
+    "en": "Traffic Cone",
+    "ua": "Дорожній конус",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Traffic Cone": {
+    "en": "It may make a ridiculous hat, but at least you won't get hit by a car.",
+    "ua": "Може, капелюх із нього й безглуздий, зате машина тебе точно не зіб'є.",
+    "ctx": "item description (Traffic Cone)"
+  },
+  "game/itemDB.xml::item_name::Bucket": {
+    "en": "Bucket",
+    "ua": "Відро",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Bucket": {
+    "en": "You don't want to think about what this bucket has been used for, nor do you wish to consider the fact that desperate times might force you to wear it on your head.",
+    "ua": "Тобі не хочеться думати, для чого раніше використовували це відро, а ще менше — усвідомлювати, що скрутні часи можуть змусити тебе натягнути його на голову.",
+    "ctx": "item description (Bucket)"
+  },
+  "game/itemDB.xml::item_desc::Rusty Old Helm": {
+    "en": "It's not clear whether this rusty helm is from the future, the past, or some kind of elder world beyond human ken. And it's a pity about the boring brown palette, a little color would make this helm much livelier. Or so they say.",
+    "ua": "Незрозуміло, чи цей іржавий шолом із майбутнього, чи з минулого, чи з якогось прадавнього світу поза межами людського розуміння. І шкода через нудну коричневу палітру — трохи кольору зробило б його куди жвавішим. Або принаймні так кажуть.",
+    "ctx": "item description (Rusty Old Helm)"
+  },
+  "game/itemDB.xml::item_name::Historically Inaccurate Viking Helm": {
+    "en": "Historically Inaccurate Viking Helm",
+    "ua": "Історично неточний шолом вікінга",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Historically Inaccurate Viking Helm": {
+    "en": "Be a horned warrior!",
+    "ua": "Стань рогатим воїном!",
+    "ctx": "item description (Historically Inaccurate Viking Helm)"
+  },
+  "game/itemDB.xml::item_name::Knight's Helmet": {
+    "en": "Knight's Helmet",
+    "ua": "Лицарський шолом",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Knight's Helmet": {
+    "en": "This knight's helm looks a lot like a bucket if a bucket had a hole cut in it for you to see through and a visor you could raise to eat through. These features would not be useful on most buckets, however.",
+    "ua": "Цей лицарський шолом дуже нагадує відро, якби у відрі прорізали щілину, щоб дивитися, і додали забороло, яке можна підняти, щоб їсти. Утім, для більшості відер такі функції навряд чи були б корисними.",
+    "ctx": "item description (Knight's Helmet)"
+  },
+  "game/itemDB.xml::item_name::Great Helm": {
+    "en": "Great Helm",
+    "ua": "Великий шолом",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Great Helm": {
+    "en": "It's hard to see out of this huge metal thing but on the upside it makes you sound a little like a robot when you talk.",
+    "ua": "Крізь цю здоровенну металеву штукенцію погано видно, зате є плюс: коли говориш, звучиш трохи як робот.",
+    "ctx": "item description (Great Helm)"
+  },
+  "game/itemDB.xml::item_name::Plump Helmet": {
+    "en": "Plump Helmet",
+    "ua": "Пухкий шолом",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Plump Helmet": {
+    "en": "This helmet was crafted by dwarven smiths in ages long past from the weapons cast down by the dying goblins foolish enough to attack their undermountain fortress.",
+    "ua": "Цей шолом викували дворфські ковалі в сиву давнину зі зброї, яку попускали з рук конаючі гобліни, що мали дурість напасти на їхню підгірну фортецю.",
+    "ctx": "item description (Plump Helmet)"
+  },
+  "game/itemDB.xml::item_name::Witch's Hat": {
+    "en": "Witch's Hat",
+    "ua": "Відьомський капелюх",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Witch's Hat": {
+    "en": "This is one of many hats in the dungeon that you can poke your eye out on.",
+    "ua": "Це один із багатьох капелюхів у підземеллі, об який можна виколоти собі око.",
+    "ctx": "item description (Witch's Hat)"
+  },
+  "game/itemDB.xml::item_name::Leather Cap": {
+    "en": "Leather Cap",
+    "ua": "Шкіряна шапка",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Leather Cap": {
+    "en": "A cap fit for even the foulest peasant.",
+    "ua": "Шапка, гідна навіть найбруднішого селянина.",
+    "ctx": "item description (Leather Cap)"
+  },
+  "game/itemDB.xml::item_name::Tinkerer's Goggles": {
+    "en": "Tinkerer's Goggles",
+    "ua": "Окуляри винахідника",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Tinkerer's Goggles": {
+    "en": "These can protect your eyes from flying mechanisms and scalding steam; Yea, you could build a veritable empire of clockwork.",
+    "ua": "Вони захистять твої очі від летючих механізмів і пекучої пари; о так, ти міг би збудувати цілу годинникову імперію.",
+    "ctx": "item description (Tinkerer's Goggles)"
+  },
+  "game/itemDB.xml::item_desc::Toque of Kanada": {
+    "en": "It keeps your ears warm, eh.",
+    "ua": "Гріє вуха, еге ж.",
+    "ctx": "item description (Toque of Kanada)"
+  },
+  "game/itemDB.xml::item_name::Fedora": {
+    "en": "Fedora",
+    "ua": "Капелюх-федора",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Fedora": {
+    "en": "No time for love, Dr. Jones?",
+    "ua": "Нема часу на кохання, докторе Джонсе?",
+    "ctx": "item description (Fedora)"
+  },
+  "game/itemDB.xml::item_name::Vampire Hunter's Hat": {
+    "en": "Vampire Hunter's Hat",
+    "ua": "Капелюх мисливця на вампірів",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Vampire Hunter's Hat": {
+    "en": "It's not really a good hat for hunting vampires in, but what do you expect from somebody who thinks that spelling DRACULA backwards is a good way to hide their identity?",
+    "ua": "Не надто вдалий капелюх для полювання на вампірів, та чого ще чекати від того, хто вважає, ніби написати ДРАКУЛА задом наперед — чудовий спосіб приховати свою особу?",
+    "ctx": "item description (Vampire Hunter's Hat)"
+  },
+  "game/itemDB.xml::item_name::Magical Sombrero": {
+    "en": "Magical Sombrero",
+    "ua": "Магічне сомбреро",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Magical Sombrero": {
+    "en": "It's... a magical sombrero. Vaya con dios!",
+    "ua": "Це... магічне сомбреро. Вайя кон Діос!",
+    "ctx": "item description (Magical Sombrero)"
+  },
+  "game/itemDB.xml::item_name::Crown of Yellow": {
+    "en": "Crown of Yellow",
+    "ua": "Жовта корона",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Crown of Yellow": {
+    "en": "This yellow crown is made of some kind of resinous excretion. It feels almost warm to the touch.",
+    "ua": "Ця жовта корона зроблена з якогось смолистого виділення. На дотик вона майже тепла.",
+    "ctx": "item description (Crown of Yellow)"
+  },
+  "game/itemDB.xml::item_name::Sir Albrecht's Helm": {
+    "en": "Sir Albrecht's Helm",
+    "ua": "Шолом сера Альбрехта",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Sir Albrecht's Helm": {
+    "en": "It is said that Sir Albrecht once successfully ignored the devil and, on a separate but related occasion, ran away from death. It is unclear what his helm had to do with any of this except for its notable reduction of peripheral vision.",
+    "ua": "Подейкують, сер Альбрехт одного разу успішно проігнорував диявола, а за іншої, хоч і пов'язаної нагоди — втік від смерті. Незрозуміло, до чого тут був його шолом, якщо не рахувати помітного звуження периферійного зору.",
+    "ctx": "item description (Sir Albrecht's Helm)"
+  },
+  "game/itemDB.xml::item_name::Astrologer's Hat": {
+    "en": "Astrologer's Hat",
+    "ua": "Капелюх астролога",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Astrologer's Hat": {
+    "en": "Wearing this hat causes you to feel more centered in the universe.",
+    "ua": "Надягнувши цей капелюх, ти почуваєшся більш зосередженим у центрі всесвіту.",
+    "ctx": "item description (Astrologer's Hat)"
+  },
+  "game/itemDB.xml::item_name::Golemancer's Cap": {
+    "en": "Golemancer's Cap",
+    "ua": "Ковпак големанта",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Golemancer's Cap": {
+    "en": "You were assured that the sigil on this hat meant 'strength' but it's actually the Urrish sign for 'naive foreigner'.",
+    "ua": "Тебе запевнили, що знак на цьому ковпаку означає «сила», але насправді це уррійський символ «наївний іноземець».",
+    "ctx": "item description (Golemancer's Cap)"
+  },
+  "game/itemDB.xml::item_name::Hachimaki": {
+    "en": "Hachimaki",
+    "ua": "Хатімакі",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Hachimaki": {
+    "en": "This headband makes it seem like a good idea to destroy common architectural materials with your bare hands.",
+    "ua": "Ця пов'язка навіює думку, ніби трощити звичайні будівельні матеріали голими руками — чудова ідея.",
+    "ctx": "item description (Hachimaki)"
+  },
+  "game/itemDB.xml::item_name::Plastic Shoes": {
+    "en": "Plastic Shoes",
+    "ua": "Пластикові черевики",
+    "ctx": "item name (lvl=)"
+  }
+}

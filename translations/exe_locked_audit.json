@@ -1,0 +1,1088 @@
+{
+  "items": [
+    {
+      "name": "Aged Steak",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "u grill your steak on the BBQ.",
+        "Grilled Steak",
+        "Aged Steak",
+        "Fresh Steak",
+        "Steak",
+        "MbP?"
+      ]
+    },
+    {
+      "name": "Apple",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "ou at the moment. ",
+        "by running into something",
+        "Apple",
+        "Plum",
+        "Pear",
+        "Fruitful Staff"
+      ]
+    },
+    {
+      "name": "Burnt Out Wand",
+      "hits": 1,
+      "xrefs": 2,
+      "ctx": [
+        "Burnt Out Wand",
+        "The wand burns out!",
+        "Hey, it's a store not a firing range -"
+      ]
+    },
+    {
+      "name": "Cheese",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        " innocents, not this processed cheese of mortals!",
+        "Cheese",
+        "Vampirism",
+        "The Wizard General strongly recommends aga"
+      ]
+    },
+    {
+      "name": "Clockwork Bolt-thrower",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        ".@experience n",
+        "foot2",
+        "foot1",
+        "Clockwork Bolt-thrower",
+        "Clockwork Power-limb",
+        "Clockwork Chainaxe"
+      ]
+    },
+    {
+      "name": "Clockwork Chainaxe",
+      "hits": 1,
+      "xrefs": 2,
+      "ctx": [
+        "Clockwork Bolt-thrower",
+        "Clockwork Power-limb",
+        "Clockwork Chainaxe",
+        "Imperial Boilerplate",
+        "Imperial Boilerplate Helm",
+        "Warham"
+      ]
+    },
+    {
+      "name": "Clockwork Power-limb",
+      "hits": 1,
+      "xrefs": 2,
+      "ctx": [
+        "foot1",
+        "Clockwork Bolt-thrower",
+        "Clockwork Power-limb",
+        "Clockwork Chainaxe",
+        "Imperial Boilerplate",
+        "Imperial Boi"
+      ]
+    },
+    {
+      "name": "Cruelly Barbed Plastic Bolt",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Dagger of Akumos",
+        "Roguely Dagger of Akumos",
+        "Cruelly Barbed Plastic Bolt",
+        "Cruely Barbed Plastic Bolt",
+        "wkeys_all.dat"
+      ]
+    },
+    {
+      "name": "Dagger of Akumos",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        " Weapon",
+        "Axe Class Weapon",
+        "Sword Class Weapon",
+        "Dagger of Akumos",
+        "Roguely Dagger of Akumos",
+        "Cruelly Barbed Plastic Bolt"
+      ]
+    },
+    {
+      "name": "Deep Omelette",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Mana",
+        "Fallen Vegan",
+        "Root of T'Char",
+        "Deep Omelette",
+        "Diggle Egg",
+        "drink"
+      ]
+    },
+    {
+      "name": "Diggle Egg",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Fallen Vegan",
+        "Root of T'Char",
+        "Deep Omelette",
+        "Diggle Egg",
+        "drink",
+        "You crave the blood of innocents, not this foo"
+      ]
+    },
+    {
+      "name": "Diggle Nog",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "u are not yet crafty enough to craft this craft!",
+        "Diggle Nog",
+        "Omnipotent Pork Sword",
+        "craft",
+        "encrust",
+        "You are not yet cr"
+      ]
+    },
+    {
+      "name": "Dwarven Landmine",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Lethean Mist-Sprayer",
+        "Hairtrigger Bramblebox",
+        "Dwarven Landmine",
+        "Mushroom Spores",
+        "%s%04d.png",
+        "bampf"
+      ]
+    },
+    {
+      "name": "Elven Ingot Grinder",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        " Smithing Kit",
+        "Tinkerer Parts",
+        "Dwarven Ingot Press",
+        "Elven Ingot Grinder",
+        "Porta-Still",
+        "Modular Alchemy Kit"
+      ]
+    },
+    {
+      "name": "Fine Linen Shirt",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "from damage. Damn it feels good to be a bankster!",
+        "Fine Linen Shirt",
+        "Robe",
+        "Leather Cuirass",
+        "Player polymorphed into a ",
+        "by s"
+      ]
+    },
+    {
+      "name": "Fresh Steak",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        " steak on the BBQ.",
+        "Grilled Steak",
+        "Aged Steak",
+        "Fresh Steak",
+        "Steak",
+        "MbP?"
+      ]
+    },
+    {
+      "name": "Fruitful Staff",
+      "hits": 1,
+      "xrefs": 2,
+      "ctx": [
+        " running into something",
+        "Apple",
+        "Plum",
+        "Pear",
+        "Fruitful Staff",
+        "combo"
+      ]
+    },
+    {
+      "name": "Green Armor",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Parachute Pants",
+        "Maple Shield",
+        "Toque of Kanada",
+        "Green Armor",
+        "Rusty Old Helm",
+        "tunes/death-open.ogg"
+      ]
+    },
+    {
+      "name": "Grilled Steak",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "on the BBQ.",
+        "You grill your steak on the BBQ.",
+        "Grilled Steak",
+        "Aged Steak",
+        "Fresh Steak",
+        "Steak"
+      ]
+    },
+    {
+      "name": "Horadric Lutefisk Cube",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "ace. I hope you're proud of yourself.",
+        "Lutefisk",
+        "Horadric Lutefisk Cube",
+        "percent chance a found recipe is encrusting",
+        "You are not ye"
+      ]
+    },
+    {
+      "name": "Imperial Boilerplate",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "ower",
+        "Clockwork Power-limb",
+        "Clockwork Chainaxe",
+        "Imperial Boilerplate",
+        "Imperial Boilerplate Helm",
+        "Warhammer"
+      ]
+    },
+    {
+      "name": "Imperial Boilerplate Helm",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Clockwork Chainaxe",
+        "Imperial Boilerplate",
+        "Imperial Boilerplate Helm",
+        "Warhammer",
+        "Parachute Pants",
+        "Maple Shield"
+      ]
+    },
+    {
+      "name": "Leather Cuirass",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "ood to be a bankster!",
+        "Fine Linen Shirt",
+        "Robe",
+        "Leather Cuirass",
+        "Player polymorphed into a ",
+        "by suddenly regaining his human"
+      ]
+    },
+    {
+      "name": "Lutefisk",
+      "hits": 1,
+      "xrefs": 4,
+      "ctx": [
+        " time and space. I hope you're proud of yourself.",
+        "Lutefisk",
+        "Horadric Lutefisk Cube",
+        "percent chance a found recipe is"
+      ]
+    },
+    {
+      "name": "Maple Shield",
+      "hits": 1,
+      "xrefs": 2,
+      "ctx": [
+        "al Boilerplate Helm",
+        "Warhammer",
+        "Parachute Pants",
+        "Maple Shield",
+        "Toque of Kanada",
+        "Green Armor"
+      ]
+    },
+    {
+      "name": "Mud Wen",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "nding pos=\"",
+        "Hey! No funny business.",
+        "bottomthing",
+        "Mud Wen",
+        "Hey, whaddaya think you're doing! Stop playing with"
+      ]
+    },
+    {
+      "name": "My Little Anvil Junior Smithing Kit",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "ui/tutorial/next_tutorial",
+        "n-Dimensional Lathe",
+        "My Little Anvil Junior Smithing Kit",
+        "Tinkerer Parts",
+        "Dwarven Ingot Press",
+        "Elven Ingot Grinder"
+      ]
+    },
+    {
+      "name": "Omnipotent Pork Sword",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "t crafty enough to craft this craft!",
+        "Diggle Nog",
+        "Omnipotent Pork Sword",
+        "craft",
+        "encrust",
+        "You are not yet crusty enough to encrust "
+      ]
+    },
+    {
+      "name": "Parachute Pants",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "rplate",
+        "Imperial Boilerplate Helm",
+        "Warhammer",
+        "Parachute Pants",
+        "Maple Shield",
+        "Toque of Kanada"
+      ]
+    },
+    {
+      "name": "Pear",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "by running into something",
+        "Apple",
+        "Plum",
+        "Pear",
+        "Fruitful Staff",
+        "combo"
+      ]
+    },
+    {
+      "name": "Plum",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "e moment. ",
+        "by running into something",
+        "Apple",
+        "Plum",
+        "Pear",
+        "Fruitful Staff"
+      ]
+    },
+    {
+      "name": "Porta-Still",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "er Parts",
+        "Dwarven Ingot Press",
+        "Elven Ingot Grinder",
+        "Porta-Still",
+        "Modular Alchemy Kit",
+        "ui/crafting/findrecipe_bg.png"
+      ]
+    },
+    {
+      "name": "Robe",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        " feels good to be a bankster!",
+        "Fine Linen Shirt",
+        "Robe",
+        "Leather Cuirass",
+        "Player polymorphed into a ",
+        "by suddenly "
+      ]
+    },
+    {
+      "name": "Root of T'Char",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        " Slowly Restore Mana",
+        "Fallen Vegan",
+        "Root of T'Char",
+        "Deep Omelette",
+        "Diggle Egg",
+        "drink"
+      ]
+    },
+    {
+      "name": "Rusty Old Helm",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Pants",
+        "Maple Shield",
+        "Toque of Kanada",
+        "Green Armor",
+        "Rusty Old Helm",
+        "tunes/death-open.ogg"
+      ]
+    },
+    {
+      "name": "Sewer Brew",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "didnt_ask_for_this",
+        "ACHIEVEMENT_CLOCKWORK_MAN",
+        "Sewer Brew",
+        "Meet somebody from Gaslamp Games and consume Alcholic "
+      ]
+    },
+    {
+      "name": "Shield of Caketown",
+      "hits": 1,
+      "xrefs": 2,
+      "ctx": [
+        "caketown",
+        "Shield of Caketown",
+        " in your bag."
+      ]
+    },
+    {
+      "name": "Steak",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "e BBQ.",
+        "Grilled Steak",
+        "Aged Steak",
+        "Fresh Steak",
+        "Steak",
+        "MbP?"
+      ]
+    },
+    {
+      "name": "The Bomb",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "tack has no effect!",
+        "Your weapon has no effect!",
+        "The Bomb",
+        "Thrown Weaponry",
+        "The monster dodges out of the way!",
+        "You "
+      ]
+    },
+    {
+      "name": "Tinkerer Parts",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "nsional Lathe",
+        "My Little Anvil Junior Smithing Kit",
+        "Tinkerer Parts",
+        "Dwarven Ingot Press",
+        "Elven Ingot Grinder",
+        "Porta-Still"
+      ]
+    },
+    {
+      "name": "Toque of Kanada",
+      "hits": 1,
+      "xrefs": 2,
+      "ctx": [
+        "Warhammer",
+        "Parachute Pants",
+        "Maple Shield",
+        "Toque of Kanada",
+        "Green Armor",
+        "Rusty Old Helm"
+      ]
+    },
+    {
+      "name": "Warhammer",
+      "hits": 1,
+      "xrefs": 2,
+      "ctx": [
+        "perial Boilerplate",
+        "Imperial Boilerplate Helm",
+        "Warhammer",
+        "Parachute Pants",
+        "Maple Shield",
+        "Toque of Kanada"
+      ]
+    },
+    {
+      "name": "n-Dimensional Lathe",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "orial/back_to_menu",
+        "ui/tutorial/next_tutorial",
+        "n-Dimensional Lathe",
+        "My Little Anvil Junior Smithing Kit",
+        "Tinkerer Parts",
+        "Dwarven"
+      ]
+    }
+  ],
+  "spells": [
+    {
+      "name": "Fallen Vegan",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Drink Booze To Slowly Restore Mana",
+        "Fallen Vegan",
+        "Root of T'Char",
+        "Deep Omelette",
+        "Diggle Egg",
+        "drink"
+      ]
+    },
+    {
+      "name": "Lutefisk Paradox",
+      "hits": 1,
+      "xrefs": 2,
+      "ctx": [
+        "its_my_dungeon",
+        "ACHIEVEMENT_ITS_MY_DUNGEON",
+        "Lutefisk Paradox",
+        "Cause a paradox.",
+        "lutefisk_paradox",
+        "ACHIEVEMENT_TIME"
+      ]
+    },
+    {
+      "name": "Thaumite Consumption",
+      "hits": 1,
+      "xrefs": 2,
+      "ctx": [
+        "6789abcdefABCDEF",
+        "from a spell mine",
+        "Thaumite Consumption"
+      ]
+    },
+    {
+      "name": "The Ballmer Peak",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "nafount/manafont",
+        "spregenturns",
+        "hpregenturns",
+        "The Ballmer Peak",
+        "player"
+      ]
+    },
+    {
+      "name": "This Root Shall Suffer",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "ving monster.",
+        "kleptomania",
+        "ACHIEVEMENT_KLEPTOMANIA",
+        "This Root Shall Suffer",
+        "Imbibe the Root of T'Char.",
+        "this_root_shall_suffer"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Archery",
+      "hits": 1,
+      "xrefs": 3,
+      "ctx": [
+        " counters it!",
+        "Critical hit - but you counter it!",
+        "Archery",
+        " shoots",
+        "You shoot",
+        "Your shot has no effect!"
+      ]
+    },
+    {
+      "name": "Axes",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Unarmed Combat",
+        "Staves",
+        "Polearms",
+        "Maces",
+        "Axes",
+        "Daggers"
+      ]
+    },
+    {
+      "name": "Burglary",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "You kick the door but it resists your efforts!",
+        "Burglary",
+        "The door unlocks!",
+        "Existential",
+        "Asphyxiative",
+        "Aetherea"
+      ]
+    },
+    {
+      "name": "Daggers",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "armed Combat",
+        "Staves",
+        "Polearms",
+        "Maces",
+        "Axes",
+        "Daggers"
+      ]
+    },
+    {
+      "name": "Dual Wielding",
+      "hits": 1,
+      "xrefs": 4,
+      "ctx": [
+        " something",
+        "You ",
+        "bad dual wield penalty",
+        "Dual Wielding",
+        "Critical hit - but the monster blocks it!",
+        "Critical hit "
+      ]
+    },
+    {
+      "name": "Maces",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "ield Bearer",
+        "Unarmed Combat",
+        "Staves",
+        "Polearms",
+        "Maces",
+        "Axes"
+      ]
+    },
+    {
+      "name": "Polearms",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "ushing",
+        "Shield Bearer",
+        "Unarmed Combat",
+        "Staves",
+        "Polearms",
+        "Maces"
+      ]
+    },
+    {
+      "name": "Shield Bearer",
+      "hits": 1,
+      "xrefs": 5,
+      "ctx": [
+        "piercing",
+        "blasting",
+        "slashing",
+        "crushing",
+        "Shield Bearer",
+        "Unarmed Combat"
+      ]
+    },
+    {
+      "name": "Staves",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "crushing",
+        "Shield Bearer",
+        "Unarmed Combat",
+        "Staves",
+        "Polearms",
+        "Maces"
+      ]
+    },
+    {
+      "name": "Swords",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "mbat",
+        "Staves",
+        "Polearms",
+        "Maces",
+        "Axes",
+        "Daggers"
+      ]
+    },
+    {
+      "name": "Thrown Weaponry",
+      "hits": 1,
+      "xrefs": 6,
+      "ctx": [
+        "effect!",
+        "Your weapon has no effect!",
+        "The Bomb",
+        "Thrown Weaponry",
+        "The monster dodges out of the way!",
+        "You dodge out of the wa"
+      ]
+    },
+    {
+      "name": "Unarmed Combat",
+      "hits": 1,
+      "xrefs": 5,
+      "ctx": [
+        "asting",
+        "slashing",
+        "crushing",
+        "Shield Bearer",
+        "Unarmed Combat",
+        "Staves"
+      ]
+    },
+    {
+      "name": "Vampirism",
+      "hits": 1,
+      "xrefs": 5,
+      "ctx": [
+        "ts, not this processed cheese of mortals!",
+        "Cheese",
+        "Vampirism",
+        "The Wizard General strongly recommends against eating"
+      ]
+    }
+  ],
+  "monsters": [
+    {
+      "name": "Agar Aguardian",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "ving Statue",
+        "Jiggy Gnome",
+        "Gnome",
+        "Muscle Diggle",
+        "Agar Aguardian",
+        "Mummy"
+      ]
+    },
+    {
+      "name": "Brax",
+      "hits": 1,
+      "xrefs": 2,
+      "ctx": [
+        ". You have %i zorkmids. You want it or don'tcha?",
+        "Brax",
+        "Dread Collector",
+        "You hear the sounds of a cash register."
+      ]
+    },
+    {
+      "name": "Diggle",
+      "hits": 1,
+      "xrefs": 2,
+      "ctx": [
+        "Enraged Diggle",
+        "Diggle Commando",
+        "Sickly Diggle",
+        "Diggle",
+        "Vlad Digula",
+        "Player killed a "
+      ]
+    },
+    {
+      "name": "Diggle Commando",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Thirsty Diggle",
+        "Hungry Diggle",
+        "Enraged Diggle",
+        "Diggle Commando",
+        "Sickly Diggle",
+        "Diggle"
+      ]
+    },
+    {
+      "name": "Dread Collector",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "ve %i zorkmids. You want it or don'tcha?",
+        "Brax",
+        "Dread Collector",
+        "You hear the sounds of a cash register.",
+        "signpost_ext"
+      ]
+    },
+    {
+      "name": "Enraged Diggle",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        " you have slain. ",
+        "Thirsty Diggle",
+        "Hungry Diggle",
+        "Enraged Diggle",
+        "Diggle Commando",
+        "Sickly Diggle"
+      ]
+    },
+    {
+      "name": "Evil Magic Potato",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Muscle Diggle",
+        "Agar Aguardian",
+        "Mummy",
+        "Sparky",
+        "Evil Magic Potato",
+        "Fish Warrior"
+      ]
+    },
+    {
+      "name": "Fish Warrior",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "ar Aguardian",
+        "Mummy",
+        "Sparky",
+        "Evil Magic Potato",
+        "Fish Warrior",
+        "Slick"
+      ]
+    },
+    {
+      "name": "Gnome",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        " Aethernaut",
+        "Wight",
+        "Living Statue",
+        "Jiggy Gnome",
+        "Gnome",
+        "Muscle Diggle"
+      ]
+    },
+    {
+      "name": "Hungry Diggle",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        " of the monsters you have slain. ",
+        "Thirsty Diggle",
+        "Hungry Diggle",
+        "Enraged Diggle",
+        "Diggle Commando",
+        "Sickly Diggle"
+      ]
+    },
+    {
+      "name": "Jiggy Gnome",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Undead Aethernaut",
+        "Wight",
+        "Living Statue",
+        "Jiggy Gnome",
+        "Gnome",
+        "Muscle Diggle"
+      ]
+    },
+    {
+      "name": "Living Statue",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "chilled-repeat.ogg",
+        "Undead Aethernaut",
+        "Wight",
+        "Living Statue",
+        "Jiggy Gnome",
+        "Gnome"
+      ]
+    },
+    {
+      "name": "Lord Dredmor",
+      "hits": 1,
+      "xrefs": 3,
+      "ctx": [
+        "additional horde size",
+        "number of teleporters",
+        "Lord Dredmor",
+        "Tougher Lord Dredmor",
+        "minimum food per level",
+        "zorkmids"
+      ]
+    },
+    {
+      "name": "Mummy",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "ggy Gnome",
+        "Gnome",
+        "Muscle Diggle",
+        "Agar Aguardian",
+        "Mummy",
+        "Sparky"
+      ]
+    },
+    {
+      "name": "Muscle Diggle",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Wight",
+        "Living Statue",
+        "Jiggy Gnome",
+        "Gnome",
+        "Muscle Diggle",
+        "Agar Aguardian"
+      ]
+    },
+    {
+      "name": "Sickly Diggle",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Hungry Diggle",
+        "Enraged Diggle",
+        "Diggle Commando",
+        "Sickly Diggle",
+        "Diggle",
+        "Vlad Digula"
+      ]
+    },
+    {
+      "name": "Slick",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Sparky",
+        "Evil Magic Potato",
+        "Fish Warrior",
+        "Slick",
+        "tunes/finaltitle.ogg",
+        "ui/gameover.png"
+      ]
+    },
+    {
+      "name": "Sparky",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "Gnome",
+        "Muscle Diggle",
+        "Agar Aguardian",
+        "Mummy",
+        "Sparky",
+        "Evil Magic Potato"
+      ]
+    },
+    {
+      "name": "Thirsty Diggle",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "red in the blood of the monsters you have slain. ",
+        "Thirsty Diggle",
+        "Hungry Diggle",
+        "Enraged Diggle",
+        "Diggle Commando",
+        "Sickly Dig"
+      ]
+    },
+    {
+      "name": "Tougher Lord Dredmor",
+      "hits": 1,
+      "xrefs": 2,
+      "ctx": [
+        "de size",
+        "number of teleporters",
+        "Lord Dredmor",
+        "Tougher Lord Dredmor",
+        "minimum food per level",
+        "zorkmids per level"
+      ]
+    },
+    {
+      "name": "Undead Aethernaut",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "dervish-repeat.ogg",
+        "tunes/chilled-repeat.ogg",
+        "Undead Aethernaut",
+        "Wight",
+        "Living Statue",
+        "Jiggy Gnome"
+      ]
+    },
+    {
+      "name": "Unhealthful Golem",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "You avoid having something stolen from you!",
+        "Unhealthful Golem",
+        "Poison Golem"
+      ]
+    },
+    {
+      "name": "Vlad Digula",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "d Diggle",
+        "Diggle Commando",
+        "Sickly Diggle",
+        "Diggle",
+        "Vlad Digula",
+        "Player killed a "
+      ]
+    },
+    {
+      "name": "Wight",
+      "hits": 1,
+      "xrefs": 1,
+      "ctx": [
+        "tunes/chilled-repeat.ogg",
+        "Undead Aethernaut",
+        "Wight",
+        "Living Statue",
+        "Jiggy Gnome",
+        "Gnome"
+      ]
+    }
+  ]
+}

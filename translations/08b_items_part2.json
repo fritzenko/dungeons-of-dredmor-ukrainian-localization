@@ -1,0 +1,2322 @@
+{
+  "game/itemDB.xml::item_desc::Plastic Shoes": {
+    "en": "Though gauche from a fashion perspective, these do keep the ichor off your feet.",
+    "ua": "Хоч із погляду моди це й справжній моветон, зате іхор не потрапляє на ноги.",
+    "ctx": "item description (Plastic Shoes)"
+  },
+  "game/itemDB.xml::item_name::Bronze Greaves": {
+    "en": "Bronze Greaves",
+    "ua": "Бронзові поножі",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Bronze Greaves": {
+    "en": "These bronze greaves will protect your shins.",
+    "ua": "Ці бронзові поножі захистять твої гомілки.",
+    "ctx": "item description (Bronze Greaves)"
+  },
+  "game/itemDB.xml::item_name::Fine Bronze Greaves": {
+    "en": "Fine Bronze Greaves",
+    "ua": "Витончені бронзові поножі",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Fine Bronze Greaves": {
+    "en": "These dazzling bronze greaves will protect your shins in style.",
+    "ua": "Ці сліпучі бронзові поножі захистять твої гомілки зі стилем.",
+    "ctx": "item description (Fine Bronze Greaves)"
+  },
+  "game/itemDB.xml::item_name::Copper Plate Boots": {
+    "en": "Copper Plate Boots",
+    "ua": "Мідні латні чоботи",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Copper Plate Boots": {
+    "en": "These copper boots are awkward, but will help to conduct voltaic energies around you.",
+    "ua": "Ці мідні чоботи незграбні, але допоможуть відводити електричну енергію в обхід тебе.",
+    "ctx": "item description (Copper Plate Boots)"
+  },
+  "game/itemDB.xml::item_name::Iron Plate Boots": {
+    "en": "Iron Plate Boots",
+    "ua": "Залізні латні чоботи",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Iron Plate Boots": {
+    "en": "These iron boots may be heavy but they are certainly excellent for stomping.",
+    "ua": "Ці залізні чоботи, може, й важкі, зате розтоптувати ними когось — саме задоволення.",
+    "ctx": "item description (Iron Plate Boots)"
+  },
+  "game/itemDB.xml::item_name::Winged Aluminum Boots": {
+    "en": "Winged Aluminum Boots",
+    "ua": "Крилаті алюмінієві чоботи",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Winged Aluminum Boots": {
+    "en": "These fancy aluminum boots are light and considered highly fashionable in certain circles.",
+    "ua": "Ці вигадливі алюмінієві чоботи легенькі й вважаються писком моди в певних колах.",
+    "ctx": "item description (Winged Aluminum Boots)"
+  },
+  "game/itemDB.xml::item_name::Flippy Floppies": {
+    "en": "Flippy Floppies",
+    "ua": "Шльоп-шльопанці",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Flippy Floppies": {
+    "en": "Perfect for the beach or pool.",
+    "ua": "Ідеальні для пляжу чи басейну.",
+    "ctx": "item description (Flippy Floppies)"
+  },
+  "game/itemDB.xml::item_name::Gladiator Sandals": {
+    "en": "Gladiator Sandals",
+    "ua": "Гладіаторські сандалі",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Gladiator Sandals": {
+    "en": "This product has never been worn by an actual gladiator, but it makes you feel like one, and *that* is what matters.",
+    "ua": "Цей виріб зроду не носив жоден справжній гладіатор, але в ньому ти почуваєшся одним із них — а *саме це* й має значення.",
+    "ctx": "item description (Gladiator Sandals)"
+  },
+  "game/itemDB.xml::item_name::Clogs": {
+    "en": "Clogs",
+    "ua": "Клоги",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Clogs": {
+    "en": "Carved from the dutchest of woods, these shoes are surprisingly comfortable.",
+    "ua": "Вирізьблені з найголландськішої деревини, ці черевики напрочуд зручні.",
+    "ctx": "item description (Clogs)"
+  },
+  "game/itemDB.xml::item_name::Leather Boots": {
+    "en": "Leather Boots",
+    "ua": "Шкіряні чоботи",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Leather Boots": {
+    "en": "Try to die with these on.",
+    "ua": "Постарайся померти, не знімаючи їх.",
+    "ctx": "item description (Leather Boots)"
+  },
+  "game/itemDB.xml::item_name::Pointy Boots of Blue Velvet": {
+    "en": "Pointy Boots of Blue Velvet",
+    "ua": "Гостроносі чоботи з синього оксамиту",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Pointy Boots of Blue Velvet": {
+    "en": "Impeccably fancy, these boots make you feel like a dancing queen!",
+    "ua": "Бездоганно вишукані — в цих чоботах ти почуваєшся королевою танцполу!",
+    "ctx": "item description (Pointy Boots of Blue Velvet)"
+  },
+  "game/itemDB.xml::item_name::Steel Reinforced Boots": {
+    "en": "Steel Reinforced Boots",
+    "ua": "Чоботи зі сталевим посиленням",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Steel Reinforced Boots": {
+    "en": "These boots were made for crushing and that's just what they'll do.",
+    "ua": "Ці чоботи створені, щоб трощити, і саме цим вони й займуться.",
+    "ctx": "item description (Steel Reinforced Boots)"
+  },
+  "game/itemDB.xml::item_name::Fabulous Rogue Boots": {
+    "en": "Fabulous Rogue Boots",
+    "ua": "Розкішні чоботи розбійника",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Fabulous Rogue Boots": {
+    "en": "Rob carriages and sweep strumpets out of their bodices with these swashbuckling boots of leather the color of deepest eggplant.",
+    "ua": "Грабуй карети й витрушуй панянок із корсетів у цих хвацьких чоботах зі шкіри кольору найглибшого баклажана.",
+    "ctx": "item description (Fabulous Rogue Boots)"
+  },
+  "game/itemDB.xml::item_name::Sabatons": {
+    "en": "Sabatons",
+    "ua": "Сабатони",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Sabatons": {
+    "en": "Never again worry about dropping that plate armor on your toe with these boots.",
+    "ua": "У цих чоботах можеш більше ніколи не перейматися, що впустиш латний обладунок собі на палець ноги.",
+    "ctx": "item description (Sabatons)"
+  },
+  "game/itemDB.xml::item_name::Magic Sandals": {
+    "en": "Magic Sandals",
+    "ua": "Магічні сандалі",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Magic Sandals": {
+    "en": "Made from 100% organic hemp, you feel like so close to the world in these, you know?",
+    "ua": "Зі 100% органічних конопель — у них відчуваєш таку, ну, типу, близькість до світу, шариш?",
+    "ctx": "item description (Magic Sandals)"
+  },
+  "game/itemDB.xml::item_name::Dandy Black Velvet Boots": {
+    "en": "Dandy Black Velvet Boots",
+    "ua": "Франтівські чоботи з чорного оксамиту",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Dandy Black Velvet Boots": {
+    "en": "Only the most immorally opulent footwear for you.",
+    "ua": "Лише найбільш аморально розкішне взуття для тебе.",
+    "ctx": "item description (Dandy Black Velvet Boots)"
+  },
+  "game/itemDB.xml::item_name::Rocket Boots": {
+    "en": "Rocket Boots",
+    "ua": "Ракетні чоботи",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Rocket Boots": {
+    "en": "These boots are simply out of this world.",
+    "ua": "Ці чоботи — просто космос.",
+    "ctx": "item description (Rocket Boots)"
+  },
+  "game/itemDB.xml::item_name::Rough Bronze Aspis": {
+    "en": "Rough Bronze Aspis",
+    "ua": "Грубий бронзовий аспіс",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Rough Bronze Aspis": {
+    "en": "This is the sort of shield used by Heroes of Yore. It's in pretty rough shape.",
+    "ua": "Таким щитом користувалися Герої Давнини. Він у доволі пошарпаному стані.",
+    "ctx": "item description (Rough Bronze Aspis)"
+  },
+  "game/itemDB.xml::item_name::Bronze Aspis": {
+    "en": "Bronze Aspis",
+    "ua": "Бронзовий аспіс",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Bronze Aspis": {
+    "en": "This is the sort of shield used by Heroes of Yore. Fortunately, you've never met anyone from Yore.",
+    "ua": "Таким щитом користувалися Герої Давнини. На щастя, ти зроду не зустрічав нікого родом із тієї Давнини.",
+    "ctx": "item description (Bronze Aspis)"
+  },
+  "game/itemDB.xml::item_name::Heroic Bronze Aspis": {
+    "en": "Heroic Bronze Aspis",
+    "ua": "Героїчний бронзовий аспіс",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Heroic Bronze Aspis": {
+    "en": "This is the sort of shield used by Heroes of Yore in myths involving great peril and renown!",
+    "ua": "Таким щитом користувалися Герої Давнини в міфах, сповнених смертельних небезпек і слави!",
+    "ctx": "item description (Heroic Bronze Aspis)"
+  },
+  "game/itemDB.xml::item_name::Rough Iron Skjoldr": {
+    "en": "Rough Iron Skjoldr",
+    "ua": "Грубий залізний скйольдр",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Rough Iron Skjoldr": {
+    "en": "This is the shield of your Viking Ancestors! The poorer ones, that is.",
+    "ua": "Це щит твоїх предків-вікінгів! Ну, тобто бідніших із них.",
+    "ctx": "item description (Rough Iron Skjoldr)"
+  },
+  "game/itemDB.xml::item_name::Iron Skjoldr": {
+    "en": "Iron Skjoldr",
+    "ua": "Залізний скйольдр",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Iron Skjoldr": {
+    "en": "This is the shield of your Viking Ancestors! It feels like a good time to pillage some villages.",
+    "ua": "Це щит твоїх предків-вікінгів! Якраз нагода пограбувати кілька сіл.",
+    "ctx": "item description (Iron Skjoldr)"
+  },
+  "game/itemDB.xml::item_name::Runed Iron Skjoldr": {
+    "en": "Runed Iron Skjoldr",
+    "ua": "Рунічний залізний скйольдр",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Runed Iron Skjoldr": {
+    "en": "This is the shield of your Viking Ancestors! You feel like you could plunder monasteries and devour lutefisk!",
+    "ua": "Це щит твоїх предків-вікінгів! Відчуваєш наснагу плюндрувати монастирі й наминати лютефіск!",
+    "ctx": "item description (Runed Iron Skjoldr)"
+  },
+  "game/itemDB.xml::item_name::Cracked Orb": {
+    "en": "Cracked Orb",
+    "ua": "Тріснута сфера",
+    "ctx": "item name (lvl=)"
+  },
+  "overrideClassName::Orb": {
+    "en": "Orb",
+    "ua": "Сфера",
+    "ctx": "item class display label"
+  },
+  "game/itemDB.xml::item_desc::Cracked Orb": {
+    "en": "It looks like this orb was knocked off a high shelf.",
+    "ua": "Схоже, цю сферу зіштовхнули з високої полиці.",
+    "ctx": "item description (Cracked Orb)"
+  },
+  "game/itemDB.xml::item_name::Naturey Orb": {
+    "en": "Naturey Orb",
+    "ua": "Природненька сфера",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Naturey Orb": {
+    "en": "This orb glitters like sunlight through the leaves of the forest canopy.",
+    "ua": "Ця сфера виблискує, мов сонячне світло крізь листя лісової крони.",
+    "ctx": "item description (Naturey Orb)"
+  },
+  "game/itemDB.xml::item_name::Dark Orb": {
+    "en": "Dark Orb",
+    "ua": "Темна сфера",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Dark Orb": {
+    "en": "This orb swirls with dark clouds. It mostly just wants to brood in the corner.",
+    "ua": "У цій сфері вирують темні хмари. Переважно їй просто хочеться похмуро сумувати в кутку.",
+    "ctx": "item description (Dark Orb)"
+  },
+  "game/itemDB.xml::item_name::Cybernetic Orb": {
+    "en": "Cybernetic Orb",
+    "ua": "Кібернетична сфера",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Cybernetic Orb": {
+    "en": "This sphere is studded with wires and crackles with electricity. The smell of ozone lingers about.",
+    "ua": "Ця куля обплутана дротами й потріскує електрикою. Навколо витає запах озону.",
+    "ctx": "item description (Cybernetic Orb)"
+  },
+  "game/itemDB.xml::item_name::Starry Orb": {
+    "en": "Starry Orb",
+    "ua": "Зоряна сфера",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Starry Orb": {
+    "en": "You can see billions and billions of stars in the depths of this orb.",
+    "ua": "У глибинах цієї сфери видно мільярди й мільярди зірок.",
+    "ctx": "item description (Starry Orb)"
+  },
+  "game/itemDB.xml::item_name::Molten Orb": {
+    "en": "Molten Orb",
+    "ua": "Розплавлена сфера",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Molten Orb": {
+    "en": "Hot to the touch, flames roil inside this orb.",
+    "ua": "Гаряча на дотик — усередині цієї сфери клекоче полум'я.",
+    "ctx": "item description (Molten Orb)"
+  },
+  "game/itemDB.xml::item_name::Orb of Nothing": {
+    "en": "Orb of Nothing",
+    "ua": "Сфера Ніщо",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Orb of Nothing": {
+    "en": "This orb is weightless but massy, and no light escapes its circumference. Hopefully nothing ever escapes.",
+    "ua": "Ця сфера невагома, проте масивна, і жоден промінь світла не здатен вирватися за її межі. Сподіваймося, звідти взагалі ніщо не вирветься.",
+    "ctx": "item description (Orb of Nothing)"
+  },
+  "game/itemDB.xml::item_name::Simple Wooden Shield": {
+    "en": "Simple Wooden Shield",
+    "ua": "Простий дерев'яний щит",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Simple Wooden Shield": {
+    "en": "It'll block a stiff breeze, but not a heck of a lot more.",
+    "ua": "Різкий порив вітру він, може, й стримає, але не набагато більше.",
+    "ctx": "item description (Simple Wooden Shield)"
+  },
+  "game/itemDB.xml::item_name::Rusty Metal Buckler": {
+    "en": "Rusty Metal Buckler",
+    "ua": "Іржавий металевий баклер",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Rusty Metal Buckler": {
+    "en": "The trusty rusty metal buckler. It can block many things, but not the ravages of time.",
+    "ua": "Вірний іржавий металевий баклер. Здатен відбити багато чого, та не нищівний плин часу.",
+    "ctx": "item description (Rusty Metal Buckler)"
+  },
+  "game/itemDB.xml::item_name::Battered Kite Shield": {
+    "en": "Battered Kite Shield",
+    "ua": "Побитий щит-змій",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Battered Kite Shield": {
+    "en": "Try to do a better job with this shield than the last guy, will you?",
+    "ua": "Постарайся впоратися з цим щитом краще за попереднього власника, гаразд?",
+    "ctx": "item description (Battered Kite Shield)"
+  },
+  "game/itemDB.xml::item_name::Mossy Shield": {
+    "en": "Mossy Shield",
+    "ua": "Моховитий щит",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Mossy Shield": {
+    "en": "This shield is soft, fuzzy, and pleasant, though a bit moist.",
+    "ua": "Цей щит м'який, пухнастий і приємний на дотик, хоч і трохи вогкий.",
+    "ctx": "item description (Mossy Shield)"
+  },
+  "game/itemDB.xml::item_name::Wooden Shield": {
+    "en": "Wooden Shield",
+    "ua": "Дерев'яний щит",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Wooden Shield": {
+    "en": "Wood: If it's good enough for the trees, it's good enough for you!",
+    "ua": "Деревина: якщо вона годиться деревам, то згодиться й тобі!",
+    "ctx": "item description (Wooden Shield)"
+  },
+  "game/itemDB.xml::item_name::Enjeweled Wooden Shield": {
+    "en": "Enjeweled Wooden Shield",
+    "ua": "Дерев'яний щит із самоцвітом",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Enjeweled Wooden Shield": {
+    "en": "This beaten-up wooden shield has a large, expensive-looking gem stuck in the middle. It seems there's no way to pry it out, so you'll just have to take the package as-is.",
+    "ua": "У середині цього пошарпаного дерев'яного щита застряг великий, на вигляд дорогий самоцвіт. Виколупати його ніяк не виходить, тож доведеться брати все разом.",
+    "ctx": "item description (Enjeweled Wooden Shield)"
+  },
+  "game/itemDB.xml::item_name::Duelist's Buckler": {
+    "en": "Duelist's Buckler",
+    "ua": "Баклер дуелянта",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Duelist's Buckler": {
+    "en": "Light, shiny, and spiky, it's the buckler that helps you fight back!",
+    "ua": "Легкий, блискучий і шипастий — баклер, що допомагає дати здачі!",
+    "ctx": "item description (Duelist's Buckler)"
+  },
+  "game/itemDB.xml::item_name::Kite Shield": {
+    "en": "Kite Shield",
+    "ua": "Щит-змій",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Kite Shield": {
+    "en": "This would look great on a tapestry, though you suspect that it wouldn't fly very well.",
+    "ua": "На гобелені він мав би чудовий вигляд, хоча ти підозрюєш, що в небо його так просто не запустиш.",
+    "ctx": "item description (Kite Shield)"
+  },
+  "game/itemDB.xml::item_name::Metal Buckler": {
+    "en": "Metal Buckler",
+    "ua": "Металевий баклер",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Metal Buckler": {
+    "en": "This swashbucklin' shield is distressingly small and therefore encourages attack. It might also be useful for reflecting the sun into people's eyes if you weren't underground.",
+    "ua": "Цей хвацький розбійницький щит тривожно малий, а отже, сам підбурює до атаки. Ним можна було б пускати сонячних зайчиків людям в очі, якби ти не був під землею.",
+    "ctx": "item description (Metal Buckler)"
+  },
+  "game/itemDB.xml::item_name::Happy Metal Shield": {
+    "en": "Happy Metal Shield",
+    "ua": "Життєрадісний металевий щит",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Happy Metal Shield": {
+    "en": "This shield just screams 'have a wonderful day' at you.",
+    "ua": "Цей щит просто волає до тебе: «чудового тобі дня!»",
+    "ctx": "item description (Happy Metal Shield)"
+  },
+  "game/itemDB.xml::item_name::Tribal Shield": {
+    "en": "Tribal Shield",
+    "ua": "Племінний щит",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Tribal Shield": {
+    "en": "A shield made of hide worth hiding... behind.",
+    "ua": "Щит зі шкури, за яким так і варто сховати... власну шкуру.",
+    "ctx": "item description (Tribal Shield)"
+  },
+  "game/itemDB.xml::item_name::Heater Shield": {
+    "en": "Heater Shield",
+    "ua": "Щит-обігрівач",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Heater Shield": {
+    "en": "It's just a regular shield. I don't know why they call it that.",
+    "ua": "Це просто звичайний щит. Гадки не маю, чому його так назвали.",
+    "ctx": "item description (Heater Shield)"
+  },
+  "game/itemDB.xml::item_name::Wyrmscale Shield": {
+    "en": "Wyrmscale Shield",
+    "ua": "Щит із луски вірма",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Wyrmscale Shield": {
+    "en": "You could do some serious baking on this thing, maybe shutter a lavaspout; whatever.",
+    "ua": "На цій штуці можна влаштувати серйозне запікання або, скажімо, затулити лавовий гейзер — ну, що завгодно.",
+    "ctx": "item description (Wyrmscale Shield)"
+  },
+  "game/itemDB.xml::item_name::Hoplon": {
+    "en": "Hoplon",
+    "ua": "Гоплон",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Hoplon": {
+    "en": "You'd have half the life expectancy if you didn't use this lovely shield.",
+    "ua": "Без цього чудового щита твоя очікувана тривалість життя скоротилася б удвічі.",
+    "ctx": "item description (Hoplon)"
+  },
+  "game/itemDB.xml::item_name::Scutum": {
+    "en": "Scutum",
+    "ua": "Скутум",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Scutum": {
+    "en": "This shield functionally blocks barbarian assaults but not internal social collapse. Snap!",
+    "ua": "Цей щит справно відбиває навали варварів, але безсилий перед внутрішнім розкладом суспільства. Отак-от!",
+    "ctx": "item description (Scutum)"
+  },
+  "game/itemDB.xml::item_name::Cockroach Pavise": {
+    "en": "Cockroach Pavise",
+    "ua": "Тарганячий павіз",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Cockroach Pavise": {
+    "en": "You feel like holding this above your head and scuttling into a safe, dark corner.",
+    "ua": "Так і кортить підняти його над головою й чкурнути в безпечний темний куток.",
+    "ctx": "item description (Cockroach Pavise)"
+  },
+  "game/itemDB.xml::item_name::Ensigiled Shield": {
+    "en": "Ensigiled Shield",
+    "ua": "Сигілований щит",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Ensigiled Shield": {
+    "en": "Whoever made this shield clearly has no appreciation for negative space in a composition because it is completely covered by sigils of magical protection. ",
+    "ua": "Той, хто створив цей щит, явно не цінує вільний простір у композиції, бо він суцільно вкритий сигілами магічного захисту. ",
+    "ctx": "item description (Ensigiled Shield)"
+  },
+  "game/itemDB.xml::item_name::Rune-Crusader's Shield": {
+    "en": "Rune-Crusader's Shield",
+    "ua": "Щит рунічного хрестоносця",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Rune-Crusader's Shield": {
+    "en": "This shield is itself a giant rune of protection.",
+    "ua": "Цей щит сам по собі — велетенська руна захисту.",
+    "ctx": "item description (Rune-Crusader's Shield)"
+  },
+  "game/itemDB.xml::item_desc::Maple Shield": {
+    "en": "Though most of the nourishing sap has been drained, the little that remains imbues this wooden shield with surprising strength.",
+    "ua": "Хоча більшість поживного соку вже витекло, те небагато, що лишилося, наділяє цей дерев'яний щит несподіваною міцністю.",
+    "ctx": "item description (Maple Shield)"
+  },
+  "game/itemDB.xml::item_name::Shield of Agnosticism": {
+    "en": "Shield of Agnosticism",
+    "ua": "Щит агностицизму",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Shield of Agnosticism": {
+    "en": "Be shielded by your doubt!",
+    "ua": "Хай твої сумніви стануть тобі щитом!",
+    "ctx": "item description (Shield of Agnosticism)"
+  },
+  "game/itemDB.xml::item_name::Invisible Shield": {
+    "en": "Invisible Shield",
+    "ua": "Невидимий щит",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Invisible Shield": {
+    "en": "No, really.",
+    "ua": "Ні, справді.",
+    "ctx": "item description (Invisible Shield)"
+  },
+  "game/itemDB.xml::item_desc::Shield of Caketown": {
+    "en": "This is madness! No; This ... Is ... CAKETOWN!!!",
+    "ua": "Це божевілля! Ні; Це ... Є ... ТОРТОГРАД!!!",
+    "ctx": "item description (Shield of Caketown)"
+  },
+  "game/itemDB.xml::item_name::Iron Cuirass": {
+    "en": "Iron Cuirass",
+    "ua": "Залізна кіраса",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Iron Cuirass": {
+    "en": "Sturdy and dutiful, this forged iron cuirass can save your life if you're not too careful.",
+    "ua": "Міцна й надійна, ця кована залізна кіраса може врятувати тобі життя, якщо ти виявишся недостатньо обережним.",
+    "ctx": "item description (Iron Cuirass)"
+  },
+  "game/itemDB.xml::item_name::Steel Cuirass": {
+    "en": "Steel Cuirass",
+    "ua": "Сталева кіраса",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Steel Cuirass": {
+    "en": "Crafted of thick steel, this cuirass will serve you well..",
+    "ua": "Викувана з товстої сталі, ця кіраса добре тобі послужить..",
+    "ctx": "item description (Steel Cuirass)"
+  },
+  "game/itemDB.xml::item_name::Rough Bronze Cuirass": {
+    "en": "Rough Bronze Cuirass",
+    "ua": "Груба бронзова кіраса",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Rough Bronze Cuirass": {
+    "en": "A rough bronze cuirass. The real question is 'why?'.",
+    "ua": "Груба бронзова кіраса. Справжнє питання звучить так: «навіщо?».",
+    "ctx": "item description (Rough Bronze Cuirass)"
+  },
+  "game/itemDB.xml::item_name::Bronze Cuirass": {
+    "en": "Bronze Cuirass",
+    "ua": "Бронзова кіраса",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Bronze Cuirass": {
+    "en": "You know what they say - 'When in Greece...'",
+    "ua": "Знаєш, як кажуть: «У Греції — як греки...»",
+    "ctx": "item description (Bronze Cuirass)"
+  },
+  "game/itemDB.xml::item_name::Fine Bronze Cuirass": {
+    "en": "Fine Bronze Cuirass",
+    "ua": "Витончена бронзова кіраса",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Fine Bronze Cuirass": {
+    "en": "Wearing this, you feel as though you could conquer a large portion of the known world!",
+    "ua": "У ній відчуваєш, ніби здатен завоювати чималу частину відомого світу!",
+    "ctx": "item description (Fine Bronze Cuirass)"
+  },
+  "game/itemDB.xml::item_name::Fine Aluminum Cuirass": {
+    "en": "Fine Aluminum Cuirass",
+    "ua": "Витончена алюмінієва кіраса",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Fine Aluminum Cuirass": {
+    "en": "This fine aluminum cuirass is so light it makes you feel like you could fly away.",
+    "ua": "Ця витончена алюмінієва кіраса така легка, що здається, ніби зараз злетиш.",
+    "ctx": "item description (Fine Aluminum Cuirass)"
+  },
+  "game/itemDB.xml::item_name::Pleather Armour": {
+    "en": "Pleather Armour",
+    "ua": "Броня зі шкірозамінника",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Pleather Armour": {
+    "en": "Pleather armour was invented by the Dwarven Plasticsmiths to provide a cheap, ethical alternative to leather armour.",
+    "ua": "Броню зі шкірозамінника винайшли дворфські пластиковалі як дешеву й етичну альтернативу шкіряній броні.",
+    "ctx": "item description (Pleather Armour)"
+  },
+  "game/itemDB.xml::item_name::Plastic Platemail": {
+    "en": "Plastic Platemail",
+    "ua": "Пластикові лати",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Plastic Platemail": {
+    "en": "The oft-maligned Plastic Platemail is both light and economical but has fared poorly in nearly all combat tests.",
+    "ua": "Часто критиковані пластикові лати водночас легкі й економні, проте зазнали провалу майже в усіх бойових випробуваннях.",
+    "ctx": "item description (Plastic Platemail)"
+  },
+  "game/itemDB.xml::item_name::Magical Badass Jacket": {
+    "en": "Magical Badass Jacket",
+    "ua": "Магічна крутяцька куртка",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Magical Badass Jacket": {
+    "en": "'Do you feel magic? Well do ya, punk?'",
+    "ua": "«Відчуваєш магію? Ну, відчуваєш, шмаркачу?»",
+    "ctx": "item description (Magical Badass Jacket)"
+  },
+  "game/itemDB.xml::item_name::Iron Breastplate": {
+    "en": "Iron Breastplate",
+    "ua": "Залізний нагрудник",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Iron Breastplate": {
+    "en": "This breastplate has seen better days. Hopefully it serves you better than it did its previous owner.",
+    "ua": "Цей нагрудник бачив і кращі часи. Сподіваймося, тобі він послужить краще, ніж попередньому власнику.",
+    "ctx": "item description (Iron Breastplate)"
+  },
+  "game/itemDB.xml::item_name::Studded Leather Coat": {
+    "en": "Studded Leather Coat",
+    "ua": "Клепане шкіряне пальто",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Studded Leather Coat": {
+    "en": "A leather coat covered in metal knobs, it's the studliest coat you've seen yet.",
+    "ua": "Шкіряне пальто, оббите металевими заклепками — найкльовіше пальто з усіх, що ти бачив.",
+    "ctx": "item description (Studded Leather Coat)"
+  },
+  "game/itemDB.xml::item_name::Steel Breastplate": {
+    "en": "Steel Breastplate",
+    "ua": "Сталевий нагрудник",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Steel Breastplate": {
+    "en": "This fine steel breastplate has been lovingly polished to a mirror-smooth sheen.",
+    "ua": "Цей чудовий сталевий нагрудник із любов'ю відполіровано до дзеркального блиску.",
+    "ctx": "item description (Steel Breastplate)"
+  },
+  "game/itemDB.xml::item_name::Scaled Armour": {
+    "en": "Scaled Armour",
+    "ua": "Луската броня",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Scaled Armour": {
+    "en": "It's a bit like wearing a metal crocodile.",
+    "ua": "Трохи схоже на те, ніби натягнув на себе металевого крокодила.",
+    "ctx": "item description (Scaled Armour)"
+  },
+  "game/itemDB.xml::item_name::Brigandine": {
+    "en": "Brigandine",
+    "ua": "Бригандина",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Brigandine": {
+    "en": "A leather tunic with steel plates riveted inside; Bulky but practical around the house.",
+    "ua": "Шкіряна туніка зі сталевими пластинами, приклепаними зсередини; громіздка, але практична в домашньому господарстві.",
+    "ctx": "item description (Brigandine)"
+  },
+  "game/itemDB.xml::item_name::Mail Hauberk": {
+    "en": "Mail Hauberk",
+    "ua": "Кольчужний хауберк",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Mail Hauberk": {
+    "en": "A suit of mail made by interlocking fine rings of metal. This provides great ventilation for the physically active warrior.",
+    "ua": "Кольчужний обладунок, сплетений із дрібних металевих кілець. Забезпечує чудову вентиляцію для фізично активного воїна.",
+    "ctx": "item description (Mail Hauberk)"
+  },
+  "game/itemDB.xml::item_name::Full Plate Armour": {
+    "en": "Full Plate Armour",
+    "ua": "Повні лати",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Full Plate Armour": {
+    "en": "The medieval equivalent of the private jet, this cleverly articulated armour has been meticulously crafted from steel plates.",
+    "ua": "Середньовічний аналог приватного літака: цей хитромудро шарнірний обладунок ретельно викувано зі сталевих пластин.",
+    "ctx": "item description (Full Plate Armour)"
+  },
+  "game/itemDB.xml::item_name::Embossed Serpentine Platemail": {
+    "en": "Embossed Serpentine Platemail",
+    "ua": "Карбовані зміїні лати",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Embossed Serpentine Platemail": {
+    "en": "It is said that a suit of magic armor was made from a piece of star-metal that fell from the sky. This is not that armor, but it could pass for it.",
+    "ua": "Кажуть, колись викували магічний обладунок зі шматка зоряного металу, що впав із неба. Це не той обладунок, але за нього цілком зійде.",
+    "ctx": "item description (Embossed Serpentine Platemail)"
+  },
+  "game/itemDB.xml::item_desc::Fine Linen Shirt": {
+    "en": "A crisp white shirt of the sort worn by gentleman rogues. Don't spill on it!",
+    "ua": "Бездоганно біла сорочка, яку носять шляхетні розбійники. Не заляпай її!",
+    "ctx": "item description (Fine Linen Shirt)"
+  },
+  "game/itemDB.xml::item_name::Foppish Tunic": {
+    "en": "Foppish Tunic",
+    "ua": "Франтівська туніка",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Foppish Tunic": {
+    "en": "Wearing this tunic will make you the dandiest fop in all the land.",
+    "ua": "У цій туніці ти станеш найвишуканішим франтом у всьому краї.",
+    "ctx": "item description (Foppish Tunic)"
+  },
+  "game/itemDB.xml::item_name::Ostentatious Tunic": {
+    "en": "Ostentatious Tunic",
+    "ua": "Помпезна туніка",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Ostentatious Tunic": {
+    "en": "Wearing this tunic will make you the most ostentatious popinjay in the entire dungeon.",
+    "ua": "У цій туніці ти станеш найпомпезнішим павичем у всьому підземеллі.",
+    "ctx": "item description (Ostentatious Tunic)"
+  },
+  "game/itemDB.xml::item_desc::Leather Cuirass": {
+    "en": "This leather cuirass really lets your outfit *breathe*.",
+    "ua": "Ця шкіряна кіраса справді дозволяє твоєму вбранню *дихати*.",
+    "ctx": "item description (Leather Cuirass)"
+  },
+  "game/itemDB.xml::item_name::Fancy Leather Hauberk": {
+    "en": "Fancy Leather Hauberk",
+    "ua": "Вишуканий шкіряний хауберк",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Fancy Leather Hauberk": {
+    "en": "It's a stylin' hide.",
+    "ua": "Оце так стильна шкурка.",
+    "ctx": "item description (Fancy Leather Hauberk)"
+  },
+  "game/itemDB.xml::item_name::Bandit Mail": {
+    "en": "Bandit Mail",
+    "ua": "Розбійницька кольчуга",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Bandit Mail": {
+    "en": "A fine piece of equipment used by bandits of high esteem everywhere.",
+    "ua": "Чудове спорядження, яким повсюди користуються вельми шановані розбійники.",
+    "ctx": "item description (Bandit Mail)"
+  },
+  "game/itemDB.xml::item_desc::Robe": {
+    "en": "A simple cloth robe, of the sort worn by monks, priests, and Noel Coward.",
+    "ua": "Проста тканинна мантія — такі носять ченці, священники та Ноел Кауард.",
+    "ctx": "item description (Robe)"
+  },
+  "game/itemDB.xml::item_name::Steeled Robe": {
+    "en": "Steeled Robe",
+    "ua": "Сталена мантія",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Steeled Robe": {
+    "en": "Once a simple robe, the cloth has been transformed into a material as pliant as fine cambric but as strong as hardened steel.",
+    "ua": "Колись звичайна мантія, чия тканина перетворилася на матеріал, гнучкий, мов тонкий батист, але міцний, мов загартована сталь.",
+    "ctx": "item description (Steeled Robe)"
+  },
+  "game/itemDB.xml::item_name::Magician's Robe": {
+    "en": "Magician's Robe",
+    "ua": "Мантія чарівника",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Magician's Robe": {
+    "en": "This robe is so out of fashion that only a great magician could wear it.",
+    "ua": "Ця мантія настільки вийшла з моди, що носити її під силу лише великому чарівнику.",
+    "ctx": "item description (Magician's Robe)"
+  },
+  "game/itemDB.xml::item_name::Voluminous Robe of the Vizier": {
+    "en": "Voluminous Robe of the Vizier",
+    "ua": "Пишна мантія візира",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Voluminous Robe of the Vizier": {
+    "en": "A mage on the rise in the world needs an outfit that makes a statement. With deadly-pointy shoulder pads, impractically long sleeves, and peripheral vision-blocking collar, *this* is that outfit.",
+    "ua": "Магу, чия кар'єра йде вгору, потрібне вбрання, що справляє враження. Смертельно гострі наплічники, непрактично довгі рукави та комір, що перекриває периферійний зір — *ось* воно, те саме вбрання.",
+    "ctx": "item description (Voluminous Robe of the Vizier)"
+  },
+  "game/itemDB.xml::item_name::Armored Mage's Robe": {
+    "en": "Armored Mage's Robe",
+    "ua": "Броньована мантія мага",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Armored Mage's Robe": {
+    "en": "With the life of a mage such as it is, the need for an armored yet stylish robe is painfully clear.",
+    "ua": "Зважаючи на те, яким є життя мага, потреба в броньованій, але стильній мантії стає до болю очевидною.",
+    "ctx": "item description (Armored Mage's Robe)"
+  },
+  "game/itemDB.xml::item_name::Cloak of Sagan": {
+    "en": "Cloak of Sagan",
+    "ua": "Плащ Сагана",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Cloak of Sagan": {
+    "en": "This cloak is filled with billions and billions of stars.",
+    "ua": "Цей плащ сповнений мільярдів і мільярдів зірок.",
+    "ctx": "item description (Cloak of Sagan)"
+  },
+  "game/itemDB.xml::item_name::Armored Archmage's Robe": {
+    "en": "Armored Archmage's Robe",
+    "ua": "Броньована мантія архімага",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Armored Archmage's Robe": {
+    "en": "With the life of an arch-mage such as it is, the need for an armored yet stylish robe is painfully clear. Comes with additional hardened iron back-stab deflection plate inserts.",
+    "ua": "Зважаючи на те, яким є життя архімага, потреба в броньованій, але стильній мантії стає до болю очевидною. У комплекті — додаткові пластини із загартованого заліза для відбиття ударів у спину.",
+    "ctx": "item description (Armored Archmage's Robe)"
+  },
+  "game/itemDB.xml::item_name::Poncho With No Name": {
+    "en": "Poncho With No Name",
+    "ua": "Пончо без імені",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Poncho With No Name": {
+    "en": "Take your best shot.",
+    "ua": "Спробуй — покажи, на що здатен.",
+    "ctx": "item description (Poncho With No Name)"
+  },
+  "game/itemDB.xml::item_name::One-armed Leather Jacket": {
+    "en": "One-armed Leather Jacket",
+    "ua": "Однорукавна шкіряна куртка",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::One-armed Leather Jacket": {
+    "en": "Makes you look tough. Evidently we DO need another hero.",
+    "ua": "Надає тобі суворого вигляду. Очевидно, ще один герой нам ТАКИ потрібен.",
+    "ctx": "item description (One-armed Leather Jacket)"
+  },
+  "game/itemDB.xml::item_name::Lekon's Seerly Robe": {
+    "en": "Lekon's Seerly Robe",
+    "ua": "Пророча мантія Лекона",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Lekon's Seerly Robe": {
+    "en": "This robe was worn by Lekon the Seer in his adventures through a multitude of strange lands. It smells like it, too.",
+    "ua": "Цю мантію носив провидець Лекон у своїх пригодах безліччю дивних земель. І пахне вона відповідно.",
+    "ctx": "item description (Lekon's Seerly Robe)"
+  },
+  "game/itemDB.xml::item_desc::Green Armor": {
+    "en": "Such armor may save even you from inevitable doom.",
+    "ua": "Така броня може врятувати навіть тебе від неминучої загибелі.",
+    "ctx": "item description (Green Armor)"
+  },
+  "game/itemDB.xml::item_name::The Wizard's Sleeve": {
+    "en": "The Wizard's Sleeve",
+    "ua": "Чарівників рукав",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::The Wizard's Sleeve": {
+    "en": "The mystical powers of the Wizard's Sleeve are many. If only you had a slot for sleeves on your character sheet.",
+    "ua": "Містичні сили Чарівникового рукава незліченні. От якби ще на твоєму аркуші персонажа була комірка для рукавів...",
+    "ctx": "item description (The Wizard's Sleeve)"
+  },
+  "game/itemDB.xml::item_name::Coat of Tweed": {
+    "en": "Coat of Tweed",
+    "ua": "Твідовий піджак",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Coat of Tweed": {
+    "en": "Stained with the chalk of many battles, this sturdy coat enhances your thaumaturgic acumen beyond what linear arithmetic would suggest.",
+    "ua": "У плямах крейди з безлічі битв, цей міцний піджак підсилює твою тавматургічну проникливість поза межами лінійної арифметики.",
+    "ctx": "item description (Coat of Tweed)"
+  },
+  "game/itemDB.xml::item_name::Copper Torc": {
+    "en": "Copper Torc",
+    "ua": "Мідна гривна",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Copper Torc": {
+    "en": "It's a copper torc!",
+    "ua": "Це мідна гривна!",
+    "ctx": "item description (Copper Torc)"
+  },
+  "game/itemDB.xml::item_name::Silver Necklace": {
+    "en": "Silver Necklace",
+    "ua": "Срібне намисто",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Silver Necklace": {
+    "en": "For the urbane adventurer.",
+    "ua": "Для вишуканого міського шукача пригод.",
+    "ctx": "item description (Silver Necklace)"
+  },
+  "game/itemDB.xml::item_name::Gold Necklace": {
+    "en": "Gold Necklace",
+    "ua": "Золоте намисто",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Gold Necklace": {
+    "en": "This necklace will leave you feeling as ornate as you are ostentatious.",
+    "ua": "У цьому намисті ти почуватимешся настільки ж вигадливим, наскільки й хизуватим.",
+    "ctx": "item description (Gold Necklace)"
+  },
+  "game/itemDB.xml::item_name::Ankh Amulet": {
+    "en": "Ankh Amulet",
+    "ua": "Амулет Анкх",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Ankh Amulet": {
+    "en": "This amulet acts as a conduit to past wisdom about the secrets of life, death, and black eyeliner.",
+    "ua": "Цей амулет слугує провідником давньої мудрості про таємниці життя, смерті та чорної підводки для очей.",
+    "ctx": "item description (Ankh Amulet)"
+  },
+  "game/itemDB.xml::item_name::Sapphire Amulet": {
+    "en": "Sapphire Amulet",
+    "ua": "Сапфіровий амулет",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Sapphire Amulet": {
+    "en": "A glittering sapphire hangs from a silver necklace.",
+    "ua": "На срібному ланцюжку виблискує сапфір.",
+    "ctx": "item description (Sapphire Amulet)"
+  },
+  "game/itemDB.xml::item_name::Ruby Amulet": {
+    "en": "Ruby Amulet",
+    "ua": "Рубіновий амулет",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Ruby Amulet": {
+    "en": "Blingity Bling.",
+    "ua": "Шик і блиск.",
+    "ctx": "item description (Ruby Amulet)"
+  },
+  "game/itemDB.xml::item_name::Emerald Amulet": {
+    "en": "Emerald Amulet",
+    "ua": "Смарагдовий амулет",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Emerald Amulet": {
+    "en": "A gleaming emerald hangs from a platinum necklace.",
+    "ua": "На платиновому ланцюжку сяє смарагд.",
+    "ctx": "item description (Emerald Amulet)"
+  },
+  "game/itemDB.xml::item_name::Cybertronic Amulet": {
+    "en": "Cybertronic Amulet",
+    "ua": "Кібертронний амулет",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Cybertronic Amulet": {
+    "en": "This amulet is wrought from the finest Dwarven plastics and copper wiring; it sparkles with mysterious voltaic energies.",
+    "ua": "Цей амулет викувано з найкращого дворфського пластику та мідного дроту; він іскриться загадковою електричною енергією.",
+    "ctx": "item description (Cybertronic Amulet)"
+  },
+  "game/itemDB.xml::item_name::Plastic Ring": {
+    "en": "Plastic Ring",
+    "ua": "Пластиковий перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Plastic Ring": {
+    "en": "A shoddy plastic ring in the Dwarven style. Why do they make so many of these?",
+    "ua": "Халтурний пластиковий перстень у дворфському стилі. Навіщо вони роблять їх стільки?",
+    "ctx": "item description (Plastic Ring)"
+  },
+  "game/itemDB.xml::item_name::Copper Ring": {
+    "en": "Copper Ring",
+    "ua": "Мідний перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Copper Ring": {
+    "en": "A plainly crafted copper ring. Conductive.",
+    "ua": "Просто виготовлений мідний перстень. Електропровідний.",
+    "ctx": "item description (Copper Ring)"
+  },
+  "game/itemDB.xml::item_name::Iron Ring": {
+    "en": "Iron Ring",
+    "ua": "Залізний перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Iron Ring": {
+    "en": "A plainly crafted iron ring. Spartan, eh?",
+    "ua": "Просто виготовлений залізний перстень. По-спартанськи, еге ж?",
+    "ctx": "item description (Iron Ring)"
+  },
+  "game/itemDB.xml::item_name::Silver Ring": {
+    "en": "Silver Ring",
+    "ua": "Срібний перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Silver Ring": {
+    "en": "A stylishly crafted silver ring. Sophisticated.",
+    "ua": "Стильно виготовлений срібний перстень. Витончено.",
+    "ctx": "item description (Silver Ring)"
+  },
+  "game/itemDB.xml::item_name::Gold Ring": {
+    "en": "Gold Ring",
+    "ua": "Золотий перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Gold Ring": {
+    "en": "An elegantly crafted gold ring. Blingity bling!",
+    "ua": "Елегантно виготовлений золотий перстень. Шик і блиск!",
+    "ctx": "item description (Gold Ring)"
+  },
+  "game/itemDB.xml::item_name::Emerald Set Gold Ring": {
+    "en": "Emerald Set Gold Ring",
+    "ua": "Золотий перстень зі смарагдом",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Emerald Set Gold Ring": {
+    "en": "This elegantly crafted gold ring is set with an intimidatingly large emerald.",
+    "ua": "Цей елегантно виготовлений золотий перстень оздоблено загрозливо великим смарагдом.",
+    "ctx": "item description (Emerald Set Gold Ring)"
+  },
+  "game/itemDB.xml::item_name::Emerald Encrusted Gold Ring": {
+    "en": "Emerald Encrusted Gold Ring",
+    "ua": "Усипаний смарагдами золотий перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Emerald Encrusted Gold Ring": {
+    "en": "This elegantly crafted gold ring is overgrown to the point of poor taste by richly inset emeralds.",
+    "ua": "Цей елегантно виготовлений золотий перстень настільки рясно обліплений смарагдами, що це вже межує з несмаком.",
+    "ctx": "item description (Emerald Encrusted Gold Ring)"
+  },
+  "game/itemDB.xml::item_name::Electrum Ring": {
+    "en": "Electrum Ring",
+    "ua": "Електрумовий перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Electrum Ring": {
+    "en": "A cosmopolitan electrum ring. Subtle yet evocative.",
+    "ua": "Космополітичний електрумовий перстень. Стриманий, проте промовистий.",
+    "ctx": "item description (Electrum Ring)"
+  },
+  "game/itemDB.xml::item_name::Bronze Ring": {
+    "en": "Bronze Ring",
+    "ua": "Бронзовий перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Bronze Ring": {
+    "en": "A robust bronze ring. Classical yet timeless.",
+    "ua": "Добротний бронзовий перстень. Класичний і позачасовий.",
+    "ctx": "item description (Bronze Ring)"
+  },
+  "game/itemDB.xml::item_name::Brass Ring": {
+    "en": "Brass Ring",
+    "ua": "Латунний перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Brass Ring": {
+    "en": "A dandy brass ring. Academic yet grounded.",
+    "ua": "Франтівський латунний перстень. Академічний, але приземлений.",
+    "ctx": "item description (Brass Ring)"
+  },
+  "game/itemDB.xml::item_name::Aluminum Ring": {
+    "en": "Aluminum Ring",
+    "ua": "Алюмінієвий перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Aluminum Ring": {
+    "en": "This ring is surprisingly light on the digit.",
+    "ua": "Цей перстень напрочуд легенький на пальці.",
+    "ctx": "item description (Aluminum Ring)"
+  },
+  "game/itemDB.xml::item_name::Chalcoelectronic Ring": {
+    "en": "Chalcoelectronic Ring",
+    "ua": "Халькоелектронний перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Chalcoelectronic Ring": {
+    "en": "This ring is made of electrum strands cleverly enmeshed with a copper base. They form arcane voltaic geometries.",
+    "ua": "Цей перстень виготовлено з електрумових ниток, хитромудро вплетених у мідну основу. Вони утворюють таємничі електричні геометрії.",
+    "ctx": "item description (Chalcoelectronic Ring)"
+  },
+  "game/itemDB.xml::item_name::Ring of Iron Thorns": {
+    "en": "Ring of Iron Thorns",
+    "ua": "Перстень залізних тернів",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Ring of Iron Thorns": {
+    "en": "This ring is wreathed with malevolent iron spikes.",
+    "ua": "Цей перстень оперезаний зловісними залізними шипами.",
+    "ctx": "item description (Ring of Iron Thorns)"
+  },
+  "game/itemDB.xml::item_name::The Mana Torus": {
+    "en": "The Mana Torus",
+    "ua": "Тор Мани",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::The Mana Torus": {
+    "en": "This silvery-platinum band pulses with focused thaumaturgic energy.",
+    "ua": "Це сріблясто-платинове кільце пульсує зосередженою тавматургічною енергією.",
+    "ctx": "item description (The Mana Torus)"
+  },
+  "overrideClassName::Attachment": {
+    "en": "Attachment",
+    "ua": "Насадка",
+    "ctx": "item class display label"
+  },
+  "game/itemDB.xml::item_desc::Clockwork Power-limb": {
+    "en": "This byzantine collection of gears, springs, and braces will augment the power of any limb you strap into it. Keep this well oiled and don't splash too much ichor around the moving parts.",
+    "ua": "Це хитромудре сплетіння шестерень, пружин і кріплень підсилить міць будь-якої кінцівки, до якої ти його пристебнеш. Тримай усе добре змащеним і намагайся не розбризкувати забагато іхору на рухомі деталі.",
+    "ctx": "item description (Clockwork Power-limb)"
+  },
+  "game/itemDB.xml::item_name::Overclockedwork Power-limb": {
+    "en": "Overclockedwork Power-limb",
+    "ua": "Перезаведена силова кінцівка",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Overclockedwork Power-limb": {
+    "en": "This byzantine collection of gears, springs, and braces will augment the power of any limb you strap into it. Keep this well oiled and don't splash too much ichor around the moving parts.",
+    "ua": "Це хитромудре сплетіння шестерень, пружин і кріплень підсилить міць будь-якої кінцівки, до якої ти його пристебнеш. Тримай усе добре змащеним і намагайся не розбризкувати забагато іхору на рухомі деталі.",
+    "ctx": "item description (Overclockedwork Power-limb)"
+  },
+  "game/itemDB.xml::item_name::Ring of Ash": {
+    "en": "Ring of Ash",
+    "ua": "Перстень попелу",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Ring of Ash": {
+    "en": "This ring has already been burned.",
+    "ua": "Цей перстень уже встиг згоріти.",
+    "ctx": "item description (Ring of Ash)"
+  },
+  "game/itemDB.xml::item_name::Mummified Ring": {
+    "en": "Mummified Ring",
+    "ua": "Муміфікований перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Mummified Ring": {
+    "en": "This ring is made of something leathery. Probably best not to think about it too much. Or at all.",
+    "ua": "Цей перстень зроблено з чогось шкірястого. Мабуть, краще не надто про це думати. Або й зовсім не думати.",
+    "ctx": "item description (Mummified Ring)"
+  },
+  "game/itemDB.xml::item_name::Pumice Ring": {
+    "en": "Pumice Ring",
+    "ua": "Пемзовий перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Pumice Ring": {
+    "en": "Pretty much the worst ring possible.",
+    "ua": "Мабуть, найгірший перстень з усіх можливих.",
+    "ctx": "item description (Pumice Ring)"
+  },
+  "game/itemDB.xml::item_name::Square Iron Ring": {
+    "en": "Square Iron Ring",
+    "ua": "Квадратний залізний перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Square Iron Ring": {
+    "en": "This uncomfortable (and rusty) square iron ring is made for beings more angular than yourself. Possibly robots.",
+    "ua": "Цей незручний (і до того ж іржавий) квадратний залізний перстень створено для істот із більш кутастими формами, ніж у тебе. Можливо, для роботів.",
+    "ctx": "item description (Square Iron Ring)"
+  },
+  "game/itemDB.xml::item_name::Coppery Ring": {
+    "en": "Coppery Ring",
+    "ua": "Мідянистий перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Coppery Ring": {
+    "en": "A highly conductive coppery arc.",
+    "ua": "Надзвичайно електропровідна мідяниста дуга.",
+    "ctx": "item description (Coppery Ring)"
+  },
+  "game/itemDB.xml::item_name::Square Silver Ring": {
+    "en": "Square Silver Ring",
+    "ua": "Квадратний срібний перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Square Silver Ring": {
+    "en": "This uncomfortable (yet shiny) square ring is made for beings more angular than yourself. Possibly robots.",
+    "ua": "Цей незручний (проте блискучий) квадратний перстень створено для істот із більш кутастими формами, ніж у тебе. Можливо, для роботів.",
+    "ctx": "item description (Square Silver Ring)"
+  },
+  "game/itemDB.xml::item_name::Segmented Steel Ring": {
+    "en": "Segmented Steel Ring",
+    "ua": "Сегментований сталевий перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Segmented Steel Ring": {
+    "en": "A sturdy steel ring.",
+    "ua": "Міцний сталевий перстень.",
+    "ctx": "item description (Segmented Steel Ring)"
+  },
+  "game/itemDB.xml::item_name::Spiralled Ring": {
+    "en": "Spiralled Ring",
+    "ua": "Спіральний перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Spiralled Ring": {
+    "en": "This metal ring is pleasingly twisted.",
+    "ua": "Цей металевий перстень приємно закручений.",
+    "ctx": "item description (Spiralled Ring)"
+  },
+  "game/itemDB.xml::item_name::Thick Copper Ring": {
+    "en": "Thick Copper Ring",
+    "ua": "Масивний мідний перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Thick Copper Ring": {
+    "en": "The copper ring inspires you to conduct yourself as befits a gentleman.",
+    "ua": "Цей мідний перстень надихає тебе поводитися — і проводити струм — як личить справжньому джентльмену.",
+    "ctx": "item description (Thick Copper Ring)"
+  },
+  "game/itemDB.xml::item_name::Hexagonal Silver Ring": {
+    "en": "Hexagonal Silver Ring",
+    "ua": "Шестигранний срібний перстень",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Hexagonal Silver Ring": {
+    "en": "Bewitchingly stylish.",
+    "ua": "Чаклунськи стильний.",
+    "ctx": "item description (Hexagonal Silver Ring)"
+  },
+  "game/itemDB.xml::item_name::Night Cap": {
+    "en": "Night Cap",
+    "ua": "Нічний ковпак",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Night Cap": {
+    "en": "This mushroom smells of rich fungal liquor.",
+    "ua": "Цей гриб пахне насиченим грибним лікером.",
+    "ctx": "item description (Night Cap)"
+  },
+  "game/itemDB.xml::item_name::Plumber's Agaric": {
+    "en": "Plumber's Agaric",
+    "ua": "Мухомор сантехніка",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Plumber's Agaric": {
+    "en": "This is one of those herbal remedies that people take to try to make themselves bigger.",
+    "ua": "Це один із тих трав'яних засобів, які люди приймають, щоб стати більшими.",
+    "ctx": "item description (Plumber's Agaric)"
+  },
+  "game/itemDB.xml::item_name::Azure Mob-Bonnet": {
+    "en": "Azure Mob-Bonnet",
+    "ua": "Лазуровий очіпок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Azure Mob-Bonnet": {
+    "en": "This cool, smooth fungus is just seeping with rich magicks.",
+    "ua": "Цей прохолодний гладенький гриб так і сочиться насиченою магією.",
+    "ctx": "item description (Azure Mob-Bonnet)"
+  },
+  "game/itemDB.xml::item_name::Fell Truffle": {
+    "en": "Fell Truffle",
+    "ua": "Лютий трюфель",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Fell Truffle": {
+    "en": "The Fell Truffle is the only mushroom in the world that can leap out of the ground and throttle a truffle-hunting pig.",
+    "ua": "Лютий трюфель — єдиний гриб у світі, здатний вистрибнути з-під землі й задушити свиню-трюфелешукачку.",
+    "ctx": "item description (Fell Truffle)"
+  },
+  "game/itemDB.xml::item_name::Grunge Ear": {
+    "en": "Grunge Ear",
+    "ua": "Гранж-вухо",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Grunge Ear": {
+    "en": "Apart from its better-known toughening effects, this fungus may cause an appreciation for flannel.",
+    "ua": "Окрім добре відомих властивостей загартовувати організм, цей гриб може пробудити любов до фланелевих сорочок.",
+    "ctx": "item description (Grunge Ear)"
+  },
+  "game/itemDB.xml::item_name::Odious Puffball": {
+    "en": "Odious Puffball",
+    "ua": "Огидний дощовик",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Odious Puffball": {
+    "en": "It's highly puffy and full of confusing spores.",
+    "ua": "Він страшенно пухкий і напханий спорами, що збивають із пантелику.",
+    "ctx": "item description (Odious Puffball)"
+  },
+  "game/itemDB.xml::item_name::Greedy Blungecap": {
+    "en": "Greedy Blungecap",
+    "ua": "Жадібний блунджовик",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Greedy Blungecap": {
+    "en": "Known to grow upon and consume boots, often avoided by seasoned adventurers. Excellent with a lemon sauce. Grants ability to drain lifeforce.",
+    "ua": "Відомий тим, що росте на чоботях і пожирає їх, тому бувалі шукачі пригод його уникають. Чудово смакує з лимонним соусом. Надає здатність висмоктувати життєву силу.",
+    "ctx": "item description (Greedy Blungecap)"
+  },
+  "game/itemDB.xml::item_name::Fairywodger": {
+    "en": "Fairywodger",
+    "ua": "Фейоводжер",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Fairywodger": {
+    "en": "Every year, tiny fairies collect these rare, healing fungi in preparation for the event known only as the great Wodger Festival.",
+    "ua": "Щороку крихітні феї збирають ці рідкісні цілющі гриби, готуючись до події, відомої лише як великий Фестиваль Воджера.",
+    "ctx": "item description (Fairywodger)"
+  },
+  "game/itemDB.xml::item_name::Inky Hoglantern": {
+    "en": "Inky Hoglantern",
+    "ua": "Чорнильний вепроліхтар",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Inky Hoglantern": {
+    "en": "The fruiting body of the Inky Hoglantern only blooms in the middle of the deepest night of the year. Good thing you're finding these in a dungeon.",
+    "ua": "Плодове тіло чорнильного вепроліхтаря розквітає лише опівночі найтемнішої ночі року. Добре, що ти знаходиш їх у підземеллі.",
+    "ctx": "item description (Inky Hoglantern)"
+  },
+  "game/itemDB.xml::item_desc::Mud Wen": {
+    "en": "Grows in muck and often mistaken for its medium, the Mud Wen is strangely resistant to transmutative energies.",
+    "ua": "Росте в багнюці, через що його часто плутають із нею самою; цей гриб напрочуд стійкий до трансмутаційної енергії.",
+    "ctx": "item description (Mud Wen)"
+  },
+  "game/itemDB.xml::item_name::The Prince": {
+    "en": "The Prince",
+    "ua": "Державець",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::The Prince": {
+    "en": "A regal mushroom better feared than loved.",
+    "ua": "Величний гриб, якого краще боятися, ніж любити.",
+    "ctx": "item description (The Prince)"
+  },
+  "game/itemDB.xml::item_name::Lobstermane Fungus": {
+    "en": "Lobstermane Fungus",
+    "ua": "Омарогривий гриб",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Lobstermane Fungus": {
+    "en": "Easily mistaken for true Lobstermane, the Lobstermane fungus is the foundation of a grey-market economy in shoddy culinary substitutes.",
+    "ua": "Легко сплутати зі справжньою омаровою гривою; омарогривий гриб лежить в основі сірого ринку дешевих кулінарних підробок.",
+    "ctx": "item description (Lobstermane Fungus)"
+  },
+  "game/itemDB.xml::item_name::Amber": {
+    "en": "Amber",
+    "ua": "Бурштин",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Amber": {
+    "en": "Nature finds a way.",
+    "ua": "Природа знайде шлях.",
+    "ctx": "item description (Amber)"
+  },
+  "game/itemDB.xml::item_name::Amethyst": {
+    "en": "Amethyst",
+    "ua": "Аметист",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Amethyst": {
+    "en": "So is it violet or purple?",
+    "ua": "То він фіолетовий чи пурпуровий?",
+    "ctx": "item description (Amethyst)"
+  },
+  "game/itemDB.xml::item_name::Aquamarine": {
+    "en": "Aquamarine",
+    "ua": "Аквамарин",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Aquamarine": {
+    "en": "It shines the delicate blue of a sky you'll never see again.",
+    "ua": "Він сяє ніжною блакиттю неба, якого ти вже ніколи не побачиш.",
+    "ctx": "item description (Aquamarine)"
+  },
+  "game/itemDB.xml::item_name::Carnelian": {
+    "en": "Carnelian",
+    "ua": "Сердолік",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Carnelian": {
+    "en": "Way better than Sard and would make an excellent gift to an Assyrian astronomer. If you knew any.",
+    "ua": "Куди кращий за сард і став би чудовим подарунком для ассирійського астронома. Якби ти знав бодай одного.",
+    "ctx": "item description (Carnelian)"
+  },
+  "game/itemDB.xml::item_name::Citrine": {
+    "en": "Citrine",
+    "ua": "Цитрин",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Citrine": {
+    "en": "It's like a party in the palm of your hand.",
+    "ua": "Наче вечірка на твоїй долоні.",
+    "ctx": "item description (Citrine)"
+  },
+  "game/itemDB.xml::item_name::Emerald": {
+    "en": "Emerald",
+    "ua": "Смарагд",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Emerald": {
+    "en": "A most lush and verdant gem; it sparkles cautiously at you.",
+    "ua": "Напрочуд соковитий і зеленавий самоцвіт; він обережно виблискує на тебе.",
+    "ctx": "item description (Emerald)"
+  },
+  "game/itemDB.xml::item_name::Pyrite Sun": {
+    "en": "Pyrite Sun",
+    "ua": "Піритове сонце",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Pyrite Sun": {
+    "en": "It shines coldly in the earth.",
+    "ua": "Воно холодно сяє в надрах землі.",
+    "ctx": "item description (Pyrite Sun)"
+  },
+  "game/itemDB.xml::item_name::Black Pearl": {
+    "en": "Black Pearl",
+    "ua": "Чорна перлина",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Black Pearl": {
+    "en": "Only the cream of the sea for ye.",
+    "ua": "Лише вершки морські для тебе, моряче.",
+    "ctx": "item description (Black Pearl)"
+  },
+  "game/itemDB.xml::item_name::Ruby": {
+    "en": "Ruby",
+    "ua": "Рубін",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Ruby": {
+    "en": "A tempestuous, lusty gem; it glares redly.",
+    "ua": "Палкий, пристрасний самоцвіт; він багряно зиркає на тебе.",
+    "ctx": "item description (Ruby)"
+  },
+  "game/itemDB.xml::item_name::Sapphire": {
+    "en": "Sapphire",
+    "ua": "Сапфір",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Sapphire": {
+    "en": "Cold, blue, and glittering like the deepest sea.",
+    "ua": "Холодний, синій і блискучий, немов найглибше море.",
+    "ctx": "item description (Sapphire)"
+  },
+  "game/itemDB.xml::item_name::Turquoise": {
+    "en": "Turquoise",
+    "ua": "Бірюза",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Turquoise": {
+    "en": "It is not to be mistaken for aqua or cyan.",
+    "ua": "Не плутати з аквамарином чи ціаном.",
+    "ctx": "item description (Turquoise)"
+  },
+  "game/itemDB.xml::item_name::Diamond": {
+    "en": "Diamond",
+    "ua": "Діамант",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Diamond": {
+    "en": "A girl's best friend. Shiny!",
+    "ua": "Найкращий друг дівчини. Блищить!",
+    "ctx": "item description (Diamond)"
+  },
+  "game/itemDB.xml::item_name::Rune of Pillars": {
+    "en": "Rune of Pillars",
+    "ua": "Руна Стовпів",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_name::Rune of Growth and Decay": {
+    "en": "Rune of Growth and Decay",
+    "ua": "Руна Росту й Розпаду",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_name::Rune of False Hope": {
+    "en": "Rune of False Hope",
+    "ua": "Руна Марної Надії",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_name::Rune of Difference": {
+    "en": "Rune of Difference",
+    "ua": "Руна Відмінності",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_name::Rune of Direction": {
+    "en": "Rune of Direction",
+    "ua": "Руна Напрямку",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_name::Rune of Scrutiny": {
+    "en": "Rune of Scrutiny",
+    "ua": "Руна Пильного Погляду",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_name::Rune of Thaumancy": {
+    "en": "Rune of Thaumancy",
+    "ua": "Руна Тавмантії",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_name::Rune of Digging": {
+    "en": "Rune of Digging",
+    "ua": "Руна Копання",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::My Little Anvil Junior Smithing Kit": {
+    "en": "What all the Young Dwarves want this summer. Comes with anvil, forge, bucket of water, and tiny hammer and clamps. Smithing IS Magic!",
+    "ua": "Те, про що мріють усі юні дворфи цього літа. У комплекті — ковадло, горно, відро води, крихітний молот і кліщі. Ковальство — ЦЕ Магія!",
+    "ctx": "item description (My Little Anvil Junior Smithing Kit)"
+  },
+  "game/itemDB.xml::item_name::Modular Alchemy Box": {
+    "en": "Modular Alchemy Box",
+    "ua": "Модульна алхімічна скринька",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Modular Alchemy Box": {
+    "en": "Just the thing for the potions master who needs to brew fame, bottle glory or stopper death while on the run from masked lunatics in the Old Country.",
+    "ua": "Саме те, що треба майстру зіллєваріння, якому потрібно зварити славу, розлити по пляшках велич або закоркувати смерть, тікаючи від божевільних у масках зі Старого Світу.",
+    "ctx": "item description (Modular Alchemy Box)"
+  },
+  "game/itemDB.xml::item_desc::Porta-Still": {
+    "en": "For the homebrewer in a hurry.",
+    "ua": "Для домашнього винокура, який поспішає.",
+    "ctx": "item description (Porta-Still)"
+  },
+  "game/itemDB.xml::item_name::Disposable Ingot Press": {
+    "en": "Disposable Ingot Press",
+    "ua": "Одноразовий прес для зливків",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Disposable Ingot Press": {
+    "en": "It's a shoddily manufactured disposable ingot press, probably made for export to Goblin markets.",
+    "ua": "Халтурно виготовлений одноразовий прес для зливків — імовірно, зроблений на експорт для гоблінських ринків.",
+    "ctx": "item description (Disposable Ingot Press)"
+  },
+  "game/itemDB.xml::item_desc::Elven Ingot Grinder": {
+    "en": "The Elven Ingot Grinder: designed as a weapon in a war against the Dwarves which never came. Who knows what good they thought it would be? Made of soy and xanthan gum; for single use only.",
+    "ua": "Ельфійський подрібнювач зливків: розроблений як зброя для війни проти дворфів, яка так і не почалася. Хтозна, на що вони сподівалися? Виготовлений із сої та ксантанової камеді; лише для одноразового використання.",
+    "ctx": "item description (Elven Ingot Grinder)"
+  },
+  "game/itemDB.xml::item_desc::Tinkerer Parts": {
+    "en": "An inexhaustible supply of junk used for most tinkering applications.",
+    "ua": "Невичерпний запас мотлоху, що використовується в більшості винахідницьких проєктів.",
+    "ctx": "item description (Tinkerer Parts)"
+  },
+  "game/itemDB.xml::item_desc::n-Dimensional Lathe": {
+    "en": "The standard tool for wizards who want to repair or modify magical devices that exist in The Other Planes. But ... what is the correct value of n?",
+    "ua": "Стандартний інструмент чарівників, яким потрібно відремонтувати або модифікувати магічні пристрої, що існують в Інших Вимірах. Але ... чому ж насправді дорівнює n?",
+    "ctx": "item description (n-Dimensional Lathe)"
+  },
+  "game/itemDB.xml::item_desc::Horadric Lutefisk Cube": {
+    "en": "Lutefisk for the Lutefisk God!",
+    "ua": "Лютефіск для Бога Лютефіску!",
+    "ctx": "item description (Horadric Lutefisk Cube)"
+  },
+  "game/itemDB.xml::item_name::Malachite": {
+    "en": "Malachite",
+    "ua": "Малахіт",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Malachite": {
+    "en": "A source of copper, traditionally used in casting the Dwarven Microzorkmid. Just what you need - now you can make your own Microzorkmids.",
+    "ua": "Джерело міді, яку традиційно використовують для карбування дворфського мікрозоркміда. Саме те, що тобі потрібно — тепер зможеш карбувати власні мікрозоркміди.",
+    "ctx": "item description (Malachite)"
+  },
+  "game/itemDB.xml::item_name::Plastic Ore": {
+    "en": "Plastic Ore",
+    "ua": "Пластикова руда",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Plastic Ore": {
+    "en": "Mined from deposits found alongside roads and in city parks, this ore is the lifeblood of the Dwarven plasticsmithing guilds.",
+    "ua": "Видобута з покладів уздовж доріг та в міських парках, ця руда є життєдайною основою гільдій дворфських пластиковалів.",
+    "ctx": "item description (Plastic Ore)"
+  },
+  "game/itemDB.xml::item_name::Cassiterite": {
+    "en": "Cassiterite",
+    "ua": "Каситерит",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Cassiterite": {
+    "en": "A source of tin, but who's watching anyway?",
+    "ua": "Джерело олова — хоча кого це взагалі обходить?",
+    "ctx": "item description (Cassiterite)"
+  },
+  "game/itemDB.xml::item_name::Zincblende": {
+    "en": "Zincblende",
+    "ua": "Цинкова обманка",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Zincblende": {
+    "en": "A delightful source of zinc.",
+    "ua": "Чудове джерело цинку.",
+    "ctx": "item description (Zincblende)"
+  },
+  "game/itemDB.xml::item_name::Bauxite": {
+    "en": "Bauxite",
+    "ua": "Боксит",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Bauxite": {
+    "en": "A grudging source of aluminum.",
+    "ua": "Неохоче джерело алюмінію.",
+    "ctx": "item description (Bauxite)"
+  },
+  "game/itemDB.xml::item_name::Hematite": {
+    "en": "Hematite",
+    "ua": "Гематит",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Hematite": {
+    "en": "A source of iron, Hematite is much prized by the discerning metallurgist. You can also make yogurt out of it.",
+    "ua": "Джерело заліза; гематит високо цінується вибагливими металургами. А ще з нього можна зробити йогурт.",
+    "ctx": "item description (Hematite)"
+  },
+  "game/itemDB.xml::item_name::Argentite": {
+    "en": "Argentite",
+    "ua": "Аргентит",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Argentite": {
+    "en": "A source of silver, there's hidden treasure inside.",
+    "ua": "Джерело срібла — усередині схований скарб.",
+    "ctx": "item description (Argentite)"
+  },
+  "game/itemDB.xml::item_name::Native Gold": {
+    "en": "Native Gold",
+    "ua": "Самородне золото",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Native Gold": {
+    "en": "An obvious source of gold, there's shiny treasure inside this rock.",
+    "ua": "Очевидне джерело золота — усередині цього каменя схований блискучий скарб.",
+    "ctx": "item description (Native Gold)"
+  },
+  "game/itemDB.xml::item_name::Native Platinum": {
+    "en": "Native Platinum",
+    "ua": "Самородна платина",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Native Platinum": {
+    "en": "A source of platinum, there's shiny treasure inside this rock.",
+    "ua": "Джерело платини — усередині цього каменя схований блискучий скарб.",
+    "ctx": "item description (Native Platinum)"
+  },
+  "game/itemDB.xml::item_name::Bituminous Coal": {
+    "en": "Bituminous Coal",
+    "ua": "Бітумінозне вугілля",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Bituminous Coal": {
+    "en": "Some call it 'The Thinking Man's Coal'.",
+    "ua": "Дехто називає його «вугіллям для мислячої людини».",
+    "ctx": "item description (Bituminous Coal)"
+  },
+  "game/itemDB.xml::item_name::Chalk": {
+    "en": "Chalk",
+    "ua": "Крейда",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Chalk": {
+    "en": "It's white, dry, and doesn't taste very interesting. It's chalk.",
+    "ua": "Біла, суха і на смак не надто цікава. Це крейда.",
+    "ctx": "item description (Chalk)"
+  },
+  "game/itemDB.xml::item_name::Plastic Ingot": {
+    "en": "Plastic Ingot",
+    "ua": "Пластиковий зливок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Plastic Ingot": {
+    "en": "Light, cheerful, and utterly nonbiodegradable.",
+    "ua": "Легкий, життєрадісний і абсолютно небіорозкладний.",
+    "ctx": "item description (Plastic Ingot)"
+  },
+  "game/itemDB.xml::item_name::Copper Ingot": {
+    "en": "Copper Ingot",
+    "ua": "Мідний зливок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Copper Ingot": {
+    "en": "This is a very large bar of copper, just waiting to be converted into delightful gourmet cookware.",
+    "ua": "Це дуже великий брусок міді, який тільки й чекає, щоб його перетворили на вишуканий кулінарний посуд.",
+    "ctx": "item description (Copper Ingot)"
+  },
+  "game/itemDB.xml::item_name::Brass Ingot": {
+    "en": "Brass Ingot",
+    "ua": "Латунний зливок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Brass Ingot": {
+    "en": "Yeah, it's brass again.",
+    "ua": "Еге ж, знову латунь.",
+    "ctx": "item description (Brass Ingot)"
+  },
+  "game/itemDB.xml::item_name::Tin Ingot": {
+    "en": "Tin Ingot",
+    "ua": "Олов'яний зливок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Tin Ingot": {
+    "en": "Tin! It's pretty much only good for making bronze because Lord Dredmor hid the secret of pewter-making as part of his terrible plans for the world.",
+    "ua": "Олово! Воно майже ні на що не годиться, крім виготовлення бронзи, бо Лорд Дредмор приховав секрет виготовлення п'ютеру в рамках своїх жахливих планів щодо світу.",
+    "ctx": "item description (Tin Ingot)"
+  },
+  "game/itemDB.xml::item_name::Zinc Ingot": {
+    "en": "Zinc Ingot",
+    "ua": "Цинковий зливок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Zinc Ingot": {
+    "en": "Zinc - one of the three Forbidden Metals.",
+    "ua": "Цинк — один із трьох Заборонених Металів.",
+    "ctx": "item description (Zinc Ingot)"
+  },
+  "game/itemDB.xml::item_name::Bronze Ingot": {
+    "en": "Bronze Ingot",
+    "ua": "Бронзовий зливок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Bronze Ingot": {
+    "en": "Bronze! It is the most artistic metal, vanadium aside. Critics be damned.",
+    "ua": "Бронза! Наймистецькіший метал, якщо не рахувати ванадій. І хай критики сказяться.",
+    "ctx": "item description (Bronze Ingot)"
+  },
+  "game/itemDB.xml::item_name::Iron Ingot": {
+    "en": "Iron Ingot",
+    "ua": "Залізний зливок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Iron Ingot": {
+    "en": "It's an iron ingot. Ironic, isn't it? Not really.",
+    "ua": "Це залізний зливок. Залізна іронія, чи не так? Та не дуже.",
+    "ctx": "item description (Iron Ingot)"
+  },
+  "game/itemDB.xml::item_name::Steel Ingot": {
+    "en": "Steel Ingot",
+    "ua": "Сталевий зливок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Steel Ingot": {
+    "en": "The steel ingot is a testament to the fact that you'd really rather be playing some other video game with a more finely honed crafting system. Oh well...",
+    "ua": "Сталевий зливок слугує свідченням того, що насправді ти волів би грати в якусь іншу відеогру з більш витонченою системою ремесел. Ну що ж...",
+    "ctx": "item description (Steel Ingot)"
+  },
+  "game/itemDB.xml::item_name::Aluminum Ingot": {
+    "en": "Aluminum Ingot",
+    "ua": "Алюмінієвий зливок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Aluminum Ingot": {
+    "en": "Commonly used for aeronautical plate armour.",
+    "ua": "Зазвичай використовується для авіаційних лат.",
+    "ctx": "item description (Aluminum Ingot)"
+  },
+  "game/itemDB.xml::item_name::Silver Ingot": {
+    "en": "Silver Ingot",
+    "ua": "Срібний зливок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Silver Ingot": {
+    "en": "Shiny!",
+    "ua": "Блищить!",
+    "ctx": "item description (Silver Ingot)"
+  },
+  "game/itemDB.xml::item_name::Gold Ingot": {
+    "en": "Gold Ingot",
+    "ua": "Золотий зливок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Gold Ingot": {
+    "en": "It's a brick of solid gold. (Expatriated Latvian with a giant, gold-melting, crotch-ripping laser beam not included.)",
+    "ua": "Це цеглина щирого золота. (Емігрант із Латвії з велетенським лазером, що плавить золото й розрізає промежину, до комплекту не входить.)",
+    "ctx": "item description (Gold Ingot)"
+  },
+  "game/itemDB.xml::item_name::Electrum Ingot": {
+    "en": "Electrum Ingot",
+    "ua": "Електрумовий зливок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Electrum Ingot": {
+    "en": "Shiny!",
+    "ua": "Блищить!",
+    "ctx": "item description (Electrum Ingot)"
+  },
+  "game/itemDB.xml::item_name::Platinum Ingot": {
+    "en": "Platinum Ingot",
+    "ua": "Платиновий зливок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Platinum Ingot": {
+    "en": "Shiny!",
+    "ua": "Блищить!",
+    "ctx": "item description (Platinum Ingot)"
+  },
+  "game/itemDB.xml::item_name::Powdered Aluminum": {
+    "en": "Powdered Aluminum",
+    "ua": "Алюмінієвий порошок",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Powdered Aluminum": {
+    "en": "Powdered aluminum is a strictly controlled substance in Dwarven society.",
+    "ua": "Алюмінієвий порошок є речовиною суворого обліку в дворфському суспільстві.",
+    "ctx": "item description (Powdered Aluminum)"
+  },
+  "game/itemDB.xml::item_name::Rust": {
+    "en": "Rust",
+    "ua": "Іржа",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Rust": {
+    "en": "This probably used to be something useful.",
+    "ua": "Колись це, мабуть, було чимось корисним.",
+    "ctx": "item description (Rust)"
+  },
+  "game/itemDB.xml::item_name::Salt": {
+    "en": "Salt",
+    "ua": "Сіль",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Salt": {
+    "en": "Everyone's favourite condiment: Salt.",
+    "ua": "Улюблена приправа кожного: сіль.",
+    "ctx": "item description (Salt)"
+  },
+  "game/itemDB.xml::item_name::Saltpetre": {
+    "en": "Saltpetre",
+    "ua": "Селітра",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Saltpetre": {
+    "en": "Anyone with a handful of this is clearly up to no good. Or they're making preserves. In short: no good.",
+    "ua": "Той, у кого в руках жменя цієї штуки, явно замислив щось недобре. Або робить закрутки. Коротше кажучи — нічого доброго.",
+    "ctx": "item description (Saltpetre)"
+  },
+  "game/itemDB.xml::item_name::Brimstone": {
+    "en": "Brimstone",
+    "ua": "Горюча сірка",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Brimstone": {
+    "en": "A pile of foul-smelling sulphur. Yes, it is a most diabolical substance!",
+    "ua": "Купа смердючої сірки. Так, це воістину диявольська речовина!",
+    "ctx": "item description (Brimstone)"
+  },
+  "game/itemDB.xml::item_name::Black Powder": {
+    "en": "Black Powder",
+    "ua": "Чорний порох",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Black Powder": {
+    "en": "This is a handful of fun just waiting to happen.",
+    "ua": "Жменя веселощів, які ось-ось почнуться.",
+    "ctx": "item description (Black Powder)"
+  },
+  "game/itemDB.xml::item_name::Empty Flask": {
+    "en": "Empty Flask",
+    "ua": "Порожня колба",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Empty Flask": {
+    "en": "This flask, extra shatter-prone, is filled to the brim with hopes and dreams.",
+    "ua": "Ця особливо крихка колба по вінця наповнена надіями та мріями.",
+    "ctx": "item description (Empty Flask)"
+  },
+  "game/itemDB.xml::item_name::Brass Piping": {
+    "en": "Brass Piping",
+    "ua": "Латунні трубки",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Brass Piping": {
+    "en": "Whatever will you make with this?",
+    "ua": "І що ж ти з цього змайструєш?",
+    "ctx": "item description (Brass Piping)"
+  },
+  "game/itemDB.xml::item_name::Copper Wire": {
+    "en": "Copper Wire",
+    "ua": "Мідний дріт",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Copper Wire": {
+    "en": "Useful for conducting the flow of voltaic energies. Keep an eye on this wire though, Kobolds are known to steal it.",
+    "ua": "Корисний для проведення потоку електричної енергії. Та не спускай із нього очей: відомо, що кобольди крадуть мідний дріт.",
+    "ctx": "item description (Copper Wire)"
+  },
+  "game/itemDB.xml::item_name::Brass Mechanisms": {
+    "en": "Brass Mechanisms",
+    "ua": "Латунні механізми",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Brass Mechanisms": {
+    "en": "This collection of meticulously-crafted brass widgets and doodads can be used to construct precise mechanisms.",
+    "ua": "Ця добірка ретельно виготовлених латунних штучок і викрутасів згодиться для створення точних механізмів.",
+    "ctx": "item description (Brass Mechanisms)"
+  },
+  "game/itemDB.xml::item_name::Voltaic Cell": {
+    "en": "Voltaic Cell",
+    "ua": "Вольтів елемент",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Voltaic Cell": {
+    "en": "A shocking device first created by the Wizard Tesla, it can be used to store and discharge voltaic energies.",
+    "ua": "Шокуючий винахід, уперше створений Чарівником Теслою; здатен накопичувати й вивільняти електричну енергію.",
+    "ctx": "item description (Voltaic Cell)"
+  },
+  "game/itemDB.xml::item_name::Spring-loaded Power Core": {
+    "en": "Spring-loaded Power Core",
+    "ua": "Пружинне силове ядро",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Spring-loaded Power Core": {
+    "en": "Feeling a little wound up? This is a spring-powered source of kinetic energy for use in mechanisms of all kinds.",
+    "ua": "Трохи на взводі? Це пружинне джерело кінетичної енергії для механізмів будь-якого ґатунку.",
+    "ctx": "item description (Spring-loaded Power Core)"
+  },
+  "game/itemDB.xml::item_name::Pressure Plate": {
+    "en": "Pressure Plate",
+    "ua": "Натискна плита",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Pressure Plate": {
+    "en": "A mechanical triggering mechanism for constructing traps. Whatever will you make with this?",
+    "ua": "Механічний спусковий пристрій для створення пасток. І що ж ти з цього змайструєш?",
+    "ctx": "item description (Pressure Plate)"
+  },
+  "game/itemDB.xml::item_name::Boulder Drop Plate": {
+    "en": "Boulder Drop Plate",
+    "ua": "Плита скидання валунів",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Boulder Drop Plate": {
+    "en": "Considered a traditional Dwarven greeting, stepping on this pressure plate releases a boulder from overhead.",
+    "ua": "Наступання на цю натискну плиту вважається традиційним дворфським привітанням — зверху на голову летить валун.",
+    "ctx": "item description (Boulder Drop Plate)"
+  },
+  "game/itemDB.xml::item_name::Gargoyle Arrow Trap": {
+    "en": "Gargoyle Arrow Trap",
+    "ua": "Гаргулья стрілопастка",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Gargoyle Arrow Trap": {
+    "en": "Triggering this plate causes a Gargoyle to spit a large spinning arrow at you. Ow!",
+    "ua": "Активація цієї плити змушує гаргулью плюнути в тебе великою обертовою стрілою. Ай!",
+    "ctx": "item description (Gargoyle Arrow Trap)"
+  },
+  "game/itemDB.xml::item_name::Shoddy Dwarven IED": {
+    "en": "Shoddy Dwarven IED",
+    "ua": "Халтурний дворфський СВП",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Shoddy Dwarven IED": {
+    "en": "This is a sub-par Dwarven IED design. All craftsdwarfship is pretty lousy, actually.",
+    "ua": "Невдала конструкція дворфського СВП. Власне, вся дворфомайстерність тут геть нікудишня.",
+    "ctx": "item description (Shoddy Dwarven IED)"
+  },
+  "game/itemDB.xml::item_name::Crude Blade Trap": {
+    "en": "Crude Blade Trap",
+    "ua": "Примітивна пастка з лезом",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Crude Blade Trap": {
+    "en": "This trap swings a fairly crude axe-blade at the poor sod standing in the way.",
+    "ua": "Ця пастка замахується доволі примітивним лезом сокири на бідолаху, якому не пощастило стати на шляху.",
+    "ctx": "item description (Crude Blade Trap)"
+  },
+  "game/itemDB.xml::item_name::Toxic Gas Sprayer Mine": {
+    "en": "Toxic Gas Sprayer Mine",
+    "ua": "Міна-розпилювач отруйного газу",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Toxic Gas Sprayer Mine": {
+    "en": "Sprays poison gas everywhere.",
+    "ua": "Розпилює отруйний газ повсюди.",
+    "ctx": "item description (Toxic Gas Sprayer Mine)"
+  },
+  "game/itemDB.xml::item_name::Firespout Mine": {
+    "en": "Firespout Mine",
+    "ua": "Вогнеметна міна",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Firespout Mine": {
+    "en": "It's like a surprise barbeque!",
+    "ua": "Наче несподіване барбекю!",
+    "ctx": "item description (Firespout Mine)"
+  },
+  "game/itemDB.xml::item_name::Easy Target Curse Trap": {
+    "en": "Easy Target Curse Trap",
+    "ua": "Пастка прокляття легкої мішені",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Easy Target Curse Trap": {
+    "en": "A swift end is likely to follow whoever steps on this trap.",
+    "ua": "Той, хто ступить на цю пастку, швидше за все, зустріне скорий кінець.",
+    "ctx": "item description (Easy Target Curse Trap)"
+  },
+  "game/itemDB.xml::item_name::Robo Bolt Trigger": {
+    "en": "Robo Bolt Trigger",
+    "ua": "Спуск робо-болта",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Robo Bolt Trigger": {
+    "en": "Robo-bolt Zap!",
+    "ua": "Робо-болт — розряд!",
+    "ctx": "item description (Robo Bolt Trigger)"
+  },
+  "game/itemDB.xml::item_name::Acid Sprayer Mine": {
+    "en": "Acid Sprayer Mine",
+    "ua": "Кислотна міна-розпилювач",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Acid Sprayer Mine": {
+    "en": "Sprays corrosive acid all over the place.",
+    "ua": "Розбризкує їдку кислоту на всі боки.",
+    "ctx": "item description (Acid Sprayer Mine)"
+  },
+  "game/itemDB.xml::item_name::Tesla Mine": {
+    "en": "Tesla Mine",
+    "ua": "Міна Тесли",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Tesla Mine": {
+    "en": "The Wizard Tesla designed these electrical generators to power a grand new age of thaumological progress, but instead smaller minds turned them into weapons. Also, this version is not inexhaustible.",
+    "ua": "Чарівник Тесла створив ці електричні генератори, щоб живити велику нову епоху тавмологічного прогресу, але дрібніші уми перетворили їх на зброю. До того ж ця версія не є невичерпною.",
+    "ctx": "item description (Tesla Mine)"
+  },
+  "game/itemDB.xml::item_name::Rough Blade Trap": {
+    "en": "Rough Blade Trap",
+    "ua": "Груба пастка з лезом",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Rough Blade Trap": {
+    "en": "This trap swings a rough axe-blade at the poor sod standing in the way.",
+    "ua": "Ця пастка замахується грубим лезом сокири на бідолаху, якому не пощастило стати на шляху.",
+    "ctx": "item description (Rough Blade Trap)"
+  },
+  "game/itemDB.xml::item_name::Gargoyle Acid Bolt Trap": {
+    "en": "Gargoyle Acid Bolt Trap",
+    "ua": "Гаргулья кислотна болтопастка",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Gargoyle Acid Bolt Trap": {
+    "en": "Triggering this plate causes a Gargoyle to spit a large spinning arrow at you. Ow!",
+    "ua": "Активація цієї плити змушує гаргулью плюнути в тебе великою обертовою стрілою. Ай!",
+    "ctx": "item description (Gargoyle Acid Bolt Trap)"
+  },
+  "game/itemDB.xml::item_name::Scalding Steam Mine": {
+    "en": "Scalding Steam Mine",
+    "ua": "Міна обпікальної пари",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Scalding Steam Mine": {
+    "en": "When triggered, this mine taps into the Elemental Plane of Saunas to spray scalding steam everywhere.",
+    "ua": "При спрацюванні ця міна підключається до Елементального Виміру Саун і розпилює навкруги обпікальну пару.",
+    "ctx": "item description (Scalding Steam Mine)"
+  },
+  "game/itemDB.xml::item_name::Magic Gargoyle Bolter": {
+    "en": "Magic Gargoyle Bolter",
+    "ua": "Магічний гаргулій болтомет",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Magic Gargoyle Bolter": {
+    "en": "Triggering this plate causes a Gargoyle to spit a large spinning bolt of aethereal energy at you. Ow!",
+    "ua": "Активація цієї плити змушує гаргулью плюнути в тебе великим обертовим болтом етерної енергії. Ай!",
+    "ctx": "item description (Magic Gargoyle Bolter)"
+  },
+  "game/itemDB.xml::item_name::Mage's Circle Trap": {
+    "en": "Mage's Circle Trap",
+    "ua": "Пастка магічного кола",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Mage's Circle Trap": {
+    "en": "This is a standard defense of mage's manses; It discharges burning aethereal energy then paralyzes the intruder.",
+    "ua": "Стандартний засіб оборони магівських маєтків: вивільняє пекучу етерну енергію, а потім паралізує непроханого гостя.",
+    "ctx": "item description (Mage's Circle Trap)"
+  },
+  "game/itemDB.xml::item_name::Thaumite Nest": {
+    "en": "Thaumite Nest",
+    "ua": "Гніздо тавмітів",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Thaumite Nest": {
+    "en": "A swarm of Thaumites lives trapped in this magic circle - when triggered, they are released to consume whatever hapless creature wanders by.",
+    "ua": "У цьому магічному колі зачинено рій тавмітів: щойно пастка спрацьовує, вони вириваються на волю й пожирають будь-яку нещасну істоту, яка проходила повз.",
+    "ctx": "item description (Thaumite Nest)"
+  },
+  "game/itemDB.xml::item_name::Blade Trap": {
+    "en": "Blade Trap",
+    "ua": "Пастка з лезом",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Blade Trap": {
+    "en": "This trap swings an axe-blade at the poor sod standing in the way.",
+    "ua": "Ця пастка замахується лезом сокири на бідолаху, якому не пощастило стати на шляху.",
+    "ctx": "item description (Blade Trap)"
+  },
+  "game/itemDB.xml::item_name::Acidic Rhizome Trap": {
+    "en": "Acidic Rhizome Trap",
+    "ua": "Пастка кислотного кореневища",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Acidic Rhizome Trap": {
+    "en": "This awful fungus sprays corrosive acid all over the place.",
+    "ua": "Цей огидний гриб розбризкує їдку кислоту на всі боки.",
+    "ctx": "item description (Acidic Rhizome Trap)"
+  },
+  "game/itemDB.xml::item_name::Corruption Fluid Trap": {
+    "en": "Corruption Fluid Trap",
+    "ua": "Пастка рідини скверни",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Corruption Fluid Trap": {
+    "en": "A terrifying fungal trap that damages your equipment. Fortunately, it takes over five hundred years for the trap to recharge its supply of fluid, so it will only affect you once.",
+    "ua": "Жахлива грибна пастка, що псує твоє спорядження. На щастя, на відновлення запасу рідини їй потрібно понад п'ятсот років, тож вона подіє на тебе лише раз.",
+    "ctx": "item description (Corruption Fluid Trap)"
+  },
+  "game/itemDB.xml::item_name::Slime Burst Trap": {
+    "en": "Slime Burst Trap",
+    "ua": "Пастка вибухового слизу",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Slime Burst Trap": {
+    "en": "This trap consists of a quivering pustule of toxic slime which will explode at the slightest touch.",
+    "ua": "Ця пастка являє собою тремтливий пухир токсичного слизу, готовий луснути від найменшого дотику.",
+    "ctx": "item description (Slime Burst Trap)"
+  },
+  "game/itemDB.xml::item_name::Shard Spitter": {
+    "en": "Shard Spitter",
+    "ua": "Кригоплюй",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Shard Spitter": {
+    "en": "Triggering this plate causes a Gargoyle to spit a large shard of ice at you. Brr!",
+    "ua": "Активація цієї плити змушує гаргулью плюнути в тебе великим уламком криги. Брр!",
+    "ctx": "item description (Shard Spitter)"
+  },
+  "game/itemDB.xml::item_name::Glacial Burst": {
+    "en": "Glacial Burst",
+    "ua": "Льодовиковий викид",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Glacial Burst": {
+    "en": "This trap stores up the tremendous pressure of glacial ice and lets it loose all at once upon the unwary.",
+    "ua": "Ця пастка накопичує колосальний тиск льодовикової криги й вивільняє його миттєво на необачних.",
+    "ctx": "item description (Glacial Burst)"
+  },
+  "game/itemDB.xml::item_name::Blinding Mist Mine": {
+    "en": "Blinding Mist Mine",
+    "ua": "Міна сліпучого туману",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Blinding Mist Mine": {
+    "en": "This trap contains highly-pressurized blinding, choking mist. Point away from face when operating. If contents are ingested, contact a physician.",
+    "ua": "Ця пастка містить сліпучий задушливий туман під високим тиском. Під час експлуатації спрямовувати подалі від обличчя. У разі проковтування вмісту зверніться до лікаря.",
+    "ctx": "item description (Blinding Mist Mine)"
+  },
+  "game/itemDB.xml::item_name::Rockburst Trap": {
+    "en": "Rockburst Trap",
+    "ua": "Каменевибухова пастка",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Rockburst Trap": {
+    "en": "These carefully tuned mechanisms spray rocks at hapless passerbys upon triggering.",
+    "ua": "Ці ретельно налаштовані механізми при спрацюванні обсипають камінням безталанних перехожих.",
+    "ctx": "item description (Rockburst Trap)"
+  },
+  "game/itemDB.xml::item_name::Blingmine": {
+    "en": "Blingmine",
+    "ua": "Блиск-міна",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Blingmine": {
+    "en": "The Blingmine is a diabolical creation of the Dwarves, those bastards.",
+    "ua": "Блиск-міна — диявольське творіння дворфів, отих негідників.",
+    "ctx": "item description (Blingmine)"
+  },
+  "game/itemDB.xml::item_name::Infernal Phlogiston Launcher": {
+    "en": "Infernal Phlogiston Launcher",
+    "ua": "Пекельний флогістономет",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Infernal Phlogiston Launcher": {
+    "en": "Triggering this plate causes a Gargoyle to spit a fiery mass at you. Ow!",
+    "ua": "Активація цієї плити змушує гаргулью плюнути в тебе вогняною масою. Ай!",
+    "ctx": "item description (Infernal Phlogiston Launcher)"
+  },
+  "game/itemDB.xml::item_desc::Dwarven Landmine": {
+    "en": "It goes boom; those bastard Dwarves.",
+    "ua": "Вона робить «бум»; оті негідники-дворфи.",
+    "ctx": "item description (Dwarven Landmine)"
+  },
+  "game/itemDB.xml::item_name::Brimstone Cloudburster Mine": {
+    "en": "Brimstone Cloudburster Mine",
+    "ua": "Сірчана хмарозривна міна",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Brimstone Cloudburster Mine": {
+    "en": "Sprays choking, burning, biting brimstone fumes in a large, unpleasant cloud.",
+    "ua": "Випускає задушливі, пекучі, їдкі сірчані випари великою, украй неприємною хмарою.",
+    "ctx": "item description (Brimstone Cloudburster Mine)"
+  },
+  "game/itemDB.xml::item_name::Elder Rune of Incandescence": {
+    "en": "Elder Rune of Incandescence",
+    "ua": "Прадавня руна розжарення",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Elder Rune of Incandescence": {
+    "en": "The Elder Rune of Incandescence causes the unwary to burst into a column of flame.",
+    "ua": "Прадавня руна розжарення змушує необачних спалахувати стовпом полум'я.",
+    "ctx": "item description (Elder Rune of Incandescence)"
+  },
+  "game/itemDB.xml::item_name::Tentacular Infector": {
+    "en": "Tentacular Infector",
+    "ua": "Щупальцевий заражувач",
+    "ctx": "item name (lvl=)"
+  },
+  "game/itemDB.xml::item_desc::Tentacular Infector": {
+    "en": "Triggering this plate causes a Gargoyle to spit a bolt of terrifying tentacular infestation.",
+    "ua": "Активація цієї плити змушує гаргулью плюнути болтом жахливого щупальцевого зараження.",
+    "ctx": "item description (Tentacular Infector)"
+  },
+  "game/itemDB.xml::item_name::Potion of Healing": {
+    "en": "Potion of Healing",
+    "ua": "Зілля зцілення",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Potion of Healing": {
+    "en": "A viscous crimson fluid fills this small flask.",
+    "ua": "В'язка багряна рідина наповнює цю маленьку колбу.",
+    "ctx": "item description (Potion of Healing)"
+  },
+  "game/itemDB.xml::item_name::Verdant Poison": {
+    "en": "Verdant Poison",
+    "ua": "Смарагдова отрута",
+    "ctx": "item name (lvl=1)"
+  },
+  "game/itemDB.xml::item_desc::Verdant Poison": {
+    "en": "This lush green poison seems to have filaments suspended in its fluid.",
+    "ua": "Ця насичено-зелена отрута, здається, має завислі в рідині нитки.",
+    "ctx": "item description (Verdant Poison)"
+  },
+  "game/itemDB.xml::item_name::Potion of Mana": {
+    "en": "Potion of Mana",
+    "ua": "Зілля мани",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Potion of Mana": {
+    "en": "This is a small potion of deepest blue; it whorls slowly, magically, at you.",
+    "ua": "Це невелике зілля найглибшої синяви; воно повільно й магічно закручується виром, дивлячись на тебе.",
+    "ctx": "item description (Potion of Mana)"
+  },
+  "game/itemDB.xml::item_name::Potion of Clear Vision": {
+    "en": "Potion of Clear Vision",
+    "ua": "Зілля ясного зору",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Potion of Clear Vision": {
+    "en": "This flask glows at you like a clear sky.",
+    "ua": "Ця колба світиться до тебе, немов безхмарне небо.",
+    "ctx": "item description (Potion of Clear Vision)"
+  },
+  "game/itemDB.xml::item_name::Potion of Steeling": {
+    "en": "Potion of Steeling",
+    "ua": "Зілля загартування",
+    "ctx": "item name (lvl=2)"
+  },
+  "game/itemDB.xml::item_desc::Potion of Steeling": {
+    "en": "A weighty gray fluid sulks coldly at the bottom of this flask.",
+    "ua": "Важка сіра рідина холодно дується на дні цієї колби.",
+    "ctx": "item description (Potion of Steeling)"
+  },
+  "game/itemDB.xml::item_name::Potion of Radiance": {
+    "en": "Potion of Radiance",
+    "ua": "Зілля сяйва",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Potion of Radiance": {
+    "en": "The fluid in this flask shines brightly and is difficult to look at directly. You're in for a flash.",
+    "ua": "Рідина в цій колбі сліпуче сяє, так що на неї важко дивитися прямо. На тебе чекає яскравий спалах.",
+    "ctx": "item description (Potion of Radiance)"
+  },
+  "game/itemDB.xml::item_name::Potion of Replenishment": {
+    "en": "Potion of Replenishment",
+    "ua": "Зілля відновлення",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Potion of Replenishment": {
+    "en": "Tiny ivory vortices play about in this flask's fluid. This potion will replenish your life and mana.",
+    "ua": "Крихітні вихори кольору слонової кістки граються в рідині цієї колби. Це зілля відновить твоє здоров'я та ману.",
+    "ctx": "item description (Potion of Replenishment)"
+  },
+  "game/itemDB.xml::item_name::Potion of Invisibility": {
+    "en": "Potion of Invisibility",
+    "ua": "Зілля невидимості",
+    "ctx": "item name (lvl=3)"
+  },
+  "game/itemDB.xml::item_desc::Potion of Invisibility": {
+    "en": "Inky black liquid swirls of its own accord in this flask.",
+    "ua": "Чорнильна рідина сама по собі вирує в цій колбі.",
+    "ctx": "item description (Potion of Invisibility)"
+  },
+  "game/itemDB.xml::item_name::Potion of Midas": {
+    "en": "Potion of Midas",
+    "ua": "Зілля Мідаса",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Potion of Midas": {
+    "en": "This potion is spoken of only in hushed tones by the Dwarven Glittersmiths and never mentioned by name. The flask is filled with a shimmering gold fluid.",
+    "ua": "Про це зілля дворфські блискоковалі говорять лише пошепки й ніколи не називають його на ім'я. Колба наповнена мерехтливою золотистою рідиною.",
+    "ctx": "item description (Potion of Midas)"
+  },
+  "game/itemDB.xml::item_name::Potion of Lively Regeneration": {
+    "en": "Potion of Lively Regeneration",
+    "ua": "Зілля жвавої регенерації",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Potion of Lively Regeneration": {
+    "en": "This flask is filled to the brim with cheerful pinkness.",
+    "ua": "Ця колба по вінця наповнена життєрадісною рожевістю.",
+    "ctx": "item description (Potion of Lively Regeneration)"
+  },
+  "game/itemDB.xml::item_name::Potion of Purity": {
+    "en": "Potion of Purity",
+    "ua": "Зілля чистоти",
+    "ctx": "item name (lvl=4)"
+  },
+  "game/itemDB.xml::item_desc::Potion of Purity": {
+    "en": "This small yellow potion fizzes quietly to itself with promises of a clean slate.",
+    "ua": "Це маленьке жовте зілля тихо шипить саме до себе, обіцяючи почати все з чистого аркуша.",
+    "ctx": "item description (Potion of Purity)"
+  },
+  "game/itemDB.xml::item_name::Potion of Dire Empowerment": {
+    "en": "Potion of Dire Empowerment",
+    "ua": "Зілля зловісного підсилення",
+    "ctx": "item name (lvl=5)"
+  },
+  "game/itemDB.xml::item_desc::Potion of Dire Empowerment": {
+    "en": "This dark potion churns gloomily with necromantic bubbles.",
+    "ua": "Це темне зілля похмуро вирує некромантичними бульбашками.",
+    "ctx": "item description (Potion of Dire Empowerment)"
+  },
+  "game/itemDB.xml::item_name::Infernal Potion": {
+    "en": "Infernal Potion",
+    "ua": "Пекельне зілля",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Infernal Potion": {
+    "en": "This fiery potion flickers and glows. It is hot to the touch.",
+    "ua": "Це вогняне зілля мерехтить і палає. Гаряче на дотик.",
+    "ctx": "item description (Infernal Potion)"
+  },
+  "game/itemDB.xml::item_name::Hyperborean Potion": {
+    "en": "Hyperborean Potion",
+    "ua": "Гіперборейське зілля",
+    "ctx": "item name (lvl=6)"
+  },
+  "game/itemDB.xml::item_desc::Hyperborean Potion": {
+    "en": "This potion crackles coolly from time to time. Moisture condenses on the flask.",
+    "ua": "Це зілля час від часу прохолодно потріскує. На колбі осідає конденсат.",
+    "ctx": "item description (Hyperborean Potion)"
+  }
+}

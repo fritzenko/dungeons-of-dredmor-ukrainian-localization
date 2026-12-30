@@ -1,0 +1,17 @@
+# Build & local workspace artifacts (never commit original game files or compiled binaries)
+backup/
+build/
+ui_ua/
+fonts/
+release/
+test_shots/
+_ukrainizer_backup/
+installer/uk_patch_payload.dat
+*.exe
+*.zip
+*.ttf
+*.dmp
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,147 @@
+{
+  "branch_blocker::Cold and bony.": {
+    "en": "Cold and bony.",
+    "ua": "Холодний і кістлявий.",
+    "ctx": "branchDB blocker description"
+  },
+  "branch_blocker::It looks pretty dark in there.": {
+    "en": "It looks pretty dark in there.",
+    "ua": "Усередині видається добряче темно.",
+    "ctx": "branchDB blocker description"
+  },
+  "branch_blocker::It's probably meant to hold suffering or something.": {
+    "en": "It's probably meant to hold suffering or something.",
+    "ua": "Мабуть, воно призначене зберігати страждання чи щось таке.",
+    "ctx": "branchDB blocker description"
+  },
+  "branch_blocker::These candles need a light.": {
+    "en": "These candles need a light.",
+    "ua": "Цим свічкам не завадив би вогник.",
+    "ctx": "branchDB blocker description"
+  },
+  "branch_blocker::WHY?": {
+    "en": "WHY?",
+    "ua": "НАВІЩО?",
+    "ctx": "branchDB blocker description"
+  },
+  "digglegod_desc::Congratulations, you found a statue of the Diggle God of Secrets. Now scamper.": {
+    "en": "Congratulations, you found a statue of the Diggle God of Secrets. Now scamper.",
+    "ua": "Вітаємо, ви знайшли статую Бога Таємниць Дігглів. А тепер чкурніть звідси.",
+    "ctx": "spellDB digglegod shrine description"
+  },
+  "digglegod_desc::Dark and skeletal, the Diggle God of Death relaxes in his? stylish coffin.": {
+    "en": "Dark and skeletal, the Diggle God of Death relaxes in his? stylish coffin.",
+    "ua": "Похмурий і кістлявий, Бог Смерті Дігглів відпочиває у своїй? стильній труні.",
+    "ctx": "spellDB digglegod shrine description"
+  },
+  "digglegod_desc::Hell *is* other Diggles.": {
+    "en": "Hell *is* other Diggles.",
+    "ua": "Пекло — це *інші* діггли.",
+    "ctx": "spellDB digglegod shrine description"
+  },
+  "digglegod_desc::It is a statue of the Diggle God of War! Or possibly Battyman.": {
+    "en": "It is a statue of the Diggle God of War! Or possibly Battyman.",
+    "ua": "Це статуя Бога Війни Дігглів! Або, можливо, Кажанолюдини.",
+    "ctx": "spellDB digglegod shrine description"
+  },
+  "digglegod_desc::The Diggle God of Digging mainly has his statues created by out-of-work visual arts students.": {
+    "en": "The Diggle God of Digging mainly has his statues created by out-of-work visual arts students.",
+    "ua": "Статуї Бога Копання Дігглів здебільшого ліплять безробітні студенти художніх училищ.",
+    "ctx": "spellDB digglegod shrine description"
+  },
+  "digglegod_desc::The Diggle God of Fertility gazes upon his? egg with a look of mild constipation.": {
+    "en": "The Diggle God of Fertility gazes upon his? egg with a look of mild constipation.",
+    "ua": "Бог Родючості Дігглів споглядає своє? яйце з виразом легкого закрепу.",
+    "ctx": "spellDB digglegod shrine description"
+  },
+  "fountain_text::Brr! This water's cold!": {
+    "en": "Brr! This water's cold!",
+    "ua": "Брр! Вода крижана!",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::The water burns like acid! The water IS acid!": {
+    "en": "The water burns like acid! The water IS acid!",
+    "ua": "Вода пече, мов кислота! Вода І Є кислотою!",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::The water irradiates you with mystical plaid energy.": {
+    "en": "The water irradiates you with mystical plaid energy.",
+    "ua": "Вода опромінює вас містичною картатою енергією.",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::The water is poisoned! Curses!": {
+    "en": "The water is poisoned! Curses!",
+    "ua": "Вода отруєна! Прокляття!",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::There are little mushrooms growing in the water! How cute. Also, disgusting.": {
+    "en": "There are little mushrooms growing in the water! How cute. Also, disgusting.",
+    "ua": "У воді ростуть маленькі грибочки! Як мило. І водночас огидно.",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::This water tastes foul! You feel sick.": {
+    "en": "This water tastes foul! You feel sick.",
+    "ua": "Вода огидна на смак! Вам стало зле.",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::This water tastes foul! You feel stupid.": {
+    "en": "This water tastes foul! You feel stupid.",
+    "ua": "Вода огидна на смак! Ви почуваєтеся дурнем.",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::When you gaze into the water, everything seems so clear...": {
+    "en": "When you gaze into the water, everything seems so clear...",
+    "ua": "Коли ви вдивляєтеся у воду, усе здається таким ясним...",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::Wow, this water's boiling!": {
+    "en": "Wow, this water's boiling!",
+    "ua": "Ого, та ця вода кипить!",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::You feel burly.": {
+    "en": "You feel burly.",
+    "ua": "Ви відчуваєте кремезність.",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::You feel defended.": {
+    "en": "You feel defended.",
+    "ua": "Ви відчуваєте захищеність.",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::You feel like a prince.": {
+    "en": "You feel like a prince.",
+    "ua": "Ви почуваєтеся справжнім принцом.",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::You feel refreshed.": {
+    "en": "You feel refreshed.",
+    "ua": "Ви відчуваєте бадьорість.",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::You feel transparent and at one with the water.": {
+    "en": "You feel transparent and at one with the water.",
+    "ua": "Ви почуваєтеся прозорим і єдиним із водою.",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::You find a shiny penny in the fountain.": {
+    "en": "You find a shiny penny in the fountain.",
+    "ua": "Ви знаходите у фонтані блискучу монетку.",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::You find something in the fountain.": {
+    "en": "You find something in the fountain.",
+    "ua": "Ви щось знаходите у фонтані.",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::Your body just got a little moister.": {
+    "en": "Your body just got a little moister.",
+    "ua": "Ваше тіло щойно стало трохи вологішим.",
+    "ctx": "spellDB fountain message"
+  },
+  "fountain_text::Your mind overflows with dark thoughts.": {
+    "en": "Your mind overflows with dark thoughts.",
+    "ua": "Ваш розум переповнюють похмурі думки.",
+    "ctx": "spellDB fountain message"
+  }
+}

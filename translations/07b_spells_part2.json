@@ -1,0 +1,2152 @@
+{
+  "game/spellDB.xml::spell_desc::Weak Acid Burn": {
+    "en": "This moderately deadly acid burns flesh and armour alike. But just moderately.",
+    "ua": "Ця помірно смертоносна кислота однаково роз'їдає плоть і броню. Але лише помірно.",
+    "ctx": "spell description (Weak Acid Burn)"
+  },
+  "game/spellDB.xml::spell_name::Necromantic Blinding": {
+    "en": "Necromantic Blinding",
+    "ua": "Некромантичне засліплення",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Necromantic Blinding": {
+    "en": "Exposure to black magics has leapt from figurative to literal by dimming the light in yours eyes.",
+    "ua": "Вплив чорної магії перейшов із переносного значення в буквальне, пригасивши світло в твоїх очах.",
+    "ctx": "spell description (Necromantic Blinding)"
+  },
+  "game/spellDB.xml::spell_name::Pedantic Beating": {
+    "en": "Pedantic Beating",
+    "ua": "Педантичне лупцювання",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Pedantic Beating": {
+    "en": "Will they ever learn?",
+    "ua": "Чи навчаться вони колись?",
+    "ctx": "spell description (Pedantic Beating)"
+  },
+  "game/spellDB.xml::spell_name::Antimagic Field": {
+    "en": "Antimagic Field",
+    "ua": "Антимагічне поле",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Antimagic Field": {
+    "en": "Your magical energies have been suppressed by anti-magical energy forces.",
+    "ua": "Твої магічні енергії пригнічені силами антимагічної енергії.",
+    "ctx": "spell description (Antimagic Field)"
+  },
+  "game/spellDB.xml::spell_name::Lesser Targeted Mana Drain": {
+    "en": "Lesser Targeted Mana Drain",
+    "ua": "Мале прицільне висмоктування мани",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Lesser Targeted Mana Drain": {
+    "en": "Well, snap. There goes your magic.",
+    "ua": "От халепа. Була магія — і загула.",
+    "ctx": "spell description (Lesser Targeted Mana Drain)"
+  },
+  "game/spellDB.xml::spell_name::Targeted Mana Drain": {
+    "en": "Targeted Mana Drain",
+    "ua": "Прицільне висмоктування мани",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Targeted Mana Drain": {
+    "en": "Well, snap. There goes your magic.",
+    "ua": "От халепа. Була магія — і загула.",
+    "ctx": "spell description (Targeted Mana Drain)"
+  },
+  "game/spellDB.xml::spell_name::Greater Targeted Mana Drain": {
+    "en": "Greater Targeted Mana Drain",
+    "ua": "Велике прицільне висмоктування мани",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Greater Targeted Mana Drain": {
+    "en": "Well, snap. There goes your magic.",
+    "ua": "От халепа. Була магія — і загула.",
+    "ctx": "spell description (Greater Targeted Mana Drain)"
+  },
+  "game/spellDB.xml::spell_name::Bullseye Curse": {
+    "en": "Bullseye Curse",
+    "ua": "Прокляття «В яблучко»",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Bullseye Curse": {
+    "en": "The subject of this unfortunate curse has no defense against anything whatsoever. Jinkies!",
+    "ua": "Жертва цього прикрого прокляття взагалі не має жодного захисту ні від чого. Отакої!",
+    "ctx": "spell description (Bullseye Curse)"
+  },
+  "game/spellDB.xml::spell_name::Thaumoentropic Missile": {
+    "en": "Thaumoentropic Missile",
+    "ua": "Тавмоентропійний снаряд",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Thaumoentropic Missile": {
+    "en": "You have a license to cast and to take away the right to cast. Any monster hit by this spell will lose their casting ability for a short time.",
+    "ua": "У вас є ліцензія на чаклування — і право позбавляти інших цієї ліцензії. Будь-який монстр, уражений цим закляттям, ненадовго втратить здатність чаклувати.",
+    "ctx": "spell description (Thaumoentropic Missile)"
+  },
+  "game/spellDB.xml::spell_name::Leyline Siphoning": {
+    "en": "Leyline Siphoning",
+    "ua": "Викачування з лей-ліній",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Leyline Siphoning": {
+    "en": "Effecting your knowledge of leylines, you are siphoning vital essence from the aethereal realm. Try not to anger any outer beings by doing this too much.",
+    "ua": "Застосовуючи свої знання про лей-лінії, ти викачуєш життєву есенцію з етерного виміру. Намагайся не розгнівати цим сторонніх сутностей, якщо робитимеш це надто часто.",
+    "ctx": "spell description (Leyline Siphoning)"
+  },
+  "game/spellDB.xml::spell_name::Extra-planar Concentration": {
+    "en": "Extra-planar Concentration",
+    "ua": "Позавимірна концентрація",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Extra-planar Concentration": {
+    "en": "Extremely intense concentration allows you to greatly increase your mana regeneration for a short while. Such concentration may cause you to forget that you're in a dungeon filled with murderous monsters, so please be mindful of your surroundings when entering this state of mind.",
+    "ua": "Надзвичайно глибока зосередженість дозволяє ненадовго різко прискорити відновлення мани. Щоправда, в такому стані легко забути, що ви перебуваєте в підземеллі, повному кровожерних монстрів, тож будьте пильними, перш ніж занурюватися в транс.",
+    "ctx": "spell description (Extra-planar Concentration)"
+  },
+  "game/spellDB.xml::spell_name::Psychic Vampire": {
+    "en": "Psychic Vampire",
+    "ua": "Психічний вампір",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Psychic Vampire": {
+    "en": "Blah!",
+    "ua": "Бла!",
+    "ctx": "spell description (Psychic Vampire)"
+  },
+  "game/spellDB.xml::spell_name::Ennui": {
+    "en": "Ennui",
+    "ua": "Сплін",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Ennui": {
+    "en": "Trying to care ... failing. Meh; ability to do anything useful is much reduced.",
+    "ua": "Спроба перейматися... невдала. Ех; здатність робити хоч щось корисне суттєво знижена.",
+    "ctx": "spell description (Ennui)"
+  },
+  "game/spellDB.xml::spell_name::Killing Blow": {
+    "en": "Killing Blow",
+    "ua": "Смертельний удар",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Killing Blow": {
+    "en": "Your next attack is going to make a real splash.",
+    "ua": "Твоя наступна атака наробить чимало бризок.",
+    "ctx": "spell description (Killing Blow)"
+  },
+  "game/spellDB.xml::spell_name::Third Sight": {
+    "en": "Third Sight",
+    "ua": "Третій зір",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Third Sight": {
+    "en": "Reveal all that is hidden.",
+    "ua": "Відкриває все приховане.",
+    "ctx": "spell description (Third Sight)"
+  },
+  "game/spellDB.xml::spell_name::Eye Laser Blast": {
+    "en": "Eye Laser Blast",
+    "ua": "Лазерний залп із очей",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Eye Laser Blast": {
+    "en": "Pew pew, laser!",
+    "ua": "Піу-піу, лазер!",
+    "ctx": "spell description (Eye Laser Blast)"
+  },
+  "game/spellDB.xml::spell_name::Create Haematic Phylactery": {
+    "en": "Create Haematic Phylactery",
+    "ua": "Створити гематичну філактерію",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Create Haematic Phylactery": {
+    "en": "Pour your blood and soul into a secret hidden thing that you can tap when the need is greatest.",
+    "ua": "Влий свою кров і душу в таємну приховану штуковину, з якої зможеш черпати силу в найскрутнішу мить.",
+    "ctx": "spell description (Create Haematic Phylactery)"
+  },
+  "game/spellDB.xml::spell_name::Haematic Drain": {
+    "en": "Haematic Drain",
+    "ua": "Гематичне виснаження",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Haematic Drain": {
+    "en": "Your vitality has been tapped by a unique form of blood magic.",
+    "ua": "Твою життєву силу вичерпала своєрідна форма магії крові.",
+    "ctx": "spell description (Haematic Drain)"
+  },
+  "game/spellDB.xml::spell_name::Haematic Refresh": {
+    "en": "Haematic Refresh",
+    "ua": "Гематичне відновлення",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Haematic Refresh": {
+    "en": "Return vitality to your body!",
+    "ua": "Поверни життєву силу до свого тіла!",
+    "ctx": "spell description (Haematic Refresh)"
+  },
+  "game/spellDB.xml::spell_name::Monster Toss": {
+    "en": "Monster Toss",
+    "ua": "Швиргання монстрів",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_name::Give Me a Ring": {
+    "en": "Give Me a Ring",
+    "ua": "Дай мені перстень",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Give Me a Ring": {
+    "en": "Generates a ring.",
+    "ua": "Створює перстень.",
+    "ctx": "spell description (Give Me a Ring)"
+  },
+  "game/spellDB.xml::spell_name::Crossbow Blast": {
+    "en": "Crossbow Blast",
+    "ua": "Арбалетний вибух",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Crossbow Blast": {
+    "en": "This technique, robed in rumour and behatted by hearsay, allows a crossbow bolt to hit with many times the force expected, knocking an enemy back and causing great damage.",
+    "ua": "Ця техніка, овіяна чутками й увінчана плітками, дозволяє арбалетному болту влучати з у рази більшою силою, ніж очікувалося, відкидаючи ворога назад і завдаючи величезної шкоди.",
+    "ctx": "spell description (Crossbow Blast)"
+  },
+  "game/spellDB.xml::spell_desc::Monster Toss": {
+    "en": "This technique, robed in rumour and behatted by hearsay, allows a crossbow bolt to hit with many times the force expected, knocking an enemy back and causing great damage.",
+    "ua": "Ця техніка, овіяна чутками й увінчана плітками, дозволяє арбалетному болту влучати з у рази більшою силою, ніж очікувалося, відкидаючи ворога назад і завдаючи величезної шкоди.",
+    "ctx": "spell description (Monster Toss)"
+  },
+  "game/spellDB.xml::spell_name::Adventurer Aikido": {
+    "en": "Adventurer Aikido",
+    "ua": "Айкідо шукача пригод",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Adventurer Aikido": {
+    "en": "You've read an article in the back of Adventurer Monthly about this, now let's see if it works... (Theoretically turns a dodge into a counterattack. Sometimes.)",
+    "ua": "Ти прочитав статтю на останніх сторінках «Щомісячника шукача пригод» — тепер перевірмо, чи воно працює... (Теоретично перетворює ухилення на контратаку. Іноді.)",
+    "ctx": "spell description (Adventurer Aikido)"
+  },
+  "game/spellDB.xml::spell_name::Venomous Infusion": {
+    "en": "Venomous Infusion",
+    "ua": "Отруйне просочення",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Venomous Infusion": {
+    "en": "Infuse your weapon (or boot?) with a vile poison. Lasts for only a few attacks so make it count.",
+    "ua": "Намасти свою зброю (чи чобіт?) мерзенною отрутою. Діє лише кілька атак, тож не змарнуй.",
+    "ctx": "spell description (Venomous Infusion)"
+  },
+  "game/spellDB.xml::spell_name::Sneak Attack Effect": {
+    "en": "Sneak Attack Effect",
+    "ua": "Ефект підступної атаки",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Sneak Attack Effect": {
+    "en": "Jack that mother.",
+    "ua": "Вріж цій потворі по повній.",
+    "ctx": "spell description (Sneak Attack Effect)"
+  },
+  "game/spellDB.xml::spell_name::Sneak Attack": {
+    "en": "Sneak Attack",
+    "ua": "Підступна атака",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Sneak Attack": {
+    "en": "You are a deadly shadow - perform a sneak attack from nowhere and everywhere.",
+    "ua": "Ти — смертоносна тінь: завдай підступного удару з нізвідки й водночас звідусіль.",
+    "ctx": "spell description (Sneak Attack)"
+  },
+  "game/spellDB.xml::spell_name::Combat Momentum": {
+    "en": "Combat Momentum",
+    "ua": "Інерція бою",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Combat Momentum": {
+    "en": "Keep up the momentum of combat for enhanced combat ability. Rip and tear!",
+    "ua": "Не збавляй бойового темпу, щоб посилити свої бойові навички. Рви і шматуй!",
+    "ctx": "spell description (Combat Momentum)"
+  },
+  "game/spellDB.xml::spell_name::Invisible Geometries Drain": {
+    "en": "Invisible Geometries Drain",
+    "ua": "Виснаження незримих геометрій",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Invisible Geometries Drain": {
+    "en": "Well, snap. There goes your magic.",
+    "ua": "От халепа. Була магія — і загула.",
+    "ctx": "spell description (Invisible Geometries Drain)"
+  },
+  "game/spellDB.xml::spell_name::Invisible Geometries": {
+    "en": "Invisible Geometries",
+    "ua": "Незримі геометрії",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Invisible Geometries": {
+    "en": "A master of leylines can use invisible geometries to move-without-moving -- but only in cardinal directions. Be warned though, for moving through the aethereal realm greatly saps magical strength.",
+    "ua": "Майстер лей-ліній здатен користатися незримими геометріями, щоб пересуватися без руху — але лише за чотирма сторонами світу. Та стережіться: мандрівка крізь етерний вимір добряче виснажує магічні сили.",
+    "ctx": "spell description (Invisible Geometries)"
+  },
+  "game/spellDB.xml::spell_name::Remember Your Charlemagne": {
+    "en": "Remember Your Charlemagne",
+    "ua": "Згадай Карла Великого",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Remember Your Charlemagne": {
+    "en": "'Let my armies be the rocks and the trees and the birds in the sky...'",
+    "ua": "'Нехай моїм військом стануть скелі, дерева і птахи в небі...'",
+    "ctx": "spell description (Remember Your Charlemagne)"
+  },
+  "game/spellDB.xml::spell_name::Batty Form": {
+    "en": "Batty Form",
+    "ua": "Подоба кажанчика",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Batty Form": {
+    "en": "You can transform into a batty to make your escape. REEeee! (That's the sound a bat makes.)",
+    "ua": "Ви можете перетворитися на кажанчика й чкурнути геть. ПІІііі! (Саме такий звук видає кажан.)",
+    "ctx": "spell description (Batty Form)"
+  },
+  "game/spellDB.xml::spell_name::Diggle Nog Form": {
+    "en": "Diggle Nog Form",
+    "ua": "Подоба Діггл-ногу",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Diggle Nog Form": {
+    "en": "It looks like you drank a little too much Diggle Nog.",
+    "ua": "Схоже, ти трохи перебрав із Діггл-ногом.",
+    "ctx": "spell description (Diggle Nog Form)"
+  },
+  "game/spellDB.xml::spell_name::Very Weak Icebolt": {
+    "en": "Very Weak Icebolt",
+    "ua": "Зовсім квола крижана стріла",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Very Weak Icebolt": {
+    "en": "Pew pew, ice!",
+    "ua": "Піу-піу, крига!",
+    "ctx": "spell description (Very Weak Icebolt)"
+  },
+  "game/spellDB.xml::spell_name::Weak Aethereal Missile": {
+    "en": "Weak Aethereal Missile",
+    "ua": "Слабкий етерний снаряд",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Weak Aethereal Missile": {
+    "en": "An aethereal missile. Nothing at all like Magic Missile.",
+    "ua": "Етерний снаряд. Зовсім не схожий на Магічний снаряд.",
+    "ctx": "spell description (Weak Aethereal Missile)"
+  },
+  "game/spellDB.xml::spell_name::Lingering Weakness Missile": {
+    "en": "Lingering Weakness Missile",
+    "ua": "Снаряд затяжної слабкості",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Lingering Weakness Missile": {
+    "en": "A lingering weakness saps your life-force due to contact with dark magicks.",
+    "ua": "Затяжна слабкість висмоктує твою життєву силу через дотик темної магії.",
+    "ctx": "spell description (Lingering Weakness Missile)"
+  },
+  "game/spellDB.xml::spell_name::Lingering Dullness Missile": {
+    "en": "Lingering Dullness Missile",
+    "ua": "Снаряд затяжної тупості",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Lingering Dullness Missile": {
+    "en": "A dullness afflicts your mind due to contact with dark magicks.",
+    "ua": "Твій розум огорнуло заціпеніння через дотик темної магії.",
+    "ctx": "spell description (Lingering Dullness Missile)"
+  },
+  "game/spellDB.xml::spell_name::Transdimensional Dodging": {
+    "en": "Transdimensional Dodging",
+    "ua": "Міжвимірне ухилення",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Transdimensional Dodging": {
+    "en": "Sometimes you can dodge almost out of reality (and then back into it). Whether this ends up being a good thing is to be seen on a per-case basis. You may activate this ability at will.",
+    "ua": "Інколи ти здатен ухилитися майже за межі реальності (а потім повернутися назад). Чи піде це на користь — залежить від конкретного випадку. Цю здібність можна активувати за бажанням.",
+    "ctx": "spell description (Transdimensional Dodging)"
+  },
+  "game/spellDB.xml::spell_name::Alchemical Inspiration": {
+    "en": "Alchemical Inspiration",
+    "ua": "Алхімічне натхнення",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Alchemical Inspiration": {
+    "en": "Inspiration flows through your fingertips as booze through your still and potions through funny-shaped glassware, filled to the brim with foaming portent. (Spillage of portentious foam should be cleaned immediately as it has been known to leave Fateful Encrustment.)",
+    "ua": "Натхнення струменить крізь твої пальці, мов випивка крізь перегінний куб і зілля крізь химерні колби, по вінця наповнені пінним передвістям. (Розлиту віщувальну піну слід негайно прибирати, бо вона, як відомо, залишає Доленосну інкрустацію.)",
+    "ctx": "spell description (Alchemical Inspiration)"
+  },
+  "game/spellDB.xml::spell_name::Strong Acid Burn": {
+    "en": "Strong Acid Burn",
+    "ua": "Сильний кислотний опік",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Strong Acid Burn": {
+    "en": "This powerful acid burns flesh and armour alike.",
+    "ua": "Ця потужна кислота однаково роз'їдає плоть і броню.",
+    "ctx": "spell description (Strong Acid Burn)"
+  },
+  "game/spellDB.xml::spell_name::Supreme Lingering Weakness Missile": {
+    "en": "Supreme Lingering Weakness Missile",
+    "ua": "Верховний снаряд затяжної слабкості",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Supreme Lingering Weakness Missile": {
+    "en": "A lingering weakness saps your life-force due to contact with dark magicks.",
+    "ua": "Затяжна слабкість висмоктує твою життєву силу через дотик темної магії.",
+    "ctx": "spell description (Supreme Lingering Weakness Missile)"
+  },
+  "game/spellDB.xml::spell_name::Supreme Lingering Dullness Missile": {
+    "en": "Supreme Lingering Dullness Missile",
+    "ua": "Верховний снаряд затяжної тупості",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Supreme Lingering Dullness Missile": {
+    "en": "A dullness afflicts your mind due to contact with dark magicks.",
+    "ua": "Твій розум огорнуло заціпеніння через дотик темної магії.",
+    "ctx": "spell description (Supreme Lingering Dullness Missile)"
+  },
+  "game/spellDB.xml::spell_name::I'm Not Left Handed": {
+    "en": "I'm Not Left Handed",
+    "ua": "Я не шульга",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::buff_desc::I'm Not Left Handed": {
+    "en": "By switching hands unexpectly you are able to launch startling, unsettling counteroffensives.",
+    "ua": "Зненацька переклавши зброю в іншу руку, ти здатен проводити приголомшливі, бентежні контратаки.",
+    "ctx": "buff tooltip (I'm Not Left Handed)"
+  },
+  "game/spellDB.xml::spell_name::Watched by the Council": {
+    "en": "Watched by the Council",
+    "ua": "Під наглядом Ради",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::buff_desc::Watched by the Council": {
+    "en": "You are being watched by the Bolt Council. Do them proud, and they may reward you. Of course, no one konws exactly what the Bolt Council approves of, so to you it will seem like they randomly drop powerful arrows at your feet. Also, occasionally vending machines. On your head. Watch out for that.",
+    "ua": "За тобою пильнує Рада Болтів. Не осором їх — і вони можуть тебе винагородити. Звісно, ніхто точно не знає, що саме схвалює Рада Болтів, тож для тебе це виглядатиме так, ніби вони навмання скидають тобі під ноги потужні стріли. А ще час від часу — торгові автомати. Просто на голову. Стережися.",
+    "ctx": "buff tooltip (Watched by the Council)"
+  },
+  "game/spellDB.xml::spell_name::Council's Blessing": {
+    "en": "Council's Blessing",
+    "ua": "Благословення Ради",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Council's Blessing": {
+    "en": "The Bolt Council has elected to grace you with a vending machine. It appears broken, however -- I wonder what they intend to do with it?",
+    "ua": "Рада Болтів вирішила ощасливити тебе торговим автоматом. Утім, він видається зламаним — цікаво, що вони з ним замислили?",
+    "ctx": "spell description (Council's Blessing)"
+  },
+  "game/spellDB.xml::spell_name::Crushed Bones": {
+    "en": "Crushed Bones",
+    "ua": "Потрощені кістки",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Crushed Bones": {
+    "en": "Bones have been crushed! This is undeniably unpleasant, to say nothing of the utter inconvenience.",
+    "ua": "Кістки потрощено! Це безперечно неприємно, не кажучи вже про цілковиту незручність.",
+    "ctx": "spell description (Crushed Bones)"
+  },
+  "game/spellDB.xml::spell_name::Butchery": {
+    "en": "Butchery",
+    "ua": "М'ясництво",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Butchery": {
+    "en": "You butcher animals for their fresh, fresh, fresh meat. This occurs automatically in the midst of combat due to the butchering reflexes you've honed into muscle-memory, as they say.",
+    "ua": "Ти білуєш тварин заради їхнього свіжого, свіжісінького, найсвіжішого м'яса. Це відбувається автоматично просто в розпалі бою завдяки рефлексам м'ясника, відточеним, як то кажуть, до м'язової пам'яті.",
+    "ctx": "spell description (Butchery)"
+  },
+  "game/spellDB.xml::spell_name::Lesser Syzygy": {
+    "en": "Lesser Syzygy",
+    "ua": "Мала сизигія",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Lesser Syzygy": {
+    "en": "A few of the planets have aligned to grant you mildly extra-ordinary agility, power, and constitution. Requires mana to upkeep.",
+    "ua": "Кілька планет вишикувалися в ряд, даруючи тобі помірно надзвичайну спритність, міць і витривалість. Потребує мани на підтримання.",
+    "ctx": "spell description (Lesser Syzygy)"
+  },
+  "game/spellDB.xml::spell_name::Weak Existential Despair Missile": {
+    "en": "Weak Existential Despair Missile",
+    "ua": "Слабкий снаряд екзистенційного відчаю",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Weak Existential Despair Missile": {
+    "en": "A lingering existential despair saps your will to live.",
+    "ua": "Затяжний екзистенційний відчай висмоктує твою волю до життя.",
+    "ctx": "spell description (Weak Existential Despair Missile)"
+  },
+  "game/spellDB.xml::spell_name::Existential Despair Missile": {
+    "en": "Existential Despair Missile",
+    "ua": "Снаряд екзистенційного відчаю",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Existential Despair Missile": {
+    "en": "A lingering existential despair saps your will to live.",
+    "ua": "Затяжний екзистенційний відчай висмоктує твою волю до життя.",
+    "ctx": "spell description (Existential Despair Missile)"
+  },
+  "game/spellDB.xml::spell_name::Wand Aethereal Missile": {
+    "en": "Wand Aethereal Missile",
+    "ua": "Етерний снаряд жезла",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Wand Aethereal Missile": {
+    "en": "An aethereal missile. Nothing at all like Magic Missile.",
+    "ua": "Етерний снаряд. Зовсім не схожий на Магічний снаряд.",
+    "ctx": "spell description (Wand Aethereal Missile)"
+  },
+  "game/spellDB.xml::spell_name::Wand Midas": {
+    "en": "Wand Midas",
+    "ua": "Дотик Мідаса з жезла",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_name::Wand Firebolt": {
+    "en": "Wand Firebolt",
+    "ua": "Вогняна стріла жезла",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Wand Firebolt": {
+    "en": "Pew pew, fire!",
+    "ua": "Піу-піу, вогонь!",
+    "ctx": "spell description (Wand Firebolt)"
+  },
+  "game/spellDB.xml::spell_name::Summon Zomby": {
+    "en": "Summon Zomby",
+    "ua": "Прикликання Зомбі",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Summon Zomby": {
+    "en": "Give new life to the rather recently dead - as your undead Zomby minion!",
+    "ua": "Подаруй нове життя досить свіжим мерцям — у ролі твого неживого поплічника-Зомбі!",
+    "ctx": "spell description (Summon Zomby)"
+  },
+  "game/spellDB.xml::spell_name::Geysering Wound": {
+    "en": "Geysering Wound",
+    "ua": "Фонтанувальна рана",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Geysering Wound": {
+    "en": "What an awful mess!",
+    "ua": "Який жахливий безлад!",
+    "ctx": "spell description (Geysering Wound)"
+  },
+  "game/spellDB.xml::spell_name::Blood Geyser Strike": {
+    "en": "Blood Geyser Strike",
+    "ua": "Удар «Кривавий гейзер»",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Blood Geyser Strike": {
+    "en": "Providing your enemy has veins, this attack spills the precious fluid contained therein. It doesn't work terribly well on undead robots made of wood. Damage scales to nimbleness.",
+    "ua": "За умови, що ворог має вени, ця атака випускає з них дорогоцінну рідину. На дерев'яних роботах-нежитях працює так собі. Шкода зростає від Спритності.",
+    "ctx": "spell description (Blood Geyser Strike)"
+  },
+  "game/spellDB.xml::spell_name::Silent Deadly Dagger Sneaky Stance": {
+    "en": "Silent Deadly Dagger Sneaky Stance",
+    "ua": "Тиха смертельна підступна стійка з кинджалом",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Silent Deadly Dagger Sneaky Stance": {
+    "en": "What is more deadly than the attack never seen? This combat stance enhances your sneakiness and chance to score critical hits on enemies at the cost of raw melee power.",
+    "ua": "Що може бути смертоноснішим за удар, якого ніхто не бачив? Ця бойова стійка підвищує твою Непомітність і Шанс криту по ворогах ціною грубої Сили ближнього бою.",
+    "ctx": "spell description (Silent Deadly Dagger Sneaky Stance)"
+  },
+  "game/spellDB.xml::spell_name::Liechtenauer's Switcheroo": {
+    "en": "Liechtenauer's Switcheroo",
+    "ua": "Рокіровка Ліхтенауера",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Liechtenauer's Switcheroo": {
+    "en": "Pull the old Umkehrung on an adjacent opponent, switching places with them while sneaking in an extra daggery attack.",
+    "ua": "Проверни старий добрий умкерунг із сусіднім супротивником, помінявшись із ним місцями й нишком вліпивши додатковий удар кинджалом.",
+    "ctx": "spell description (Liechtenauer's Switcheroo)"
+  },
+  "game/spellDB.xml::spell_name::Very Sharp Wall of Blades Stance": {
+    "en": "Very Sharp Wall of Blades Stance",
+    "ua": "Стійка дуже гострої стіни клинків",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Very Sharp Wall of Blades Stance": {
+    "en": "Who would dare try to breach a wall made of very sharp, very fast blades? This combat stance enhances your ability to block and counter attacks at the cost of raw melee power.",
+    "ua": "Хто наважиться прорватися крізь стіну з дуже гострих і дуже швидких клинків? Ця бойова стійка підвищує твій Шанс блоку та Шанс контратаки ціною грубої Сили ближнього бою.",
+    "ctx": "spell description (Very Sharp Wall of Blades Stance)"
+  },
+  "game/spellDB.xml::spell_name::Devouring Wound Technique": {
+    "en": "Devouring Wound Technique",
+    "ua": "Техніка пожиральної рани",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Devouring Wound Technique": {
+    "en": "Just one wound inflicted by this most horrible technique will devour an enemy from the inside. This is not generally considered an honourable way to fight, no matter what the Monks of Assassination would have you believe. Damage scales by Caddishness.",
+    "ua": "Лише одна рана, завдана цією моторошною технікою, пожере ворога зсередини. Зазвичай такий спосіб бою не вважається шляхетним, хоч би що там тобі втирали ченці-вбивці. Шкода зростає від Зухвалості.",
+    "ctx": "spell description (Devouring Wound Technique)"
+  },
+  "game/spellDB.xml::spell_name::Count Tilly's Long-range Pike Bombardment": {
+    "en": "Count Tilly's Long-range Pike Bombardment",
+    "ua": "Далекобійне пікінерне бомбардування графа Тіллі",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Count Tilly's Long-range Pike Bombardment": {
+    "en": "When Count Tilly tells you to attack the fellow on the next street over, you find a way to make it work. This is a long-range linear attack which may stun enemies.",
+    "ua": "Коли граф Тіллі наказує тобі атакувати того типа на сусідній вулиці, ти знаходиш спосіб це зробити. Це далекобійна лінійна атака, яка може приголомшити ворогів.",
+    "ctx": "spell description (Count Tilly's Long-range Pike Bombardment)"
+  },
+  "game/spellDB.xml::spell_name::The Sensible Swiss Defensive Stance": {
+    "en": "The Sensible Swiss Defensive Stance",
+    "ua": "Розсудлива швейцарська оборонна стійка",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::The Sensible Swiss Defensive Stance": {
+    "en": "A sensible stance for uncertain times.",
+    "ua": "Розсудлива стійка для непевних часів.",
+    "ctx": "spell description (The Sensible Swiss Defensive Stance)"
+  },
+  "game/spellDB.xml::spell_name::Wallenstein's Inevitable Victory Stance": {
+    "en": "Wallenstein's Inevitable Victory Stance",
+    "ua": "Стійка неминучої перемоги Валленштейна",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Wallenstein's Inevitable Victory Stance": {
+    "en": "Victory is assured! (Probably.)",
+    "ua": "Перемога гарантована! (Мабуть.)",
+    "ctx": "spell description (Wallenstein's Inevitable Victory Stance)"
+  },
+  "game/spellDB.xml::spell_name::Talhoffer's Lunge Strike": {
+    "en": "Talhoffer's Lunge Strike",
+    "ua": "Випад Тальгоффера",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Talhoffer's Lunge Strike": {
+    "en": "Why not attack from far away to better keep danger at bay? You begin now to understand why Talhoffer lived so long.",
+    "ua": "Чому б не атакувати здалеку, щоб тримати небезпеку на відстані? Тепер ти починаєш розуміти, чому Тальгоффер прожив так довго.",
+    "ctx": "spell description (Talhoffer's Lunge Strike)"
+  },
+  "game/spellDB.xml::spell_name::Pope of the Polearm Mastery Sweep": {
+    "en": "Pope of the Polearm Mastery Sweep",
+    "ua": "Майстерний замах Папи держакової зброї",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Pope of the Polearm Mastery Sweep": {
+    "en": "Sweep aside your enemies like the dirt they are! Performs a stunning knockback area-attack.",
+    "ua": "Змети ворогів геть, мов сміття, яким вони і є! Виконує атаку по площі, що відкидає й приголомшує.",
+    "ctx": "spell description (Pope of the Polearm Mastery Sweep)"
+  },
+  "game/spellDB.xml::spell_name::Nip of Courage": {
+    "en": "Nip of Courage",
+    "ua": "Ковток хоробрості",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Nip of Courage": {
+    "en": "You feel stronger; more aggressive...",
+    "ua": "Ти почуваєшся сильнішим; агресивнішим...",
+    "ctx": "spell description (Nip of Courage)"
+  },
+  "game/spellDB.xml::spell_name::Buzzing with Magic": {
+    "en": "Buzzing with Magic",
+    "ua": "Магічний хміль",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Buzzing with Magic": {
+    "en": "Now you're starting to feel it.",
+    "ua": "Ось тепер починає вставляти.",
+    "ctx": "spell description (Buzzing with Magic)"
+  },
+  "game/spellDB.xml::spell_name::Wizard Krunk": {
+    "en": "Wizard Krunk",
+    "ua": "Чарівницький кураж",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Wizard Krunk": {
+    "en": "You feel like a real Wizard!",
+    "ua": "Ти почуваєшся справжнім Чарівником!",
+    "ctx": "spell description (Wizard Krunk)"
+  },
+  "game/spellDB.xml::spell_desc::The Ballmer Peak": {
+    "en": "YOU CAN DO ANYTHING YOU SET YOUR MIND TO.",
+    "ua": "ТИ ЗДАТЕН НА ВСЕ, ЩО ЛИШЕ ЗАМИСЛИШ.",
+    "ctx": "spell description (The Ballmer Peak)"
+  },
+  "game/spellDB.xml::spell_name::Magically Liquoured": {
+    "en": "Magically Liquoured",
+    "ua": "Магічно підігрітий",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Magically Liquoured": {
+    "en": "Why is the room spinny?",
+    "ua": "Чого це кімната крутиться?",
+    "ctx": "spell description (Magically Liquoured)"
+  },
+  "game/spellDB.xml::spell_name::Dangerously Mana-blasted": {
+    "en": "Dangerously Mana-blasted",
+    "ua": "Небезпечно налитий маною",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Dangerously Mana-blasted": {
+    "en": "It'sh all gone wrong, terribly wrong.",
+    "ua": "Уш-ше пішло шкереберть, ж-жахливо шкереберть.",
+    "ctx": "spell description (Dangerously Mana-blasted)"
+  },
+  "game/spellDB.xml::spell_name::Lekon Confusion Effect": {
+    "en": "Lekon Confusion Effect",
+    "ua": "Ефект спантеличення Лекона",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Lekon Confusion Effect": {
+    "en": "It's a confusing yet humourous glyph!",
+    "ua": "Це водночас спантеличувальний і кумедний гліф!",
+    "ctx": "spell description (Lekon Confusion Effect)"
+  },
+  "game/spellDB.xml::spell_name::Healing Rain": {
+    "en": "Healing Rain",
+    "ua": "Цілющий дощ",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Healing Rain": {
+    "en": "Healing Rain.",
+    "ua": "Цілющий дощ.",
+    "ctx": "spell description (Healing Rain)"
+  },
+  "game/spellDB.xml::spell_name::Monstrous Invisibility": {
+    "en": "Monstrous Invisibility",
+    "ua": "Невидимість чудовиська",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Monstrous Invisibility": {
+    "en": "Where'd it go!?",
+    "ua": "Куди воно поділося?!",
+    "ctx": "spell description (Monstrous Invisibility)"
+  },
+  "game/spellDB.xml::spell_name::Greater Necrodrain": {
+    "en": "Greater Necrodrain",
+    "ua": "Велике некровисмоктування",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Greater Necrodrain": {
+    "en": "Well, snap. There goes your magic.",
+    "ua": "От халепа. Була магія — і загула.",
+    "ctx": "spell description (Greater Necrodrain)"
+  },
+  "game/spellDB.xml::spell_name::Easy Target Sucker Curse": {
+    "en": "Easy Target Sucker Curse",
+    "ua": "Прокляття легкої здобичі для простаків",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Easy Target Sucker Curse": {
+    "en": "The subject of this unfortunate curse finds their enemies' strikes landing rather more often than mundane statistics would suggest.",
+    "ua": "Жертва цього прикрого прокляття виявляє, що удари ворогів влучають у неї значно частіше, ніж підказує буденна статистика.",
+    "ctx": "spell description (Easy Target Sucker Curse)"
+  },
+  "game/spellDB.xml::spell_name::Self Darkened Vision": {
+    "en": "Self Darkened Vision",
+    "ua": "Власноруч потьмарений зір",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "game/spellDB.xml::spell_desc::Self Darkened Vision": {
+    "en": "Your vision is darkened, causing you to stumble even more awkwardly through the dungeon.",
+    "ua": "Твій зір потьмарився, через що ти ще незграбніше шкандибаєш підземеллям.",
+    "ctx": "spell description (Self Darkened Vision)"
+  },
+  "game/spellDB.xml::spell_name::Gog's Tactical Pyre 2": {
+    "en": "Gog's Tactical Pyre 2",
+    "ua": "Тактичне вогнище Гога 2",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "game/spellDB.xml::spell_desc::Gog's Tactical Pyre 2": {
+    "en": "Summons a wall of fire from The Elemental Plane of Walls of Fire. Burns out over several turns as the otherworldly fuel-line succumbs to the Peak Mana crisis. Greater magical ability makes the spell easier to cast and the fire burn hotter.",
+    "ua": "Прикликає стіну вогню зі Стихійного Плану Стін Вогню. Прогорає за кілька ходів, коли потойбічний паливопровід поступається кризі Піку Мани. Вища магічна майстерність полегшує застосування закляття й розпалює вогонь гарячіше.",
+    "ctx": "spell description (Gog's Tactical Pyre 2)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Butcher": {
+    "en": "Butcher",
+    "ua": "М'ясник",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Butcher": {
+    "en": "You butcher animals for their fresh, fresh, fresh meat. This occurs automatically in the midst of combat due to the butchering reflexes you've honed into muscle-memory, as they say.",
+    "ua": "Ти білуєш тварин заради їхнього свіжого, свіжісінького, найсвіжішого м'яса. Це відбувається автоматично просто в розпалі бою завдяки рефлексам м'ясника, відточеним, як то кажуть, до м'язової пам'яті.",
+    "ctx": "spell description (Butcher)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Lured": {
+    "en": "Lured",
+    "ua": "Приманений",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Lured": {
+    "en": "This monster has been lured toward you!",
+    "ua": "Це чудовисько приманили до тебе!",
+    "ctx": "spell description (Lured)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Hunter's Lure": {
+    "en": "Hunter's Lure",
+    "ua": "Мисливська приманка",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Hunter's Lure": {
+    "en": "You can call out to a particular monster and lure them toward you at will. In particular, you've mastered the Diggle mating call which is produced by squeezing ones hands together in a particular manner and waggling your fingers while blowing air through the entire mess.",
+    "ua": "Ти можеш покликати конкретне чудовисько й приманити його до себе за бажанням. Зокрема, ти досконало опанував шлюбний поклик Дігглів, що видається, якщо скласти долоні особливим чином, поворушити пальцями й подути крізь усю цю конструкцію.",
+    "ctx": "spell description (Hunter's Lure)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Summon Hunting Diggle": {
+    "en": "Summon Hunting Diggle",
+    "ua": "Прикликання мисливського Діггла",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Summon Hunting Diggle": {
+    "en": "Summon a Hunting Diggle.",
+    "ua": "Прикликає мисливського Діггла.",
+    "ctx": "spell description (Summon Hunting Diggle)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Release The Hounds": {
+    "en": "Release The Hounds",
+    "ua": "Спустити псів",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Release The Hounds": {
+    "en": "Release the Trained Hunting Diggles!",
+    "ua": "Спустити дресированих мисливських Дігглів!",
+    "ctx": "spell description (Release The Hounds)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Grisly Trophy": {
+    "en": "Grisly Trophy",
+    "ua": "Моторошний трофей",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Grisly Trophy": {
+    "en": "Carve trophies for vague, grisly rewards. (In other words, you get an experience bonus when killing animals.)",
+    "ua": "Вирізай трофеї заради туманних, моторошних нагород. (Інакше кажучи, ти отримуєш бонус до досвіду за вбивство тварин.)",
+    "ctx": "spell description (Grisly Trophy)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Green Harvest": {
+    "en": "Green Harvest",
+    "ua": "Зелені жнива",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Green Harvest": {
+    "en": "The streets shall run green!",
+    "ua": "Вулиці позеленіють!",
+    "ctx": "spell description (Green Harvest)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Vegan Pride": {
+    "en": "Vegan Pride",
+    "ua": "Веганська гордість",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Vegan Pride": {
+    "en": "You get experience for killing vegetables, yay!",
+    "ua": "Ти отримуєш досвід за вбивство овочів, ура!",
+    "ctx": "spell description (Vegan Pride)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Make Animal Friend": {
+    "en": "Make Animal Friend",
+    "ua": "Завести друга-звірятка",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Make Animal Friend": {
+    "en": "Your animal friend will fight for you because they love you sooo much. (Go animal friend, fight for me!)",
+    "ua": "Твій друг-звірятко битиметься за тебе, бо любить тебе дуууже сильно. (Уперед, друже-звірятко, бийся за мене!)",
+    "ctx": "spell description (Make Animal Friend)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Fallen Vegan": {
+    "en": "You've lost your Vegan Powers because you broke Vegan Edge. You are weakened by the dark energies of meat and/or dairy and/or honey (unless you're a Beegan) until your body and spirit are properly cleansed.",
+    "ua": "Ти втратив свої веганські сили, бо порушив Веганську присягу. Тебе послаблюють темні енергії м'яса та/або молочних продуктів та/або меду (якщо ти не медовеган), доки твої тіло й дух не будуть належно очищені.",
+    "ctx": "spell description (Fallen Vegan)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Vegan Shame": {
+    "en": "Vegan Shame",
+    "ua": "Веганська ганьба",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Vegan Shame": {
+    "en": "You have brought shame to Vegans everywhere! Shame. This will go away eventually.",
+    "ua": "Ти накликав ганьбу на веганів усього світу! Ганьба. Згодом це мине.",
+    "ctx": "spell description (Vegan Shame)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Vegan Purging": {
+    "en": "Vegan Purging",
+    "ua": "Веганське очищення",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Vegan Purging": {
+    "en": "Your body is polluted by non-Vegan things! Shame. This will go away eventually.",
+    "ua": "Твоє тіло забруднене невеганськими речами! Ганьба. Згодом це мине.",
+    "ctx": "spell description (Vegan Purging)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Break The Circle Of Life": {
+    "en": "Break The Circle Of Life",
+    "ua": "Розірвати коло життя",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Break The Circle Of Life": {
+    "en": "You have learned the Vegan secret to breaking the circle of life: You can purify your body and mind through will alone.",
+    "ua": "Ти осягнув веганську таємницю розриву кола життя: ти можеш очистити тіло й розум самою лише силою волі.",
+    "ctx": "spell description (Break The Circle Of Life)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Turn Demon": {
+    "en": "Turn Demon",
+    "ua": "Вигнання демона",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Turn Demon": {
+    "en": "The power of Krong compells you - get OUT demons, I saayyyy get OUT!",
+    "ua": "Сила Кронга велить вам — ГЕТЬ, демони, кажу-у-у вам, ГЕТЬ!",
+    "ctx": "spell description (Turn Demon)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Fervor of the Flagellant": {
+    "en": "Fervor of the Flagellant",
+    "ua": "Запал флагеланта",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Fervor of the Flagellant": {
+    "en": "As the beatings continue, your morale improves.",
+    "ua": "Побої тривають, а бойовий дух міцнішає.",
+    "ctx": "spell description (Fervor of the Flagellant)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Abyssal Fire": {
+    "en": "Abyssal Fire",
+    "ua": "Вогонь Безодні",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Abyssal Fire": {
+    "en": "Suffers your enemies the barbeque of The Pit!",
+    "ua": "Нехай вороги твої скуштують барбекю з Безодні!",
+    "ctx": "spell description (Abyssal Fire)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Celestial Circle": {
+    "en": "Celestial Circle",
+    "ua": "Небесне коло",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Celestial Circle": {
+    "en": "You put your demonologist hand in, you put your demonologist hand out and shake it all about. As long as you stay IN the circle, they shouldn't be able to hurt you.",
+    "ua": "Ти простягаєш руку демонолога всередину, ти витягаєш руку демонолога назовні й добряче нею трусиш. Доки ти лишаєшся УСЕРЕДИНІ кола, вони начебто не зможуть тобі зашкодити.",
+    "ctx": "spell description (Celestial Circle)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Summon Swarmy": {
+    "en": "Summon Swarmy",
+    "ua": "Прикликання Рояка",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Summon Swarmy": {
+    "en": "Summon a Swarmy.",
+    "ua": "Прикликає Рояка.",
+    "ctx": "spell description (Summon Swarmy)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Infernal Contract": {
+    "en": "Infernal Contract",
+    "ua": "Пекельний контракт",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Infernal Contract": {
+    "en": "Oh, the power that can be yours! Summons a pack of demonic denizens to do your bidding. (And watch out 'cause this deal is getting worse all the time.)",
+    "ua": "Ох, яка могутність може стати твоєю! Прикликає зграю мешканців пекла виконувати твої накази. (І пильнуй, бо умови цієї угоди дедалі гіршають.)",
+    "ctx": "spell description (Infernal Contract)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Demon Form": {
+    "en": "Demon Form",
+    "ua": "Подоба демона",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Demon Form": {
+    "en": "You are the demons.",
+    "ua": "Ти і є демони.",
+    "ctx": "spell description (Demon Form)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Infernal Contamination": {
+    "en": "Infernal Contamination",
+    "ua": "Пекельне зараження",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Infernal Contamination": {
+    "en": "Contaminated by the powers of darkness, the infernal flame burns your eternal soul! ... I hope it was worth it.",
+    "ua": "Заражене силами темряви, пекельне полум'я обпікає твою безсмертну душу! ...Сподіваюся, воно того вартувало.",
+    "ctx": "spell description (Infernal Contamination)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Flames of the Heckforge": {
+    "en": "Flames of the Heckforge",
+    "ua": "Полум'я Кузні Пеклечка",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Flames of the Heckforge": {
+    "en": "Rebuild your artifact in the Flames of the Heckforge.",
+    "ua": "Перекуй свій артефакт у Полум'ї Кузні Пеклечка.",
+    "ctx": "spell description (Flames of the Heckforge)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Werediggle Form": {
+    "en": "Werediggle Form",
+    "ua": "Подоба діггла-перевертня",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Werediggle Form": {
+    "en": "You're a diggle!",
+    "ua": "Ти — діггл!",
+    "ctx": "spell description (Werediggle Form)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Diggle Plague": {
+    "en": "Diggle Plague",
+    "ua": "Дігглова чума",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Diggle Plague": {
+    "en": "It's the dreaded Diggle Plague! Run away and blast it with fireballs: it's the only way to be sure.",
+    "ua": "Це ж страхітлива Дігглова чума! Тікай геть і закидай її вогняними кулями — лише так можна бути певним.",
+    "ctx": "spell description (Diggle Plague)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Going Commando": {
+    "en": "Going Commando",
+    "ua": "Режим командос",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Going Commando": {
+    "en": "What's better than a Diggle? An invisible Diggle.",
+    "ua": "Що може бути кращим за Діггла? Невидимий Діггл.",
+    "ctx": "spell description (Going Commando)"
+  },
+  "expansion/game/spellDB.xml::spell_name::It Comes out of Where?!": {
+    "en": "It Comes out of Where?!",
+    "ua": "Воно вилазить ЗВІДКИ?!",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::It Comes out of Where?!": {
+    "en": "You don't want to think about what this skill actually does. At least you might get breakfast out of it.",
+    "ua": "Тобі краще не думати, що насправді робить ця навичка. Принаймні можеш розжитися сніданком.",
+    "ctx": "spell description (It Comes out of Where?!)"
+  },
+  "expansion/game/spellDB.xml::spell_name::The Mighty Auger": {
+    "en": "The Mighty Auger",
+    "ua": "Могутній бур",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::The Mighty Auger": {
+    "en": "Smash through an adjacent wall with your mighty drilling-proboscis.",
+    "ua": "Пробий сусідню стіну своїм могутнім дзьобом-свердлом.",
+    "ctx": "spell description (The Mighty Auger)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Arch-Diggle Smash": {
+    "en": "Arch-Diggle Smash",
+    "ua": "Троща архідіггла",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Arch-Diggle Smash": {
+    "en": "Strike with the strength of the Diggle Masters! Damage scales to your Caddishness.",
+    "ua": "Вдар із силою Майстрів-Дігглів! Шкода зростає від твоєї Зухвалості.",
+    "ctx": "spell description (Arch-Diggle Smash)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Swashbuckling": {
+    "en": "Swashbuckling",
+    "ua": "Корсарське фехтування",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Swashbuckling": {
+    "en": "You've learned dirty swashbuckling tactics from your time on the seas. Allows you to counter ALL of the next few attacks against yourself.",
+    "ua": "За роки в морі ти навчився брудних корсарських прийомів. Дозволяє контратакувати ВСІ кілька наступних атак проти тебе.",
+    "ctx": "spell description (Swashbuckling)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Mists of the Corsair": {
+    "en": "Mists of the Corsair",
+    "ua": "Тумани корсара",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Mists of the Corsair": {
+    "en": "The Mists of the Corsair serve to hide all manner of piratical activity from the eyes of authorities - and can be very useful to escape a tight spot. Can only be called upon every so often.",
+    "ua": "Тумани корсара приховують усілякі піратські витівки від очей влади — і стають у пригоді, коли треба вислизнути зі скрути. Викликати їх можна лише час від часу.",
+    "ctx": "spell description (Mists of the Corsair)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Corsair Mists Effect": {
+    "en": "Corsair Mists Effect",
+    "ua": "Ефект туманів корсара",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Corsair Mists Effect": {
+    "en": "It's a confusing piratical mist.",
+    "ua": "Це спантеличувальний піратський туман.",
+    "ctx": "spell description (Corsair Mists Effect)"
+  },
+  "expansion/game/spellDB.xml::spell_name::One Turn Invisibility": {
+    "en": "One Turn Invisibility",
+    "ua": "Одноходова невидимість",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::One Turn Invisibility": {
+    "en": "For just one instant it's as if you were never there.",
+    "ua": "Лише на одну мить здається, ніби тебе тут ніколи й не було.",
+    "ctx": "spell description (One Turn Invisibility)"
+  },
+  "expansion/game/spellDB.xml::spell_name::The Black Spot": {
+    "en": "The Black Spot",
+    "ua": "Чорна мітка",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::The Black Spot": {
+    "en": "Whoever is marked with the Black Spot can hope only for a quick death, or the next best thing: deep-fried cheesecake on a stick. The point is the marked target is utterly doomed so watch where you point this thing.",
+    "ua": "Той, на кому лежить Чорна мітка, може сподіватися лише на швидку смерть — або на наступне найкраще, що є у світі: чізкейк у фритюрі на паличці. Суть у тому, що помічена ціль цілковито приречена, тож пильнуй, куди ти нею тицяєш.",
+    "ctx": "spell description (The Black Spot)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Broadside": {
+    "en": "Broadside",
+    "ua": "Бортовий залп",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Broadside": {
+    "en": "Give 'em the broadside, me hearties! (And don't ask where the cannon is hidden.)",
+    "ua": "Дай їм бортовий залп, морські вовки! (І не питай, де схована гармата.)",
+    "ctx": "spell description (Broadside)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Love Will Teleport Us Apart": {
+    "en": "Love Will Teleport Us Apart",
+    "ua": "Кохання нас розтелепортує",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Love Will Teleport Us Apart": {
+    "en": "You can't be together any more.",
+    "ua": "Ви більше не можете бути разом.",
+    "ctx": "spell description (Love Will Teleport Us Apart)"
+  },
+  "expansion/game/spellDB.xml::spell_name::The Cure": {
+    "en": "The Cure",
+    "ua": "Ліки від буття",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::The Cure": {
+    "en": "The Cure will heal you, but at a terrible price that will be photographed in your school yearbook.",
+    "ua": "Ліки від буття зцілять тебе, але за жахливу ціну, що назавжди залишиться на фото у шкільному випускному альбомі.",
+    "ctx": "spell description (The Cure)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Curse of Emo": {
+    "en": "Curse of Emo",
+    "ua": "Прокляття емо",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Curse of Emo": {
+    "en": "Contact with Emo Magicks has given you an overwhelming sense of existential malaise and an inexplicable urge to dye your hair. The effect cannot be removed by common curse removal methods.",
+    "ua": "Контакт із магією емо викликав у тебе непереборне відчуття екзистенційної туги та незрозуміле бажання пофарбувати волосся. Цей ефект не знімається звичайними методами зняття проклять.",
+    "ctx": "spell description (Curse of Emo)"
+  },
+  "expansion/game/spellDB.xml::spell_name::My Chemical Explosion": {
+    "en": "My Chemical Explosion",
+    "ua": "Мій хімічний вибух",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::My Chemical Explosion": {
+    "en": "Chemical Explosion.",
+    "ua": "Хімічний вибух.",
+    "ctx": "spell description (My Chemical Explosion)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Chemical Explosion": {
+    "en": "Chemical Explosion",
+    "ua": "Хімічний вибух",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Chemical Explosion": {
+    "en": "Chemical Explosion. Don't breathe this.",
+    "ua": "Хімічний вибух. Не дихай цим.",
+    "ctx": "spell description (Chemical Explosion)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Dampening Field of Angst": {
+    "en": "Dampening Field of Angst",
+    "ua": "Пригнічувальне поле туги",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Dampening Field of Angst": {
+    "en": "As long as this glooming cloud persists magic in its radius will cease to be.",
+    "ua": "Поки тримається ця похмура хмара, магія в її радіусі просто перестає існувати.",
+    "ctx": "spell description (Dampening Field of Angst)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Sigil of Whatever": {
+    "en": "Sigil of Whatever",
+    "ua": "Печатка «Та й байдуже»",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Sigil of Whatever": {
+    "en": "This sigil saps the ability to care about stuff or do anything useful. It is commonly found inscribed in the locale of those incessant bohemian youths.",
+    "ua": "Ця печатка висмоктує здатність чимось перейматися або робити хоч щось корисне. Її часто знаходять викарбуваною в місцях скупчення тієї нестерпної богемної молоді.",
+    "ctx": "spell description (Sigil of Whatever)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Mark of the Black Eyeliner": {
+    "en": "Mark of the Black Eyeliner",
+    "ua": "Знак чорної підводки",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Mark of the Black Eyeliner": {
+    "en": "Take up the mark, and be the saviour of the beaten, the broken and the damned. Or something.",
+    "ua": "Прийми цей знак і стань рятівником побитих, зламаних і проклятих. Ну, чи щось таке.",
+    "ctx": "spell description (Mark of the Black Eyeliner)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Depressing Elemental Blast": {
+    "en": "Depressing Elemental Blast",
+    "ua": "Гнітючий стихійний залп",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Depressing Elemental Blast": {
+    "en": "Depressing. So very, VERY depressing. Anyone hit by this beam will be struck with existential despair and passivity.",
+    "ua": "Гнітючий. Такий неймовірно, НЕЙМОВІРНО гнітючий. Кожен, у кого влучить цей промінь, порине в екзистенційний відчай і пасивність.",
+    "ctx": "spell description (Depressing Elemental Blast)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Righteous Sparkle": {
+    "en": "Righteous Sparkle",
+    "ua": "Праведне мерехтіння",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Righteous Sparkle": {
+    "en": "Dazzles your enemies, leaving them stunned by your spooky, sparkly vampire glamour.  This also saps some of their life-force. Because seriously.",
+    "ua": "Засліплює ворогів, приголомшуючи їх твоїм моторошним іскристим вампірським гламуром. А ще висмоктує трохи їхньої життєвої сили. Бо ну серйозно ж.",
+    "ctx": "spell description (Righteous Sparkle)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Blink Dust Hit": {
+    "en": "Blink Dust Hit",
+    "ua": "Удар миготливого пилу",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Blink Dust Hit": {
+    "en": "And away!",
+    "ua": "І поминай як звали!",
+    "ctx": "spell description (Blink Dust Hit)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Ibn Ghazi Cloud": {
+    "en": "Ibn Ghazi Cloud",
+    "ua": "Хмара Ібн Газі",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Ibn Ghazi Cloud": {
+    "en": "Creates clouds of highly-confusing toxic spores.",
+    "ua": "Створює хмари вкрай спантеличувальних токсичних спор.",
+    "ctx": "spell description (Ibn Ghazi Cloud)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Mini Lutefisk Smite": {
+    "en": "Mini Lutefisk Smite",
+    "ua": "Мала кара Лютефіска",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Mini Lutefisk Smite": {
+    "en": "Pew pew, zap!",
+    "ua": "Піу-піу, шарах!",
+    "ctx": "spell description (Mini Lutefisk Smite)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Lutefisk Smite": {
+    "en": "Lutefisk Smite",
+    "ua": "Кара Лютефіска",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Lutefisk Smite": {
+    "en": "Pew pew, zap!",
+    "ua": "Піу-піу, шарах!",
+    "ctx": "spell description (Lutefisk Smite)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Major Lutefisk Smite": {
+    "en": "Major Lutefisk Smite",
+    "ua": "Велика кара Лютефіска",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Major Lutefisk Smite": {
+    "en": "Pew pew, zap!",
+    "ua": "Піу-піу, шарах!",
+    "ctx": "spell description (Major Lutefisk Smite)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Meatwand Effect": {
+    "en": "Meatwand Effect",
+    "ua": "Ефект м'ясного жезла",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Icicly Wand Effect": {
+    "en": "Icicly Wand Effect",
+    "ua": "Ефект бурулькового жезла",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Deciduous Wand Effect": {
+    "en": "Deciduous Wand Effect",
+    "ua": "Ефект листяного жезла",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Auger Effect": {
+    "en": "Auger Effect",
+    "ua": "Ефект бура",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Auger Effect": {
+    "en": "Smash through an adjacent wall with your mighty drilling-proboscis.",
+    "ua": "Пробий сусідню стіну своїм могутнім дзьобом-свердлом.",
+    "ctx": "spell description (Auger Effect)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Deathly Putrefaction": {
+    "en": "Deathly Putrefaction",
+    "ua": "Смертельне гниття",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Deathly Putrefaction": {
+    "en": "Deathly death.",
+    "ua": "Смертельна смерть.",
+    "ctx": "spell description (Deathly Putrefaction)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Potato Root": {
+    "en": "Potato Root",
+    "ua": "Картопляне коріння",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Potato Root": {
+    "en": "Rooted by potatoes! Dodging is more difficult, movement is impossible.",
+    "ua": "Прикутий картоплею! Ухилятися складніше, а рухатися неможливо.",
+    "ctx": "spell description (Potato Root)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Diggle God of Death Blessing": {
+    "en": "Diggle God of Death Blessing",
+    "ua": "Благословення Дігглового Бога Смерті",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Diggle God of Death Blessing": {
+    "en": "You know the icy, skeletal touch of the drill-like beak of the Diggle God of Death; clouds of death billow from you.",
+    "ua": "Ти пізнав крижаний кістяний дотик дзьоба-свердла Дігглового Бога Смерті; від тебе клубочаться хмари смерті.",
+    "ctx": "spell description (Diggle God of Death Blessing)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Diggle God of War Blessing": {
+    "en": "Diggle God of War Blessing",
+    "ua": "Благословення Дігглового Бога Війни",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Diggle God of War Blessing": {
+    "en": "The Diggle God of War demands VICTORY!",
+    "ua": "Діггловий Бог Війни вимагає ПЕРЕМОГИ!",
+    "ctx": "spell description (Diggle God of War Blessing)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Diggle God of Fertility Blessing": {
+    "en": "Diggle God of Fertility Blessing",
+    "ua": "Благословення Дігглового Бога Родючості",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Diggle God of Fertility Blessing": {
+    "en": "The Diggle God of Fertility watches over you, trying to hatch you like an egg.",
+    "ua": "Діггловий Бог Родючості наглядає за тобою, намагаючись висидіти тебе, мов яйце.",
+    "ctx": "spell description (Diggle God of Fertility Blessing)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Diggle God of Secrets Blessing": {
+    "en": "Diggle God of Secrets Blessing",
+    "ua": "Благословення Дігглового Бога Таємниць",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Diggle God of Secrets Blessing": {
+    "en": "The Diggle God of Secrets whispers to you, in the dark, alone. It's pretty creepy.",
+    "ua": "Діггловий Бог Таємниць шепоче тобі в темряві наодинці. Це досить моторошно.",
+    "ctx": "spell description (Diggle God of Secrets Blessing)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Diggle God of Digging Blessing": {
+    "en": "Diggle God of Digging Blessing",
+    "ua": "Благословення Дігглового Бога Копання",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Diggle God of Digging Blessing": {
+    "en": "You don't even know what happened here, but somehow you got a blessing. That's nice, I think?",
+    "ua": "Ти навіть не тямиш, що тут щойно сталося, але якимось дивом отримав благословення. Це ж добре, мабуть?",
+    "ctx": "spell description (Diggle God of Digging Blessing)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Rune of Burning": {
+    "en": "Rune of Burning",
+    "ua": "Руна спалення",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Rune of Burning": {
+    "en": "This spell inscribes a magical burning rune into the floor. Watch your step!",
+    "ua": "Це закляття викарбовує на підлозі магічну палаючу руну. Дивися під ноги!",
+    "ctx": "spell description (Rune of Burning)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Rune of Greater Burning": {
+    "en": "Rune of Greater Burning",
+    "ua": "Руна великого спалення",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Rune of Greater Burning": {
+    "en": "This spell inscribes a magical burning rune into the floor. Watch your step!",
+    "ua": "Це закляття викарбовує на підлозі магічну палаючу руну. Дивися під ноги!",
+    "ctx": "spell description (Rune of Greater Burning)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Blink Curse": {
+    "en": "Blink Curse",
+    "ua": "Прокляття миготіння",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Blink Curse": {
+    "en": "The spatial dimensions slide around and whorl about, unsure of where they are meant to be.",
+    "ua": "Просторові виміри ковзають і закручуються вихором, самі не певні, де їм належить бути.",
+    "ctx": "spell description (Blink Curse)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Hunter's Strike": {
+    "en": "Hunter's Strike",
+    "ua": "Удар мисливця",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion/game/spellDB.xml::spell_desc::Hunter's Strike": {
+    "en": "The Hunter strikes to kill.",
+    "ua": "Мисливець б'є на смерть.",
+    "ctx": "spell description (Hunter's Strike)"
+  },
+  "expansion/game/spellDB.xml::spell_name::Naarwhaand Effect": {
+    "en": "Naarwhaand Effect",
+    "ua": "Ефект Наарваанда",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Blind Target": {
+    "en": "Blind Target",
+    "ua": "Засліпити ціль",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Easy Target Instability": {
+    "en": "Easy Target Instability",
+    "ua": "Нестабільність легкої мішені",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Easy Target Instability": {
+    "en": "The target of this unfortunate crusting instability finds their enemies' strikes landing rather more often than mundane statistics would suggest.",
+    "ua": "Ціль цієї прикрої нестабільності інкрустації виявляє, що удари ворогів влучають у неї значно частіше, ніж підказує буденна статистика.",
+    "ctx": "spell description (Easy Target Instability)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Tentacular Self-doom": {
+    "en": "Tentacular Self-doom",
+    "ua": "Щупальцева самопогибель",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Tentacular Self-doom": {
+    "en": "Open one of your six mouths and sing the song that ends the Earth.",
+    "ua": "Розкрий один зі своїх шести ротів і заспівай пісню, що покладе край Землі.",
+    "ctx": "spell description (Tentacular Self-doom)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Electrosensitivity": {
+    "en": "Electrosensitivity",
+    "ua": "Електрочутливість",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Electrosensitivity": {
+    "en": "You are incredibly sensitive to electromagnetic fields, or at least you believe yourself to be.",
+    "ua": "Ти неймовірно чутливий до електромагнітних полів — або принаймні сам у це віриш.",
+    "ctx": "spell description (Electrosensitivity)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Flesh-eating Gas": {
+    "en": "Flesh-eating Gas",
+    "ua": "Плотьоїдний газ",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Flesh-eating Gas": {
+    "en": "You've been exposed to a hideous, flesh-eating chemical! Should you stop, drop and roll? If only you'd paid attention in chemistry class.",
+    "ua": "Ти зазнав впливу огидного хімікату, що роз'їдає плоть! Може, варто впасти й перекотитися? Ех, якби ж ти уважніше слухав на уроках хімії.",
+    "ctx": "spell description (Flesh-eating Gas)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Thrown Fruit": {
+    "en": "Thrown Fruit",
+    "ua": "Кинутий плід",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Thrown Fruit": {
+    "en": "A piece of high-velocity fruit.",
+    "ua": "Високошвидкісний плід.",
+    "ctx": "spell description (Thrown Fruit)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Luminescent Fruit": {
+    "en": "Luminescent Fruit",
+    "ua": "Люмінесцентний плід",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Luminescent Fruit": {
+    "en": "A piece of high-velocity fruit.",
+    "ua": "Високошвидкісний плід.",
+    "ctx": "spell description (Luminescent Fruit)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Fruit of Knowledge": {
+    "en": "Fruit of Knowledge",
+    "ua": "Плід пізнання",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Fruit of Knowledge": {
+    "en": "A piece of high-velocity fruit.",
+    "ua": "Високошвидкісний плід.",
+    "ctx": "spell description (Fruit of Knowledge)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Exposure": {
+    "en": "Exposure",
+    "ua": "Стихійне виснаження",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Exposure": {
+    "en": "The Tree of Woe inflicts the boundless fury of the elements, wearing down the body.",
+    "ua": "Дерево Скорботи обрушує безмежну лють стихій, виснажуючи тіло.",
+    "ctx": "spell description (Exposure)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Luminescent Mark": {
+    "en": "Luminescent Mark",
+    "ua": "Люмінесцентна мітка",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Luminescent Mark": {
+    "en": "This glowing stain renders you about as subtle as an explosion in a fireworks factory.",
+    "ua": "Ця світна пляма робить тебе приблизно таким же непомітним, як вибух на фабриці феєрверків.",
+    "ctx": "spell description (Luminescent Mark)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Forbidden Knowledge": {
+    "en": "Forbidden Knowledge",
+    "ua": "Заборонене знання",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Forbidden Knowledge": {
+    "en": "You have eaten of the forbidden fruit of knowledge! You are especially vulnerable to righteous retribution and religious tracts.",
+    "ua": "Ти скуштував забороненого плоду пізнання! Тепер ти особливо вразливий до праведної відплати та релігійних брошурок.",
+    "ctx": "spell description (Forbidden Knowledge)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Mob Retribution": {
+    "en": "Mob Retribution",
+    "ua": "Мафіозна розправа",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Mob Retribution": {
+    "en": "Defaulting on mob loans is a leading cause of broken legs.",
+    "ua": "Несплата боргів мафії — провідна причина переломів ніг.",
+    "ctx": "spell description (Mob Retribution)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Usury": {
+    "en": "Usury",
+    "ua": "Лихварство",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Usury": {
+    "en": "The First International Bank of Diggle: Hating our Customers So Much for 1,800 years.",
+    "ua": "Перший Міжнародний Банк Дігглів: ненавидимо наших клієнтів усією душею вже 1800 років.",
+    "ctx": "spell description (Usury)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::The Mondays": {
+    "en": "The Mondays",
+    "ua": "Синдром понеділка",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::The Mondays": {
+    "en": "Looks like someone has a case of the Mondays!",
+    "ua": "Схоже, у когось напад понеділка!",
+    "ctx": "spell description (The Mondays)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Food Poisoning": {
+    "en": "Food Poisoning",
+    "ua": "Харчове отруєння",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Food Poisoning": {
+    "en": "Your insides are trying to promote themselves to outsides.",
+    "ua": "Твої нутрощі наполегливо намагаються вибитися в зовнішнощі.",
+    "ctx": "spell description (Food Poisoning)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Wrathful Strike": {
+    "en": "Wrathful Strike",
+    "ua": "Гнівний удар",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Wrathful Strike": {
+    "en": "The fury of the shogun has reduced you to a weakened state.",
+    "ua": "Лють сьоґуна довела тебе до ослабленого стану.",
+    "ctx": "spell description (Wrathful Strike)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Party Purge": {
+    "en": "Party Purge",
+    "ua": "Партійна чистка",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Party Purge": {
+    "en": "Please to purge The Party of all imperialists and saboteurs! Though may be to weaken us in the short term, The Party will overcome and grow stronger than ever! (Really!)",
+    "ua": "Просимо очистити Партію від усіх імперіалістів та шкідників! Хоча в короткостроковій перспективі це може нас ослабити, Партія подолає труднощі й стане дужчою, ніж будь-коли! (Чесне слово!)",
+    "ctx": "spell description (Party Purge)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Self-Criticism": {
+    "en": "Self-Criticism",
+    "ua": "Самокритика",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Self-Criticism": {
+    "en": "Through process of self-criticism, you admit your ideological errors and re-affirm your commitment to the Party line. Yay!",
+    "ua": "Шляхом самокритики ти визнаєш свої ідеологічні помилки та знову підтверджуєш відданість лінії Партії. Ура!",
+    "ctx": "spell description (Self-Criticism)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Water Supply Fluoridation": {
+    "en": "Water Supply Fluoridation",
+    "ua": "Фторування водопостачання",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Water Supply Fluoridation": {
+    "en": "Accidental exposure to Communist water fluoridation has resulted in decrease of strength of personal bodily fluids! (Still, teeth feel powerful and socialist.)",
+    "ua": "Випадковий вплив комуністичного фторування води призвів до зниження сили особистих тілесних рідин! (Зате зуби почуваються міцними й соціалістичними.)",
+    "ctx": "spell description (Water Supply Fluoridation)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Reform and Opening": {
+    "en": "Reform and Opening",
+    "ua": "Реформи та відкритість",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Reform and Opening": {
+    "en": "Special economic zones are to providink additional income without compromisink your commitment to glorious revolution (somehow).",
+    "ua": "Спеціальні економічні зони забезпечують додатковий дохід, анітрохи не зраджуючи твоїй відданості славній революції (якимось чином).",
+    "ctx": "spell description (Reform and Opening)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Real-socialism": {
+    "en": "Real-socialism",
+    "ua": "Реальний соціалізм",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Real-socialism": {
+    "en": "EVERYTHING IS FINE IN KREMLIN.",
+    "ua": "У КРЕМЛІ ВСЕ ДОБРЕ.",
+    "ctx": "spell description (Real-socialism)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Rationing": {
+    "en": "Rationing",
+    "ua": "Карткова система",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Rationing": {
+    "en": "Hard times to be testink commitment of comrade. True comrade needs only revolutionary spirit to fill stomach! Please to be recovering mana with nice Party-approved cup of hot water.",
+    "ua": "Скрутні часи випробовують відданість товариша. Справжньому товаришу для ситості досить самого лише революційного духу! Будь ласка, віднови ману чудовим схваленим Партією горнятком окропу.",
+    "ctx": "spell description (Rationing)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Internal Contradiction": {
+    "en": "Internal Contradiction",
+    "ua": "Внутрішня суперечність",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Internal Contradiction": {
+    "en": "Affirmation must meet negation!",
+    "ua": "Ствердження мусить зіткнутися із запереченням!",
+    "ctx": "spell description (Internal Contradiction)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Guerrilla in the Mist": {
+    "en": "Guerrilla in the Mist",
+    "ua": "Партизан у тумані",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Guerrilla in the Mist": {
+    "en": "Quickly, disappear before the imperialist counterattack!",
+    "ua": "Хутчіш зникай до контрнаступу імперіалістів!",
+    "ctx": "spell description (Guerrilla in the Mist)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Guerrilla Attack": {
+    "en": "Guerrilla Attack",
+    "ua": "Партизанський наліт",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Guerrilla Attack": {
+    "en": "Guerrilla warfare is to be attackink imperialists quickly, then disappearink before they respond!",
+    "ua": "Партизанська війна полягає в тому, щоб стрімко атакувати імперіалістів і зникати, перш ніж вони встигнуть відповісти!",
+    "ctx": "spell description (Guerrilla Attack)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::General Winter": {
+    "en": "General Winter",
+    "ua": "Генерал Мороз",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::General Winter": {
+    "en": "To counterattackink during winter is to drive back imperialists! (Could use vodka to warm comrade.)",
+    "ua": "Контратака взимку дає змогу відкинути імперіалістів! (Не завадила б горілка, щоб зігріти товариша.)",
+    "ctx": "spell description (General Winter)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Winter Offensive": {
+    "en": "Winter Offensive",
+    "ua": "Зимовий наступ",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Winter Offensive": {
+    "en": "To counterattackink during winter is to drive back imperialists! (Could use vodka to warm comrade.)",
+    "ua": "Контратака взимку дає змогу відкинути імперіалістів! (Не завадила б горілка, щоб зігріти товариша.)",
+    "ctx": "spell description (Winter Offensive)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Warming Vodka": {
+    "en": "Warming Vodka",
+    "ua": "Зігрівальна горілка",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Warming Vodka": {
+    "en": "Vodka is to be fuellink winter counter-offensive. Death to imperialist scum!",
+    "ua": "Горілка живить зимовий контрнаступ. Смерть імперіалістичній наволочі!",
+    "ctx": "spell description (Warming Vodka)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::The Public Option": {
+    "en": "The Public Option",
+    "ua": "Державна медицина",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::The Public Option": {
+    "en": "Glorious Socialist Health Care of Kanadian comrades closes wounds at the steady bureaucratic pace.",
+    "ua": "Славна соціалістична охорона здоров'я канадійських товаришів загоює рани у розміреному бюрократичному темпі.",
+    "ctx": "spell description (The Public Option)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Vanguard Party": {
+    "en": "Vanguard Party",
+    "ua": "Авангард партії",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Vanguard Party": {
+    "en": "Vanguard Party will lead working class in glorious workers' revolution! (Beware of possibility of negative effects resultink from use of Party Vanguard. If in doubt, purge Central Committee.)",
+    "ua": "Авангард партії поведе робітничий клас у славну пролетарську революцію! (Остерігайтеся можливих побічних ефектів від застосування Партійного Авангарду. У разі сумнівів проведіть чистку Центрального Комітету.)",
+    "ctx": "spell description (Vanguard Party)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Dialectical Materialism": {
+    "en": "Dialectical Materialism",
+    "ua": "Діалектичний матеріалізм",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Dialectical Materialism": {
+    "en": "Revolutionary Science will sweep away irrationality and superstitions of old! (Please to be removink random capitalist curse and replacink with Party-approved buff or debuff.)",
+    "ua": "Революційна Наука змете ірраціональність і забобони минулого! (Просимо зняти випадкове капіталістичне прокляття й замінити його схваленим Партією позитивним або негативним ефектом.)",
+    "ctx": "spell description (Dialectical Materialism)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Bad Credit": {
+    "en": "Bad Credit",
+    "ua": "Зіпсована кредитна історія",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Bad Credit": {
+    "en": "'Brax, buddy, I'll have your money next week - I promise!'",
+    "ua": "'Браксе, друже, я поверну тобі гроші наступного тижня — обіцяю!'",
+    "ctx": "spell description (Bad Credit)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Poor Investment": {
+    "en": "Poor Investment",
+    "ua": "Невдала інвестиція",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Poor Investment": {
+    "en": "It doesn't look like Diggle Juice is taking off.",
+    "ua": "Схоже, «Діггл-сік» так і не злетів.",
+    "ctx": "spell description (Poor Investment)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Frozen Account": {
+    "en": "Frozen Account",
+    "ua": "Заморожений рахунок",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Frozen Account": {
+    "en": "Now you've got to run expenses off credit - the interest is killer!",
+    "ua": "Тепер доводиться жити в кредит — а відсотки просто вбивчі!",
+    "ctx": "spell description (Frozen Account)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Cooked Books": {
+    "en": "Cooked Books",
+    "ua": "Підроблена бухгалтерія",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Cooked Books": {
+    "en": "You got burned on this one. But no one said that rogue-entrepreneuership was going to be easy!",
+    "ua": "На цьому ти добряче обпікся. Та ніхто й не обіцяв, що пройдисвітське підприємництво буде легким!",
+    "ctx": "spell description (Cooked Books)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Payback": {
+    "en": "Payback",
+    "ua": "Розплата",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Payback": {
+    "en": "The First International Bank of Diggle: Hating Our Customers So Much For 1000 Years.",
+    "ua": "Перший Міжнародний Банк Дігглів: ненавидимо наших клієнтів усією душею вже 1000 років.",
+    "ctx": "spell description (Payback)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Pyramid Scheme": {
+    "en": "Pyramid Scheme",
+    "ua": "Фінансова піраміда",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Pyramid Scheme": {
+    "en": "Some of Imhotep's earlier, little-known ventures could tend toward the shady.",
+    "ua": "Деякі з ранніх, маловідомих проєктів Імхотепа мали дещо сумнівний характер.",
+    "ctx": "spell description (Pyramid Scheme)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::High Interest Loan": {
+    "en": "High Interest Loan",
+    "ua": "Позика під шалені відсотки",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::High Interest Loan": {
+    "en": "Your credit is still good, right? Take out a quick loan. (This is not a good idea if you're currently involved in any shady business practices.)",
+    "ua": "Твоя кредитна історія ж іще в порядку, правда? Візьми швидку позику. (Не найкраща ідея, якщо ти саме вплутаний у якісь каламутні фінансові схеми.)",
+    "ctx": "spell description (High Interest Loan)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Insurance Fraud": {
+    "en": "Insurance Fraud",
+    "ua": "Страхове шахрайство",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Insurance Fraud": {
+    "en": "Scales payback based on hitpoints.",
+    "ua": "Виплата масштабується залежно від очок здоров'я.",
+    "ctx": "spell description (Insurance Fraud)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Dump Toxic Assets": {
+    "en": "Dump Toxic Assets",
+    "ua": "Скидання токсичних активів",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Dump Toxic Assets": {
+    "en": "Some investments are simply no good - make them someone elses' responsibility! Moves the consequences of your poor financial choices onto a target monster and deals toxic damage based on your Caddishness.",
+    "ua": "Деякі інвестиції просто безнадійні — переклади їх на чужі плечі! Переносить наслідки твоїх невдалих фінансових рішень на вибране чудовисько й завдає токсичної шкоди залежно від твоєї Зухвалості.",
+    "ctx": "spell description (Dump Toxic Assets)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Hire Contractor": {
+    "en": "Hire Contractor",
+    "ua": "Найняти підрядника",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Hire Contractor": {
+    "en": "Hire one of Dredmor's minions as a contractor for 50 turns. ('Bribery' is such an ugly word.)",
+    "ua": "Найми одного з посіпак Дредмора як підрядника на 50 ходів. («Хабарництво» — таке негарне слово.)",
+    "ctx": "spell description (Hire Contractor)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Fiscal Hedge": {
+    "en": "Fiscal Hedge",
+    "ua": "Фінансове хеджування",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Fiscal Hedge": {
+    "en": "Make an investment in your own safety; trades your hard \"earned\" zorkmids for damage mitigation of up to half of all damage done to you.",
+    "ua": "Інвестуй у власну безпеку: обмінює твої чесно «зароблені» зоркміди на зменшення до половини всієї шкоди, завданої тобі.",
+    "ctx": "spell description (Fiscal Hedge)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Bailout": {
+    "en": "Bailout",
+    "ua": "Фінансовий порятунок",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Bailout": {
+    "en": "You're too big to fail now! Get a bailout to remove all the consequences of your fiscal  irresponsibility.",
+    "ua": "Тепер ти занадто великий, щоб збанкрутувати! Отримай рятівну дотацію, щоб зняти всі наслідки своєї фінансової безвідповідальності.",
+    "ctx": "spell description (Bailout)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Asp Empowerment": {
+    "en": "Asp Empowerment",
+    "ua": "Посилення Аспіда",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Asp Empowerment": {
+    "en": "The poisons of the Asp combined with the cleverness of Imhotep enhances your damage and resistance.",
+    "ua": "Отрута Аспіда в поєднанні з кмітливістю Імхотепа посилює твою шкоду та опір.",
+    "ctx": "spell description (Asp Empowerment)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Sand in Eyes": {
+    "en": "Sand in Eyes",
+    "ua": "Пісок в очах",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Sand in Eyes": {
+    "en": "The sand does not belong in your eyes!",
+    "ua": "Піску зовсім не місце в твоїх очах!",
+    "ctx": "spell description (Sand in Eyes)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::The Test Of Time": {
+    "en": "The Test Of Time",
+    "ua": "Випробування часом",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::The Test Of Time": {
+    "en": "Truly, you were built to stand the test of time. (Thanks, Imhotep.)",
+    "ua": "Справді, тебе створено, щоб витримати випробування часом. (Дякую, Імхотепе.)",
+    "ctx": "spell description (The Test Of Time)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::The Ruin Of Time": {
+    "en": "The Ruin Of Time",
+    "ua": "Руйнування часом",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::The Ruin Of Time": {
+    "en": "Truly, this one has failed the test of time. Watch it crumble. (Thanks, Imhotep.)",
+    "ua": "Справді, цей не витримав випробування часом. Дивися, як він розсипається. (Дякую, Імхотепе.)",
+    "ctx": "spell description (The Ruin Of Time)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Call the Sandstorm": {
+    "en": "Call the Sandstorm",
+    "ua": "Поклик піщаної бурі",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Call the Sandstorm": {
+    "en": "Channel the fury of nature and the Ruin of Time to blast away ye mighty enemies - and despair. The Sandstorm becomes more powerful with the more Egyptian Glyphs you have active.",
+    "ua": "Скеруй лють природи та Руйнування часом, щоб змести ворогів могутніх — і впадіть у розпач. Піщана буря стає потужнішою, що більше Єгипетських Гліфів у тебе активно.",
+    "ctx": "spell description (Call the Sandstorm)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Life Mostly Eternal": {
+    "en": "Life Mostly Eternal",
+    "ua": "Майже вічне життя",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Life Mostly Eternal": {
+    "en": "Mostly Eternal(ish) life comes with certain advantages ... and certain drawbacks.",
+    "ua": "Майже вічне (ну, плюс-мінус) життя має певні переваги... і певні недоліки.",
+    "ctx": "spell description (Life Mostly Eternal)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::The Unconquered Sun": {
+    "en": "The Unconquered Sun",
+    "ua": "Непереможене Сонце",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::The Unconquered Sun": {
+    "en": "You are the unconquered source of all power! (Or, at least, a serviceable analog for the modestly-disputed middleman of some power.)",
+    "ua": "Ти — непереможене джерело всієї сили! (Або принаймні пристойний аналог помірно оспорюваного посередника певної частки сили.)",
+    "ctx": "spell description (The Unconquered Sun)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Glyph of the Nile": {
+    "en": "Glyph of the Nile",
+    "ua": "Гліф Нілу",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Glyph of the Nile": {
+    "en": "It's not just a river in Egypt anymore - it's a way of life.",
+    "ua": "Це вже не просто річка в Єгипті — це спосіб життя.",
+    "ctx": "spell description (Glyph of the Nile)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Call the Nile": {
+    "en": "Call the Nile",
+    "ua": "Поклик Нілу",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Call the Nile": {
+    "en": "Channel the power of The Nile; of life and death; of growth and renewel. With each sigil, you are assisted with further effects of healing and regrowth.",
+    "ua": "Скеруй могутність Нілу — силу життя й смерті, зростання й оновлення. Кожна печатка дарує тобі додаткові ефекти зцілення та відновлення.",
+    "ctx": "spell description (Call the Nile)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Glyph of the Asp": {
+    "en": "Glyph of the Asp",
+    "ua": "Гліф Аспіда",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Glyph of the Asp": {
+    "en": "The asp is a symbol of royalty. It's also really, really poisonous. Maybe it's best not to read too much into that.",
+    "ua": "Аспід — символ царської влади. А ще він ну дуже, дуже отруйний. Мабуть, краще не шукати в цьому надто глибокого підтексту.",
+    "ctx": "spell description (Glyph of the Asp)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Glyph of Imhotep": {
+    "en": "Glyph of Imhotep",
+    "ua": "Гліф Імхотепа",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Glyph of Imhotep": {
+    "en": "Ah, Imhotep. He's so dreamy...",
+    "ua": "Ах, Імхотеп. Він такий красунчик...",
+    "ctx": "spell description (Glyph of Imhotep)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Glyph of Anubis": {
+    "en": "Glyph of Anubis",
+    "ua": "Гліф Анубіса",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Glyph of Anubis": {
+    "en": "When you die, Anubis will weigh your heart against a feather. For best results, try to avoid foods high in cholesterol.",
+    "ua": "Коли ти помреш, Анубіс зважить твоє серце на терезах проти пір'їнки. Для найкращого результату уникай їжі з високим вмістом холестерину.",
+    "ctx": "spell description (Glyph of Anubis)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Glyph of the Eye of Ra": {
+    "en": "Glyph of the Eye of Ra",
+    "ua": "Гліф Ока Ра",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Glyph of the Eye of Ra": {
+    "en": "Ra is the only deity who can afford to own two boats in this economy.",
+    "ua": "Ра — єдине божество, яке в нинішній економіці може дозволити собі аж два човни.",
+    "ctx": "spell description (Glyph of the Eye of Ra)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Confiscate Evidence": {
+    "en": "Confiscate Evidence",
+    "ua": "Конфіскація доказів",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Confiscate Evidence": {
+    "en": "Cast on items far away to shove them in your inventory. Nothing exceeds the reach of the law!",
+    "ua": "Застосуй на далекі предмети, щоб затягти їх собі в інвентар. Від довгих рук закону не втече ніщо!",
+    "ctx": "spell description (Confiscate Evidence)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Polymorphic Injunction": {
+    "en": "Polymorphic Injunction",
+    "ua": "Поліморфна ухвала",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Polymorphic Injunction": {
+    "en": "Using powerful legalese, obtain an injunction against a monster for transformation plus damages.",
+    "ua": "Оперуючи могутнім канцеляритом, добудь судову ухвалу проти чудовиська про примусове перетворення плюс відшкодування збитків.",
+    "ctx": "spell description (Polymorphic Injunction)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Rune of Objection": {
+    "en": "Rune of Objection",
+    "ua": "Руна «Протестую!»",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Rune of Objection": {
+    "en": "OBJECTION! Removes a curse from yourself and gives it to target.",
+    "ua": "ПРОТЕСТУЮ! Знімає прокляття з тебе й перекидає його на ціль.",
+    "ctx": "spell description (Rune of Objection)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Gag Order": {
+    "en": "Gag Order",
+    "ua": "Припис про мовчання",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Gag Order": {
+    "en": "How can you cast when you have no mouth? And how can you breathe, for that matter.",
+    "ua": "Як ти чаклуватимеш, якщо в тебе немає рота? Та й як дихатимеш, до речі.",
+    "ctx": "spell description (Gag Order)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Writ of Counterspelling": {
+    "en": "Writ of Counterspelling",
+    "ua": "Ордер на контрзакляття",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Writ of Counterspelling": {
+    "en": "The courts have seen fit to grant you a temporary resistance to magic. Use it wisely.",
+    "ua": "Суд визнав за доцільне надати тобі тимчасовий опір магії. Використай його з розумом.",
+    "ctx": "spell description (Writ of Counterspelling)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Wright's Irrefutable Argument": {
+    "en": "Wright's Irrefutable Argument",
+    "ua": "Неспростовний аргумент Райта",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Close Encounter": {
+    "en": "Close Encounter",
+    "ua": "Близький контакт",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Close Encounter": {
+    "en": "Manipulate objects with the powers of the mind.",
+    "ua": "Керуй предметами силою розуму.",
+    "ctx": "spell description (Close Encounter)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Rational Explanation": {
+    "en": "Rational Explanation",
+    "ua": "Раціональне пояснення",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Rational Explanation": {
+    "en": "You are steadfast in your denial of supernatural powers. Science must have an answer!",
+    "ua": "Ти непохитний у запереченні надприродних сил. У науки мусить бути відповідь!",
+    "ctx": "spell description (Rational Explanation)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Brain Worms": {
+    "en": "Brain Worms",
+    "ua": "Мозкові черви",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Brain Worms": {
+    "en": "You have the Brain Worms! A colony of alien parasites have set up camp in your cranium, granting you increased intelligence, but causing severe headaches as they gnaw inconsiderately on your fusiform gyrus.",
+    "ua": "У тебе мозкові черви! Колонія іншопланетних паразитів отаборилася в твоєму черепі, підвищуючи твій інтелект, але спричиняючи лютий головний біль, доки вони безцеремонно гризуть твою веретеноподібну звивину.",
+    "ctx": "spell description (Brain Worms)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Xenocontagion": {
+    "en": "Xenocontagion",
+    "ua": "Ксенозараза",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Xenocontagion": {
+    "en": "You have contracted a hideous disease from outer space, resulting in a bout of crippling weakness but boosting your latent mental abilities! Also your pee glows now.",
+    "ua": "Ти підхопив огидну недугу з відкритого космосу, що викликає напад нищівної слабкості, проте розкриває твої приховані ментальні здібності! А ще тепер твоя сеча світиться.",
+    "ctx": "spell description (Xenocontagion)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Xeno-instrumentality": {
+    "en": "Xeno-instrumentality",
+    "ua": "Ксеноінструментальність",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Xeno-instrumentality": {
+    "en": "Strange alien nanoparticles course through your bloodstream, temporarily granting you preternatural speed and strength.",
+    "ua": "Дивні іншопланетні наночастинки мчать твоїм кровотоком, тимчасово наділяючи тебе надприродною швидкістю й силою.",
+    "ctx": "spell description (Xeno-instrumentality)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Xenochemistry": {
+    "en": "Xenochemistry",
+    "ua": "Ксенохімія",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::My Brain Hurts": {
+    "en": "My Brain Hurts",
+    "ua": "У мене болить мозок",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::My Brain Hurts": {
+    "en": "Thinking is a dangerous pastime. Try to avoid it wherever possible.",
+    "ua": "Думати — небезпечне заняття. Намагайся уникати його за будь-якої нагоди.",
+    "ctx": "spell description (My Brain Hurts)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Skepticism": {
+    "en": "Skepticism",
+    "ua": "Скептицизм",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Power of the Goa'uld": {
+    "en": "Power of the Goa'uld",
+    "ua": "Сила ґоа'улдів",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Power of the Goa'uld": {
+    "en": "You have been granted a great boon for striking down enemies in the name of your god, Ra. Jaffa kree!",
+    "ua": "Ти отримав велику милість за винищення ворогів в ім'я свого бога Ра. Джаффа, крі!",
+    "ctx": "spell description (Power of the Goa'uld)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Alien Weapon": {
+    "en": "Alien Weapon",
+    "ua": "Зброя прибульців",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::See the Sights": {
+    "en": "See the Sights",
+    "ua": "Огляд визначних місць",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::See the Sights": {
+    "en": "So much to do, and so much to see!",
+    "ua": "Стільки справ і стільки всього треба побачити!",
+    "ctx": "spell description (See the Sights)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Meet Interesting People": {
+    "en": "Meet Interesting People",
+    "ua": "Знайомство з цікавими людьми",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Get Away from It All": {
+    "en": "Get Away from It All",
+    "ua": "Утекти від усього",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Indigestion": {
+    "en": "Indigestion",
+    "ua": "Розлад шлунка",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::buff_desc::Indigestion": {
+    "en": "Curse that strange, foreign food!",
+    "ua": "Проклята дивна заморська їжа!",
+    "ctx": "buff tooltip (Indigestion)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Sample the Local Cuisine": {
+    "en": "Sample the Local Cuisine",
+    "ua": "Дегустація місцевої кухні",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Food Coma": {
+    "en": "Food Coma",
+    "ua": "Харчова кома",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Food Coma": {
+    "en": "I will never eat again.",
+    "ua": "Я більше ніколи в житті не їстиму.",
+    "ctx": "spell description (Food Coma)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Diggle Devil Blessing": {
+    "en": "Diggle Devil Blessing",
+    "ua": "Благословення Діггла-Диявола",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Diggle Devil Blessing": {
+    "en": "The Diggle Devil thanks you for your patronage and looks forward to collecting his payment... later.",
+    "ua": "Діггл-Диявол дякує тобі за звернення й із нетерпінням чекає, коли зможе забрати платню... згодом.",
+    "ctx": "spell description (Diggle Devil Blessing)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Daemonic Diggle Fire": {
+    "en": "Daemonic Diggle Fire",
+    "ua": "Демонічний діггловий вогонь",
+    "ctx": "spell/buff name (has_buff=True)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Daemonic Diggle Fire": {
+    "en": "Suffer your enemies the fiery wrath of Diggle Hell! (It's a real place. Really.)",
+    "ua": "Нехай вороги твої зазнають вогняного гніву Дігглового Пекла! (Це реальне місце. Справді.)",
+    "ctx": "spell description (Daemonic Diggle Fire)"
+  },
+  "expansion3/game/spellDB.xml::spell_name::Camera Sparkle": {
+    "en": "Camera Sparkle",
+    "ua": "Спалах фотоапарата",
+    "ctx": "spell/buff name (has_buff=False)"
+  },
+  "expansion3/game/spellDB.xml::spell_desc::Camera Sparkle": {
+    "en": "The joys of photography can be yours!",
+    "ua": "Радощі фотографії можуть стати твоїми!",
+    "ctx": "spell description (Camera Sparkle)"
+  }
+}

@@ -1,0 +1,2317 @@
+{
+  "obj_name::Entry Staircase": {
+    "en": "Entry Staircase",
+    "ua": "Вхідні сходи",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::It's a stairway leading out of the dungeon. Unfortunately, it's blocked.": {
+    "en": "It's a stairway leading out of the dungeon. Unfortunately, it's blocked.",
+    "ua": "Це сходи, що ведуть назовні з підземелля. На жаль, прохід завалено.",
+    "ctx": "customblocker description (Entry Staircase)"
+  },
+  "obj_name::Bars": {
+    "en": "Bars",
+    "ua": "Ґрати",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::They're iron bars and they're not moving for anyone.": {
+    "en": "They're iron bars and they're not moving for anyone.",
+    "ua": "Це залізні ґрати, і вони ні перед ким не розступляться.",
+    "ctx": "customblocker description (Bars)"
+  },
+  "obj_name::Candles": {
+    "en": "Candles",
+    "ua": "Свічки",
+    "ctx": "customengraving name"
+  },
+  "obj_desc::The candles flicker in a draft.": {
+    "en": "The candles flicker in a draft.",
+    "ua": "Свічки мерехтять на протязі.",
+    "ctx": "customengraving description (Candles)"
+  },
+  "obj_desc::Only good adventurers get to leave the Dungeon. Bad adventurers leave the Dungeon in a body bag.": {
+    "en": "Only good adventurers get to leave the Dungeon. Bad adventurers leave the Dungeon in a body bag.",
+    "ua": "Лише хороші шукачі пригод можуть покинути Підземелля. Погані шукачі пригод покидають Підземелля в мішку для трупів.",
+    "ctx": "customblocker description (Entry Staircase)"
+  },
+  "obj_desc::The Dwarven Educational System is well-known for two things: its efficiency, and having more teaching equipment made out of ferrous metal than any other civilization.": {
+    "en": "The Dwarven Educational System is well-known for two things: its efficiency, and having more teaching equipment made out of ferrous metal than any other civilization.",
+    "ua": "Дворфська освітня система славиться двома речами: своєю ефективністю та тим, що має більше навчального обладнання з чорного металу, ніж будь-яка інша цивілізація.",
+    "ctx": "customblocker description (Dwarven Educational Grate)"
+  },
+  "obj_desc::This is a low grade set of Diggle Pen Bars. It is decorated with Diggle Excreta.": {
+    "en": "This is a low grade set of Diggle Pen Bars. It is decorated with Diggle Excreta.",
+    "ua": "Це низькоякісні ґрати для дігглового загону. Вони оздоблені діггловими екскрементами.",
+    "ctx": "customblocker description (Diggle Pen Bars)"
+  },
+  "obj_desc::This is a Dwarven Educational Grate. All craftsdwarfship is typical of the underfunding of the Dwarven Educational System.": {
+    "en": "This is a Dwarven Educational Grate. All craftsdwarfship is typical of the underfunding of the Dwarven Educational System.",
+    "ua": "Це Дворфські освітні ґрати. Уся дворфомайстерність тут цілком типова для недофінансування Дворфської освітньої системи.",
+    "ctx": "customblocker description (Dwarven Educational Grate)"
+  },
+  "obj_desc::A gate, constructed of the Stoutest of Timbers.": {
+    "en": "A gate, constructed of the Stoutest of Timbers.",
+    "ua": "Брама, збита з Найміцніших Колод.",
+    "ctx": "customblocker description (Wooden Gate)"
+  },
+  "obj_desc::A gate, constructed of slightly less stout timbers than the other gate.": {
+    "en": "A gate, constructed of slightly less stout timbers than the other gate.",
+    "ua": "Брама, збита з трохи менш міцних колод, ніж та інша брама.",
+    "ctx": "customblocker description (Wooden Gate)"
+  },
+  "obj_desc::This is a Dwarven Educational Grate. It is all that stands between you and your death.": {
+    "en": "This is a Dwarven Educational Grate. It is all that stands between you and your death.",
+    "ua": "Це Дворфські освітні ґрати. Тільки вони й стоять між вами та вашою загибеллю.",
+    "ctx": "customblocker description (Dwarven Educational Grate)"
+  },
+  "obj_desc::This is a Dwarven Educational Grate. A Dwarf named Pozzo threw up here in the year 270 after consuming forty-three liters of Sewer Brew.": {
+    "en": "This is a Dwarven Educational Grate. A Dwarf named Pozzo threw up here in the year 270 after consuming forty-three liters of Sewer Brew.",
+    "ua": "Це Дворфські освітні ґрати. У 270 році дворф на ім'я Поццо виблював тут після того, як вихлебтав сорок три літри Каналізаційного варива.",
+    "ctx": "customblocker description (Dwarven Educational Grate)"
+  },
+  "obj_desc::A large pile of rubble blocks your way, and conceals the fact that we could only afford one Dwarven Educational Grate.": {
+    "en": "A large pile of rubble blocks your way, and conceals the fact that we could only afford one Dwarven Educational Grate.",
+    "ua": "Велика купа щебеню перегороджує вам шлях і приховує той факт, що ми змогли дозволити собі лише одні Дворфські освітні ґрати.",
+    "ctx": "customblocker description (Dungeon Rubble)"
+  },
+  "obj_desc::Every time you see a Dwarven Educational Grate, you feel just a little more educated. At this rate, you will be the most educated Dwarf in the world. Also, the tallest.": {
+    "en": "Every time you see a Dwarven Educational Grate, you feel just a little more educated. At this rate, you will be the most educated Dwarf in the world. Also, the tallest.",
+    "ua": "Щоразу, бачачи Дворфські освітні ґрати, ви відчуваєте себе трішечки освіченішим. Такими темпами ви станете найосвіченішим дворфом у світі. А ще — найвищим.",
+    "ctx": "customblocker description (Dwarven Educational Grate)"
+  },
+  "obj_desc::Yet again, more useful items are stored behind the Dwarven Educational Grate.": {
+    "en": "Yet again, more useful items are stored behind the Dwarven Educational Grate.",
+    "ua": "І знову корисні речі зберігаються за Дворфськими освітніми ґратами.",
+    "ctx": "customblocker description (Dwarven Educational Grate)"
+  },
+  "obj_desc::A large pile of rubble blocks your way.": {
+    "en": "A large pile of rubble blocks your way.",
+    "ua": "Велика купа щебеню перегороджує вам шлях.",
+    "ctx": "customblocker description (Dungeon Rubble)"
+  },
+  "obj_desc::Haven't you suffered enough at the hands of the Dwarven Educational System? Evidently not.": {
+    "en": "Haven't you suffered enough at the hands of the Dwarven Educational System? Evidently not.",
+    "ua": "Хіба ви ще не настраждалися від рук Дворфської освітньої системи? Вочевидь, ні.",
+    "ctx": "customblocker description (Dwarven Educational Grate)"
+  },
+  "obj_name::Small Carpet": {
+    "en": "Small Carpet",
+    "ua": "Малий килим",
+    "ctx": "customengraving name"
+  },
+  "obj_name::Brax's Tapestry": {
+    "en": "Brax's Tapestry",
+    "ua": "Гобелен Бракса",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Wall Sconce": {
+    "en": "Wall Sconce",
+    "ua": "Настінний свічник",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::The flames flicker welcomingly at you. Is that incense?": {
+    "en": "The flames flicker welcomingly at you. Is that incense?",
+    "ua": "Полум'я привітно мерехтить вам назустріч. Це пахощі?",
+    "ctx": "customblocker description (Wall Sconce)"
+  },
+  "obj_name::Fiery Brazier": {
+    "en": "Fiery Brazier",
+    "ua": "Вогняна жаровня",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Rusty Anvil": {
+    "en": "Rusty Anvil",
+    "ua": "Іржаве ковадло",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::This anvil is covered in rust and has a huge crack right through the middle.": {
+    "en": "This anvil is covered in rust and has a huge crack right through the middle.",
+    "ua": "Це ковадло вкрите іржею та має величезну тріщину просто посередині.",
+    "ctx": "customblocker description (Rusty Anvil)"
+  },
+  "obj_name::Rusty Bin": {
+    "en": "Rusty Bin",
+    "ua": "Іржавий бак",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::It's a gross old bin full of rust.": {
+    "en": "It's a gross old bin full of rust.",
+    "ua": "Це гидкий старий бак, повний іржі.",
+    "ctx": "customblocker description (Rusty Bin)"
+  },
+  "obj_name::Furnace": {
+    "en": "Furnace",
+    "ua": "Піч",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::The furnace is empty and cold.": {
+    "en": "The furnace is empty and cold.",
+    "ua": "Піч порожня й холодна.",
+    "ctx": "customblocker description (Furnace)"
+  },
+  "obj_name::Candles On A Shelf": {
+    "en": "Candles On A Shelf",
+    "ua": "Свічки на полиці",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::It's a gross old bin full of rust and muck.": {
+    "en": "It's a gross old bin full of rust and muck.",
+    "ua": "Це гидкий старий бак, повний іржі та бруду.",
+    "ctx": "customblocker description (Rusty Bin)"
+  },
+  "obj_name::Smelter, Mold-form": {
+    "en": "Smelter, Mold-form",
+    "ua": "Плавильня, ливарна форма",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A dusty smelter mold.": {
+    "en": "A dusty smelter mold.",
+    "ua": "Запилена ливарна форма для плавильні.",
+    "ctx": "customblocker description (Smelter, Mold-form)"
+  },
+  "obj_name::Smelter, Furnace": {
+    "en": "Smelter, Furnace",
+    "ua": "Плавильня, піч",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A dusty smelter furnace.": {
+    "en": "A dusty smelter furnace.",
+    "ua": "Запилена плавильна піч.",
+    "ctx": "customblocker description (Smelter, Furnace)"
+  },
+  "obj_name::Weapon Rack": {
+    "en": "Weapon Rack",
+    "ua": "Стійка для зброї",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A wooden weapon rack.": {
+    "en": "A wooden weapon rack.",
+    "ua": "Дерев'яна стійка для зброї.",
+    "ctx": "customblocker description (Weapon Rack)"
+  },
+  "obj_name::Table": {
+    "en": "Table",
+    "ua": "Стіл",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::It's mostly a table. What did you expect?": {
+    "en": "It's mostly a table. What did you expect?",
+    "ua": "Здебільшого це стіл. А чого ви очікували?",
+    "ctx": "customblocker description (Table)"
+  },
+  "obj_desc::It's a gross old bin full of dross.": {
+    "en": "It's a gross old bin full of dross.",
+    "ua": "Це гидкий старий бак, повний шлаку.",
+    "ctx": "customblocker description (Rusty Bin)"
+  },
+  "obj_name::Short Alchemy Workbench": {
+    "en": "Short Alchemy Workbench",
+    "ua": "Малий алхімічний верстак",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A short alchemy workbench. There are only a few dubious-looking oils remaining.": {
+    "en": "A short alchemy workbench. There are only a few dubious-looking oils remaining.",
+    "ua": "Малий алхімічний верстак. Залишилося лише кілька олій вельми сумнівного вигляду.",
+    "ctx": "customblocker description (Short Alchemy Workbench)"
+  },
+  "obj_desc::It's a gross old bin full of pungent sludge.": {
+    "en": "It's a gross old bin full of pungent sludge.",
+    "ua": "Це гидкий старий бак, повний смердючої жижі.",
+    "ctx": "customblocker description (Rusty Bin)"
+  },
+  "obj_name::Alchemy Workbench": {
+    "en": "Alchemy Workbench",
+    "ua": "Алхімічний верстак",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::An alchemy workbench. The bottles are chipped and cracked. All the good stuff has looted.": {
+    "en": "An alchemy workbench. The bottles are chipped and cracked. All the good stuff has looted.",
+    "ua": "Алхімічний верстак. Пляшки надщерблені й потріскані. Усе путнє вже розтягли.",
+    "ctx": "customblocker description (Alchemy Workbench)"
+  },
+  "obj_name::Alchemist's Still": {
+    "en": "Alchemist's Still",
+    "ua": "Алхімічний перегінний куб",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::This still-slash-alembic is cold and still. Who knows what potent potables once flowed through these pipes?": {
+    "en": "This still-slash-alembic is cold and still. Who knows what potent potables once flowed through these pipes?",
+    "ua": "Цей перегінний-куб-він-же-алембік холодний і нерухомий. Хтозна, яке міцнюче пійло колись текло цими трубками?",
+    "ctx": "customblocker description (Alchemist's Still)"
+  },
+  "obj_name::Short Tinkerer's Workbench": {
+    "en": "Short Tinkerer's Workbench",
+    "ua": "Малий верстак винахідника",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A short tinkerer's workbench. There are only a few suspicious-looking gears lying around.": {
+    "en": "A short tinkerer's workbench. There are only a few suspicious-looking gears lying around.",
+    "ua": "Малий верстак винахідника. Навколо валяється лише кілька підозрілих шестерень.",
+    "ctx": "customblocker description (Short Tinkerer's Workbench)"
+  },
+  "obj_desc::It's a gross old bin full of stripped bolts, square wheels, and toothless cogs.": {
+    "en": "It's a gross old bin full of stripped bolts, square wheels, and toothless cogs.",
+    "ua": "Це гидкий старий бак, повний зірваних болтів, квадратних коліс і беззубих шестерень.",
+    "ctx": "customblocker description (Rusty Bin)"
+  },
+  "obj_name::Tinkerer's Workbench": {
+    "en": "Tinkerer's Workbench",
+    "ua": "Верстак винахідника",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A tinkerer's workbench. A number of bent rods and failed widgets are strewn about; nothing useful.": {
+    "en": "A tinkerer's workbench. A number of bent rods and failed widgets are strewn about; nothing useful.",
+    "ua": "Верстак винахідника. Навколо розкидано купу погнутих стрижнів і невдалих штуковин; нічого корисного.",
+    "ctx": "customblocker description (Tinkerer's Workbench)"
+  },
+  "obj_name::Tinkerer's Furnace": {
+    "en": "Tinkerer's Furnace",
+    "ua": "Піч винахідника",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::You could see yourself heating up a nice can of beans on this stove.": {
+    "en": "You could see yourself heating up a nice can of beans on this stove.",
+    "ua": "Так і уявляєте, як розігріваєте на цій пічці добрячу бляшанку квасолі.",
+    "ctx": "customblocker description (Tinkerer's Furnace)"
+  },
+  "obj_name::Practice Target": {
+    "en": "Practice Target",
+    "ua": "Тренувальна мішень",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Whoever used this last wasn't a very good shot.": {
+    "en": "Whoever used this last wasn't a very good shot.",
+    "ua": "Хто б не стріляв у неї останнім, влучністю він не вирізнявся.",
+    "ctx": "customblocker description (Practice Target)"
+  },
+  "obj_desc::Bullseye!": {
+    "en": "Bullseye!",
+    "ua": "Прямісінько в яблучко!",
+    "ctx": "customblocker description (Practice Target)"
+  },
+  "obj_desc::Looks familiar somehow.": {
+    "en": "Looks familiar somehow.",
+    "ua": "Чимось підозріло знайома.",
+    "ctx": "customblocker description (Practice Target)"
+  },
+  "obj_name::Dusty Bookcase": {
+    "en": "Dusty Bookcase",
+    "ua": "Запилена книжкова шафа",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::The shelves are covered with trash and dubious-looking stains.": {
+    "en": "The shelves are covered with trash and dubious-looking stains.",
+    "ua": "Полиці завалені сміттям і вкриті плямами сумнівного походження.",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_name::Old Shelves": {
+    "en": "Old Shelves",
+    "ua": "Старі полиці",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::On these shelves there's an old shopping list and a glass of milk someone left out for a couple decades.": {
+    "en": "On these shelves there's an old shopping list and a glass of milk someone left out for a couple decades.",
+    "ua": "На цих полицях лежить старий список покупок і стоїть склянка молока, яку хтось забув тут пару десятиліть тому.",
+    "ctx": "customblocker description (Old Shelves)"
+  },
+  "obj_name::Dirty Bookshelf": {
+    "en": "Dirty Bookshelf",
+    "ua": "Брудна книжкова полиця",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Nothing of value remains, it's mostly just ticket stubs, trashy fanfic, and pull-tabs.": {
+    "en": "Nothing of value remains, it's mostly just ticket stubs, trashy fanfic, and pull-tabs.",
+    "ua": "Нічого цінного не лишилося — здебільшого корінці квитків, бульварні фанфіки та ключики від бляшанок.",
+    "ctx": "customblocker description (Dirty Bookshelf)"
+  },
+  "obj_name::Ancient-looking Shelving Unit": {
+    "en": "Ancient-looking Shelving Unit",
+    "ua": "Старовинний стелаж",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::There are strange outlines in the dust covering this shelf. Something was recently moved but you have no idea what it could have been.": {
+    "en": "There are strange outlines in the dust covering this shelf. Something was recently moved but you have no idea what it could have been.",
+    "ua": "У пилу на цій полиці видніються дивні обриси. Щось нещодавно переставили, але ви гадки не маєте, що саме.",
+    "ctx": "customblocker description (Ancient-looking Shelving Unit)"
+  },
+  "obj_name::Magic Spot": {
+    "en": "Magic Spot",
+    "ua": "Магічна пляма",
+    "ctx": "customengraving name"
+  },
+  "obj_name::Burnt Out Magic Spot": {
+    "en": "Burnt Out Magic Spot",
+    "ua": "Вигоріла магічна пляма",
+    "ctx": "customengraving name"
+  },
+  "obj_desc::It smells a bit like burnt hair and aqua vitae.": {
+    "en": "It smells a bit like burnt hair and aqua vitae.",
+    "ua": "Пахне трохи паленим волоссям і живою водою.",
+    "ctx": "customengraving description (Burnt Out Magic Spot)"
+  },
+  "obj_desc::The shelves are covered with trashy romance novels and empty jars.": {
+    "en": "The shelves are covered with trashy romance novels and empty jars.",
+    "ua": "Полиці заставлені дешевими любовними романами та порожніми слоїками.",
+    "ctx": "custombreakable description (Dusty Bookcase)"
+  },
+  "obj_name::Messy Magician's Desk": {
+    "en": "Messy Magician's Desk",
+    "ua": "Захаращений стіл мага",
+    "ctx": "custombreakable name"
+  },
+  "obj_desc::If it ever held magic, there's none left.": {
+    "en": "If it ever held magic, there's none left.",
+    "ua": "Якщо в ньому колись і була магія, то вже не лишилося й сліду.",
+    "ctx": "custombreakable description (Messy Magician's Desk)"
+  },
+  "obj_name::Thaumaturgic Receptacle": {
+    "en": "Thaumaturgic Receptacle",
+    "ua": "Тавматургічне гніздо",
+    "ctx": "customengraving name"
+  },
+  "obj_name::Burnt Out Thaumaturgic Receptacle": {
+    "en": "Burnt Out Thaumaturgic Receptacle",
+    "ua": "Вигоріле тавматургічне гніздо",
+    "ctx": "customengraving name"
+  },
+  "obj_desc::It smells a bit like burnt hair and brimstone.": {
+    "en": "It smells a bit like burnt hair and brimstone.",
+    "ua": "Пахне трохи паленим волоссям і сіркою.",
+    "ctx": "customengraving description (Burnt Out Thaumaturgic Receptacle)"
+  },
+  "obj_desc::The blue flames billow and roll in their chilly little nook.": {
+    "en": "The blue flames billow and roll in their chilly little nook.",
+    "ua": "Блакитне полум'я клубочиться й перекочується у своїй прохолодній ніші.",
+    "ctx": "customblocker description (Wall Sconce)"
+  },
+  "obj_desc::The flames billow and roll in their hot little cranny.": {
+    "en": "The flames billow and roll in their hot little cranny.",
+    "ua": "Полум'я клубочиться й перекочується у своїй розпеченій щілині.",
+    "ctx": "customblocker description (Wall Sconce)"
+  },
+  "ped_name::A Tome of Fire Or Ice": {
+    "en": "A Tome of Fire Or Ice",
+    "ua": "Фоліант Вогню чи Криги",
+    "ctx": "pedestal title"
+  },
+  "ped_text::[The text contains especially lengthy tangential descriptions of the dishes which appear at the feasts of nobility. You are unable to extract any useful information.]": {
+    "en": "[The text contains especially lengthy tangential descriptions of the dishes which appear at the feasts of nobility. You are unable to extract any useful information.]",
+    "ua": "[Текст містить надзвичайно розлогі, геть сторонні описи страв, які подають на бенкетах знаті. Ви не змогли видобути жодної корисної інформації.]",
+    "ctx": "pedestal inscription (A Tome of Fire Or Ice)"
+  },
+  "obj_name::Unlucky Formerly-living Adventurer": {
+    "en": "Unlucky Formerly-living Adventurer",
+    "ua": "Безталанний колись живий шукач пригод",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A sad sight. Suggestive, perhaps, of your own mortality. Quick, grab the loot!": {
+    "en": "A sad sight. Suggestive, perhaps, of your own mortality. Quick, grab the loot!",
+    "ua": "Сумне видовище. Мабуть, воно мало б нагадати про вашу власну смертність. Хутчіш хапайте здобич!",
+    "ctx": "customblocker description (Unlucky Formerly-living Adventurer)"
+  },
+  "obj_name::Diggle Nest": {
+    "en": "Diggle Nest",
+    "ua": "Дігглове гніздо",
+    "ctx": "customengraving name"
+  },
+  "obj_desc::It's a little nest.": {
+    "en": "It's a little nest.",
+    "ua": "Це маленьке гніздечко.",
+    "ctx": "customengraving description (Diggle Nest)"
+  },
+  "obj_desc::It's a cute little nest.": {
+    "en": "It's a cute little nest.",
+    "ua": "Це миле маленьке гніздечко.",
+    "ctx": "customengraving description (Diggle Nest)"
+  },
+  "obj_name::Chalked Scrawl": {
+    "en": "Chalked Scrawl",
+    "ua": "Напис крейдою",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::It says 'Beware the diggles. They're not your friend in nature.'": {
+    "en": "It says 'Beware the diggles. They're not your friend in nature.'",
+    "ua": "Тут написано: «Стережися дігглів. У дикій природі вони тобі не друзі.»",
+    "ctx": "customblocker description (Chalked Scrawl)"
+  },
+  "obj_name::Brazier": {
+    "en": "Brazier",
+    "ua": "Жаровня",
+    "ctx": "customblocker name"
+  },
+  "act_text::Foomp! The braziers ignite.": {
+    "en": "Foomp! The braziers ignite.",
+    "ua": "Фух! Жаровні спалахують.",
+    "ctx": "room action popup text"
+  },
+  "obj_name::Sconce": {
+    "en": "Sconce",
+    "ua": "Свічник",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::The flames burn with hatred for all life.": {
+    "en": "The flames burn with hatred for all life.",
+    "ua": "Полум'я палає ненавистю до всього живого.",
+    "ctx": "customblocker description (Sconce)"
+  },
+  "obj_name::Floor Candles": {
+    "en": "Floor Candles",
+    "ua": "Підлогові свічки",
+    "ctx": "customengraving name"
+  },
+  "obj_desc::The candles flicker in the dank dungeon breeze.": {
+    "en": "The candles flicker in the dank dungeon breeze.",
+    "ua": "Свічки мерехтять на вогкому протязі підземелля.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "obj_name::Weird Wall-fungus": {
+    "en": "Weird Wall-fungus",
+    "ua": "Дивний стінний грибок",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::The pungent stench of mildew emanates from the wet dungeon wall.": {
+    "en": "The pungent stench of mildew emanates from the wet dungeon wall.",
+    "ua": "Від мокрої стіни підземелля тхне їдким смородом плісняви.",
+    "ctx": "customblocker description (Weird Wall-fungus)"
+  },
+  "obj_desc::The flames seem to enjoy their cosy little nook.": {
+    "en": "The flames seem to enjoy their cosy little nook.",
+    "ua": "Схоже, полум'ю неабияк до вподоби його затишна ніша.",
+    "ctx": "customblocker description (Sconce)"
+  },
+  "obj_desc::The fire burns gloomily.": {
+    "en": "The fire burns gloomily.",
+    "ua": "Вогонь горить похмуро.",
+    "ctx": "customblocker description (Wall Sconce)"
+  },
+  "obj_name::Burnt Candles": {
+    "en": "Burnt Candles",
+    "ua": "Догорілі свічки",
+    "ctx": "customengraving name"
+  },
+  "obj_desc::These candles are cold and dead.": {
+    "en": "These candles are cold and dead.",
+    "ua": "Ці свічки холодні й мертві.",
+    "ctx": "customengraving description (Burnt Candles)"
+  },
+  "obj_desc::The flames seem to ponder upon their burning.": {
+    "en": "The flames seem to ponder upon their burning.",
+    "ua": "Здається, язики полум'я розмірковують над самим сенсом свого горіння.",
+    "ctx": "customblocker description (Wall Sconce)"
+  },
+  "obj_desc::The candles flicker in the cool dungeon draft.": {
+    "en": "The candles flicker in the cool dungeon draft.",
+    "ua": "Свічки мерехтять на прохолодному протязі підземелля.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "obj_desc::'Now entering batty country'": {
+    "en": "'Now entering batty country'",
+    "ua": "«Ви вступаєте в край кажанячого божевілля»",
+    "ctx": "customblocker description (Chalked Scrawl)"
+  },
+  "obj_name::Propaganda Poster": {
+    "en": "Propaganda Poster",
+    "ua": "Пропагандистський плакат",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::'Join Lord Dredmor: his dark-yet-efficacious magicks shall unite all the under-dwellers in Victory over the sunny surface world! This message approved by Lord Dredmor.'": {
+    "en": "'Join Lord Dredmor: his dark-yet-efficacious magicks shall unite all the under-dwellers in Victory over the sunny surface world! This message approved by Lord Dredmor.'",
+    "ua": "«Приєднуйся до Лорда Дредмора: його темна, проте вельми дієва магія об'єднає всіх мешканців підземель у Перемозі над сонячним верхнім світом! Це повідомлення схвалено Лордом Дредмором.»",
+    "ctx": "customblocker description (Propaganda Poster)"
+  },
+  "obj_desc::'Fear the large eyebrowed one; it brings strange diseases. Fight to the last!'": {
+    "en": "'Fear the large eyebrowed one; it brings strange diseases. Fight to the last!'",
+    "ua": "«Бійтеся великобрового: воно розносить дивні хвороби. Бийтеся до останнього!»",
+    "ctx": "customblocker description (Propaganda Poster)"
+  },
+  "obj_desc::'When you walk with Dredmor, you walk with Victory. May his black geometry guide us! This message approved by Lord Dredmor.'": {
+    "en": "'When you walk with Dredmor, you walk with Victory. May his black geometry guide us! This message approved by Lord Dredmor.'",
+    "ua": "«Крокуючи з Дредмором, ти крокуєш із Перемогою. Хай веде нас його чорна геометрія! Це повідомлення схвалено Лордом Дредмором.»",
+    "ctx": "customblocker description (Propaganda Poster)"
+  },
+  "obj_desc::'Have you seen this large-eyebrowed person? They are wanted on charges of vandalism, looting, and mass slaughter. Report sightings to Lord Dredmor for rich rewards.'": {
+    "en": "'Have you seen this large-eyebrowed person? They are wanted on charges of vandalism, looting, and mass slaughter. Report sightings to Lord Dredmor for rich rewards.'",
+    "ua": "«Чи бачили ви цю великоброву особу? Її розшукують за звинуваченнями у вандалізмі, мародерстві та масовій різанині. Повідомляйте Лорду Дредмору про кожну зустріч за щедру винагороду.»",
+    "ctx": "customblocker description (Propaganda Poster)"
+  },
+  "obj_desc::These candles have been burnt out for a long time.": {
+    "en": "These candles have been burnt out for a long time.",
+    "ua": "Ці свічки вигоріли вже давним-давно.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "obj_name::Grave of Akumos": {
+    "en": "Grave of Akumos",
+    "ua": "Могила Акумоса",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Here lies Akumos, sworn enemy of the pumpkinn, who died just as he lived: quickly.": {
+    "en": "Here lies Akumos, sworn enemy of the pumpkinn, who died just as he lived: quickly.",
+    "ua": "Тут спочиває Акумос, заклятий ворог гарбузників, який помер так само, як і жив: швидко.",
+    "ctx": "customblocker description (Grave of Akumos)"
+  },
+  "obj_name::G__ve of __sic_": {
+    "en": "G__ve of __sic_",
+    "ua": "М__ила __сік_",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::The grave's inscription is damaged. It looks suspiciously like the work of diggles.": {
+    "en": "The grave's inscription is damaged. It looks suspiciously like the work of diggles.",
+    "ua": "Напис на могилі пошкоджено. Підозріло схоже на витівки дігглів.",
+    "ctx": "customblocker description (G__ve of __sic_)"
+  },
+  "obj_desc::These candles are burned out.": {
+    "en": "These candles are burned out.",
+    "ua": "Ці свічки вигоріли.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "obj_desc::The candles flicker grimly at you.": {
+    "en": "The candles flicker grimly at you.",
+    "ua": "Свічки похмуро мерехтять у ваш бік.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "obj_name::Grave of Stark": {
+    "en": "Grave of Stark",
+    "ua": "Могила Старка",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Here lies Stark the Mycologist. It is said that he was driven raving mad by the effects of his crop.": {
+    "en": "Here lies Stark the Mycologist. It is said that he was driven raving mad by the effects of his crop.",
+    "ua": "Тут спочиває Старк-Міколог. Подейкують, що його довів до скаженого божевілля власний урожай.",
+    "ctx": "customblocker description (Grave of Stark)"
+  },
+  "obj_name::Grave of Daynab": {
+    "en": "Grave of Daynab",
+    "ua": "Могила Дейнаба",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Here lies Daynab who had more swords than sense.": {
+    "en": "Here lies Daynab who had more swords than sense.",
+    "ua": "Тут спочиває Дейнаб, у якого мечів було більше, ніж клепки.",
+    "ctx": "customblocker description (Grave of Daynab)"
+  },
+  "obj_name::Grave of Flex": {
+    "en": "Grave of Flex",
+    "ua": "Могила Флекса",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Here lies the meatcrafter named Flex. His work, too radical to be appreciated in its time, earned him the moniker 'Gagflex'.": {
+    "en": "Here lies the meatcrafter named Flex. His work, too radical to be appreciated in its time, earned him the moniker 'Gagflex'.",
+    "ua": "Тут спочиває м'ясотворець на ім'я Флекс. Його праці, надто радикальні для свого часу, принесли йому прізвисько «Блювофлекс».",
+    "ctx": "customblocker description (Grave of Flex)"
+  },
+  "obj_name::Grave of Everdraed": {
+    "en": "Grave of Everdraed",
+    "ua": "Могила Евердреда",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Here lies the foul pirate Everdraed who gave up the family occupation for the calling of his dreams: rogue archaeology. He was beheaded by a giant spinning blade.": {
+    "en": "Here lies the foul pirate Everdraed who gave up the family occupation for the calling of his dreams: rogue archaeology. He was beheaded by a giant spinning blade.",
+    "ua": "Тут спочиває підступний пірат Евердред, який покинув родинне ремесло заради покликання своєї мрії: авантюрної археології. Йому відтяло голову велетенським обертовим лезом.",
+    "ctx": "customblocker description (Grave of Everdraed)"
+  },
+  "obj_desc::The candles flicker grotesquely.": {
+    "en": "The candles flicker grotesquely.",
+    "ua": "Свічки гротескно мерехтять.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "obj_name::Stone Sarcophagus": {
+    "en": "Stone Sarcophagus",
+    "ua": "Кам'яний саркофаг",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::The name is unreadable and stone cold.": {
+    "en": "The name is unreadable and stone cold.",
+    "ua": "Ім'я нерозбірливе й холодне, мов камінь.",
+    "ctx": "customblocker description (Stone Sarcophagus)"
+  },
+  "obj_desc::The sarcophagus holds its dead and its secrets forever.": {
+    "en": "The sarcophagus holds its dead and its secrets forever.",
+    "ua": "Саркофаг навічно береже своїх мерців і свої таємниці.",
+    "ctx": "customblocker description (Stone Sarcophagus)"
+  },
+  "obj_name::Candelabra": {
+    "en": "Candelabra",
+    "ua": "Канделябр",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::There is no name on this stone sarcophagus.": {
+    "en": "There is no name on this stone sarcophagus.",
+    "ua": "На цьому кам'яному саркофазі немає імені.",
+    "ctx": "customblocker description (Stone Sarcophagus)"
+  },
+  "obj_desc::The candles flicker in the cool crypt's draft.": {
+    "en": "The candles flicker in the cool crypt's draft.",
+    "ua": "Свічки мерехтять на холодному протязі склепу.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "obj_name::Stone Coffin": {
+    "en": "Stone Coffin",
+    "ua": "Кам'яна труна",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Loculus": {
+    "en": "Loculus",
+    "ua": "Локула",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Here lies York son of Blork son of Lekon.": {
+    "en": "Here lies York son of Blork son of Lekon.",
+    "ua": "Тут спочиває Йорк, син Блорка, син Лекона.",
+    "ctx": "customblocker description (Loculus)"
+  },
+  "obj_desc::The engraving is illegible": {
+    "en": "The engraving is illegible",
+    "ua": "Напис нерозбірливий",
+    "ctx": "customblocker description (Loculus)"
+  },
+  "obj_desc::The engraving is illegible.": {
+    "en": "The engraving is illegible.",
+    "ua": "Напис нерозбірливий.",
+    "ctx": "customblocker description (Loculus)"
+  },
+  "obj_desc::The engraving is unreadable.": {
+    "en": "The engraving is unreadable.",
+    "ua": "Напис нечитабельний.",
+    "ctx": "customblocker description (Loculus)"
+  },
+  "obj_desc::The engraving is incomprehensible.": {
+    "en": "The engraving is incomprehensible.",
+    "ua": "Напис геть незбагненний.",
+    "ctx": "customblocker description (Loculus)"
+  },
+  "obj_desc::The flames flicker coldly at you.": {
+    "en": "The flames flicker coldly at you.",
+    "ua": "Полум'я холодно мерехтить на вас.",
+    "ctx": "customblocker description (Wall Sconce)"
+  },
+  "obj_desc::The flames coolly flicker at you.": {
+    "en": "The flames coolly flicker at you.",
+    "ua": "Полум'я відсторонено мерехтить на вас.",
+    "ctx": "customblocker description (Wall Sconce)"
+  },
+  "obj_desc::The flames billow softly.": {
+    "en": "The flames billow softly.",
+    "ua": "Полум'я лагідно коливається.",
+    "ctx": "customblocker description (Wall Sconce)"
+  },
+  "obj_desc::The flames wave despondently at nothing.": {
+    "en": "The flames wave despondently at nothing.",
+    "ua": "Язики полум'я зневірено хитаються в порожнечу.",
+    "ctx": "customblocker description (Wall Sconce)"
+  },
+  "obj_desc::The candles flicker in the draft.": {
+    "en": "The candles flicker in the draft.",
+    "ua": "Свічки мерехтять від протягу.",
+    "ctx": "customengraving description (Candles)"
+  },
+  "obj_desc::The candles flicker in the still air.": {
+    "en": "The candles flicker in the still air.",
+    "ua": "Свічки мерехтять у нерухомому повітрі.",
+    "ctx": "customengraving description (Candles)"
+  },
+  "obj_name::Voltaic Luminescence Lamp": {
+    "en": "Voltaic Luminescence Lamp",
+    "ua": "Електрична люмінесцентна лампа",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Busted Voltaic Luminescence Lamp": {
+    "en": "Busted Voltaic Luminescence Lamp",
+    "ua": "Розбита електрична люмінесцентна лампа",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Staring at this lamp makes your eyes hurt.": {
+    "en": "Staring at this lamp makes your eyes hurt.",
+    "ua": "Якщо довго дивитися на цю лампу, починають боліти очі.",
+    "ctx": "customblocker description (Busted Voltaic Luminescence Lamp)"
+  },
+  "obj_name::Broken Voltaic Luminescence Lamp": {
+    "en": "Broken Voltaic Luminescence Lamp",
+    "ua": "Зламана електрична люмінесцентна лампа",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Flickering Glass Square": {
+    "en": "Flickering Glass Square",
+    "ua": "Мерехтливий скляний квадрат",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::The random patterns are strangely mesmerizing.": {
+    "en": "The random patterns are strangely mesmerizing.",
+    "ua": "Хаотичні візерунки дивним чином заворожують.",
+    "ctx": "customblocker description (Flickering Glass Square)"
+  },
+  "obj_name::Mysterious Glass Square": {
+    "en": "Mysterious Glass Square",
+    "ua": "Загадковий скляний квадрат",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Staring at this thing makes your head hurt.": {
+    "en": "Staring at this thing makes your head hurt.",
+    "ua": "Якщо довго витріщатися на цю штуку, розболиться голова.",
+    "ctx": "customblocker description (Flickering Glass Square)"
+  },
+  "obj_name::Thinking Machine": {
+    "en": "Thinking Machine",
+    "ua": "Мисляча машина",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::It's one of those thinking machines. It doesn't look too bright.": {
+    "en": "It's one of those thinking machines. It doesn't look too bright.",
+    "ua": "Це одна з тих мислячих машин. На вигляд — не надто тямуща.",
+    "ctx": "customblocker description (Thinking Machine)"
+  },
+  "obj_desc::It's a nasty old bookshelf, who'd want it?": {
+    "en": "It's a nasty old bookshelf, who'd want it?",
+    "ua": "Це бридка стара книжкова полиця, кому вона здалася?",
+    "ctx": "customblocker description (Dirty Bookshelf)"
+  },
+  "obj_name::Burnt Out Voltaic Luminescence Lamp": {
+    "en": "Burnt Out Voltaic Luminescence Lamp",
+    "ua": "Перегоріла електрична люмінесцентна лампа",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::An alchemical workbench. Looks like slim pickings.": {
+    "en": "An alchemical workbench. Looks like slim pickings.",
+    "ua": "Алхімічний верстак. Схоже, поживитися тут майже нічим.",
+    "ctx": "customblocker description (Alchemy Workbench)"
+  },
+  "obj_desc::This still-slash-alembic is cold and also still. It reeks of portentious potables.": {
+    "en": "This still-slash-alembic is cold and also still. It reeks of portentious potables.",
+    "ua": "Цей перегінний-куб-він-же-алембік холодний і до того ж нерухомий. Від нього тхне зловісним пійлом.",
+    "ctx": "customblocker description (Alchemist's Still)"
+  },
+  "obj_name::Kaput Voltaic Luminescence Lamp": {
+    "en": "Kaput Voltaic Luminescence Lamp",
+    "ua": "Накрита електрична люмінесцентна лампа",
+    "ctx": "customblocker name"
+  },
+  "ped_name::The Relics": {
+    "en": "The Relics",
+    "ua": "Реліквії",
+    "ctx": "pedestal title"
+  },
+  "ped_text::Here lies the tomb of the unknown hero. He came from another world and departed ours too soon. His deeds are many and legendary. We put his rocket launcher somewhere safe.": {
+    "en": "Here lies the tomb of the unknown hero. He came from another world and departed ours too soon. His deeds are many and legendary. We put his rocket launcher somewhere safe.",
+    "ua": "Тут лежить гробниця невідомого героя. Він прийшов з іншого світу й надто рано покинув наш. Його подвиги численні й легендарні. Його ракетницю ми приховали в надійному місці.",
+    "ctx": "pedestal inscription (The Relics)"
+  },
+  "obj_name::Harmless Red Cube": {
+    "en": "Harmless Red Cube",
+    "ua": "Безневинний червоний куб",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::The cube appears to be docile.": {
+    "en": "The cube appears to be docile.",
+    "ua": "Куб здається цілком сумирним.",
+    "ctx": "customblocker description (Harmless Red Cube)"
+  },
+  "obj_name::Shelves": {
+    "en": "Shelves",
+    "ua": "Полиці",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::These are reference manuals for extra-planar anatomy.": {
+    "en": "These are reference manuals for extra-planar anatomy.",
+    "ua": "Це довідники з позапланарної анатомії.",
+    "ctx": "customblocker description (Shelves)"
+  },
+  "obj_desc::It's mostly Thrusty adventure novels in this shelf.": {
+    "en": "It's mostly Thrusty adventure novels in this shelf.",
+    "ua": "На цій полиці здебільшого пригодницькі романи із серії «Палкий Штрик».",
+    "ctx": "customblocker description (Shelves)"
+  },
+  "obj_desc::You've found some of the dungeon employment records.": {
+    "en": "You've found some of the dungeon employment records.",
+    "ua": "Ви знайшли частину кадрових документів підземелля.",
+    "ctx": "customblocker description (Shelves)"
+  },
+  "obj_desc::Oh, indecipherable texts with saucy illustrations! It's not clear at all what is going on.": {
+    "en": "Oh, indecipherable texts with saucy illustrations! It's not clear at all what is going on.",
+    "ua": "О, нерозбірливі тексти з пікантними ілюстраціями! Геть незрозуміло, що там узагалі коїться.",
+    "ctx": "customblocker description (Shelves)"
+  },
+  "obj_desc::A book called 'Kruach Aum' is featured prominantly, whatever that means.": {
+    "en": "A book called 'Kruach Aum' is featured prominantly, whatever that means.",
+    "ua": "На чільному місці красується книга під назвою «Круах Аум», що б це не означало.",
+    "ctx": "customblocker description (Shelves)"
+  },
+  "obj_desc::These are a series of political treatises, 'On the Rule and Rights of Dominion Concerning Those That Be Undead Beings By Means of Magicks Most Unholy', volumes IV through XXI, though it is missing VII, XIV, and IXX.": {
+    "en": "These are a series of political treatises, 'On the Rule and Rights of Dominion Concerning Those That Be Undead Beings By Means of Magicks Most Unholy', volumes IV through XXI, though it is missing VII, XIV, and IXX.",
+    "ua": "Це серія політичних трактатів «Про правління та права панування щодо тих, хто є істотами нежиттю силою найнечестивішої магії», томи з IV по XXI, хоча бракує VII, XIV та IXX.",
+    "ctx": "customblocker description (Shelves)"
+  },
+  "obj_desc::Tax records. It looks like *someone* hasn't been reporting their full quarterly earnings.": {
+    "en": "Tax records. It looks like *someone* hasn't been reporting their full quarterly earnings.",
+    "ua": "Податкові звіти. Схоже, *дехто* не декларував увесь свій квартальний прибуток.",
+    "ctx": "customblocker description (Shelves)"
+  },
+  "obj_desc::A series of moralistic tracts 'revealing the scourge of health potion addiction which afflicts our veterns'.": {
+    "en": "A series of moralistic tracts 'revealing the scourge of health potion addiction which afflicts our veterns'.",
+    "ua": "Серія моралізаторських трактатів, що «викривають пошесть залежності від зілля здоров'я, яка вражає наших ветеранів».",
+    "ctx": "customblocker description (Shelves)"
+  },
+  "obj_name::Fungal Lamp": {
+    "en": "Fungal Lamp",
+    "ua": "Грибна лампа",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Ice Wyrm Nest": {
+    "en": "Ice Wyrm Nest",
+    "ua": "Гніздо крижаного вирма",
+    "ctx": "customengraving name"
+  },
+  "obj_name::Bone Pile": {
+    "en": "Bone Pile",
+    "ua": "Купа кісток",
+    "ctx": "customengraving name"
+  },
+  "obj_desc::The bones are covered with cute little bite marks.": {
+    "en": "The bones are covered with cute little bite marks.",
+    "ua": "Кістки вкриті милими маленькими слідами від укусів.",
+    "ctx": "customengraving description (Bone Pile)"
+  },
+  "obj_name::Amateur Butchery Project": {
+    "en": "Amateur Butchery Project",
+    "ua": "Аматорський м'ясницький проєкт",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::One of your predecessors.": {
+    "en": "One of your predecessors.",
+    "ua": "Один із ваших попередників.",
+    "ctx": "customblocker description (Amateur Butchery Project)"
+  },
+  "obj_desc::You really, really, don't want to know where all this meat came from.": {
+    "en": "You really, really, don't want to know where all this meat came from.",
+    "ua": "Ви справді, от чесно, не хочете знати, звідки взялося все це м'ясо.",
+    "ctx": "customblocker description (Amateur Butchery Project)"
+  },
+  "obj_desc::Another unhappy skeleton.": {
+    "en": "Another unhappy skeleton.",
+    "ua": "Ще один нещасливий скелет.",
+    "ctx": "customblocker description (Amateur Butchery Project)"
+  },
+  "obj_desc::The candles sputter in the damp air.": {
+    "en": "The candles sputter in the damp air.",
+    "ua": "Свічки потріскують у вогкому повітрі.",
+    "ctx": "customengraving description (Candles)"
+  },
+  "obj_name::Rusty Ol' Bin": {
+    "en": "Rusty Ol' Bin",
+    "ua": "Старий іржавий бак",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::You pretend you didn't look at what was inside this gross old bin.": {
+    "en": "You pretend you didn't look at what was inside this gross old bin.",
+    "ua": "Ви вдаєте, ніби не бачили, що лежить усередині цього гидкого старого бака.",
+    "ctx": "customblocker description (Rusty Ol' Bin)"
+  },
+  "obj_desc::It holds only emptiness.": {
+    "en": "It holds only emptiness.",
+    "ua": "У ньому сама лише порожнеча.",
+    "ctx": "customblocker description (Rusty Ol' Bin)"
+  },
+  "obj_desc::Just dross.": {
+    "en": "Just dross.",
+    "ua": "Самий лиш шлак.",
+    "ctx": "customblocker description (Rusty Ol' Bin)"
+  },
+  "obj_name::Slipgate": {
+    "en": "Slipgate",
+    "ua": "Ковзна брама",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Through the slipgate you glimpse visions of elder worlds that contain fear beyond imagination.": {
+    "en": "Through the slipgate you glimpse visions of elder worlds that contain fear beyond imagination.",
+    "ua": "Крізь ковзну браму промайнули видіння прадавніх світів, де чаїться жах поза межами уяви.",
+    "ctx": "customblocker description (Slipgate)"
+  },
+  "obj_name::Copper Runes": {
+    "en": "Copper Runes",
+    "ua": "Мідні руни",
+    "ctx": "customengraving name"
+  },
+  "obj_name::Demon Head": {
+    "en": "Demon Head",
+    "ua": "Голова демона",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Shrine": {
+    "en": "Shrine",
+    "ua": "Святилище",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::This shrine is dedicated to no god you know of.": {
+    "en": "This shrine is dedicated to no god you know of.",
+    "ua": "Це святилище присвячене якомусь невідомому вам божеству.",
+    "ctx": "customblocker description (Shrine)"
+  },
+  "obj_desc::The candles flicker spitefully at you.": {
+    "en": "The candles flicker spitefully at you.",
+    "ua": "Свічки злостиво мерехтять на вас.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "obj_name::Statue of Cake": {
+    "en": "Statue of Cake",
+    "ua": "Статуя торта",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A statue of a cake. This one is a birthday cake.": {
+    "en": "A statue of a cake. This one is a birthday cake.",
+    "ua": "Статуя торта. Цей — іменинний.",
+    "ctx": "customblocker description (Statue of Cake)"
+  },
+  "obj_desc::A statue of a cake. This one is a Sacher Torte.": {
+    "en": "A statue of a cake. This one is a Sacher Torte.",
+    "ua": "Статуя торта. Цей — торт «Захер».",
+    "ctx": "customblocker description (Statue of Cake)"
+  },
+  "obj_desc::A statue of a cake. This one is an upside-down cake, but has been placed right way up for your convenience.": {
+    "en": "A statue of a cake. This one is an upside-down cake, but has been placed right way up for your convenience.",
+    "ua": "Статуя торта. Це перевернутий пиріг, але для вашої зручності його поставили як слід.",
+    "ctx": "customblocker description (Statue of Cake)"
+  },
+  "obj_desc::A statue of a cake. This one is a Black Forest cake.": {
+    "en": "A statue of a cake. This one is a Black Forest cake.",
+    "ua": "Статуя торта. Цей — торт «Чорний ліс».",
+    "ctx": "customblocker description (Statue of Cake)"
+  },
+  "obj_desc::The candles flicker aloofly at you.": {
+    "en": "The candles flicker aloofly at you.",
+    "ua": "Свічки гордовито мерехтять у ваш бік.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "obj_desc::The flames billow and roll in their little nook.": {
+    "en": "The flames billow and roll in their little nook.",
+    "ua": "Полум'я клубочиться й перекочується у своїй маленькій ніші.",
+    "ctx": "customblocker description (Wall Sconce)"
+  },
+  "obj_desc::The flames of these candles writhe tentacularly in the damp air.": {
+    "en": "The flames of these candles writhe tentacularly in the damp air.",
+    "ua": "Язики полум'я цих свічок звиваються, мов щупальця, у вогкому повітрі.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "obj_desc::The flames of these candles struggle against the dampness.": {
+    "en": "The flames of these candles struggle against the dampness.",
+    "ua": "Вогники цих свічок відчайдушно борються з вогкістю.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "obj_desc::These candles have flickered their last in this soggy domain.": {
+    "en": "These candles have flickered their last in this soggy domain.",
+    "ua": "Ці свічки відмерехтіли своє в цьому сирому володінні.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "obj_name::Fishy Sconce": {
+    "en": "Fishy Sconce",
+    "ua": "Рибний свічник",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::The fishy little flame beats with the steady rhythm of the waves.": {
+    "en": "The fishy little flame beats with the steady rhythm of the waves.",
+    "ua": "Риб'ячий вогник пульсує в розміреному ритмі хвиль.",
+    "ctx": "customblocker description (Fishy Sconce)"
+  },
+  "obj_desc::These flames burn for the glory of Krong.": {
+    "en": "These flames burn for the glory of Krong.",
+    "ua": "Це полум'я палає во славу Кронга.",
+    "ctx": "customblocker description (Brazier)"
+  },
+  "obj_desc::The candles flicker judgmentally at you.": {
+    "en": "The candles flicker judgmentally at you.",
+    "ua": "Свічки осудливо мерехтять на вас.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "obj_desc::The flames flicker fickly at you.": {
+    "en": "The flames flicker fickly at you.",
+    "ua": "Полум'я мінливо мерехтить перед вами.",
+    "ctx": "customblocker description (Wall Sconce)"
+  },
+  "obj_desc::'Best let fisk be: It is no man that kens what yon murky depth render forth.'": {
+    "en": "'Best let fisk be: It is no man that kens what yon murky depth render forth.'",
+    "ua": "«Ліпше фіск не чіпати: не відає жоден муж, що ота каламутна глибінь винесе на поверхню.»",
+    "ctx": "customblocker description (Chalked Scrawl)"
+  },
+  "obj_name::Grave of Gretchen": {
+    "en": "Grave of Gretchen",
+    "ua": "Могила Ґретхен",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A member of The Heroic Friends, in the end the one situation Gretchen could not charm her way out of was the deadly embrace of the Dwarven Riddle-trap. The Dwarves don't really understand how riddles are supposed to work so they invariably end in crushing and spikes.": {
+    "en": "A member of The Heroic Friends, in the end the one situation Gretchen could not charm her way out of was the deadly embrace of the Dwarven Riddle-trap. The Dwarves don't really understand how riddles are supposed to work so they invariably end in crushing and spikes.",
+    "ua": "Учасниця «Героїчних Друзів». Єдина халепа, з якої Ґретхен так і не змогла викрутитися за допомогою чарівності, — смертельні обійми Дворфської пастки-загадки. Дворфи не надто тямлять, як мають працювати загадки, тож вони незмінно закінчуються розчавленням і шипами.",
+    "ctx": "customblocker description (Grave of Gretchen)"
+  },
+  "obj_name::Grave of Gunther": {
+    "en": "Grave of Gunther",
+    "ua": "Могила Ґюнтера",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A member of The Heroic Friends, Gunther was cut down by a despicable robber-knight. Well. Actually more like several dozen of the robber-knight's men. They threw him off a bridge because they couldn't cut through Gunther's plate armour. Fortunately, it was the dead of winter and the river was frozen solid. Unfortunately, the river was frozen solid. Suddenly a pack of hungry wolves appeared and [the story goes on for some tiresome length before Gunther finally gets it].": {
+    "en": "A member of The Heroic Friends, Gunther was cut down by a despicable robber-knight. Well. Actually more like several dozen of the robber-knight's men. They threw him off a bridge because they couldn't cut through Gunther's plate armour. Fortunately, it was the dead of winter and the river was frozen solid. Unfortunately, the river was frozen solid. Suddenly a pack of hungry wolves appeared and [the story goes on for some tiresome length before Gunther finally gets it].",
+    "ua": "Учасник «Героїчних Друзів», Ґюнтер поліг від руки підлого лицаря-розбійника. Ну, точніше, кількох десятків людей цього лицаря-розбійника. Вони скинули його з мосту, бо не змогли пробити лати Ґюнтера. На щастя, стояла люта зима й річка геть промерзла. На нещастя, річка геть промерзла. Раптом з'явилася зграя голодних вовків, і [оповідь стомливо тягнеться ще довго, перш ніж Ґюнтеру нарешті настає гаплик].",
+    "ctx": "customblocker description (Grave of Gunther)"
+  },
+  "obj_name::Grave of Ebhard": {
+    "en": "Grave of Ebhard",
+    "ua": "Могила Ебгарда",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A member of The Heroic Friends and devout monk, Ebhard's prayers of cleansing and healing offended a crowd of loathesome peasants, several gargoyles, and especially the demon who had enthralled the whole lot. Thus ended Ebhard.": {
+    "en": "A member of The Heroic Friends and devout monk, Ebhard's prayers of cleansing and healing offended a crowd of loathesome peasants, several gargoyles, and especially the demon who had enthralled the whole lot. Thus ended Ebhard.",
+    "ua": "Учасник «Героїчних Друзів» і побожний чернець. Молитви Ебгарда про очищення та зцілення образили натовп мерзенних селян, кількох ґаргулій, а надто демона, який заворожив усю цю братію. На тому Ебгард і скінчився.",
+    "ctx": "customblocker description (Grave of Ebhard)"
+  },
+  "obj_name::Grave of Hans": {
+    "en": "Grave of Hans",
+    "ua": "Могила Ганса",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A brief member of The Heroic Friends, Hans did not manage to even start his greatest adventure: While mixing up a batch of his special 'Thunder Bomb' potions, the inn and several surrounding structures collapses in a burst of flames. Then the rubble exploded. Hans' adventuring companions swore to official investigators that the whole thing was some kind of coincidence, swamp gas maybe, and they didn't even know that guy very well besides who knows where he got off to.": {
+    "en": "A brief member of The Heroic Friends, Hans did not manage to even start his greatest adventure: While mixing up a batch of his special 'Thunder Bomb' potions, the inn and several surrounding structures collapses in a burst of flames. Then the rubble exploded. Hans' adventuring companions swore to official investigators that the whole thing was some kind of coincidence, swamp gas maybe, and they didn't even know that guy very well besides who knows where he got off to.",
+    "ua": "Недовгочасний учасник «Героїчних Друзів», Ганс так і не встиг навіть почати свою найвеличнішу пригоду: поки він колотив партію своїх фірмових зіль «Громова бомба», корчма та кілька сусідніх будівель завалилися у спалаху полум'я. А потім вибухнули ще й уламки. Товариші Ганса по пригодах присягалися слідчим, що все це якийсь збіг, може, болотний газ, та й узагалі вони ледве знали того хлопця, і хтозна, куди він подівся.",
+    "ctx": "customblocker description (Grave of Hans)"
+  },
+  "obj_desc::It's covered with charred spots and a dusting of foul-smelling ash.": {
+    "en": "It's covered with charred spots and a dusting of foul-smelling ash.",
+    "ua": "Усе вкрите обвугленими плямами й припорошене смердючим попелом.",
+    "ctx": "customblocker description (Alchemy Workbench)"
+  },
+  "obj_desc::It reads 'What does being fair have to do with anything?'": {
+    "en": "It reads 'What does being fair have to do with anything?'",
+    "ua": "Напис говорить: «А до чого тут узагалі справедливість?»",
+    "ctx": "customblocker description (Chalked Scrawl)"
+  },
+  "obj_desc::These little flames try their best to illuminate the depths of the dungeon.": {
+    "en": "These little flames try their best to illuminate the depths of the dungeon.",
+    "ua": "Ці маленькі вогники щосили намагаються освітити глибини підземелля.",
+    "ctx": "customblocker description (Sconce)"
+  },
+  "obj_desc::The flames flit forgetfully.": {
+    "en": "The flames flit forgetfully.",
+    "ua": "Полум'я забудькувато пурхає.",
+    "ctx": "customblocker description (Sconce)"
+  },
+  "obj_desc::The flames dance with determination.": {
+    "en": "The flames dance with determination.",
+    "ua": "Полум'я рішуче танцює.",
+    "ctx": "customblocker description (Sconce)"
+  },
+  "obj_name::Tomb of Lekon": {
+    "en": "Tomb of Lekon",
+    "ua": "Гробниця Лекона",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Here lies Lekon The Seer. With his dying breath he spoke: 'It wasn't worth the wait.' ": {
+    "en": "Here lies Lekon The Seer. With his dying breath he spoke: 'It wasn't worth the wait.' ",
+    "ua": "Тут спочиває Лекон Провидець. Перед останнім подихом він мовив: «Воно не було варте очікування.» ",
+    "ctx": "customblocker description (Tomb of Lekon)"
+  },
+  "obj_desc::The brazier glows smugly.": {
+    "en": "The brazier glows smugly.",
+    "ua": "Жаровня самовдоволено жевріє.",
+    "ctx": "customblocker description (Brazier)"
+  },
+  "obj_desc::The brazier glows lazily.": {
+    "en": "The brazier glows lazily.",
+    "ua": "Жаровня ліниво жевріє.",
+    "ctx": "customblocker description (Brazier)"
+  },
+  "obj_name::Stone Column": {
+    "en": "Stone Column",
+    "ua": "Кам'яна колона",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::It stands, mostly immovable.": {
+    "en": "It stands, mostly immovable.",
+    "ua": "Стоїть собі, переважно непорушна.",
+    "ctx": "customblocker description (Stone Column)"
+  },
+  "obj_desc::The brazier glows languidly.": {
+    "en": "The brazier glows languidly.",
+    "ua": "Жаровня млосно жевріє.",
+    "ctx": "customblocker description (Brazier)"
+  },
+  "obj_name::Stone Slot": {
+    "en": "Stone Slot",
+    "ua": "Кам'яний проріз",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Carved Dais": {
+    "en": "Carved Dais",
+    "ua": "Різьблений поміст",
+    "ctx": "customengraving name"
+  },
+  "act_text::The entire Mustache Fighting League has been summoned by your plundering of their most holy treasures!": {
+    "en": "The entire Mustache Fighting League has been summoned by your plundering of their most holy treasures!",
+    "ua": "Ваше розграбування найсвятіших скарбів прикликало всю Лігу Вусатих Бійців!",
+    "ctx": "room action popup text"
+  },
+  "act_text::With a rustling of leaves a horde of angry gnomes appear!": {
+    "en": "With a rustling of leaves a horde of angry gnomes appear!",
+    "ua": "Із шелестом листя з'являється орда розлючених гномів!",
+    "ctx": "room action popup text"
+  },
+  "act_text::A mist surrounds you.": {
+    "en": "A mist surrounds you.",
+    "ua": "Вас огортає туман.",
+    "ctx": "room action popup text"
+  },
+  "ped_name::Only the Brave": {
+    "en": "Only the Brave",
+    "ua": "Лише для хоробрих",
+    "ctx": "pedestal title"
+  },
+  "ped_text::Seize the artifact at your own risk - and only if you can handle its power.": {
+    "en": "Seize the artifact at your own risk - and only if you can handle its power.",
+    "ua": "Забирайте артефакт на власний страх і ризик — і лише якщо здатні впоратися з його силою.",
+    "ctx": "pedestal inscription (Only the Brave)"
+  },
+  "act_text::You are blasted by the artifact's power!": {
+    "en": "You are blasted by the artifact's power!",
+    "ua": "Вас уразила сила артефакту!",
+    "ctx": "room action popup text"
+  },
+  "obj_name::Receptacle": {
+    "en": "Receptacle",
+    "ua": "Гніздо",
+    "ctx": "customengraving name"
+  },
+  "obj_desc::A receptacle for runes.": {
+    "en": "A receptacle for runes.",
+    "ua": "Гніздо для рун.",
+    "ctx": "customengraving description (Receptacle)"
+  },
+  "act_text::A vending machine appears!": {
+    "en": "A vending machine appears!",
+    "ua": "З'являється торговельний автомат!",
+    "ctx": "room action popup text"
+  },
+  "ped_name::Warning": {
+    "en": "Warning",
+    "ua": "Попередження",
+    "ctx": "pedestal title"
+  },
+  "ped_text::Mass pitting mechanism above.": {
+    "en": "Mass pitting mechanism above.",
+    "ua": "Над головою — механізм масового скидання в яму.",
+    "ctx": "pedestal inscription (Warning)"
+  },
+  "act_text::A horde of monsters fall into the pit!": {
+    "en": "A horde of monsters fall into the pit!",
+    "ua": "У яму падає орда чудовиськ!",
+    "ctx": "room action popup text"
+  },
+  "ped_text::Dwarven Express Post.": {
+    "en": "Dwarven Express Post.",
+    "ua": "Дворфська експрес-пошта.",
+    "ctx": "pedestal inscription (Warning)"
+  },
+  "act_text::Some ancient evil is dislodged from the ceiling above!": {
+    "en": "Some ancient evil is dislodged from the ceiling above!",
+    "ua": "Зі стелі над вами зірвалося якесь прадавнє зло!",
+    "ctx": "room action popup text"
+  },
+  "obj_name::Iron Grate": {
+    "en": "Iron Grate",
+    "ua": "Залізна решітка",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::The iron bars of the grate refuse to let you pass.": {
+    "en": "The iron bars of the grate refuse to let you pass.",
+    "ua": "Залізні прути решітки навідріз відмовляються вас пропускати.",
+    "ctx": "customblocker description (Iron Grate)"
+  },
+  "act_text::The guards come running!": {
+    "en": "The guards come running!",
+    "ua": "Збігається сторожа!",
+    "ctx": "room action popup text"
+  },
+  "act_text::You must now face a ghastly foe in... THE PIT!": {
+    "en": "You must now face a ghastly foe in... THE PIT!",
+    "ua": "Тепер ви маєте зійтися з моторошним ворогом у... ЯМІ!",
+    "ctx": "room action popup text"
+  },
+  "act_text::Well done, warrior. You may claim your prize.": {
+    "en": "Well done, warrior. You may claim your prize.",
+    "ua": "Добра робота, воїне. Можете забрати свою нагороду.",
+    "ctx": "room action popup text"
+  },
+  "ped_name::Refreshment": {
+    "en": "Refreshment",
+    "ua": "Підкріплення",
+    "ctx": "pedestal title"
+  },
+  "ped_text::Make a wish, and pull the lever.": {
+    "en": "Make a wish, and pull the lever.",
+    "ua": "Загадайте бажання та потягніть за важіль.",
+    "ctx": "pedestal inscription (Refreshment)"
+  },
+  "ped_name::Heh heh heh.": {
+    "en": "Heh heh heh.",
+    "ua": "Хе-хе-хе.",
+    "ctx": "pedestal title"
+  },
+  "ped_text::Pull lever to engage Dark Forces. Heh, heh, heh. Heh. HEH.": {
+    "en": "Pull lever to engage Dark Forces. Heh, heh, heh. Heh. HEH.",
+    "ua": "Потягніть за важіль, щоб задіяти Темні Сили. Хе, хе, хе. Хе. ХЕ.",
+    "ctx": "pedestal inscription (Heh heh heh.)"
+  },
+  "obj_name::Corrupted Anvil": {
+    "en": "Corrupted Anvil",
+    "ua": "Спаплюжене ковадло",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::This Anvil of Krong has been shamefully defiled.": {
+    "en": "This Anvil of Krong has been shamefully defiled.",
+    "ua": "Це Ковадло Кронга було ганебно спаплюжене.",
+    "ctx": "customblocker description (Corrupted Anvil)"
+  },
+  "act_text::Praises to the faithful adventurer, the shrine is cleansed and Krong may reward you! Or not.": {
+    "en": "Praises to the faithful adventurer, the shrine is cleansed and Krong may reward you! Or not.",
+    "ua": "Слава вірному шукачу пригод — святилище очищено, і Кронг може вас винагородити! Або ж ні.",
+    "ctx": "room action popup text"
+  },
+  "obj_desc::The flames burn with rage.": {
+    "en": "The flames burn with rage.",
+    "ua": "Полум'я палає люттю.",
+    "ctx": "customblocker description (Sconce)"
+  },
+  "obj_desc::Caution: candle may be made of 100% Diggle Earwax.": {
+    "en": "Caution: candle may be made of 100% Diggle Earwax.",
+    "ua": "Обережно: свічка може складатися на 100% із дігглової вушної сірки.",
+    "ctx": "customengraving description (Floor Candles)"
+  },
+  "act_text::An ambush! You're doomed!": {
+    "en": "An ambush! You're doomed!",
+    "ua": "Засідка! Ви приречені!",
+    "ctx": "room action popup text"
+  },
+  "obj_name::Conspicuous Stone Slot": {
+    "en": "Conspicuous Stone Slot",
+    "ua": "Помітний кам'яний проріз",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Inconspicuous Stone Slot": {
+    "en": "Inconspicuous Stone Slot",
+    "ua": "Непомітний кам'яний проріз",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Forboding Stone Slot": {
+    "en": "Forboding Stone Slot",
+    "ua": "Зловісний кам'яний проріз",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Anonymous Stone Slot": {
+    "en": "Anonymous Stone Slot",
+    "ua": "Анонімний кам'яний проріз",
+    "ctx": "customblocker name"
+  },
+  "act_text::They came from behind!": {
+    "en": "They came from behind!",
+    "ua": "Вони зайшли з тилу!",
+    "ctx": "room action popup text"
+  },
+  "obj_name::Iron Bars": {
+    "en": "Iron Bars",
+    "ua": "Залізні ґрати",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Stout iron bars.": {
+    "en": "Stout iron bars.",
+    "ua": "Міцні залізні ґрати.",
+    "ctx": "customblocker description (Iron Bars)"
+  },
+  "obj_name::Grave of Benenato": {
+    "en": "Grave of Benenato",
+    "ua": "Могила Бененато",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Here lies the dandy rogue Benenato, who was buried along with his wardrobe, for the good of humanity.": {
+    "en": "Here lies the dandy rogue Benenato, who was buried along with his wardrobe, for the good of humanity.",
+    "ua": "Тут спочиває чепурун-пройдисвіт Бененато, якого поховали разом із його гардеробом — заради блага людства.",
+    "ctx": "customblocker description (Grave of Benenato)"
+  },
+  "obj_name::Closet Bar": {
+    "en": "Closet Bar",
+    "ua": "Штанга для одягу",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A bar for hanging articles of clothing.": {
+    "en": "A bar for hanging articles of clothing.",
+    "ua": "Штанга, на яку вішають предмети одягу.",
+    "ctx": "customblocker description (Closet Bar)"
+  },
+  "obj_name::Bronze Brazier": {
+    "en": "Bronze Brazier",
+    "ua": "Бронзова жаровня",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Magic Sconce": {
+    "en": "Magic Sconce",
+    "ua": "Магічний свічник",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::The flames flutter cryptically in patterns you can't make sense of.": {
+    "en": "The flames flutter cryptically in patterns you can't make sense of.",
+    "ua": "Полум'я загадково тріпоче візерунками, в яких ви не можете розгледіти жодного змісту.",
+    "ctx": "customblocker description (Magic Sconce)"
+  },
+  "obj_desc::The flames flit arcanely around and around.": {
+    "en": "The flames flit arcanely around and around.",
+    "ua": "Полум'я таємничо кружляє по колу.",
+    "ctx": "customblocker description (Magic Sconce)"
+  },
+  "obj_name::Bronze Pedestal": {
+    "en": "Bronze Pedestal",
+    "ua": "Бронзовий п'єдестал",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Mystic Orb": {
+    "en": "Mystic Orb",
+    "ua": "Містична сфера",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Throne": {
+    "en": "Throne",
+    "ua": "Трон",
+    "ctx": "customblocker name"
+  },
+  "obj_name::The Cube": {
+    "en": "The Cube",
+    "ua": "Куб",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Behold, the Cube!": {
+    "en": "Behold, the Cube!",
+    "ua": "Узріть Куб!",
+    "ctx": "customblocker description (The Cube)"
+  },
+  "obj_name::Painting of Kolzar the Magnificent": {
+    "en": "Painting of Kolzar the Magnificent",
+    "ua": "Картина Колзара Величного",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A lesser-known wizard with a cult following. I still prefer Triangulon.": {
+    "en": "A lesser-known wizard with a cult following. I still prefer Triangulon.",
+    "ua": "Маловідомий чарівник із культовою фан-базою. Та я все одно більше люблю Тріангулона.",
+    "ctx": "customblocker description (Painting of Kolzar the Magnificent)"
+  },
+  "obj_name::Vanity": {
+    "en": "Vanity",
+    "ua": "Туалетний столик",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Desk": {
+    "en": "Desk",
+    "ua": "Письмовий стіл",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Hat Rack": {
+    "en": "Hat Rack",
+    "ua": "Вішак для капелюхів",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Books": {
+    "en": "Books",
+    "ua": "Книжки",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Wizardly Cask": {
+    "en": "Wizardly Cask",
+    "ua": "Чарівницька діжка",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Sometimes wizards get together to replenish their mana, tell rude jokes and fall over.": {
+    "en": "Sometimes wizards get together to replenish their mana, tell rude jokes and fall over.",
+    "ua": "Часом чарівники збираються разом, щоб поповнити ману, потравити сороміцькі анекдоти й попадати додолу.",
+    "ctx": "customblocker description (Wizardly Cask)"
+  },
+  "obj_name::Painting of Triangulon": {
+    "en": "Painting of Triangulon",
+    "ua": "Картина Тріангулона",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::OMG is that Triangulon? He's so dreamy.": {
+    "en": "OMG is that Triangulon? He's so dreamy.",
+    "ua": "О боже, це ж Тріангулон?! Він такий красунчик.",
+    "ctx": "customblocker description (Painting of Triangulon)"
+  },
+  "obj_name::Wizarding Degree": {
+    "en": "Wizarding Degree",
+    "ua": "Диплом чарівника",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::A bachelor's of sorcery (BSc.) from \"Bortwain's Distance School of Wizardry.\"": {
+    "en": "A bachelor's of sorcery (BSc.) from \"Bortwain's Distance School of Wizardry.\"",
+    "ua": "Диплом бакалавра чародійства (БЧ.) від «Заочної школи чарівництва Бортвейна».",
+    "ctx": "customblocker description (Wizarding Degree)"
+  },
+  "obj_name::Wizardly Empties": {
+    "en": "Wizardly Empties",
+    "ua": "Чарівницька склотара",
+    "ctx": "customengraving name"
+  },
+  "obj_desc::It's always 5:00 p.m. somewhere in the multiverse.": {
+    "en": "It's always 5:00 p.m. somewhere in the multiverse.",
+    "ua": "Десь у мультивсесвіті завжди вже п'ята вечора.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_name::Couch": {
+    "en": "Couch",
+    "ua": "Диван",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Painting of the Hyperpope": {
+    "en": "Painting of the Hyperpope",
+    "ua": "Портрет Гіперпапи",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Wizards disagree widely on the current Hyperpope's legitimacy, but his choice of headwear is universally respected and admired nonetheless.": {
+    "en": "Wizards disagree widely on the current Hyperpope's legitimacy, but his choice of headwear is universally respected and admired nonetheless.",
+    "ua": "Чарівники затято сперечаються щодо легітимності нинішнього Гіперпапи, але його вибір головного убору все одно викликає загальну повагу та захват.",
+    "ctx": "customblocker description (Painting of the Hyperpope)"
+  },
+  "obj_name::Wingback Chair": {
+    "en": "Wingback Chair",
+    "ua": "Крісло з вушками",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Long-dead Wizard": {
+    "en": "Long-dead Wizard",
+    "ua": "Давно померлий чарівник",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::No amount of sorcery could save this wizard from the ravages of time.": {
+    "en": "No amount of sorcery could save this wizard from the ravages of time.",
+    "ua": "Жодна кількість чарів не змогла врятувати цього мага від невблаганного плину часу.",
+    "ctx": "customblocker description (Long-dead Wizard)"
+  },
+  "obj_desc::A little mana is a dangerous thing.": {
+    "en": "A little mana is a dangerous thing.",
+    "ua": "Дрібка мани — небезпечна річ.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_name::A Police Box?": {
+    "en": "A Police Box?",
+    "ua": "Поліцейська будка?",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::The wizards have the box!": {
+    "en": "The wizards have the box!",
+    "ua": "Будка в чарівників!",
+    "ctx": "customblocker description (A Police Box?)"
+  },
+  "act_text::A bright light scans the room and the faint sounds of dot matrix machinery can be heard.": {
+    "en": "A bright light scans the room and the faint sounds of dot matrix machinery can be heard.",
+    "ua": "Яскраве світло сканує кімнату, і чути приглушений скрегіт матричного принтера.",
+    "ctx": "room action popup text"
+  },
+  "obj_name::Rune of Ominous Warning": {
+    "en": "Rune of Ominous Warning",
+    "ua": "Руна лиховісного застереження",
+    "ctx": "customengraving name"
+  },
+  "obj_desc::It's a trap.": {
+    "en": "It's a trap.",
+    "ua": "Це пастка.",
+    "ctx": "customengraving description (Rune of Ominous Warning)"
+  },
+  "obj_desc::Wizards can stop drinking anytime they want.": {
+    "en": "Wizards can stop drinking anytime they want.",
+    "ua": "Чарівники можуть кинути пити будь-якої миті, коли тільки захочуть.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_desc::Looks like someone was running pretty low on mana.": {
+    "en": "Looks like someone was running pretty low on mana.",
+    "ua": "Схоже, у когось добряче підсів запас мани.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_desc::Wizards don't have a problem.": {
+    "en": "Wizards don't have a problem.",
+    "ua": "У чарівників немає жодних проблем.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_name::Distillomancer's Workbench": {
+    "en": "Distillomancer's Workbench",
+    "ua": "Верстак дистиломанта",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::It appears as though someone was producing a potent brew.": {
+    "en": "It appears as though someone was producing a potent brew.",
+    "ua": "Здається, хтось гнав тут добряче міцне вариво.",
+    "ctx": "customblocker description (Distillomancer's Workbench)"
+  },
+  "obj_name::Aquarium": {
+    "en": "Aquarium",
+    "ua": "Акваріум",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Inactive Crystalline Node": {
+    "en": "Inactive Crystalline Node",
+    "ua": "Неактивний кристалічний вузол",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::This crystal node powers abstract arcane machinery. It is currently inactive.": {
+    "en": "This crystal node powers abstract arcane machinery. It is currently inactive.",
+    "ua": "Цей кристалічний вузол живить абстрактні таємні механізми. Наразі він неактивний.",
+    "ctx": "customblocker description (Inactive Crystalline Node)"
+  },
+  "obj_name::Active Crystalline Node": {
+    "en": "Active Crystalline Node",
+    "ua": "Активний кристалічний вузол",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::This crystal node powers abstract arcane machinery. It pulses with thaumaturgic current.": {
+    "en": "This crystal node powers abstract arcane machinery. It pulses with thaumaturgic current.",
+    "ua": "Цей кристалічний вузол живить абстрактні таємні механізми. Він пульсує тавматургічним струмом.",
+    "ctx": "customblocker description (Active Crystalline Node)"
+  },
+  "act_text::You are drunk with thaumaturgic energy! You taste cherries and mild chocolate with a rich finish. 88 points.": {
+    "en": "You are drunk with thaumaturgic energy! You taste cherries and mild chocolate with a rich finish. 88 points.",
+    "ua": "Ви сп'яніли від тавматургічної енергії! Відчуваються нотки вишні й ніжного шоколаду з насиченим посмаком. 88 балів.",
+    "ctx": "room action popup text"
+  },
+  "obj_name::Pew": {
+    "en": "Pew",
+    "ua": "Церковна лава",
+    "ctx": "customblocker name"
+  },
+  "obj_name::The Bomb": {
+    "en": "The Bomb",
+    "ua": "Бомба",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::An object of fear and awe among digglekind, it is said this terrible device is capable of displacing massive amounts of earth almost instantaneously.": {
+    "en": "An object of fear and awe among digglekind, it is said this terrible device is capable of displacing massive amounts of earth almost instantaneously.",
+    "ua": "Предмет страху й благоговіння серед дігглового роду: кажуть, цей жахливий пристрій здатен майже миттєво переміщати колосальні обсяги ґрунту.",
+    "ctx": "customblocker description (The Bomb)"
+  },
+  "obj_name::Diabolical Sconce": {
+    "en": "Diabolical Sconce",
+    "ua": "Диявольський свічник",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::This sconce casts a dim light over your hellish surroundings.": {
+    "en": "This sconce casts a dim light over your hellish surroundings.",
+    "ua": "Цей свічник кидає тьмяне світло на ваше пекельне оточення.",
+    "ctx": "customblocker description (Diabolical Sconce)"
+  },
+  "obj_name::Infernal Throne": {
+    "en": "Infernal Throne",
+    "ua": "Пекельний трон",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::From atop his throne, Vlad Digula, Prince of Diggle Hell, rules over his prison.": {
+    "en": "From atop his throne, Vlad Digula, Prince of Diggle Hell, rules over his prison.",
+    "ua": "З вершини свого трону Влад Діггула, Князь Дігглового Пекла, править власною темницею.",
+    "ctx": "customblocker description (Infernal Throne)"
+  },
+  "obj_name::Torture Rack": {
+    "en": "Torture Rack",
+    "ua": "Диба",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Cage": {
+    "en": "Cage",
+    "ua": "Клітка",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Broken Cage": {
+    "en": "Broken Cage",
+    "ua": "Зламана клітка",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Ex-Wizard": {
+    "en": "Ex-Wizard",
+    "ua": "Екс-чарівник",
+    "ctx": "customengraving name"
+  },
+  "obj_desc::When Wizardkings duel, they don't fool around.": {
+    "en": "When Wizardkings duel, they don't fool around.",
+    "ua": "Коли королі-чарівники стають на дуель, жарти закінчуються.",
+    "ctx": "customengraving description (Ex-Wizard)"
+  },
+  "obj_desc::Wizardkings sometimes get rowdy when drunk.": {
+    "en": "Wizardkings sometimes get rowdy when drunk.",
+    "ua": "Королі-чарівники часом буянять, коли нап'ються.",
+    "ctx": "customengraving description (Ex-Wizard)"
+  },
+  "obj_name::Summoning Circle": {
+    "en": "Summoning Circle",
+    "ua": "Коло прикликання",
+    "ctx": "customengraving name"
+  },
+  "obj_desc::It hums with magic power. You wonder just what is missing to complete the summoning.": {
+    "en": "It hums with magic power. You wonder just what is missing to complete the summoning.",
+    "ua": "Воно гуде від магічної сили. Цікаво, чого ж саме бракує для завершення прикликання.",
+    "ctx": "customengraving description (Summoning Circle)"
+  },
+  "ped_text::Don't disturb my circles.": {
+    "en": "Don't disturb my circles.",
+    "ua": "Не чіпай моїх кіл.",
+    "ctx": "pedestal inscription (Warning)"
+  },
+  "obj_name::Stone Block": {
+    "en": "Stone Block",
+    "ua": "Кам'яний блок",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::'Jv, b a q ougg mgxcotbm xp iwbvh, qmzt.'": {
+    "en": "'Jv, b a q ougg mgxcotbm xp iwbvh, qmzt.'",
+    "ua": "«Йв, б а к оуґґ мґшцотбм шп івбвг, кмзт.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Wmnz I kuo, vcqzxkjlfwxmemnmnjydo iibpgh.'": {
+    "en": "'Wmnz I kuo, vcqzxkjlfwxmemnmnjydo iibpgh.'",
+    "ua": "«Вмнз І куо, вцкзшкйлфвшмемнмнйїдо іібпґг.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Djy a, jx, lvqvrvkjz nw amtlj n, a ly h.'": {
+    "en": "'Djy a, jx, lvqvrvkjz nw amtlj n, a ly h.'",
+    "ua": "«Дйї а, йш, лвкврвкйз нв амтлй н, а ли г.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'T mbeli ftgc vj, dayoxwg h kcmptf m fxwn.'": {
+    "en": "'T mbeli ftgc vj, dayoxwg h kcmptf m fxwn.'",
+    "ua": "«Т мбелі фтґц вй, дайошвґ г кцмптф м фшвн.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Uki n pw v rgmpldgsloa ks brw av, x, mjz.'": {
+    "en": "'Uki n pw v rgmpldgsloa ks brw av, x, mjz.'",
+    "ua": "«Укі н пв в рґмплдґслоа кс брв ав, ш, мйз.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Slv m wu, k, sxixou sm knvt nd hwury.'": {
+    "en": "'Slv m wu, k, sxixou sm knvt nd hwury.'",
+    "ua": "«Слв м ву, к, сшішоу см кнвт нд гвури.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Smtpcdj zv, ne, v v pnel, asbeupf np u.'": {
+    "en": "'Smtpcdj zv, ne, v v pnel, asbeupf np u.'",
+    "ua": "«Смтпцдй зв, не, в в пнел, асбеупф нп у.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Cv ljiz ugum wmd rzvibvjjg vy l yip, rc.'": {
+    "en": "'Cv ljiz ugum wmd rzvibvjjg vy l yip, rc.'",
+    "ua": "«Цв лйіз уґум вмд рзвібвййґ ви л їіп, рц.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Sm. Uxjmp eqp nrvxsy lc. E uvjw.'": {
+    "en": "'Sm. Uxjmp eqp nrvxsy lc. E uvjw.'",
+    "ua": "«См. Ушймп екп нрвши лц. Е увйв.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Noeta horhjcry obdsjpc ntyloek oxza pvar.'": {
+    "en": "'Noeta horhjcry obdsjpc ntyloek oxza pvar.'",
+    "ua": "«Ноета горхйцри обдсйпц нтилоек ошза пвар.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Vbah mgyks, fbgf, b pi ctnit f, fx, lh.'": {
+    "en": "'Vbah mgyks, fbgf, b pi ctnit f, fx, lh.'",
+    "ua": "«Вбаг мґикс, фбґф, б пі цтніт ф, фш, лг.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'G fbyccm l, w rb qgv vgxj qhrvytr, pd.'": {
+    "en": "'G fbyccm l, w rb qgv vgxj qhrvytr, pd.'",
+    "ua": "«Ґ фбиццм л, в рб кґв вґшй кгрвитр, пд.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Uda, y n zqtp bp f cd, j m rnuw lrfnkfb.'": {
+    "en": "'Uda, y n zqtp bp f cd, j m rnuw lrfnkfb.'",
+    "ua": "«Уда, и н зктп бп ф цд, й м рнув лрфнкфб.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Tj sbvf, xybw utfq, wzdbth, x e cmt cdnv.'": {
+    "en": "'Tj sbvf, xybw utfq, wzdbth, x e cmt cdnv.'",
+    "ua": "«Тй сбвф, шибв утфк, вздбтг, ш е цмт цднв.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'C lpvlwmf xurpwd l o, vty inxvhfoc, kle.'": {
+    "en": "'C lpvlwmf xurpwd l o, vty inxvhfoc, kle.'",
+    "ua": "«Ц лпвлвмф шурпвд л о, вти іншвгфоц, кле.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Zni yiqjvzfacxdgqcztt if wicevvxwfuev vq.'": {
+    "en": "'Zni yiqjvzfacxdgqcztt if wicevvxwfuev vq.'",
+    "ua": "«Зні їікйвзфацшдґкцзтт іф віцеввшвфуев вк.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Ut mregeg, c cavtn c vfwk yf jo vti t md.'": {
+    "en": "'Ut mregeg, c cavtn c vfwk yf jo vti t md.'",
+    "ua": "«Ут мреґеґ, ц цавтн ц вфвк иф йо вті т мд.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Yxaz whikjfldsbnrj v, w gdr fz, nllqfg I.'": {
+    "en": "'Yxaz whikjfldsbnrj v, w gdr fz, nllqfg I.'",
+    "ua": "«Ишаз вгікйфлдсбнрй в, в ґдр фз, нллкфґ І.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Lie a, cn zpnhykx. Oh time thy pyramids.'": {
+    "en": "'Lie a, cn zpnhykx. Oh time thy pyramids.'",
+    "ua": "«Ліє а, цн зпнгикш. О часе, твої піраміди.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'C sfaozjeji d mtkcujtjrsinedls, f qlbry.'": {
+    "en": "'C sfaozjeji d mtkcujtjrsinedls, f qlbry.'",
+    "ua": "«Ц сфаозйейі д мткцуйтйрсінедлс, ф клбри.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Hat, am, hvaogvbhdfiaijnyi, tf v bicyp.'": {
+    "en": "'Hat, am, hvaogvbhdfiaijnyi, tf v bicyp.'",
+    "ua": "«Гат, ам, гваоґвбгдфіайниї, тф в біцип.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Nc, nc ulhswnq s, hli ylfuhp ekuwadg, l.'": {
+    "en": "'Nc, nc ulhswnq s, hli ylfuhp ekuwadg, l.'",
+    "ua": "«Нц, нц улгсвнк с, глі илфугп екувадґ, л.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Opewzqbez dr, z, f, r zkr, si m, jiaix.'": {
+    "en": "'Opewzqbez dr, z, f, r zkr, si m, jiaix.'",
+    "ua": "«Опевзкбез др, з, ф, р зкр, сі м, йіаіш.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Lkawdpbzzn m sbklfwhuzi, bbrormreprrgzw.'": {
+    "en": "'Lkawdpbzzn m sbklfwhuzi, bbrormreprrgzw.'",
+    "ua": "«Лкавдпбззн м сбклфвгузі, ббрормрепррґзв.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Bkk nz x, p, baqjm xxfhqy, hg j ytkcys.'": {
+    "en": "'Bkk nz x, p, baqjm xxfhqy, hg j ytkcys.'",
+    "ua": "«Бкк нз ш, п, бакйм шшфгки, гґ й иткцис.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'U tzsn c, v, rhhsq ccymxqc hhjt awcvhdxt.'": {
+    "en": "'U tzsn c, v, rhhsq ccymxqc hhjt awcvhdxt.'",
+    "ua": "«У тзсн ц, в, рггск ццимшкц ггйт авцвгдшт.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Acxxu znvc lemv pzqgyyp, s avo y bs l.'": {
+    "en": "'Acxxu znvc lemv pzqgyyp, s avo y bs l.'",
+    "ua": "«Ацшшу знвц лемв пзкґиип, с аво и бс л.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Qfmwi. F o ozii nf zix ha zmjvwpr iom.'": {
+    "en": "'Qfmwi. F o ozii nf zix ha zmjvwpr iom.'",
+    "ua": "«Кфмві. Ф о озії нф зіш га змйввпр іом.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Lhbqeuc d upwk x ci eosnc, y gs yr, vq.'": {
+    "en": "'Lhbqeuc d upwk x ci eosnc, y gs yr, vq.'",
+    "ua": "«Лгбкеуц д упвк ш ці еоснц, и ґс ир, вк.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Gp erzm ovv hpr cqrpf ljiju xkw zb, x j.'": {
+    "en": "'Gp erzm ovv hpr cqrpf ljiju xkw zb, x j.'",
+    "ua": "«Ґп ерзм овв гпр цкрпф лйійу шкв зб, ш й.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Anmgevo y, q f wzjex ukqqhublviz c, c, m.'": {
+    "en": "'Anmgevo y, q f wzjex ukqqhublviz c, c, m.'",
+    "ua": "«Анмґево и, к ф взйеш укккгублвіз ц, ц, м.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Dalg jg, rvcj I uhtf, rt b dkyk z ftgk.'": {
+    "en": "'Dalg jg, rvcj I uhtf, rt b dkyk z ftgk.'",
+    "ua": "«Далґ йґ, рвцй І угтф, рт б дкик з фтґк.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Qsv p qhvy tub t yl ptr, ktmfr rflxvpuh.'": {
+    "en": "'Qsv p qhvy tub t yl ptr, ktmfr rflxvpuh.'",
+    "ua": "«Ксв п кгви туб т ил птр, ктмфр рфлшвпуг.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Nkyy p, a ba etz nettduby. Esrui mk n.'": {
+    "en": "'Nkyy p, a ba etz nettduby. Esrui mk n.'",
+    "ua": "«Нкии п, а ба етз неттдуби. Есруї мк н.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Chaf lzbx e myzdw, s mbvw bfb, hhhfpdh.'": {
+    "en": "'Chaf lzbx e myzdw, s mbvw bfb, hhhfpdh.'",
+    "ua": "«Чаф лзбш е миздв, с мбвв бфб, гггфпдг.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Zhb, a mydnkx mo tj subkc t, edd, wzz t.'": {
+    "en": "'Zhb, a mydnkx mo tj subkc t, edd, wzz t.'",
+    "ua": "«Жб, а миднкш мо тй субкц т, едд, взз т.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Q vy kla mzcmsyqzl ftcfyw, nqa tb mm on.'": {
+    "en": "'Q vy kla mzcmsyqzl ftcfyw, nqa tb mm on.'",
+    "ua": "«К ви кла мзцмсикзл фтцфив, нка тб мм он.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'X uxx onyruioyhitkzyq, nraeu kjnahy mt.'": {
+    "en": "'X uxx onyruioyhitkzyq, nraeu kjnahy mt.'",
+    "ua": "«Ш ушш онируіоигіткзик, нраеу кйнаги мт.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Zot hg bc, pmzxrwtwkmnto r, xo s o dc ss.'": {
+    "en": "'Zot hg bc, pmzxrwtwkmnto r, xo s o dc ss.'",
+    "ua": "«Зот гґ бц, пмзшрвтвкмнто р, шо с о дц сс.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'X br, d y zzrq vk mv lltpbt yvq ivuwn z.'": {
+    "en": "'X br, d y zzrq vk mv lltpbt yvq ivuwn z.'",
+    "ua": "«Ш бр, д и ззрк вк мв ллтпбт ивк івувн з.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Nfel, du qnw, k ofs, zv jgr, suleu, w.'": {
+    "en": "'Nfel, du qnw, k ofs, zv jgr, suleu, w.'",
+    "ua": "«Нфел, ду кнв, к офс, зв йґр, сулеу, в.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Ig wvbrohhioy, p ox w, ilydoeqsqayji x.'": {
+    "en": "'Ig wvbrohhioy, p ox w, ilydoeqsqayji x.'",
+    "ua": "«Іґ ввброггіои, п ош в, ілидоекскайі ш.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Q vshppn, xd hw, trg, wv rdhy cvn r.'": {
+    "en": "'Q vshppn, xd hw, trg, wv rdhy cvn r.'",
+    "ua": "«К вшппн, шд гв, трґ, вв рдги цвн р.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Bxwb, eur, xnhcnwtgiixskmlwtcuip cujgzgo.'": {
+    "en": "'Bxwb, eur, xnhcnwtgiixskmlwtcuip cujgzgo.'",
+    "ua": "«Бшвб, еур, шнгцнвтґіішскмлвтцуіп цуйґзґо.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Ar. Ytz k j ha, z ppn oabumemh jq kdi.'": {
+    "en": "'Ar. Ytz k j ha, z ppn oabumemh jq kdi.'",
+    "ua": "«Ар. Итз к й га, з ппн оабумемг йк кді.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Dbiegpberhserukpru tn wggct w zlobcn ea.'": {
+    "en": "'Dbiegpberhserukpru tn wggct w zlobcn ea.'",
+    "ua": "«Дбіеґпберхсерукпру тн вґґцт в злобцн еа.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Y qq xozq vwkxxz flz, pda, p hig, hqx c.'": {
+    "en": "'Y qq xozq vwkxxz flz, pda, p hig, hqx c.'",
+    "ua": "«И кк шозк ввкшшз флз, пда, п гіґ, гкш ц.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Zu oepjms k kw, vbohfew, cfkqwibpms w ln.'": {
+    "en": "'Zu oepjms k kw, vbohfew, cfkqwibpms w ln.'",
+    "ua": "«Зу оепймс к кв, вбогфев, цфкквібпмс в лн.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Kwj, ku rlnaso paa bzy r vhaspq exitaw,.'": {
+    "en": "'Kwj, ku rlnaso paa bzy r vhaspq exitaw,.'",
+    "ua": "«Квй, ку рлнасо паа бзи р вгаспк ешітав,.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Vrc b xdciey, c gavsie kqd pohsatasj qm.'": {
+    "en": "'Vrc b xdciey, c gavsie kqd pohsatasj qm.'",
+    "ua": "«Врц б шдціеи, ц ґавсіе ккд погсатасй км.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'No, none of these books make any sense.'": {
+    "en": "'No, none of these books make any sense.'",
+    "ua": "«Ні, жодна з цих книжок не має жодного сенсу.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Hj t rk kde I u vy ocfabe tqqx cddzwsb y.'": {
+    "en": "'Hj t rk kde I u vy ocfabe tqqx cddzwsb y.'",
+    "ua": "«Гй т рк кде І у ви оцфабе тккш цддзвсб и.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'En, fbv cdfeobjgbwmam mfqgxzi, z cqsx,.'": {
+    "en": "'En, fbv cdfeobjgbwmam mfqgxzi, z cqsx,.'",
+    "ua": "«Ен, фбв цдфеобйґбвмам мфкґшзі, з цксш,.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Vv. Vlrhz unry v, crt, xvrcyth w tcsw.'": {
+    "en": "'Vv. Vlrhz unry v, crt, xvrcyth w tcsw.'",
+    "ua": "«Вв. Влргз унри в, црт, шврцитг в тцсв.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Vzc f xlh wh, kiw jxngwn lf ldsirpllrqb.'": {
+    "en": "'Vzc f xlh wh, kiw jxngwn lf ldsirpllrqb.'",
+    "ua": "«Взц ф шлг вг, ків йшнґвн лф лдсірпллркб.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Xc, mz, k kpqtsiqufjb epdno, zxtvrsq, h.'": {
+    "en": "'Xc, mz, k kpqtsiqufjb epdno, zxtvrsq, h.'",
+    "ua": "«Шц, мз, к кпктсікуфйб епдно, зштврск, г.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'E vw bamwqiah g pwn, g wo, amqg, t, ujt.'": {
+    "en": "'E vw bamwqiah g pwn, g wo, amqg, t, ujt.'",
+    "ua": "«Е вв бамвкіаг ґ пвн, ґ во, амкґ, т, уйт.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Km nlcp, q, I, czy qgq chm jmn, b l gfv.'": {
+    "en": "'Km nlcp, q, I, czy qgq chm jmn, b l gfv.'",
+    "ua": "«Км нлцп, к, І, цзи кґк чм ймн, б л ґфв.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Oy qq p, k dapdsjindx q ppl zemrijqhn, b.'": {
+    "en": "'Oy qq p, k dapdsjindx q ppl zemrijqhn, b.'",
+    "ua": "«Ои кк п, к дапдсйіндш к ппл земрійкгн, б.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'X, xr p, fa zpep es bot yhdpc ftaa, rmg.'": {
+    "en": "'X, xr p, fa zpep es bot yhdpc ftaa, rmg.'",
+    "ua": "«Ш, шр п, фа зпеп ес бот игдпц фтаа, рмґ.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Q, uu yggbmrbzqurn, fp zfesoboy u.'": {
+    "en": "'Q, uu yggbmrbzqurn, fp zfesoboy u.'",
+    "ua": "«К, уу иґґбмрбзкурн, фп зфесобои у.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'No, fa civ hbooyopvl lauzh mbypqyldutzja.'": {
+    "en": "'No, fa civ hbooyopvl lauzh mbypqyldutzja.'",
+    "ua": "«Ні, фа ців гбоойопвл лауж мбипкілдутзйа.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Djt za a xvl. D mca j joplqarsjne irn.'": {
+    "en": "'Djt za a xvl. D mca j joplqarsjne irn.'",
+    "ua": "«Дйт за а швл. Д мца й йоплкарсйне ірн.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_desc::'Vd qpxj, cr yyn uhb izqo, zfv, mgnm, b.'": {
+    "en": "'Vd qpxj, cr yyn uhb izqo, zfv, mgnm, b.'",
+    "ua": "«Вд кпшй, цр иин угб ізко, зфв, мґнм, б.»",
+    "ctx": "customblocker description (Dusty Bookcase)"
+  },
+  "obj_name::Portal Controls": {
+    "en": "Portal Controls",
+    "ua": "Пульт порталу",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::They're not working, and you're not an authorized repair service.": {
+    "en": "They're not working, and you're not an authorized repair service.",
+    "ua": "Він не працює, а ви не є авторизованим сервісним центром.",
+    "ctx": "customblocker description (Portal Controls)"
+  },
+  "obj_name::Portal": {
+    "en": "Portal",
+    "ua": "Портал",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Either this is broken, or it's a really short-range portal.": {
+    "en": "Either this is broken, or it's a really short-range portal.",
+    "ua": "Або він зламаний, або це портал ну дуже ближньої дії.",
+    "ctx": "customblocker description (Portal)"
+  },
+  "obj_desc::The console is flashing 'PC LOAD LETTER'.": {
+    "en": "The console is flashing 'PC LOAD LETTER'.",
+    "ua": "На консолі блимає «PC LOAD LETTER».",
+    "ctx": "customblocker description (Portal Controls)"
+  },
+  "obj_desc::Hopefully it's not working from the other side as well.": {
+    "en": "Hopefully it's not working from the other side as well.",
+    "ua": "Сподіваймося, з того боку він теж не працює.",
+    "ctx": "customblocker description (Portal)"
+  },
+  "obj_desc::It's in diagnostic mode. Some problem with CONFIG.SYS.": {
+    "en": "It's in diagnostic mode. Some problem with CONFIG.SYS.",
+    "ua": "Він у режимі діагностики. Якась проблема з CONFIG.SYS.",
+    "ctx": "customblocker description (Portal Controls)"
+  },
+  "obj_desc::This portal's days of sending stab-happy fools into unknown dimensions are over.": {
+    "en": "This portal's days of sending stab-happy fools into unknown dimensions are over.",
+    "ua": "Минули ті дні, коли цей портал відправляв охочих до різанини дурнів у незвідані виміри.",
+    "ctx": "customblocker description (Portal)"
+  },
+  "obj_desc::Unfortunately, Electronics is not a skill tree.": {
+    "en": "Unfortunately, Electronics is not a skill tree.",
+    "ua": "На жаль, «Електроніка» — не гілка навичок.",
+    "ctx": "customblocker description (Portal Controls)"
+  },
+  "obj_desc::Maybe if you tried zapping the PRAM?": {
+    "en": "Maybe if you tried zapping the PRAM?",
+    "ua": "А що, як спробувати скинути PRAM?",
+    "ctx": "customblocker description (Portal Controls)"
+  },
+  "obj_name::Discharged Crystal Node": {
+    "en": "Discharged Crystal Node",
+    "ua": "Розряджений кристалічний вузол",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::This one is all out of magic smoke.": {
+    "en": "This one is all out of magic smoke.",
+    "ua": "У цьому геть скінчився чарівний дим.",
+    "ctx": "customblocker description (Discharged Crystal Node)"
+  },
+  "obj_desc::No signal.": {
+    "en": "No signal.",
+    "ua": "Немає сигналу.",
+    "ctx": "customblocker description (Discharged Crystal Node)"
+  },
+  "obj_name::Workbench": {
+    "en": "Workbench",
+    "ua": "Верстак",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Apparently, sufficiently advanced magic is indistinguishable from technology.": {
+    "en": "Apparently, sufficiently advanced magic is indistinguishable from technology.",
+    "ua": "Вочевидь, достатньо розвинена магія не відрізняється від технології.",
+    "ctx": "customblocker description (Workbench)"
+  },
+  "obj_name::Astrological Banner": {
+    "en": "Astrological Banner",
+    "ua": "Астрологічний штандарт",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::This is important. This means something.": {
+    "en": "This is important. This means something.",
+    "ua": "Це важливо. Це щось означає.",
+    "ctx": "customblocker description (Astrological Banner)"
+  },
+  "obj_desc::Something is in conjunction with something and opposition with something else.": {
+    "en": "Something is in conjunction with something and opposition with something else.",
+    "ua": "Щось перебуває в кон'юнкції з чимось і в опозиції до чогось іншого.",
+    "ctx": "customblocker description (Astrological Banner)"
+  },
+  "obj_desc::You're actually not sure which planets orbit your sun, actually.": {
+    "en": "You're actually not sure which planets orbit your sun, actually.",
+    "ua": "Ви, власне, навіть не певні, які саме планети обертаються навколо вашого сонця, власне.",
+    "ctx": "customblocker description (Astrological Banner)"
+  },
+  "obj_desc::Wizardking astrology is ages beyond that of regular mortal astrology.": {
+    "en": "Wizardking astrology is ages beyond that of regular mortal astrology.",
+    "ua": "Астрологія королів-чарівників на цілі епохи випереджає звичайну смертну астрологію.",
+    "ctx": "customblocker description (Astrological Banner)"
+  },
+  "obj_name::Pedestal": {
+    "en": "Pedestal",
+    "ua": "П'єдестал",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Aetheric Field Aemitter": {
+    "en": "Aetheric Field Aemitter",
+    "ua": "Випромінювач етерного поля",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::This gently humming thaumomechanical device emits invisible fields of arcane energy. When you try to touch it, your fingers go numb and then are gently pushed away by some unseen force.": {
+    "en": "This gently humming thaumomechanical device emits invisible fields of arcane energy. When you try to touch it, your fingers go numb and then are gently pushed away by some unseen force.",
+    "ua": "Цей тихо гудучий тавмомеханічний пристрій випромінює невидимі поля таємної енергії. Коли ви намагаєтеся до нього торкнутися, пальці німіють, а потім якась незрима сила м'яко відштовхує їх.",
+    "ctx": "customblocker description (Aetheric Field Aemitter)"
+  },
+  "obj_desc::The flames flit arcanely around and around, as though they were being manipulated by some mystical force.": {
+    "en": "The flames flit arcanely around and around, as though they were being manipulated by some mystical force.",
+    "ua": "Полум'я таємничо кружляє по колу, немов ним керує якась містична сила.",
+    "ctx": "customblocker description (Magic Sconce)"
+  },
+  "obj_desc::OMG is that Triangulon? Makes me wish I was just a little more equilateral, if you know what I mean.": {
+    "en": "OMG is that Triangulon? Makes me wish I was just a little more equilateral, if you know what I mean.",
+    "ua": "О боже, це ж Тріангулон?! Аж хочеться стати трішечки рівностороннішим, якщо розумієте, про що я.",
+    "ctx": "customblocker description (Painting of Triangulon)"
+  },
+  "obj_desc::Triangulon! It's the picture from when he was on the cover of Mathemagic Beat!": {
+    "en": "Triangulon! It's the picture from when he was on the cover of Mathemagic Beat!",
+    "ua": "Тріангулон! Це ж те саме фото, коли він був на обкладинці «Матемагічного біту»!",
+    "ctx": "customblocker description (Painting of Triangulon)"
+  },
+  "obj_desc::This picture of triangulon is covered with lipstick stains.": {
+    "en": "This picture of triangulon is covered with lipstick stains.",
+    "ua": "Цей портрет Тріангулона весь у слідах від помади.",
+    "ctx": "customblocker description (Painting of Triangulon)"
+  },
+  "obj_desc::My heart skips a beat when I think that about how triangulon's famously angular lips may have touched this bottle.": {
+    "en": "My heart skips a beat when I think that about how triangulon's famously angular lips may have touched this bottle.",
+    "ua": "Моє серце завмирає від самої думки, що славнозвісні гострокутні губи Тріангулона могли торкатися цієї пляшки.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_desc::Just enough light to see the buttons on the vending machine. You know how hard it is to read small print when you need a fix and your eyes are blurry.": {
+    "en": "Just enough light to see the buttons on the vending machine. You know how hard it is to read small print when you need a fix and your eyes are blurry.",
+    "ua": "Рівно стільки світла, щоб розгледіти кнопки на торговельному автоматі. Самі знаєте, як важко читати дрібний шрифт, коли в очах двоїться, а душа вимагає дози.",
+    "ctx": "customblocker description (Magic Sconce)"
+  },
+  "obj_desc::This particular candle serves no useful purpose whatsoever.": {
+    "en": "This particular candle serves no useful purpose whatsoever.",
+    "ua": "Конкретно ця свічка не виконує геть жодної корисної функції.",
+    "ctx": "customblocker description (Magic Sconce)"
+  },
+  "obj_name::Extremely Stubborn Trap": {
+    "en": "Extremely Stubborn Trap",
+    "ua": "Надзвичайно вперта пастка",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::An uber trap is stubbornly guarding this specific bit of floor. No amount of tinkering or thievery is likely to persuade it to move or deactivate.": {
+    "en": "An uber trap is stubbornly guarding this specific bit of floor. No amount of tinkering or thievery is likely to persuade it to move or deactivate.",
+    "ua": "Цей конкретний клаптик підлоги вперто стереже надпастка. Навряд чи будь-яке винахідництво чи злодійство переконає її посунутися або вимкнутися.",
+    "ctx": "customblocker description (Extremely Stubborn Trap)"
+  },
+  "act_text::You have been blasted by Krong's favorite firetrap! Consider it a blessing! Krong don't suffer no sissies.": {
+    "en": "You have been blasted by Krong's favorite firetrap! Consider it a blessing! Krong don't suffer no sissies.",
+    "ua": "Вас підсмажила улюблена вогняна пастка Кронга! Вважайте це благословенням! Кронг хлюпиків не терпить.",
+    "ctx": "room action popup text"
+  },
+  "obj_name::Painting of a Tiger": {
+    "en": "Painting of a Tiger",
+    "ua": "Картина з тигром",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::This reminds me of a story I read somewhere. I'd share it with you, but I can't quite remember how it ends.": {
+    "en": "This reminds me of a story I read somewhere. I'd share it with you, but I can't quite remember how it ends.",
+    "ua": "Це нагадує мені одне оповідання, яке я десь читав. Я б переповів його вам, та ніяк не згадаю, чим воно закінчилося.",
+    "ctx": "customblocker description (Painting of a Tiger)"
+  },
+  "obj_name::Tiger Portrait": {
+    "en": "Tiger Portrait",
+    "ua": "Портрет тигра",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::As it turns out, this was actually a much easier decision than the one in that story.": {
+    "en": "As it turns out, this was actually a much easier decision than the one in that story.",
+    "ua": "Як виявилося, цей вибір був куди легшим за той, що в оповіданні.",
+    "ctx": "customblocker description (Tiger Portrait)"
+  },
+  "obj_name::Comfy Reading Chair": {
+    "en": "Comfy Reading Chair",
+    "ua": "Зручне крісло для читання",
+    "ctx": "customblocker name"
+  },
+  "act_text::My it got bright in here all of a sudden!": {
+    "en": "My it got bright in here all of a sudden!",
+    "ua": "Ой, як тут раптом стало ясно!",
+    "ctx": "room action popup text"
+  },
+  "obj_name::Fleshsmith's Worktable": {
+    "en": "Fleshsmith's Worktable",
+    "ua": "Робочий стіл плотековаля",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Covered with gooey bits of past experiments, and the mystic residues they left behind.": {
+    "en": "Covered with gooey bits of past experiments, and the mystic residues they left behind.",
+    "ua": "Вкритий липкими рештками минулих дослідів та містичним осадом, що лишився після них.",
+    "ctx": "customblocker description (Fleshsmith's Worktable)"
+  },
+  "obj_name::Lightning Rod": {
+    "en": "Lightning Rod",
+    "ua": "Громовідвід",
+    "ctx": "customblocker name"
+  },
+  "act_text::My monster! It's alive!": {
+    "en": "My monster! It's alive!",
+    "ua": "Мій монстр! Він живий!",
+    "ctx": "room action popup text"
+  },
+  "obj_name::Countertop": {
+    "en": "Countertop",
+    "ua": "Стільниця",
+    "ctx": "customblocker name"
+  },
+  "obj_name::Cupboard": {
+    "en": "Cupboard",
+    "ua": "Буфет",
+    "ctx": "customengraving name"
+  },
+  "obj_desc::It is a rare phenomenon, but not unheard of, for a wizard to have a little food with their booze.": {
+    "en": "It is a rare phenomenon, but not unheard of, for a wizard to have a little food with their booze.",
+    "ua": "Рідкісне, але не нечуване явище: інколи чарівники таки закушують свою випивку.",
+    "ctx": "customengraving description (Cupboard)"
+  },
+  "obj_name::Dining Nook Table": {
+    "en": "Dining Nook Table",
+    "ua": "Стіл у їдальні",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Covered with footprints from all those times some drunk wizard has climbed on top of it during a wild party.": {
+    "en": "Covered with footprints from all those times some drunk wizard has climbed on top of it during a wild party.",
+    "ua": "Увесь у відбитках ніг із тих численних разів, коли якийсь п'яний чарівник залазив на нього під час бучної вечірки.",
+    "ctx": "customblocker description (Dining Nook Table)"
+  },
+  "obj_name::Dirty Couch": {
+    "en": "Dirty Couch",
+    "ua": "Брудний диван",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::It's been literally aeons since anyone vacuumed under or between these cushions.": {
+    "en": "It's been literally aeons since anyone vacuumed under or between these cushions.",
+    "ua": "Минули буквально еони відтоді, як хтось пилососив під цими подушками чи між ними.",
+    "ctx": "customblocker description (Dirty Couch)"
+  },
+  "obj_name::Technomancer's Coldfire": {
+    "en": "Technomancer's Coldfire",
+    "ua": "Холодний вогонь техноманта",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Even in the wizardlands, there's never anything good on TV. You'd think these guys would spring for cable.": {
+    "en": "Even in the wizardlands, there's never anything good on TV. You'd think these guys would spring for cable.",
+    "ua": "Навіть у Чарівних землях по телевізору ніколи немає нічого путнього. Могли б уже й кабельне провести.",
+    "ctx": "customblocker description (Mystic Orb)"
+  },
+  "obj_name::Bigonium Atom": {
+    "en": "Bigonium Atom",
+    "ua": "Атом велетонію",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::It's coming your way at near-relativistic speeds!": {
+    "en": "It's coming your way at near-relativistic speeds!",
+    "ua": "Він мчить просто на вас із майже релятивістською швидкістю!",
+    "ctx": "customblocker description (Bigonium Atom)"
+  },
+  "ped_name::Thaumatron Active": {
+    "en": "Thaumatron Active",
+    "ua": "Тавматрон активний",
+    "ctx": "pedestal title"
+  },
+  "ped_text::Thaumatron active - careful within area of influence. Turn off all three levers for emergency shutoff.": {
+    "en": "Thaumatron active - careful within area of influence. Turn off all three levers for emergency shutoff.",
+    "ua": "Тавматрон активний — обережно в зоні дії. Для аварійного вимкнення перемкніть усі три важелі.",
+    "ctx": "pedestal inscription (Thaumatron Active)"
+  },
+  "obj_desc::99 bottles of booze on the ground, 99 bottles of booze.": {
+    "en": "99 bottles of booze on the ground, 99 bottles of booze.",
+    "ua": "99 пляшок бухла на землі, 99 пляшок бухла.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_desc::Careful not to step on one of these.": {
+    "en": "Careful not to step on one of these.",
+    "ua": "Обережно, не наступи на одну з них.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_desc::Monstruous Rutabaga Wine, popular with the trendy crowd.": {
+    "en": "Monstruous Rutabaga Wine, popular with the trendy crowd.",
+    "ua": "Страхітливе бруквяне вино, популярне серед модної публіки.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_desc::Double Brandy, guaranteed to have a 120% alcohol rate.": {
+    "en": "Double Brandy, guaranteed to have a 120% alcohol rate.",
+    "ua": "Подвійний бренді з гарантованою міцністю 120%.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_desc::Expired potions, mixed and blended with fruit, make for a nearly respectable drink.": {
+    "en": "Expired potions, mixed and blended with fruit, make for a nearly respectable drink.",
+    "ua": "Прострочені зілля, змішані й збиті з фруктами, дають майже пристойний напій.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_desc::Grognor's Anti-Wine. It has as much alcohol as regular wine.": {
+    "en": "Grognor's Anti-Wine. It has as much alcohol as regular wine.",
+    "ua": "Антивино Ґроґнора. Містить стільки ж спирту, як і звичайне вино.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_desc::These are just some grape sodas.": {
+    "en": "These are just some grape sodas.",
+    "ua": "Це просто виноградна газованка.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_desc::Hopefully there aren't any glass shards mixed up in there.": {
+    "en": "Hopefully there aren't any glass shards mixed up in there.",
+    "ua": "Сподіваймося, там не затесалося жодних скляних скалок.",
+    "ctx": "customengraving description (Wizardly Empties)"
+  },
+  "obj_desc::The console reads 'ANYTHING BUT DIGGLE HELL'.": {
+    "en": "The console reads 'ANYTHING BUT DIGGLE HELL'.",
+    "ua": "На консолі написано «КУДИ ЗАВГОДНО, ТІЛЬКИ НЕ В ДІГГЛОВЕ ПЕКЛО».",
+    "ctx": "customblocker description (Portal Controls)"
+  },
+  "obj_desc::You hope whoever owns this place doesn't come back right now.": {
+    "en": "You hope whoever owns this place doesn't come back right now.",
+    "ua": "Ви сподіваєтеся, що власник цього місця не повернеться просто зараз.",
+    "ctx": "customblocker description (Portal)"
+  },
+  "obj_name::Pocket Dimension Controls": {
+    "en": "Pocket Dimension Controls",
+    "ua": "Пульт кишенькового виміру",
+    "ctx": "customblocker name"
+  },
+  "obj_desc::Oh. Well. This is awkward.": {
+    "en": "Oh. Well. This is awkward.",
+    "ua": "О. Ну... Оце незручно вийшло.",
+    "ctx": "customblocker description (Pocket Dimension Controls)"
+  }
+}

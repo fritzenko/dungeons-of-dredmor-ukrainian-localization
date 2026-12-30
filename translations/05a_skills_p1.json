@@ -1,0 +1,1797 @@
+{
+  "game/skillDB.xml::skill_desc::0::Swords": {
+    "en": "Can you solve the Riddle of Steel? Unfortunately, no - but you get combat bonuses and special attacks when wielding swords.",
+    "ua": "Чи під силу вам розгадати Загадку Сталі? На жаль, ні — зате ви отримуєте бойові бонуси та особливі атаки, коли б'єтеся мечами.",
+    "ctx": "skill tree description (Swords)"
+  },
+  "game/skillDB.xml::skill_desc::45::Daggers": {
+    "en": "\"Daggers: they aren't just small swords anymore.\"",
+    "ua": "«Кинджали: відтепер це не просто маленькі мечі.»",
+    "ctx": "skill tree description (Daggers)"
+  },
+  "game/skillDB.xml::skill_desc::1::Axes": {
+    "en": "You get combat bonuses and special attacks when wielding axes.",
+    "ua": "Ви отримуєте бойові бонуси та особливі атаки, коли б'єтеся сокирами.",
+    "ctx": "skill tree description (Axes)"
+  },
+  "game/skillDB.xml::skill_desc::2::Maces": {
+    "en": "You get combat bonuses and special attacks when wielding maces.",
+    "ua": "Ви отримуєте бойові бонуси та особливі атаки, коли б'єтеся булавами.",
+    "ctx": "skill tree description (Maces)"
+  },
+  "game/skillDB.xml::skill_desc::46::Polearms": {
+    "en": "Why walk all the way over to someone to stab them? The polearm is the lazy person's answer to melee combat.",
+    "ua": "Навіщо йти аж до ворога, щоб його проткнути? Держакова зброя — відповідь лінивця на виклики ближнього бою.",
+    "ctx": "skill tree description (Polearms)"
+  },
+  "game/skillDB.xml::skill_desc::3::Staves": {
+    "en": "You get combat bonuses and special attacks when wielding staves.",
+    "ua": "Ви отримуєте бойові бонуси та особливі атаки, коли б'єтеся посохами.",
+    "ctx": "skill tree description (Staves)"
+  },
+  "game/skillDB.xml::skill_desc::4::Archery": {
+    "en": "You get combat bonuses and special attacks when wielding crossbows.",
+    "ua": "Ви отримуєте бойові бонуси та особливі атаки, коли стріляєте з арбалетів.",
+    "ctx": "skill tree description (Archery)"
+  },
+  "game/skillDB.xml::skill_desc::5::Thrown Weaponry": {
+    "en": "You get combat bonuses and special attacks when wielding thrown weaponry.",
+    "ua": "Ви отримуєте бойові бонуси та особливі атаки, коли користуєтеся метальною зброєю.",
+    "ctx": "skill tree description (Thrown Weaponry)"
+  },
+  "game/skillDB.xml::skill_desc::6::Unarmed Combat": {
+    "en": "You get combat bonuses and special attacks when engaged in foot-based unarmed combat.",
+    "ua": "Ви отримуєте бойові бонуси та особливі атаки, коли б'єтеся без зброї — голими ногами.",
+    "ctx": "skill tree description (Unarmed Combat)"
+  },
+  "game/skillDB.xml::skill_desc::7::Dual Wielding": {
+    "en": "You can effectively wield one weapon in each hand.",
+    "ua": "Ви можете вправно володіти зброєю в обох руках одночасно.",
+    "ctx": "skill tree description (Dual Wielding)"
+  },
+  "game/skillDB.xml::skill_desc::8::Shield Bearer": {
+    "en": "You get combat bonuses and special attacks when using shields.",
+    "ua": "Ви отримуєте бойові бонуси та особливі атаки, коли користуєтеся щитами.",
+    "ctx": "skill tree description (Shield Bearer)"
+  },
+  "game/skillDB.xml::skill_name::9::Berserker Rage": {
+    "en": "Berserker Rage",
+    "ua": "Лють берсерка",
+    "ctx": "skill tree name (type=warrior)"
+  },
+  "game/skillDB.xml::skill_desc::9::Berserker Rage": {
+    "en": "As you attack, or are yourself attacked, your berserk rage increases your fighting power.",
+    "ua": "Коли ви атакуєте або зазнаєте ударів, лють берсерка посилює вашу бойову міць.",
+    "ctx": "skill tree description (Berserker Rage)"
+  },
+  "game/skillDB.xml::skill_name::10::Artful Dodger": {
+    "en": "Artful Dodger",
+    "ua": "Спритний ухильник",
+    "ctx": "skill tree name (type=rogue)"
+  },
+  "game/skillDB.xml::skill_desc::10::Artful Dodger": {
+    "en": "You can evade enemy attacks more easily, and can leap about the dungeon.",
+    "ua": "Ви легше ухиляєтеся від ворожих ударів і вмієте спритно стрибати підземеллям.",
+    "ctx": "skill tree description (Artful Dodger)"
+  },
+  "game/skillDB.xml::skill_name::11::Master of Arms": {
+    "en": "Master of Arms",
+    "ua": "Майстер обладунків",
+    "ctx": "skill tree name (type=warrior)"
+  },
+  "game/skillDB.xml::skill_desc::11::Master of Arms": {
+    "en": "You can use armour more effectively, and can employ defensive maneuvers.",
+    "ua": "Ви ефективніше користуєтеся обладунками та володієте оборонними маневрами.",
+    "ctx": "skill tree description (Master of Arms)"
+  },
+  "game/skillDB.xml::skill_name::12::Deadshot": {
+    "en": "Deadshot",
+    "ua": "Вбивча влучність",
+    "ctx": "skill tree name (type=warrior)"
+  },
+  "game/skillDB.xml::skill_desc::12::Deadshot": {
+    "en": "You are less likely to miss, and when you hit you have an increased opportunity to deal terrible wounds.",
+    "ua": "Ви рідше промахуєтеся, а кожне влучання має вищий шанс завдати жахливих ран.",
+    "ctx": "skill tree description (Deadshot)"
+  },
+  "game/skillDB.xml::skill_desc::13::Vampirism": {
+    "en": "You do not heal naturally and gain no benefit from food, but instead regain your health by killing things and drinking their blood. Also, sparkles.",
+    "ua": "Ви не зцілюєтеся природним шляхом і не отримуєте користі від їжі, натомість відновлюєте здоров'я, вбиваючи ворогів і п'ючи їхню кров. А ще ви виблискуєте.",
+    "ctx": "skill tree description (Vampirism)"
+  },
+  "game/skillDB.xml::skill_name::14::Golemancy": {
+    "en": "Golemancy",
+    "ua": "Големантія",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "game/skillDB.xml::skill_desc::14::Golemancy": {
+    "en": "You create golems!",
+    "ua": "Ви створюєте големів!",
+    "ctx": "skill tree description (Golemancy)"
+  },
+  "game/skillDB.xml::skill_name::15::Fleshsmithing": {
+    "en": "Fleshsmithing",
+    "ua": "Плотековальство",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "game/skillDB.xml::skill_desc::15::Fleshsmithing": {
+    "en": "Other men work in clay, steel, or wood. We call them squeamish.",
+    "ua": "Інші майстри працюють із глиною, сталлю чи деревом. Ми кличемо їх бридливими.",
+    "ctx": "skill tree description (Fleshsmithing)"
+  },
+  "game/skillDB.xml::skill_name::16::Mathemagic": {
+    "en": "Mathemagic",
+    "ua": "Матемагія",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "game/skillDB.xml::skill_desc::16::Mathemagic": {
+    "en": "Arithmancers of the universe, unite!",
+    "ua": "Арифманти всесвіту, єднайтеся!",
+    "ctx": "skill tree description (Mathemagic)"
+  },
+  "game/skillDB.xml::skill_name::17::Psionics": {
+    "en": "Psionics",
+    "ua": "Псіоніка",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "game/skillDB.xml::skill_desc::17::Psionics": {
+    "en": "No, not the mind probe!",
+    "ua": "Ні, тільки не зонд розуму!",
+    "ctx": "skill tree description (Psionics)"
+  },
+  "game/skillDB.xml::skill_name::18::Necronomiconomics": {
+    "en": "Necronomiconomics",
+    "ua": "Некрономікономіка",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "game/skillDB.xml::skill_desc::18::Necronomiconomics": {
+    "en": "Necronomiconomics: the economy of the Undead.",
+    "ua": "Некрономікономіка: економіка нежиті.",
+    "ctx": "skill tree description (Necronomiconomics)"
+  },
+  "game/skillDB.xml::skill_name::19::Viking Wizardry": {
+    "en": "Viking Wizardry",
+    "ua": "Чародійство вікінгів",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "game/skillDB.xml::skill_desc::19::Viking Wizardry": {
+    "en": "Hail Odin!",
+    "ua": "Слава Одіну!",
+    "ctx": "skill tree description (Viking Wizardry)"
+  },
+  "game/skillDB.xml::skill_name::20::Astrology": {
+    "en": "Astrology",
+    "ua": "Астрологія",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "game/skillDB.xml::skill_desc::20::Astrology": {
+    "en": "When they ask you where you're born, you put down Saturn.",
+    "ua": "Коли вас питають про місце народження, ви вписуєте «Сатурн».",
+    "ctx": "skill tree description (Astrology)"
+  },
+  "game/skillDB.xml::skill_name::21::Promethean Magic": {
+    "en": "Promethean Magic",
+    "ua": "Прометеєва магія",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "game/skillDB.xml::skill_desc::21::Promethean Magic": {
+    "en": "Promethean Magic is the branch of magic that deals with giving fire to people, by any means necessary.",
+    "ua": "Прометеєва магія — це галузь чародійства, що присвячена даруванню вогню людям. Будь-якою ціною.",
+    "ctx": "skill tree description (Promethean Magic)"
+  },
+  "game/skillDB.xml::skill_name::22::Magic Training": {
+    "en": "Magic Training",
+    "ua": "Магічний вишкіл",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "game/skillDB.xml::skill_desc::22::Magic Training": {
+    "en": "Years of Wizard School has made your spells and use of mana more effective.",
+    "ua": "Роки навчання у Школі Чарівників зробили ваші закляття та витрату мани значно ефективнішими.",
+    "ctx": "skill tree description (Magic Training)"
+  },
+  "game/skillDB.xml::skill_name::23::Blood Mage": {
+    "en": "Blood Mage",
+    "ua": "Маг крові",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "game/skillDB.xml::skill_desc::23::Blood Mage": {
+    "en": "You regain magic points by killing things. Every time you kill something, you regain some mana.",
+    "ua": "Ви відновлюєте очки магії, вбиваючи ворогів. Щоразу, як когось прикінчите, до вас повертається трохи мани.",
+    "ctx": "skill tree description (Blood Mage)"
+  },
+  "game/skillDB.xml::skill_name::24::Ley Walker": {
+    "en": "Ley Walker",
+    "ua": "Мандрівник лей-ліній",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "game/skillDB.xml::skill_desc::24::Ley Walker": {
+    "en": "You can tap into lines of invisible force to quickly regain magic power.",
+    "ua": "Ви здатні підключатися до незримих ліній сили, щоб швидко відновлювати магічну енергію.",
+    "ctx": "skill tree description (Ley Walker)"
+  },
+  "game/skillDB.xml::skill_name::25::Perception": {
+    "en": "Perception",
+    "ua": "Спостережливість",
+    "ctx": "skill tree name (type=rogue)"
+  },
+  "game/skillDB.xml::skill_desc::25::Perception": {
+    "en": "You have good eyesight, and are more likely to be able to find traps and hit enemies.",
+    "ua": "У вас гострий зір, тож вам легше помічати пастки та влучати у ворогів.",
+    "ctx": "skill tree description (Perception)"
+  },
+  "game/skillDB.xml::skill_desc::26::Burglary": {
+    "en": "You can sneak around the dungeon, avoiding monster attention and occasionally stealing items.",
+    "ua": "Ви вмієте крастися підземеллям, уникаючи уваги монстрів і при нагоді поцуплюючи речі.",
+    "ctx": "skill tree description (Burglary)"
+  },
+  "game/skillDB.xml::skill_name::27::Assassination": {
+    "en": "Assassination",
+    "ua": "Мистецтво вбивці",
+    "ctx": "skill tree name (type=rogue)"
+  },
+  "game/skillDB.xml::skill_desc::27::Assassination": {
+    "en": "You deal critical blows to monsters more often.",
+    "ua": "Ви частіше завдаєте монстрам критичних ударів.",
+    "ctx": "skill tree description (Assassination)"
+  },
+  "game/skillDB.xml::skill_name::28::Fungal Arts": {
+    "en": "Fungal Arts",
+    "ua": "Грибне мистецтво",
+    "ctx": "skill tree name (type=rogue)"
+  },
+  "game/skillDB.xml::skill_desc::28::Fungal Arts": {
+    "en": "You grow strange mushrooms and are more resistant to the effects of poison and putrefaction.",
+    "ua": "Ви вирощуєте химерні гриби та маєте підвищений опір до отрути й гниття.",
+    "ctx": "skill tree description (Fungal Arts)"
+  },
+  "game/skillDB.xml::skill_name::29::Alchemy": {
+    "en": "Alchemy",
+    "ua": "Алхімія",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "game/skillDB.xml::skill_desc::29::Alchemy": {
+    "en": "You can create potions, are generally very clever, and occasionally enjoy consuming large quantities of mercury.",
+    "ua": "Ви вмієте варити зілля, загалом вельми кмітливі, а подекуди полюбляєте хильнути чималеньку дозу ртуті.",
+    "ctx": "skill tree description (Alchemy)"
+  },
+  "game/skillDB.xml::skill_name::30::Wand Lore": {
+    "en": "Wand Lore",
+    "ua": "Жезлознавство",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "game/skillDB.xml::skill_desc::30::Wand Lore": {
+    "en": "You can use and manipulate wands more effectively.",
+    "ua": "Ви ефективніше користуєтеся жезлами та вправно ними орудуєте.",
+    "ctx": "skill tree description (Wand Lore)"
+  },
+  "game/skillDB.xml::skill_name::31::Archaeology": {
+    "en": "Archaeology",
+    "ua": "Археологія",
+    "ctx": "skill tree name (type=rogue)"
+  },
+  "game/skillDB.xml::skill_desc::31::Archaeology": {
+    "en": "You start the game with a fedora, and are generally dashing, rogueish. One day you may even get tenure.",
+    "ua": "Ви починаєте гру у федорі, а загалом ви хвацький і відчайдушний авантюрист. Одного дня вам, може, навіть дадуть постійну кафедру.",
+    "ctx": "skill tree description (Archaeology)"
+  },
+  "game/skillDB.xml::skill_name::32::Smithing": {
+    "en": "Smithing",
+    "ua": "Ковальство",
+    "ctx": "skill tree name (type=warrior)"
+  },
+  "game/skillDB.xml::skill_desc::32::Smithing": {
+    "en": "Smithing: for the adventurer who likes do-it-yourself projects. Also makes you stronger than usual.",
+    "ua": "Ковальство: для шукачів пригод, які полюбляють майструвати власноруч. А ще робить вас дужчими за звичайних смертних.",
+    "ctx": "skill tree description (Smithing)"
+  },
+  "game/skillDB.xml::skill_name::33::Tinkering": {
+    "en": "Tinkering",
+    "ua": "Винахідництво",
+    "ctx": "skill tree name (type=rogue)"
+  },
+  "game/skillDB.xml::skill_desc::33::Tinkering": {
+    "en": "You can create new devices, especially traps, out of gears, mechanical parts, and other rubbish.",
+    "ua": "Ви вмієте збирати нові пристрої — надто ж пастки — із шестерень, механічних деталей та іншого мотлоху.",
+    "ctx": "skill tree description (Tinkering)"
+  },
+  "game/skillDB.xml::ability_name::0::Swordplay": {
+    "en": "Swordplay",
+    "ua": "Фехтування",
+    "ctx": "ability name (skill=0 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::0::Swordplay": {
+    "en": "Swords! The pointy bit goes in the other guy.",
+    "ua": "Мечі! Гострим кінцем — у супротивника.",
+    "ctx": "ability description (Swordplay)"
+  },
+  "game/skillDB.xml::ability_name::1::Axemanship": {
+    "en": "Axemanship",
+    "ua": "Володіння сокирою",
+    "ctx": "ability name (skill=1 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::1::Axemanship": {
+    "en": "Axes: The key to removing all manner of limbs.",
+    "ua": "Сокири: ключ до відокремлення найрізноманітніших кінцівок.",
+    "ctx": "ability description (Axemanship)"
+  },
+  "game/skillDB.xml::ability_name::2::Macery": {
+    "en": "Macery",
+    "ua": "Булавна справа",
+    "ctx": "ability name (skill=2 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::2::Macery": {
+    "en": "Maces: Useful for knocking out creeps. You can even keep them in your handbag if you want to.",
+    "ua": "Булави: чудовий засіб вирубити якогось пройдисвіта. За бажанням можете навіть носити їх у дамській сумочці.",
+    "ctx": "ability description (Macery)"
+  },
+  "game/skillDB.xml::ability_name::3::Staff-fighting": {
+    "en": "Staff-fighting",
+    "ua": "Бій посохом",
+    "ctx": "ability name (skill=3 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::3::Staff-fighting": {
+    "en": "Staves! They stave off all kinds of things.",
+    "ua": "Посохи! Чудово відбивають у ворогів охоту наближатися.",
+    "ctx": "ability description (Staff-fighting)"
+  },
+  "game/skillDB.xml::ability_name::4::Crossbows": {
+    "en": "Crossbows",
+    "ua": "Арбалети",
+    "ctx": "ability name (skill=4 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::4::Crossbows": {
+    "en": "Blast your enemies from afar with your snipery skills. (This skill lovingly sponsored by the Bolt Council. Join us today, or we'll put a squid in your bed.)",
+    "ua": "Розстрілюйте ворогів здалеку завдяки своїм снайперським навичкам. (Цю навичку з любов'ю спонсорує Рада Болтів. Приєднуйтеся вже сьогодні, інакше підкладемо вам у ліжко кальмара.)",
+    "ctx": "ability description (Crossbows)"
+  },
+  "game/skillDB.xml::ability_desc::5::Thrown Weaponry": {
+    "en": "Throw a tantrum. Better yet, throw something with sharp edges. Or maybe even something that explodes into sharp fragments!",
+    "ua": "Влаштуйте істерику — або, ще краще, жбурніть чимось із гострими краями. А то й чимось, що вибухає гострими уламками!",
+    "ctx": "ability description (Thrown Weaponry)"
+  },
+  "game/skillDB.xml::ability_name::6::The Unarmed Art": {
+    "en": "The Unarmed Art",
+    "ua": "Мистецтво бою без зброї",
+    "ctx": "ability name (skill=6 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::6::The Unarmed Art": {
+    "en": "Who needs weapons? Destroy your enemies with your mighty feet.",
+    "ua": "Кому потрібна зброя? Трощіть ворогів могутніми ступнями.",
+    "ctx": "ability description (The Unarmed Art)"
+  },
+  "game/skillDB.xml::ability_desc::7::Dual Wielding": {
+    "en": "What's better than one weapon? Two weapons at the very same time!",
+    "ua": "Що краще за одну зброю? Дві зброї одночасно!",
+    "ctx": "ability description (Dual Wielding)"
+  },
+  "game/skillDB.xml::ability_name::8::Shield-bearer": {
+    "en": "Shield-bearer",
+    "ua": "Щитоносець",
+    "ctx": "ability name (skill=8 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::8::Shield-bearer": {
+    "en": "Return with your shield - or under it? For the defense-minded adventurer.",
+    "ua": "Повернутися зі щитом — чи під ним? Для шукачів пригод, які цінують оборону.",
+    "ctx": "ability description (Shield-bearer)"
+  },
+  "game/skillDB.xml::ability_name::9::Berserker Rage": {
+    "en": "Berserker Rage",
+    "ua": "Лють берсерка",
+    "ctx": "ability name (skill=9 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::9::Berserker Rage": {
+    "en": "Do it! Do it for Crom!",
+    "ua": "Зроби це! Зроби це заради Крома!",
+    "ctx": "ability description (Berserker Rage)"
+  },
+  "game/skillDB.xml::ability_name::10::Artful Dodging": {
+    "en": "Artful Dodging",
+    "ua": "Спритне ухиляння",
+    "ctx": "ability name (skill=10 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::10::Artful Dodging": {
+    "en": "The best defense is to be somewhere else.",
+    "ua": "Найкращий захист — опинитися деінде.",
+    "ctx": "ability description (Artful Dodging)"
+  },
+  "game/skillDB.xml::ability_name::11::Master of Arms": {
+    "en": "Master of Arms",
+    "ua": "Майстер обладунків",
+    "ctx": "ability name (skill=11 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::11::Master of Arms": {
+    "en": "The Armorial Art revolves around gracefully strapping large chunks of metal to your body.",
+    "ua": "Мистецтво обладунків полягає в тому, щоб граційно пристібати до свого тіла великі шматки металу.",
+    "ctx": "ability description (Master of Arms)"
+  },
+  "game/skillDB.xml::ability_name::12::Deadshot": {
+    "en": "Deadshot",
+    "ua": "Вбивча влучність",
+    "ctx": "ability name (skill=12 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::12::Deadshot": {
+    "en": "Aim deadly and true. You'd think it was common sense that hitting your target would enhance combat performance, right?",
+    "ua": "Цільтеся точно й безпощадно. Здавалося б, цілком очевидно, що влучання в ціль підвищує ефективність у бою, еге ж?",
+    "ctx": "ability description (Deadshot)"
+  },
+  "game/skillDB.xml::ability_desc::13::Vampirism": {
+    "en": "Quench that insatiable thirst with the tingly life-fluid of your enemies - but beware the day-star, for your end under its unforgiving gaze would be swift and sparkly. As a vampire, you can only heal by unnatural means.",
+    "ua": "Втамуйте невгамовну спрагу бадьорою життєвою рідиною ваших ворогів — та стережіться денного світила, бо під його нещадним поглядом ваш кінець буде швидким і блискучим. Як вампір, ви можете зцілюватися лише неприродним шляхом.",
+    "ctx": "ability description (Vampirism)"
+  },
+  "game/skillDB.xml::ability_name::14::Golemancy": {
+    "en": "Golemancy",
+    "ua": "Големантія",
+    "ctx": "ability name (skill=14 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::14::Golemancy": {
+    "en": "The Greater and Lesser Golemantic Arts pertain to the animation and subsequent irritation of base matter. (In other words, you give life to non-living stuff.)",
+    "ua": "Велике й Мале мистецтва големантії стосуються оживлення та подальшого роздратування грубої матерії. (Інакше кажучи, ви вдихаєте життя в неживий мотлох.)",
+    "ctx": "ability description (Golemancy)"
+  },
+  "game/skillDB.xml::ability_name::15::Flesh-shaping": {
+    "en": "Flesh-shaping",
+    "ua": "Ліплення плоті",
+    "ctx": "ability name (skill=15 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::15::Flesh-shaping": {
+    "en": "You are a fleshsmith! You can heal the wounds of your body, rend the flesh of your enemies, and possibly summon deli meats from the Elemental Plane of Cold Cuts.",
+    "ua": "Ви — плотековаль! Ви вмієте загоювати рани на власному тілі, шматувати плоть ворогів і, можливо, навіть прикликати нарізку зі Стихійного Плану Делікатесів.",
+    "ctx": "ability description (Flesh-shaping)"
+  },
+  "game/skillDB.xml::ability_name::16::Mathemagic": {
+    "en": "Mathemagic",
+    "ua": "Матемагія",
+    "ctx": "ability name (skill=16 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::16::Mathemagic": {
+    "en": "Using the power of Mathemagic you can multiply power, subtract hope, and cube-root the dreams of man himself. This is a strange, abstract school of magic that has a way of driving its users insane.",
+    "ua": "Завдяки силі матемагії ви можете множити міць, віднімати надію та добувати кубічний корінь із самих людських мрій. Це химерна, абстрактна школа магії, що має звичку зводити своїх адептів із розуму.",
+    "ctx": "ability description (Mathemagic)"
+  },
+  "game/skillDB.xml::ability_name::17::Psionics": {
+    "en": "Psionics",
+    "ua": "Псіоніка",
+    "ctx": "ability name (skill=17 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::17::Psionics": {
+    "en": "'You will be able to paralyze nerves, shatter bones, set fires, suffocate an enemy or burst his organs...'",
+    "ua": "«Ви зможете паралізувати нерви, трощити кістки, розпалювати вогонь, душити ворога чи розривати його органи...»",
+    "ctx": "ability description (Psionics)"
+  },
+  "game/skillDB.xml::ability_name::18::Necronomiconomics": {
+    "en": "Necronomiconomics",
+    "ua": "Некрономікономіка",
+    "ctx": "ability name (skill=18 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::18::Necronomiconomics": {
+    "en": "Necronomiconomics: The study of economic principles of the dead, taught from the book bound with strange leather. A shady magic indeed.",
+    "ua": "Некрономікономіка: вивчення економічних засад мертвих за книгою в палітурці з дивної шкіри. Справді темна магія.",
+    "ctx": "ability description (Necronomiconomics)"
+  },
+  "game/skillDB.xml::ability_name::19::Viking Wizardry": {
+    "en": "Viking Wizardry",
+    "ua": "Чародійство вікінгів",
+    "ctx": "ability name (skill=19 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::19::Viking Wizardry": {
+    "en": "In the cold Northlands they fostered harsh - but fair - magicks particularly useful in close combat.",
+    "ua": "У холодних Північних землях виплекали суворі — проте справедливі — чари, особливо корисні в ближньому бою.",
+    "ctx": "ability description (Viking Wizardry)"
+  },
+  "game/skillDB.xml::ability_name::20::Astrology": {
+    "en": "Astrology",
+    "ua": "Астрологія",
+    "ctx": "ability name (skill=20 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::20::Astrology": {
+    "en": "Magic dots in the sky shall lead the way to True Knowledge! This is a generally nonviolent magic, not that you can't get a little imaginative of course ... ",
+    "ua": "Магічні цятки на небі вкажуть шлях до Істинного Знання! Загалом це мирна магія — хоча, звісно, ніхто не забороняє проявити трохи фантазії... ",
+    "ctx": "ability description (Astrology)"
+  },
+  "game/skillDB.xml::ability_name::21::Promethean Magic": {
+    "en": "Promethean Magic",
+    "ua": "Прометеєва магія",
+    "ctx": "ability name (skill=21 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::21::Promethean Magic": {
+    "en": "Harness the power of The Ever-Burning, said by the great sages to gently barbeque the void-which-binds-the-worlds. This is all about setting things on fire - setting *everything* on fire.",
+    "ua": "Приборкайте силу Вічнопалаючого, яке, за словами великих мудреців, лагідно підсмажує на грилі порожнечу-що-єднає-світи. Уся суть — підпалювати все навколо. Взагалі *все*.",
+    "ctx": "ability description (Promethean Magic)"
+  },
+  "game/skillDB.xml::ability_name::22::Magic Training": {
+    "en": "Magic Training",
+    "ua": "Магічний вишкіл",
+    "ctx": "ability name (skill=22 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::22::Magic Training": {
+    "en": "(irreverent Potter quote here)",
+    "ua": "(тут має бути єхидна цитата з Гаррі Поттера)",
+    "ctx": "ability description (Magic Training)"
+  },
+  "game/skillDB.xml::ability_name::23::Blood Magic": {
+    "en": "Blood Magic",
+    "ua": "Магія крові",
+    "ctx": "ability name (skill=23 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::23::Blood Magic": {
+    "en": "Gain magical power through the blood of your enemies. Makes magic a much messier affair. Not a good conversation-starter.",
+    "ua": "Черпайте магічну силу з крові ворогів. Робить чародійство куди бруднішою справою. Не найкраща тема для світської бесіди.",
+    "ctx": "ability description (Blood Magic)"
+  },
+  "game/skillDB.xml::ability_name::24::Ley Lines": {
+    "en": "Ley Lines",
+    "ua": "Лей-лінії",
+    "ctx": "ability name (skill=24 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::24::Ley Lines": {
+    "en": "Allows you to pulls energy from mysterious magical confluences whose exact mechanisms are known only to the wizened keepers of magical mysteries and retail zoning auditors.",
+    "ua": "Дозволяє черпати енергію з таємничих магічних перетинів, точні механізми яких відомі лише сивочолим хранителям магічних таємниць та інспекторам із торговельного зонування.",
+    "ctx": "ability description (Ley Lines)"
+  },
+  "game/skillDB.xml::ability_name::25::Perception": {
+    "en": "Perception",
+    "ua": "Спостережливість",
+    "ctx": "ability name (skill=25 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::25::Perception": {
+    "en": "Seeing it coming, at least you'll know what hit you. Improves sight distance, trap-finding, actually hitting enemies, loot-finding, and occasionally dodging.",
+    "ua": "Коли бачиш удар заздалегідь, принаймні знаєш, чим саме тебе прибило. Покращує радіус огляду, виявлення пасток, реальне влучання по ворогах, пошук здобичі та подекуди ухилення.",
+    "ctx": "ability description (Perception)"
+  },
+  "game/skillDB.xml::ability_desc::26::Burglary": {
+    "en": "They'll never know you were even there! This is a sneaky, stealy skill.",
+    "ua": "Вони й гадки не матимуть, що ви там побували! Підступна, крадійкувата навичка.",
+    "ctx": "ability description (Burglary)"
+  },
+  "game/skillDB.xml::ability_name::27::Assassination": {
+    "en": "Assassination",
+    "ua": "Мистецтво вбивці",
+    "ctx": "ability name (skill=27 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::27::Assassination": {
+    "en": "Something about a creed. Honestly? You just kill better.",
+    "ua": "Щось там про кредо. А якщо чесно? Ви просто краще вбиваєте.",
+    "ctx": "ability description (Assassination)"
+  },
+  "game/skillDB.xml::ability_name::28::Fungal Arts": {
+    "en": "Fungal Arts",
+    "ua": "Грибне мистецтво",
+    "ctx": "ability name (skill=28 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::28::Fungal Arts": {
+    "en": "You collect molds, spores, and fungus and plant them on the corpses of your enemies to see what useful grows out of it. Icky.",
+    "ua": "Ви збираєте плісняву, спори та гриби й висаджуєте їх на трупах ворогів, щоб подивитися, що корисного виросте. Гидота.",
+    "ctx": "ability description (Fungal Arts)"
+  },
+  "game/skillDB.xml::ability_name::29::Alchemy": {
+    "en": "Alchemy",
+    "ua": "Алхімія",
+    "ctx": "ability name (skill=29 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::29::Alchemy": {
+    "en": "You can bottle fame, brew glory, even put a stopper on death.",
+    "ua": "Ви можете закупорити у флакон славу, заварити велич і навіть заткнути корком саму смерть.",
+    "ctx": "ability description (Alchemy)"
+  },
+  "game/skillDB.xml::ability_name::30::Wand Lore": {
+    "en": "Wand Lore",
+    "ua": "Жезлознавство",
+    "ctx": "ability name (skill=30 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::30::Wand Lore": {
+    "en": "The knowledge of properly polishing a wand may extend its working life and enhance the abilities of the wand beyond the expected.",
+    "ua": "Знання про те, як правильно полірувати жезл, здатне подовжити строк його служби й посилити його можливості понад усякі сподівання.",
+    "ctx": "ability description (Wand Lore)"
+  },
+  "game/skillDB.xml::ability_name::31::Archaeology": {
+    "en": "Archaeology",
+    "ua": "Археологія",
+    "ctx": "ability name (skill=31 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::31::Archaeology": {
+    "en": "No time for love, Dr. Jones? (You're a general rogue with a penchant for trouble.)",
+    "ua": "Немає часу на кохання, докторе Джонс? (Ви — універсальний шибайголова зі схильністю влипати в халепи.)",
+    "ctx": "ability description (Archaeology)"
+  },
+  "game/skillDB.xml::ability_name::32::Smithing": {
+    "en": "Smithing",
+    "ua": "Ковальство",
+    "ctx": "ability name (skill=32 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::32::Smithing": {
+    "en": "Forge iron in fires! Construct weapons to smite your foes! Become more burly!",
+    "ua": "Куйте залізо у вогні! Створюйте зброю, щоб трощити ворогів! Набирайтеся кремезності!",
+    "ctx": "ability description (Smithing)"
+  },
+  "game/skillDB.xml::ability_name::33::Tinkering": {
+    "en": "Tinkering",
+    "ua": "Винахідництво",
+    "ctx": "ability name (skill=33 lvl=)"
+  },
+  "game/skillDB.xml::ability_desc::33::Tinkering": {
+    "en": "Spend time in a garden shed, building mechanical devices for the betterment of mankind.",
+    "ua": "Проводьте час у садовому сараї, збираючи механічні пристрої на благо людства.",
+    "ctx": "ability description (Tinkering)"
+  },
+  "game/skillDB.xml::ability_name::34::Sanguinista": {
+    "en": "Sanguinista",
+    "ua": "Сангвініст",
+    "ctx": "ability name (skill=23 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::34::Sanguinista": {
+    "en": "You know how to take magic from the blood of your enemies and gain mana after each kill. This doesn't work on vegetables, constructs, or undead of course.",
+    "ua": "Ви знаєте, як видобувати магію з крові ворогів і відновлювати ману після кожного вбивства. На овочі, конструкти й нежить це, звісно, не діє.",
+    "ctx": "ability description (Sanguinista)"
+  },
+  "game/skillDB.xml::ability_name::35::Vital Siphon": {
+    "en": "Vital Siphon",
+    "ua": "Життєвий сифон",
+    "ctx": "ability name (skill=23 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::35::Vital Siphon": {
+    "en": "Use of the dark art of vital siphoning enables your melee attacks to have a chance to drain the vital energies of your enemies and transfer them to yourself.",
+    "ua": "Опанування темного мистецтва висмоктування життєвих сил дає вашим атакам ближнього бою шанс витягати життєву енергію ворогів і передавати її вам.",
+    "ctx": "ability description (Vital Siphon)"
+  },
+  "game/skillDB.xml::ability_name::36::Spirit Stealer": {
+    "en": "Spirit Stealer",
+    "ua": "Викрадач духів",
+    "ctx": "ability name (skill=23 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::36::Spirit Stealer": {
+    "en": "By robbing the spirit of a slain enemy (who indeed has a spirit in the first place), you can enhance your magical power. You have a chance to steal the spirit of an enemy when they die.",
+    "ua": "Викрадаючи дух полеглого ворога (якщо той узагалі мав дух), ви посилюєте свою Силу магії. Коли ворог гине, у вас є шанс привласнити його дух.",
+    "ctx": "ability description (Spirit Stealer)"
+  },
+  "game/skillDB.xml::ability_name::37::Haematic Phylactery": {
+    "en": "Haematic Phylactery",
+    "ua": "Гематична філактерія",
+    "ctx": "ability name (skill=23 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::37::Haematic Phylactery": {
+    "en": "Pour your blood and soul into a secret hidden thing that you can tap when the need is greatest - or whenever you fancy a nip of forbidden sanguine juices.",
+    "ua": "Влийте власну кров і душу в потаємний схов, до якого можна прикластися у скрутну годину — або коли просто закортить ковточка заборонених багряних соків.",
+    "ctx": "ability description (Haematic Phylactery)"
+  },
+  "game/skillDB.xml::ability_name::38::Soul Collector": {
+    "en": "Soul Collector",
+    "ua": "Збирач душ",
+    "ctx": "ability name (skill=23 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::38::Soul Collector": {
+    "en": "You can fuel magical acts by using the harvested souls of your fallen foes, if you manage to collect them. Do remember that robots, undead, and vegetables do not have souls.",
+    "ua": "Ви можете живити чари зібраними душами полеглих ворогів — якщо встигнете їх прихопити. Пам'ятайте: роботи, нежить та овочі душ не мають.",
+    "ctx": "ability description (Soul Collector)"
+  },
+  "game/skillDB.xml::ability_name::39::Linewalker": {
+    "en": "Linewalker",
+    "ua": "Ходок по лініях",
+    "ctx": "ability name (skill=24 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::39::Linewalker": {
+    "en": "You have the ability to tap theinvisible strands of power which bind the world and the aether together. Increases mana regeneration and grants a chance to regain mana when casting spells.",
+    "ua": "Ви вмієте підключатися до незримих ниток сили, що зв'язують світ та етер докупи. Пришвидшує відновлення мани й дає шанс повернути частину мани під час чаклування.",
+    "ctx": "ability description (Linewalker)"
+  },
+  "game/skillDB.xml::ability_name::40::Thaumaturgic Tap": {
+    "en": "Thaumaturgic Tap",
+    "ua": "Тавматургічний відвід",
+    "ctx": "ability name (skill=24 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::40::Thaumaturgic Tap": {
+    "en": "Using your knowledge of leylines, you can occasionally tap the aethereal realm to replenish your vital energies.",
+    "ua": "Користуючись знанням лей-ліній, ви можете час від часу підключатися до етерного виміру, щоб поповнити власні сили.",
+    "ctx": "ability description (Thaumaturgic Tap)"
+  },
+  "game/skillDB.xml::ability_name::41::Conduit": {
+    "en": "Conduit",
+    "ua": "Провідник сили",
+    "ctx": "ability name (skill=24 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::41::Conduit": {
+    "en": "The magic flows effortlessly through you! Grants even more mana regeneration.",
+    "ua": "Магія вільно струменить крізь вас! Ще сильніше пришвидшує відновлення мани.",
+    "ctx": "ability description (Conduit)"
+  },
+  "game/skillDB.xml::ability_name::42::Channeller": {
+    "en": "Channeller",
+    "ua": "Спрямовувач магії",
+    "ctx": "ability name (skill=24 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::42::Channeller": {
+    "en": "At one with the leylines, you are a font of magical energy. Guess what? More mana!",
+    "ua": "Злившись із лей-лініями, ви стаєте джерелом магічної енергії. Вгадайте що? Ще більше мани!",
+    "ctx": "ability description (Channeller)"
+  },
+  "game/skillDB.xml::ability_name::43::Invisible Geometries": {
+    "en": "Invisible Geometries",
+    "ua": "Незримі геометрії",
+    "ctx": "ability name (skill=24 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::43::Invisible Geometries": {
+    "en": "A master of leylines can use invisible geometries to move-without-moving -- but only in cardinal directions. Be warned though, for moving through the aethereal realm greatly saps magical strength.",
+    "ua": "Майстер лей-ліній здатен користатися незримими геометріями, щоб пересуватися без руху — але лише за чотирма сторонами світу. Та стережіться: мандрівка крізь етерний вимір добряче виснажує магічні сили.",
+    "ctx": "ability description (Invisible Geometries)"
+  },
+  "game/skillDB.xml::ability_name::44::Certified Mage": {
+    "en": "Certified Mage",
+    "ua": "Дипломований маг",
+    "ctx": "ability name (skill=22 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::44::Certified Mage": {
+    "en": "Magic Community College is starting to really pay off - your spellpower and mana pool are increased.",
+    "ua": "Навчання в Магічному коледжі нарешті починає окупатися — ваша Сила магії та запас мани зростають.",
+    "ctx": "ability description (Certified Mage)"
+  },
+  "game/skillDB.xml::ability_name::45::License To Cast": {
+    "en": "License To Cast",
+    "ua": "Ліцензія на чаклування",
+    "ctx": "ability name (skill=22 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::45::License To Cast": {
+    "en": "You have a license to cast and to take away the right to cast. Any monster hit by this spell will lose their casting ability for a short time.",
+    "ua": "У вас є ліцензія на чаклування — і право позбавляти інших цієї ліцензії. Будь-який монстр, уражений цим закляттям, ненадовго втратить здатність чаклувати.",
+    "ctx": "ability description (License To Cast)"
+  },
+  "game/skillDB.xml::ability_name::46::Wizarding Associate": {
+    "en": "Wizarding Associate",
+    "ua": "Асоційований чарівник",
+    "ctx": "ability name (skill=22 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::46::Wizarding Associate": {
+    "en": "As a dues-paying member of the Wizarding Association, you receive a 5% discount on conference fees and a complimentary Wizarding Association membership card which you really ought to get laminated.",
+    "ua": "Як сумлінний платник внесків Асоціації чарівників, ви отримуєте 5% знижки на конференційні збори та безплатний членський квиток Асоціації, який вам давно варто заламінувати.",
+    "ctx": "ability description (Wizarding Associate)"
+  },
+  "game/skillDB.xml::ability_name::47::Extra-planar Concentration": {
+    "en": "Extra-planar Concentration",
+    "ua": "Позавимірна концентрація",
+    "ctx": "ability name (skill=22 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::47::Extra-planar Concentration": {
+    "en": "Extremely intense concentration allows you to greatly increase your mana regeneration for a short while. Such concentration may cause you to forget that you're in a dungeon filled with murderous monsters, so please be mindful of your surroundings when entering this state of mind.",
+    "ua": "Надзвичайно глибока зосередженість дозволяє ненадовго різко прискорити відновлення мани. Щоправда, в такому стані легко забути, що ви перебуваєте в підземеллі, повному кровожерних монстрів, тож будьте пильними, перш ніж занурюватися в транс.",
+    "ctx": "ability description (Extra-planar Concentration)"
+  },
+  "game/skillDB.xml::ability_desc::48::Master of Magic": {
+    "en": "When once you were the apprentice, now you are the master.",
+    "ua": "Колись ви були учнем — а тепер стали майстром.",
+    "ctx": "ability description (Master of Magic)"
+  },
+  "game/skillDB.xml::ability_name::49::Blood Sucker": {
+    "en": "Blood Sucker",
+    "ua": "Кровопивця",
+    "ctx": "ability name (skill=13 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::49::Blood Sucker": {
+    "en": "Your melee attacks are stronger and drain life from your enemies.",
+    "ua": "Ваші атаки в ближньому бою стають сильнішими та витягують життя з ворогів.",
+    "ctx": "ability description (Blood Sucker)"
+  },
+  "game/skillDB.xml::ability_name::50::Drinker of the Dead": {
+    "en": "Drinker of the Dead",
+    "ua": "Поглинач мертвої крові",
+    "ctx": "ability name (skill=13 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::50::Drinker of the Dead": {
+    "en": "Drain corpses of their blood to gain (un)life. Bottoms up!",
+    "ua": "Випивайте кров із трупів, щоб наповнитися (не)життям. До дна!",
+    "ctx": "ability description (Drinker of the Dead)"
+  },
+  "game/skillDB.xml::ability_name::51::Sparkly": {
+    "en": "Sparkly",
+    "ua": "Блискітливий",
+    "ctx": "ability name (skill=13 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::51::Sparkly": {
+    "en": "You can dazzle your enemies to leave them stunned by your spooky, sparkly vampire glamour. This also saps some of their life-force. Because seriously.",
+    "ua": "Ви можете засліпити ворогів своїм моторошно-блискітливим вампірським гламуром, приголомшивши їх. А ще це витягує трохи їхньої життєвої сили. Ну бо серйозно.",
+    "ctx": "ability description (Sparkly)"
+  },
+  "game/skillDB.xml::ability_name::52::Psychic Vampire": {
+    "en": "Psychic Vampire",
+    "ua": "Психічний вампір",
+    "ctx": "ability name (skill=13 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::52::Psychic Vampire": {
+    "en": "Your spooky vampiric mind powers allow your melee attacks a chance to siphon off mana and wreak confusion in your enemies.",
+    "ua": "Ваші моторошні вампірські сили розуму дають атакам ближнього бою шанс висмоктувати ману та сіяти сум'яття у ворогів.",
+    "ctx": "ability description (Psychic Vampire)"
+  },
+  "game/skillDB.xml::ability_name::53::Transylvation": {
+    "en": "Transylvation",
+    "ua": "Трансильвація",
+    "ctx": "ability name (skill=13 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::53::Transylvation": {
+    "en": "You can transform into a batty to make your escape. REEeee! (That's the sound a bat makes.)",
+    "ua": "Ви можете перетворитися на кажанчика й чкурнути геть. ПІІііі! (Саме такий звук видає кажан.)",
+    "ctx": "ability description (Transylvation)"
+  },
+  "game/skillDB.xml::ability_name::54::Zombyfycation": {
+    "en": "Zombyfycation",
+    "ua": "Зомбіфікація",
+    "ctx": "ability name (skill=15 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::54::Zombyfycation": {
+    "en": "Reduce, re-use, recycle: after reducing your enemy to a bloody corpse, bring them back to life as a 'formerly    dead' servant who will defend you until they die again.",
+    "ua": "Скорочуй, використовуй повторно, переробляй: перетворивши ворога на закривавлений труп, поверніть його до життя як «колишнього мерця» — слугу, що боронитиме вас, доки не помре знову.",
+    "ctx": "ability description (Zombyfycation)"
+  },
+  "game/skillDB.xml::ability_name::55::Knit Tissue": {
+    "en": "Knit Tissue",
+    "ua": "Зшивання тканин",
+    "ctx": "ability name (skill=15 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::55::Knit Tissue": {
+    "en": "This spell pieces together pieces of you that have fallen off, torn apart, mangled, punctured, or otherwise smushed. It's a messy sort of healing.",
+    "ua": "Це закляття збирає докупи ті ваші шматки, що відпали, відірвалися, понівечилися, продірявилися чи інакше розплющилися. Доволі брудненьке зцілення.",
+    "ctx": "ability description (Knit Tissue)"
+  },
+  "game/skillDB.xml::ability_name::56::Fleshbore": {
+    "en": "Fleshbore",
+    "ua": "Плотебур",
+    "ctx": "ability name (skill=15 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::56::Fleshbore": {
+    "en": "Fleshy, awful debuff that rends and tears the flesh of an enemy.",
+    "ua": "М'ясисте, огидне прокляття, що рве й шматує плоть ворога.",
+    "ctx": "ability description (Fleshbore)"
+  },
+  "game/skillDB.xml::ability_name::57::Meatshield": {
+    "en": "Meatshield",
+    "ua": "М'ясний щит",
+    "ctx": "ability name (skill=15 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::57::Meatshield": {
+    "en": "The Meatshield enhances your life-force and regenerative powers.",
+    "ua": "М'ясний щит зміцнює вашу життєву силу та здатність до регенерації.",
+    "ctx": "ability description (Meatshield)"
+  },
+  "game/skillDB.xml::ability_name::58::Corpus Burst": {
+    "en": "Corpus Burst",
+    "ua": "Трупний вибух",
+    "ctx": "ability name (skill=15 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::58::Corpus Burst": {
+    "en": "This spell makes corpses explode! Who doesn't like exploding corpses? Pretty much everyone, actually.",
+    "ua": "Це закляття змушує трупи вибухати! Хто не любить вибухові трупи? Насправді майже всі.",
+    "ctx": "ability description (Corpus Burst)"
+  },
+  "game/skillDB.xml::ability_name::59::Miasmatic Putrefaction": {
+    "en": "Miasmatic Putrefaction",
+    "ua": "Міазматичне гниття",
+    "ctx": "ability name (skill=15 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::59::Miasmatic Putrefaction": {
+    "en": "This spell just chokes things to death on the horrible, toxic, putrefying gases. Cheerful, isn't it? (Countered mostly by potpourri.)",
+    "ua": "Це закляття просто душить усе живе на смерть огидними токсичними гнильними газами. Життєрадісно, правда ж? (Переважно нейтралізується саше з ароматичних трав.)",
+    "ctx": "ability description (Miasmatic Putrefaction)"
+  },
+  "game/skillDB.xml::ability_name::60::Animate Blade Being": {
+    "en": "Animate Blade Being",
+    "ua": "Оживлення клинкової істоти",
+    "ctx": "ability name (skill=14 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::60::Animate Blade Being": {
+    "en": "Brings some malevolent silverware to life, at which point it twirls around and stabs anyone who runs into it. It's not smart enough to move on its own.",
+    "ua": "Вдихає життя у зловмисні столові прибори, після чого вони кружляють на місці й штрикають кожного, хто на них наштовхнеться. Розуму на самостійну ходьбу їм бракує.",
+    "ctx": "ability description (Animate Blade Being)"
+  },
+  "game/skillDB.xml::ability_name::61::Animate Mustache": {
+    "en": "Animate Mustache",
+    "ua": "Оживлення вусів",
+    "ctx": "ability name (skill=14 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::61::Animate Mustache": {
+    "en": "Animates a small mustache golem to fight alongside you. (But where does the mustache come from?)",
+    "ua": "Оживляє невеличкого вусатого голема, який битиметься на вашому боці. (Тільки звідки беруться ті вуса?)",
+    "ctx": "ability description (Animate Mustache)"
+  },
+  "game/skillDB.xml::ability_name::62::Unliving Wall": {
+    "en": "Unliving Wall",
+    "ua": "Нежива стіна",
+    "ctx": "ability name (skill=14 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::62::Unliving Wall": {
+    "en": "First concocted by the Mad Architect Montresor, this spell grows a wall from the floor (pounding anyone in the way with crushing masonry). Delightfully unnatural.",
+    "ua": "Уперше винайдене Божевільним Архітектором Монтрезором, це закляття вирощує стіну просто з підлоги (розчавлюючи кам'яною кладкою всіх на шляху). Напрочуд неприродно.",
+    "ctx": "ability description (Unliving Wall)"
+  },
+  "game/skillDB.xml::ability_name::63::Invive Thaumite Swarm": {
+    "en": "Invive Thaumite Swarm",
+    "ua": "Оживлення рою тавмітів",
+    "ctx": "ability name (skill=14 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::63::Invive Thaumite Swarm": {
+    "en": "A cloud of thaumaturgons comes alive and consumes any being it touches with thoughtless voracity until sated, at which point it exits the body to await a new host.",
+    "ua": "Хмара тавматургонів оживає й бездумно, ненаситно пожирає кожну істоту, якої торкнеться, доки не насититься — а тоді полишає тіло в очікуванні нового носія.",
+    "ctx": "ability description (Invive Thaumite Swarm)"
+  },
+  "game/skillDB.xml::ability_name::64::The Mortal Machine": {
+    "en": "The Mortal Machine",
+    "ua": "Смертна машина",
+    "ctx": "ability name (skill=14 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::64::The Mortal Machine": {
+    "en": "Summons a friendly robot companion to lacerate your enemies.",
+    "ua": "Прикликає доброзичливого робота-супутника, щоб той шматував ваших ворогів.",
+    "ctx": "ability description (The Mortal Machine)"
+  },
+  "game/skillDB.xml::ability_name::65::Digging Ray": {
+    "en": "Digging Ray",
+    "ua": "Копальний промінь",
+    "ctx": "ability name (skill=14 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::65::Digging Ray": {
+    "en": "What was formed can be un-formed. Busts through walls and is basically game-breaking.",
+    "ua": "Те, що було сформовано, можна розформувати. Пробиває стіни й, по суті, ламає гру.",
+    "ctx": "ability description (Digging Ray)"
+  },
+  "game/skillDB.xml::ability_name::66::Froda's Jump Discontinuity": {
+    "en": "Froda's Jump Discontinuity",
+    "ua": "Стрибкоподібний розрив Фроди",
+    "ctx": "ability name (skill=16 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::66::Froda's Jump Discontinuity": {
+    "en": "This prototype teleportation spell was developed by Froda as part of a wizarding thesis project, 'A Study of Extra-planar Momentum in the 200 GeV Thaumaturgen Collision Range'. Its effects are considered unstable. Randomly teleports you.",
+    "ua": "Цей прототип закляття телепортації розробив Фрода в межах магічної дисертації «Дослідження позавимірного імпульсу в діапазоні зіткнень тавматургенів 200 ГеВ». Його дія вважається нестабільною. Телепортує вас у випадкове місце.",
+    "ctx": "ability description (Froda's Jump Discontinuity)"
+  },
+  "game/skillDB.xml::ability_name::67::Beklam's Diminuating Calculus": {
+    "en": "Beklam's Diminuating Calculus",
+    "ua": "Зменшувальне числення Беклама",
+    "ctx": "ability name (skill=16 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::67::Beklam's Diminuating Calculus": {
+    "en": "Can you subtract life itself? The Great Beklam discovered a way, to his undoing. This is a curse which greatly weakens an enemy, leaving them enfeebled.",
+    "ua": "Чи можна відняти саме життя? Великий Беклам знайшов спосіб — собі ж на погибель. Це прокляття сильно послаблює ворога, позбавляючи його снаги.",
+    "ctx": "ability description (Beklam's Diminuating Calculus)"
+  },
+  "game/skillDB.xml::ability_name::68::Curse of the Golden Ratio": {
+    "en": "Curse of the Golden Ratio",
+    "ua": "Прокляття золотого перетину",
+    "ctx": "ability name (skill=16 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::68::Curse of the Golden Ratio": {
+    "en": "The curse of the Golden ratio was first used by the great Mathemagician Xeuclid to convert the flesh of his enemies into useful, useful gold. You just have to keep poking to be sure it takes. Operates as describes - a rather profitable curse.",
+    "ua": "Прокляття золотого перетину вперше застосував великий матемаг Ксевклід, аби перетворювати плоть своїх ворогів на таке корисне, прекорисне золото. Треба лише добряче їх штрикати, щоб закляття подіяло. Працює саме так, як описано — вельми прибуткове прокляття.",
+    "ctx": "ability description (Curse of the Golden Ratio)"
+  },
+  "game/skillDB.xml::ability_name::69::Zenzizenzizenzic": {
+    "en": "Zenzizenzizenzic",
+    "ua": "Зензізензізензік",
+    "ctx": "ability name (skill=16 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::69::Zenzizenzizenzic": {
+    "en": "The enhancement of one's own magical power is simply a function of correctly applying magical power. This is a stackable effect, naturally.",
+    "ua": "Посилення власної Сили магії — це просто функція правильного застосування Сили магії. Ефект, ясна річ, накопичується.",
+    "ctx": "ability description (Zenzizenzizenzic)"
+  },
+  "game/skillDB.xml::ability_name::70::Xeuclid's Translation": {
+    "en": "Xeuclid's Translation",
+    "ua": "Перенесення Ксевкліда",
+    "ctx": "ability name (skill=16 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::70::Xeuclid's Translation": {
+    "en": "A more refined (read: accurate) but more costly version of the Jump Discontinuity. We are assured that flesh-eating teleportation worms do not really exist.",
+    "ua": "Досконаліша (читай: точніша), але дорожча версія «Стрибкоподібного розриву». Нас запевнили, що м'ясоїдних телепортаційних червів насправді не існує.",
+    "ctx": "ability description (Xeuclid's Translation)"
+  },
+  "game/skillDB.xml::ability_name::71::The Recursive Curse": {
+    "en": "The Recursive Curse",
+    "ua": "Рекурсивне прокляття",
+    "ctx": "ability name (skill=16 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::71::The Recursive Curse": {
+    "en": "This is the Curse that keeps on Cursing - it will make an enemy sorry that they ever lived.",
+    "ua": "Це прокляття, що проклинає й далі, — воно змусить ворога гірко пошкодувати, що він узагалі народився на світ.",
+    "ctx": "ability description (The Recursive Curse)"
+  },
+  "game/skillDB.xml::ability_name::72::Narcosomatic Induction": {
+    "en": "Narcosomatic Induction",
+    "ua": "Наркосоматична індукція",
+    "ctx": "ability name (skill=17 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::72::Narcosomatic Induction": {
+    "en": "Sleep, now. Puts an enemy into a mildly painful, suffocating sleep.",
+    "ua": "А тепер спи. Занурює ворога у злегка болісний, задушливий сон.",
+    "ctx": "ability description (Narcosomatic Induction)"
+  },
+  "game/skillDB.xml::ability_name::73::Psychokinetic Shove": {
+    "en": "Psychokinetic Shove",
+    "ua": "Психокінетичний поштовх",
+    "ctx": "ability name (skill=17 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::73::Psychokinetic Shove": {
+    "en": "Shove, now. Uses violent force to push a mass of enemies (and other things) away from you.",
+    "ua": "А тепер геть. Грубою силою відкидає від вас юрбу ворогів (та інших речей).",
+    "ctx": "ability description (Psychokinetic Shove)"
+  },
+  "game/skillDB.xml::ability_name::74::Crystal Healing": {
+    "en": "Crystal Healing",
+    "ua": "Зцілення кристалами",
+    "ctx": "ability name (skill=17 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::74::Crystal Healing": {
+    "en": "Heals yourself with the power of crystals. Ooooh! Step on the shinies to enjoy their healing effects.",
+    "ua": "Зцілюйте себе силою кристалів. О-о-о! Ставайте на блискітки, щоб насолодитися їхнім цілющим ефектом.",
+    "ctx": "ability description (Crystal Healing)"
+  },
+  "game/skillDB.xml::ability_name::75::Nerve Staple": {
+    "en": "Nerve Staple",
+    "ua": "Нервова скріпка",
+    "ctx": "ability name (skill=17 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::75::Nerve Staple": {
+    "en": "Deals crippling existential damage to one being. Indiscreet use of this spell may provoke economic sanctions.",
+    "ua": "Завдає одній істоті нищівної екзистенційної шкоди. Необачне застосування цього закляття може накликати економічні санкції.",
+    "ctx": "ability description (Nerve Staple)"
+  },
+  "game/skillDB.xml::ability_name::76::Pyrokinesis": {
+    "en": "Pyrokinesis",
+    "ua": "Пірокінез",
+    "ctx": "ability name (skill=17 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::76::Pyrokinesis": {
+    "en": "You're a firestarter, a terrific firestarter. You can set them alight with your mind.",
+    "ua": "Ти підпалювач, неперевершений підпалювач. Ти можеш запалювати ворогів силою думки.",
+    "ctx": "ability description (Pyrokinesis)"
+  },
+  "game/skillDB.xml::ability_name::77::Unconditional Love": {
+    "en": "Unconditional Love",
+    "ua": "Безумовна любов",
+    "ctx": "ability name (skill=17 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::77::Unconditional Love": {
+    "en": "Magically charms a monster into giving up their evil ways to become your buddy ... for a short time. Then they just stab you in the back again.",
+    "ua": "Магічно зачаровує монстра, змушуючи його зректися лихих шляхів і стати вашим приятелем... ненадовго. А потім він знову встромить вам ножа в спину.",
+    "ctx": "ability description (Unconditional Love)"
+  },
+  "game/skillDB.xml::ability_name::78::Deathly Hex": {
+    "en": "Deathly Hex",
+    "ua": "Смертельний пристріт",
+    "ctx": "ability name (skill=18 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::78::Deathly Hex": {
+    "en": "Blast your enemies to necromantic ablution with the Bolt of Evil and sap their life-force, if you're powerful enough. Be careful though - use of this spell may curses the caster with Nerve-Searing, Pain-Wracking Death-Thingies.",
+    "ua": "Вдарте по ворогах Стрілою Зла задля некромантичного обмивання й витягніть їхню життєву силу, якщо ви досить могутні. Та будьте обережні: це закляття може накликати на самого чаклуна нервопальні, болісно-виснажливі Смертоштуковини.",
+    "ctx": "ability description (Deathly Hex)"
+  },
+  "game/skillDB.xml::ability_name::79::Nightmare Curse": {
+    "en": "Nightmare Curse",
+    "ua": "Прокляття кошмару",
+    "ctx": "ability name (skill=18 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::79::Nightmare Curse": {
+    "en": "The dreaded Shobastian Nightmare Curse causes your enemies to fall into a blissful slumber. Meanwhile, their brains are beset by Eldritch Things who cunningly replace their internal thinkmeats with the Bees of Evil. Caution: exposure to Bees of Evil may prove to have toxic side effects to the caster.",
+    "ua": "Жахливе Шобастіанське прокляття кошмару занурює ворогів у блаженну дрімоту. Тим часом до їхнього мозку навідуються Потойбічні Тварі, які підступно підміняють їхнє мислем'ясо Бджолами Зла. Обережно: контакт із Бджолами Зла може спричинити токсичні побічні ефекти для самого чаклуна.",
+    "ctx": "ability description (Nightmare Curse)"
+  },
+  "game/skillDB.xml::ability_name::80::Mark of Chthon": {
+    "en": "Mark of Chthon",
+    "ua": "Знак Хтона",
+    "ctx": "ability name (skill=18 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::80::Mark of Chthon": {
+    "en": "With this spell, you can wear Chthon's Mark (which makes men mightier than mortals) for a short time. Beware the cost, of course.",
+    "ua": "За допомогою цього закляття ви можете ненадовго покласти на себе Знак Хтона (що робить людей могутнішими за смертних). Та, звісно, пам'ятайте про ціну.",
+    "ctx": "ability description (Mark of Chthon)"
+  },
+  "game/skillDB.xml::ability_name::81::Pact of Fleeting Life": {
+    "en": "Pact of Fleeting Life",
+    "ua": "Пакт швидкоплинного життя",
+    "ctx": "ability name (skill=18 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::81::Pact of Fleeting Life": {
+    "en": "In exchange for the power to steal the life-force of your enemies, you promise to give some of your life to some elder being. This bartering is not for the faint of heart.",
+    "ua": "В обмін на силу викрадати життєву енергію ворогів ви обіцяєте віддати частку власного життя якійсь прадавній істоті. Такий бартер не для слабкодухих.",
+    "ctx": "ability description (Pact of Fleeting Life)"
+  },
+  "game/skillDB.xml::ability_name::82::Eldritch Inhabitation": {
+    "en": "Eldritch Inhabitation",
+    "ua": "Потойбічне вселення",
+    "ctx": "ability name (skill=18 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::82::Eldritch Inhabitation": {
+    "en": "This spell posseses the target with a being not fit for this reality; it will tear its way back to where it came however it can, with predictably destructive results.",
+    "ua": "Це закляття вселяє в ціль істоту, непридатну для цієї реальності; вона продиратиметься назад туди, звідки прийшла, будь-яким способом — із передбачувано руйнівними наслідками.",
+    "ctx": "ability description (Eldritch Inhabitation)"
+  },
+  "game/skillDB.xml::ability_name::83::Tenebrous Rift": {
+    "en": "Tenebrous Rift",
+    "ua": "Морочний розлом",
+    "ctx": "ability name (skill=18 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::83::Tenebrous Rift": {
+    "en": "Opens a horrible rift of evil which consumes all in its reach.",
+    "ua": "Відкриває моторошний розлом зла, що поглинає все в межах досяжності.",
+    "ctx": "ability description (Tenebrous Rift)"
+  },
+  "game/skillDB.xml::ability_name::84::Power of Magic Steel": {
+    "en": "Power of Magic Steel",
+    "ua": "Сила магічної сталі",
+    "ctx": "ability name (skill=19 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::84::Power of Magic Steel": {
+    "en": "Thunder and storm with the triumph of your magic steel! This spell grants your attacks the power of lightning (and you defense against the same).",
+    "ua": "Грім і буря з тріумфом вашої магічної сталі! Це закляття наділяє ваші атаки силою блискавки (а вас — захистом від неї ж).",
+    "ctx": "ability description (Power of Magic Steel)"
+  },
+  "game/skillDB.xml::ability_name::85::Skatha's Roots": {
+    "en": "Skatha's Roots",
+    "ua": "Коріння Скати",
+    "ctx": "ability name (skill=19 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::85::Skatha's Roots": {
+    "en": "These summoned roots stop your foes dead ...in their tracks. Also with the crushing of the throat and all that.",
+    "ua": "Це прикликане коріння зупиняє ворогів намертво... просто на місці. А ще стискає їм горлянки й усе таке.",
+    "ctx": "ability description (Skatha's Roots)"
+  },
+  "game/skillDB.xml::ability_name::86::Arctic Vortex": {
+    "en": "Arctic Vortex",
+    "ua": "Арктичний вихор",
+    "ctx": "ability name (skill=19 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::86::Arctic Vortex": {
+    "en": "Cast this on your enemy to summon the cold Winds Of The North to bedevil your foes and chill their flesh from the bone.",
+    "ua": "Накладіть це закляття на ворога, щоб прикликати крижані Вітри Півночі, які замучать супротивників і промерзлять їхню плоть аж до кісток.",
+    "ctx": "ability description (Arctic Vortex)"
+  },
+  "game/skillDB.xml::ability_name::87::Unholy Warcry": {
+    "en": "Unholy Warcry",
+    "ua": "Нечестивий бойовий клич",
+    "ctx": "ability name (skill=19 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::87::Unholy Warcry": {
+    "en": "Your unholy warcry drives fear and weakness into the hearts of your enemies, reducing their ability to fight and, more importantly, to fight back.",
+    "ua": "Ваш нечестивий бойовий клич вселяє страх і слабкість у серця ворогів, знижуючи їхню здатність битися — і, що важливіше, давати здачі.",
+    "ctx": "ability description (Unholy Warcry)"
+  },
+  "game/skillDB.xml::ability_name::88::Hand of Belimawr": {
+    "en": "Hand of Belimawr",
+    "ua": "Рука Белімавра",
+    "ctx": "ability name (skill=19 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::88::Hand of Belimawr": {
+    "en": "The Hand of Belimawr is a fiery one indeed; it grants you fiery defense and fiery attacks and sucks up mana like you wouldn't believe.",
+    "ua": "Рука Белімавра справді палахкотить вогнем: вона дарує вам вогняний захист і вогняні атаки, але пожирає ману так, що й повірити важко.",
+    "ctx": "ability description (Hand of Belimawr)"
+  },
+  "game/skillDB.xml::ability_name::89::Thor's Fulminaric Bolt": {
+    "en": "Thor's Fulminaric Bolt",
+    "ua": "Блискавична стріла Тора",
+    "ctx": "ability name (skill=19 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::89::Thor's Fulminaric Bolt": {
+    "en": "Calls down the fury of Thor in the form of a bolt of lightning. Stand back!",
+    "ua": "Накликає гнів Тора у вигляді розряду блискавки. Відійдіть подалі!",
+    "ctx": "ability description (Thor's Fulminaric Bolt)"
+  },
+  "game/skillDB.xml::ability_name::90::Radiant Aura": {
+    "en": "Radiant Aura",
+    "ua": "Сяйлива аура",
+    "ctx": "ability name (skill=20 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::90::Radiant Aura": {
+    "en": "Surrounds you with a halo of light which illuminates the darkness (and your inner strength). Those who dare attack you are occasionally met with a blinding flash which stuns. It can only absorb a few hits before the aura is dissipated.",
+    "ua": "Огортає вас ореолом світла, що проганяє темряву (й підсвічує вашу внутрішню силу). Тих, хто насмілиться напасти, інколи зустрічає сліпучий спалах, який приголомшує. Аура витримує лише кілька ударів, перш ніж розвіятися.",
+    "ctx": "ability description (Radiant Aura)"
+  },
+  "game/skillDB.xml::ability_name::91::Solar Inscription": {
+    "en": "Solar Inscription",
+    "ua": "Сонячний напис",
+    "ctx": "ability name (skill=20 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::91::Solar Inscription": {
+    "en": "This magic rune uses the burning power of the sun to stop your foes dead ... in their tracks, at least.",
+    "ua": "Ця магічна руна використовує палючу силу сонця, щоб зупинити ворогів намертво... принаймні на місці.",
+    "ctx": "ability description (Solar Inscription)"
+  },
+  "game/skillDB.xml::ability_name::92::Blinding Flash": {
+    "en": "Blinding Flash",
+    "ua": "Сліпучий спалах",
+    "ctx": "ability name (skill=20 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::92::Blinding Flash": {
+    "en": "Blinds those in a ring around you with a burning flash of light which causes pain and paralysis.",
+    "ua": "Засліплює всіх у колі довкола вас палючим спалахом світла, що завдає болю й паралізує.",
+    "ctx": "ability description (Blinding Flash)"
+  },
+  "game/skillDB.xml::ability_name::93::Syzygy": {
+    "en": "Syzygy",
+    "ua": "Сизигія",
+    "ctx": "ability name (skill=20 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::93::Syzygy": {
+    "en": "Aligns the planets to grant you extra-ordinary agility, power, and constitution! Requires mana to upkeep the effect.",
+    "ua": "Вишиковує планети в ряд, даруючи вам надзвичайну спритність, силу й витривалість! Потребує мани для підтримання ефекту.",
+    "ctx": "ability description (Syzygy)"
+  },
+  "game/skillDB.xml::ability_name::94::Celestial Aegis": {
+    "en": "Celestial Aegis",
+    "ua": "Небесна егіда",
+    "ctx": "ability name (skill=20 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::94::Celestial Aegis": {
+    "en": "With this shield of astrological power, the forces of the cosmos protect you. Usually. The effect will dissapate if you are hit, and requires mana to keep active.",
+    "ua": "Із цим щитом астрологічної сили вас боронять сили космосу. Зазвичай. Ефект розвіюється від отриманих ударів і потребує мани для підтримання.",
+    "ctx": "ability description (Celestial Aegis)"
+  },
+  "game/skillDB.xml::ability_name::95::The Stars Aligned": {
+    "en": "The Stars Aligned",
+    "ua": "Зорі зійшлися",
+    "ctx": "ability name (skill=20 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::95::The Stars Aligned": {
+    "en": "With the stars aligned just so, terrible celestial energies are unleashed upon all around you.",
+    "ua": "Коли зорі шикуються як слід, на всіх довкола обрушуються жахливі небесні енергії.",
+    "ctx": "ability description (The Stars Aligned)"
+  },
+  "game/skillDB.xml::ability_name::96::Dragon's Breath": {
+    "en": "Dragon's Breath",
+    "ua": "Подих дракона",
+    "ctx": "ability name (skill=21 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::96::Dragon's Breath": {
+    "en": "You can belch forth a jet of flame, not unlike that incident with the wager involving an entire barrel of Dwarven Rum. It sets anyone in the way, including the floor, on fire.",
+    "ua": "Ви можете вивергнути струмінь полум'я — майже як у тій історії з парі на цілу бочку дворфського рому. Підпалює всіх на шляху, включно з підлогою.",
+    "ctx": "ability description (Dragon's Breath)"
+  },
+  "game/skillDB.xml::ability_name::97::Rune of Exploding": {
+    "en": "Rune of Exploding",
+    "ua": "Вибухова руна",
+    "ctx": "ability name (skill=21 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::97::Rune of Exploding": {
+    "en": "Inscribes a magical exploding rune into the floor. Watch your step!",
+    "ua": "Викарбовує на підлозі магічну вибухову руну. Дивіться під ноги!",
+    "ctx": "ability description (Rune of Exploding)"
+  },
+  "game/skillDB.xml::ability_name::98::Summon Wyrmling": {
+    "en": "Summon Wyrmling",
+    "ua": "Прикликання дракончика",
+    "ctx": "ability name (skill=21 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::98::Summon Wyrmling": {
+    "en": "This fiery ritual summons a dragony friend who will happily set people alight and trigger traps for you. Like most Promethean spells, the summoning process has the side effect of shooting fire all over the place.",
+    "ua": "Цей вогняний ритуал прикликає дракончика-приятеля, який залюбки підпалюватиме ворогів і підриватиметься на пастках замість вас. Як і більшість заклять Прометеєвої магії, сам процес прикликання має побічний ефект — розкидає вогонь на всі боки.",
+    "ctx": "ability description (Summon Wyrmling)"
+  },
+  "game/skillDB.xml::ability_name::99::Obvious Fireball": {
+    "en": "Obvious Fireball",
+    "ua": "Очевидна вогняна куля",
+    "ctx": "ability name (skill=21 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::99::Obvious Fireball": {
+    "en": "It's a fireball. It goes BOOM. Then with the burning. What more do you want?",
+    "ua": "Це вогняна куля. Вона робить БУМ. А потім усе горить. Чого вам ще треба?",
+    "ctx": "ability description (Obvious Fireball)"
+  },
+  "game/skillDB.xml::ability_name::100::Gog's Tactical Pyre": {
+    "en": "Gog's Tactical Pyre",
+    "ua": "Тактичне вогнище Гога",
+    "ctx": "ability name (skill=21 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::100::Gog's Tactical Pyre": {
+    "en": "Summons a wall of fire from The Elemental Plane of Walls of Fire. Burns out over several turns as the otherworldly fuel-line reaches the Peak Mana crisis. Greater magical ability makes the spell easier to cast and the fire burn hotter.",
+    "ua": "Прикликає стіну вогню зі Стихійного Плану Стін Вогню. Згасає за кілька ходів, щойно потойбічний паливопровід наштовхується на кризу піку мани. Вища Сила магії полегшує застосування закляття й робить полум'я ще гарячішим.",
+    "ctx": "ability description (Gog's Tactical Pyre)"
+  },
+  "game/skillDB.xml::ability_name::101::Infernal Torus": {
+    "en": "Infernal Torus",
+    "ua": "Пекельний тор",
+    "ctx": "ability name (skill=21 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::101::Infernal Torus": {
+    "en": "By busting some sweet dance moves, you set the dance floor on fire, effectively setting all enemies around you on fire. Also more fire beyond that, it's really quite a mess. Greater magical power makes the fire all the hotter.",
+    "ua": "Видавши кілька запальних танцювальних па, ви підпалюєте танцпол, а заодно й усіх ворогів навколо себе. А ще трохи вогню поза цим колом — словом, суцільний безлад. Вища Сила магії робить полум'я ще гарячішим.",
+    "ctx": "ability description (Infernal Torus)"
+  },
+  "game/skillDB.xml::ability_name::102::Combat Lumberjack": {
+    "en": "Combat Lumberjack",
+    "ua": "Бойовий лісоруб",
+    "ctx": "ability name (skill=1 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::102::Combat Lumberjack": {
+    "en": "Embrace the Flannel. Become one with the Flannel. This skill forms the foundation of axe-wielding.",
+    "ua": "Прийми фланель. Стань єдиним із фланеллю. Ця навичка закладає основи володіння сокирою.",
+    "ctx": "ability description (Combat Lumberjack)"
+  },
+  "game/skillDB.xml::ability_name::103::Viking Strike": {
+    "en": "Viking Strike",
+    "ua": "Удар вікінга",
+    "ctx": "ability name (skill=1 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::103::Viking Strike": {
+    "en": "Join the Church of Odin! Learn to hate! With this skill, you have a chance to perform the 'Viking Strike' in melee combat.",
+    "ua": "Вступайте до Церкви Одіна! Навчіться ненавидіти! З цією навичкою ви маєте шанс виконати «Удар вікінга» в ближньому бою.",
+    "ctx": "ability description (Viking Strike)"
+  },
+  "game/skillDB.xml::ability_name::104::Axe Training": {
+    "en": "Axe Training",
+    "ua": "Вишкіл із сокирою",
+    "ctx": "ability name (skill=1 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::104::Axe Training": {
+    "en": "Vigorous training with your axe allows you to chop and cleave more fiercely and accurately. Saplings tremble. You occasionally deal a Crippling Wound.",
+    "ua": "Наполегливі тренування із сокирою дозволяють рубати й розсікати лютіше та точніше. Саджанці тремтять. Інколи ви завдаєте «Калічної рани».",
+    "ctx": "ability description (Axe Training)"
+  },
+  "game/skillDB.xml::ability_name::105::Norwegian Axenado": {
+    "en": "Norwegian Axenado",
+    "ua": "Норвезьке сокиронадо",
+    "ctx": "ability name (skill=1 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::105::Norwegian Axenado": {
+    "en": "Destroy your foes with the axe-wielding powers described in the ancient sagas! With this skill, you can hit all of the enemies in an area around you.",
+    "ua": "Нищіть ворогів сокирною потугою, оспіваною в стародавніх сагах! Ця навичка дозволяє вражати всіх ворогів навколо вас.",
+    "ctx": "ability description (Norwegian Axenado)"
+  },
+  "game/skillDB.xml::ability_name::106::Axe Mantra": {
+    "en": "Axe Mantra",
+    "ua": "Мантра сокири",
+    "ctx": "ability name (skill=1 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::106::Axe Mantra": {
+    "en": "Spiritual devotion to the art of the axe has unlocked its secrets: You have a chance of executing exceptionally grievous attacks in combat while using axes.",
+    "ua": "Духовна відданість мистецтву сокири відкрила вам її таємниці: у бою з сокирою ви маєте шанс завдавати винятково тяжких ударів.",
+    "ctx": "ability description (Axe Mantra)"
+  },
+  "game/skillDB.xml::ability_name::107::Philosopher of the Axe": {
+    "en": "Philosopher of the Axe",
+    "ua": "Філософ сокири",
+    "ctx": "ability name (skill=1 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::107::Philosopher of the Axe": {
+    "en": "At the highest level, axe wielding is not just a combat skill. It is a way of life, and a way of being. Enhances your combat abilities when using axes and allows you to employ a terrifying latin-based attack.",
+    "ua": "На найвищому рівні володіння сокирою — це вже не просто бойова навичка, а спосіб життя і форма буття. Посилює ваші бойові можливості із сокирою та відкриває жахливу атаку з латинською назвою.",
+    "ctx": "ability description (Philosopher of the Axe)"
+  },
+  "game/skillDB.xml::ability_name::108::Student of Fencing": {
+    "en": "Student of Fencing",
+    "ua": "Учень фехтування",
+    "ctx": "ability name (skill=0 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::108::Student of Fencing": {
+    "en": "Just remember: the pointy bit of the sword goes into the body of your opponent. This is just the first step on the road to good swordsmanship and as such only provides minor combat bonuses.",
+    "ua": "Просто пам'ятайте: гострий кінець меча має входити в тіло супротивника. Це лише перший крок на шляху до майстерного фехтування, тож він дає тільки скромні бойові бонуси.",
+    "ctx": "ability description (Student of Fencing)"
+  },
+  "game/skillDB.xml::ability_name::109::Liechtenauer's Overhau": {
+    "en": "Liechtenauer's Overhau",
+    "ua": "Обергау Ліхтенауера",
+    "ctx": "ability name (skill=0 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::109::Liechtenauer's Overhau": {
+    "en": "What exactly IS an Overhau? So glad you asked: it's a particularly teutonic (and particularly painful) attack which you have a chance to execute with each melee attack upon learning this skill. Damage scales to your Burliness.",
+    "ua": "Що ж таке, власне, Обергау? Як добре, що ви запитали: це особливо тевтонський (і особливо болісний) удар, який ви матимете шанс виконати під час кожної атаки в ближньому бою. Шкода зростає від вашої Кремезності.",
+    "ctx": "ability description (Liechtenauer's Overhau)"
+  },
+  "game/skillDB.xml::ability_name::110::Sword Practice": {
+    "en": "Sword Practice",
+    "ua": "Вправляння з мечем",
+    "ctx": "ability name (skill=0 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::110::Sword Practice": {
+    "en": "With long hours of practice skewering flies, your deft use of the sword has grown defter still. You occasionally deal a Crippling Wound.",
+    "ua": "Після довгих годин тренувань із наколювання мух ваша вправність із мечем стала ще витонченішою. Інколи ви завдаєте «Калічної рани».",
+    "ctx": "ability description (Sword Practice)"
+  },
+  "game/skillDB.xml::ability_name::111::Thibault's Trompement": {
+    "en": "Thibault's Trompement",
+    "ua": "Тромпман Тібо",
+    "ctx": "ability name (skill=0 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::111::Thibault's Trompement": {
+    "en": "Why go around when you can attack right through your foe? This skill can be used to attack all the tiles in a line through an opponent. Damage scales to your Nimbleness.",
+    "ua": "Навіщо обходити ворога, якщо можна пробити просто крізь нього? Ця навичка дозволяє атакувати всі клітинки в лінію крізь супротивника. Шкода зростає від вашої Спритності.",
+    "ctx": "ability description (Thibault's Trompement)"
+  },
+  "game/skillDB.xml::ability_name::112::Sword Lore": {
+    "en": "Sword Lore",
+    "ua": "Знання меча",
+    "ctx": "ability name (skill=0 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::112::Sword Lore": {
+    "en": "Studious research into the use of swords has unlocked terrible secrets: You have a chance of executing exceptionally grievous attacks in combat while using swords.",
+    "ua": "Ретельне вивчення фехтування відкрило вам моторошні таємниці: у бою з мечем ви маєте шанс завдавати винятково тяжких ударів.",
+    "ctx": "ability description (Sword Lore)"
+  },
+  "game/skillDB.xml::ability_name::113::Sword Poet": {
+    "en": "Sword Poet",
+    "ua": "Поет меча",
+    "ctx": "ability name (skill=0 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::113::Sword Poet": {
+    "en": "The pen is said to be mightier than the sword, but a true warrior uses his sword AS a pen. With this skill, you master the use of the sword and counter-attack.",
+    "ua": "Кажуть, перо сильніше за меч, але справжній воїн орудує мечем ЯК пером. З цією навичкою ви досягаєте досконалості у фехтуванні та контратаках.",
+    "ctx": "ability description (Sword Poet)"
+  },
+  "game/skillDB.xml::ability_name::114::Assistant Hammerer": {
+    "en": "Assistant Hammerer",
+    "ua": "Помічник молотобійця",
+    "ctx": "ability name (skill=2 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::114::Assistant Hammerer": {
+    "en": "If you had a hammer, you'd hammer in the morning. This basic macery training enhances crushing damage dealt in combat.",
+    "ua": "Якби у вас був молот, ви б гатили ним зранку до вечора. Цей базовий вишкіл із булавою посилює дробильну шкоду в бою.",
+    "ctx": "ability description (Assistant Hammerer)"
+  },
+  "game/skillDB.xml::ability_name::115::Dwarven Handshake": {
+    "en": "Dwarven Handshake",
+    "ua": "Дворфське рукостискання",
+    "ctx": "ability name (skill=2 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::115::Dwarven Handshake": {
+    "en": "This is the skill of teaching your enemy when to back off. This skill gives you a chance to hit with an especially damaging knockback attack in melee combat when using mace-class weapons.",
+    "ua": "Це вміння пояснити ворогу, коли час відійти. Дає шанс виконати в ближньому бою особливо болючий удар із відкиданням, коли ви б'єтеся булавами.",
+    "ctx": "ability description (Dwarven Handshake)"
+  },
+  "game/skillDB.xml::ability_name::116::Mace Rehearsal": {
+    "en": "Mace Rehearsal",
+    "ua": "Репетиція з булавою",
+    "ctx": "ability name (skill=2 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::116::Mace Rehearsal": {
+    "en": "It's important to keep your mace in tune so you can batter beat-perfect on the big day. Grants the chance to deal a Crippling Wound.",
+    "ua": "Важливо тримати булаву налаштованою, щоб у відповідальний день відбивати ритм бездоганно. Дає шанс завдати «Калічної рани».",
+    "ctx": "ability description (Mace Rehearsal)"
+  },
+  "game/skillDB.xml::ability_name::117::Ragnar's Meteor": {
+    "en": "Ragnar's Meteor",
+    "ua": "Метеор Рагнара",
+    "ctx": "ability name (skill=2 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::117::Ragnar's Meteor": {
+    "en": "Drops a veritable meteor of crushing violence everywhere in front of you! This is a special area-effect attack you can perform.",
+    "ua": "Обрушує на все перед вами справжній метеор нищівного насильства! Особлива атака по площі.",
+    "ctx": "ability description (Ragnar's Meteor)"
+  },
+  "game/skillDB.xml::ability_name::118::Mace Knowledge": {
+    "en": "Mace Knowledge",
+    "ua": "Пізнання булави",
+    "ctx": "ability name (skill=2 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::118::Mace Knowledge": {
+    "en": "Measured pondering upon the meaning of maces has unlocked the dark secrets held within such weapons: You now have a chance of executing exceptionally grievous attacks in combat while using maces.",
+    "ua": "Розмірені роздуми над суттю булав відкрили темні таємниці цієї зброї: відтепер у бою з булавою ви маєте шанс завдавати винятково тяжких ударів.",
+    "ctx": "ability description (Mace Knowledge)"
+  },
+  "game/skillDB.xml::ability_name::119::Hammer Champion": {
+    "en": "Hammer Champion",
+    "ua": "Чемпіон молота",
+    "ctx": "ability name (skill=2 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::119::Hammer Champion": {
+    "en": "Oh, it's hammer time. Your mace-based melee attacks are enhanced and you have a chance to deliver a Pedantic Beating which stuns your enemy and deals damage based on your burliness.",
+    "ua": "О, настав час молота! Ваші атаки булавами в ближньому бою посилюються, і ви отримуєте шанс влаштувати ворогу «Педантичне лупцювання», яке приголомшує його та завдає шкоди залежно від вашої Кремезності.",
+    "ctx": "ability description (Hammer Champion)"
+  },
+  "game/skillDB.xml::ability_name::120::Trainee Stick Wrangler": {
+    "en": "Trainee Stick Wrangler",
+    "ua": "Стажер-палицекрут",
+    "ctx": "ability name (skill=3 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::120::Trainee Stick Wrangler": {
+    "en": "Just don't let go of the staff and you'll be fine. Basic training with the staff lets you block incoming attacks better.",
+    "ua": "Головне — не випускайте посох із рук, і все буде гаразд. Базовий вишкіл із посохом допомагає краще блокувати ворожі атаки.",
+    "ctx": "ability description (Trainee Stick Wrangler)"
+  },
+  "game/skillDB.xml::ability_name::121::Spirit Conduit": {
+    "en": "Spirit Conduit",
+    "ua": "Провідник духу",
+    "ctx": "ability name (skill=3 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::121::Spirit Conduit": {
+    "en": "This ability channels an especially powerful attack that takes place partly in the aetherial realm. Gives a chance to hit with this special power, and the additional training enhances your damage while using staves.",
+    "ua": "Ця здібність спрямовує особливо потужний удар, що частково відбувається в етерному вимірі. Дає шанс завдати цього особливого удару, а додатковий вишкіл збільшує шкоду від посохів.",
+    "ctx": "ability description (Spirit Conduit)"
+  },
+  "game/skillDB.xml::ability_name::122::Staff Discipline": {
+    "en": "Staff Discipline",
+    "ua": "Дисципліна посоха",
+    "ctx": "ability name (skill=3 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::122::Staff Discipline": {
+    "en": "You believe in staff-control: You use both hands! Grants a chance to perform a spectacularly unpleasant bone-crushing attack.",
+    "ua": "Ви вірите в контроль над посохом: тримаєте його обома руками! Дає шанс виконати напрочуд неприємний кісткотрощний удар.",
+    "ctx": "ability description (Staff Discipline)"
+  },
+  "game/skillDB.xml::ability_name::123::Ki Cascade Strike": {
+    "en": "Ki Cascade Strike",
+    "ua": "Каскадний удар Ці",
+    "ctx": "ability name (skill=3 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::123::Ki Cascade Strike": {
+    "en": "Extending your reach by mysterious, secret methods developed by a cheesemonger-turned-gladiator, this maneuver strikes at an entire swath of enemies. Allows you to perform an area-attack.",
+    "ua": "Подовжуючи ваш розмах таємничими прийомами, що їх розробив сировар, який став гладіатором, цей маневр вражає цілу смугу ворогів. Дозволяє виконати атаку по площі.",
+    "ctx": "ability description (Ki Cascade Strike)"
+  },
+  "game/skillDB.xml::ability_name::124::Staff Secrets": {
+    "en": "Staff Secrets",
+    "ua": "Таємниці посоха",
+    "ctx": "ability name (skill=3 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::124::Staff Secrets": {
+    "en": "Deep questioning into the fathomless depths of the staff have lead to startling epiphanies about their use: You now have a chance of executing exceptionally grievous attacks in combat while using staves.",
+    "ua": "Глибокі пошуки в бездонних глибинах посоха привели до вражаючих осяянь щодо його вжитку: відтепер у бою з посохом ви маєте шанс завдавати винятково тяжких ударів.",
+    "ctx": "ability description (Staff Secrets)"
+  },
+  "game/skillDB.xml::ability_name::125::Staff Sage": {
+    "en": "Staff Sage",
+    "ua": "Мудрець посоха",
+    "ctx": "ability name (skill=3 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::125::Staff Sage": {
+    "en": "Common wisdom has it that the use of staves in wizardly combat has some kind of phallic symbolism. If so, it is a combat you have mastered - and with it, you have mastered yourself. Grants many combat and magical bonuses.",
+    "ua": "Побутує думка, що використання посохів у чародійському бою має певний фалічний символізм. Якщо так, то це мистецтво ви опанували досконало — а разом із ним і самого себе. Дає чимало бойових і магічних бонусів.",
+    "ctx": "ability description (Staff Sage)"
+  },
+  "game/skillDB.xml::ability_name::126::Small Cricket Apprentice": {
+    "en": "Small Cricket Apprentice",
+    "ua": "Учень Маленького Цвіркуна",
+    "ctx": "ability name (skill=6 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::126::Small Cricket Apprentice": {
+    "en": "Where did you receive your training? Chechnya? Afghanistan? This skill makes you tougher, faster, stronger, better. And your unarmed attacks pierce armour.",
+    "ua": "Де ви проходили вишкіл? У Чечні? В Афганістані? Ця навичка робить вас міцнішими, швидшими, сильнішими й кращими. А ваші удари без зброї пробивають броню.",
+    "ctx": "ability description (Small Cricket Apprentice)"
+  },
+  "game/skillDB.xml::ability_name::127::Throwing Buffalo Technique": {
+    "en": "Throwing Buffalo Technique",
+    "ua": "Техніка метання буйвола",
+    "ctx": "ability name (skill=6 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::127::Throwing Buffalo Technique": {
+    "en": "Intense training allows you to shove large herd-animals with surprising power. This skill has worldly applications, to boot. Grants a chance to perform a special knock-back attack in melee combat.",
+    "ua": "Напружені тренування навчили вас штовхати великих стадних тварин із дивовижною силою. До того ж ця навичка знадобиться й у повсякденні. Дає шанс виконати особливу атаку з відкиданням у ближньому бою.",
+    "ctx": "ability description (Throwing Buffalo Technique)"
+  },
+  "game/skillDB.xml::ability_name::128::Footwork": {
+    "en": "Footwork",
+    "ua": "Робота ніг",
+    "ctx": "ability name (skill=6 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::128::Footwork": {
+    "en": "Have your foot in the right place at the right time will make all the difference. Grants a chance to perform a spectacularly unpleasant bone-crushing attack.",
+    "ua": "Нога, що опинилася в потрібному місці в потрібну мить, вирішує все. Дає шанс виконати напрочуд неприємний кісткотрощний удар.",
+    "ctx": "ability description (Footwork)"
+  },
+  "game/skillDB.xml::ability_name::129::Gray Heron Takes Flight": {
+    "en": "Gray Heron Takes Flight",
+    "ua": "Сіра чапля здіймається в політ",
+    "ctx": "ability name (skill=6 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::129::Gray Heron Takes Flight": {
+    "en": "A gale of flesh shall blow your opponents away. This skill allows you to peform a special area-attack.",
+    "ua": "Шквал живої плоті змете ваших супротивників геть. Ця навичка дозволяє виконати особливу атаку по площі.",
+    "ctx": "ability description (Gray Heron Takes Flight)"
+  },
+  "game/skillDB.xml::ability_name::130::Stone Sole": {
+    "en": "Stone Sole",
+    "ua": "Кам'яна підошва",
+    "ctx": "ability name (skill=6 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::130::Stone Sole": {
+    "en": "Now that you've walked a mile on other people's faces, your feet are as unyielding as your will: You now have a chance of executing exceptionally grievous attacks in combat while using your feet.",
+    "ua": "Тепер, коли ви пройшли милю чужими обличчями, ваші ступні стали такі ж непохитні, як ваша воля: відтепер у бою ногами ви маєте шанс завдавати винятково тяжких ударів.",
+    "ctx": "ability description (Stone Sole)"
+  },
+  "game/skillDB.xml::ability_name::131::Master of Dragon Foot Technique": {
+    "en": "Master of Dragon Foot Technique",
+    "ua": "Майстер техніки Драконячої Стопи",
+    "ctx": "ability name (skill=6 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::131::Master of Dragon Foot Technique": {
+    "en": "At this level, the student has become the master. Your attacks are imbued with celestial energy.",
+    "ua": "На цьому рівні учень став майстром. Ваші атаки сповнені небесної енергії.",
+    "ctx": "ability description (Master of Dragon Foot Technique)"
+  },
+  "game/skillDB.xml::ability_name::132::Bolt Thrower": {
+    "en": "Bolt Thrower",
+    "ua": "Метальник болтів",
+    "ctx": "ability name (skill=4 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::132::Bolt Thrower": {
+    "en": "'Ability exceeds effort.' Basic crossbow training slightly increases your chance to hit, and hit well. Ammo recovery rate is increased.",
+    "ua": "«Уміння перевершує зусилля.» Базовий вишкіл з арбалетом трохи підвищує ваш шанс влучити — і влучити добряче. Збільшує шанс повернути використані набої.",
+    "ctx": "ability description (Bolt Thrower)"
+  },
+  "game/skillDB.xml::ability_name::133::Crossbow Blast": {
+    "en": "Crossbow Blast",
+    "ua": "Арбалетний вибух",
+    "ctx": "ability name (skill=4 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::133::Crossbow Blast": {
+    "en": "This technique, robed in rumour and behatted by hearsay, allows a crossbow bolt to hit with many times the force expected, knocking an enemy back and causing great damage. It's tricky, so you can only pull it off sometimes.",
+    "ua": "Ця техніка, оповита чутками й увінчана пересудами, дозволяє арбалетному болту вдаряти в рази сильніше за очікуване, відкидаючи ворога й завдаючи величезної шкоди. Прийом хитрий, тож вдається лише час від часу.",
+    "ctx": "ability description (Crossbow Blast)"
+  },
+  "game/skillDB.xml::ability_name::134::Bullseye": {
+    "en": "Bullseye",
+    "ua": "У яблучко",
+    "ctx": "ability name (skill=4 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::134::Bullseye": {
+    "en": "You only occasionally miss, and damage dealt with crossbows is increased slightly. Ammo recovery rate is increased.",
+    "ua": "Ви промахуєтеся лише зрідка, а шкода від арбалетів трохи зростає. Збільшує шанс повернути використані набої.",
+    "ctx": "ability description (Bullseye)"
+  },
+  "game/skillDB.xml::ability_name::135::Maverick": {
+    "en": "Maverick",
+    "ua": "Відчайдух",
+    "ctx": "ability name (skill=4 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::135::Maverick": {
+    "en": "'When you shoot to kill, aim for the heart.'; You have a chance to bore a bolt deep into the flesh of your target.",
+    "ua": "«Коли стріляєш на ураження — цілься в серце.» Ви маєте шанс увігнати болт глибоко в плоть цілі.",
+    "ctx": "ability description (Maverick)"
+  },
+  "game/skillDB.xml::ability_name::136::Prince of the Crossbow": {
+    "en": "Prince of the Crossbow",
+    "ua": "Принц арбалета",
+    "ctx": "ability name (skill=4 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::136::Prince of the Crossbow": {
+    "en": "It's like being second-cousin to the King of the Bow. Not bad. This skill enhances your damage dealt when wielding the crossbow. Ammo recovery rate is increased.",
+    "ua": "Це неначе бути троюрідним братом Короля Лука. Непогано. Ця навичка збільшує шкоду при стрільбі з арбалета. Збільшує шанс повернути використані набої.",
+    "ctx": "ability description (Prince of the Crossbow)"
+  },
+  "game/skillDB.xml::ability_name::137::Underhander": {
+    "en": "Underhander",
+    "ua": "Нижній кидок",
+    "ctx": "ability name (skill=5 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::137::Underhander": {
+    "en": "You've mastered the gentle lob, but don't try out for the basketball team yet. Slightly enhances combat abilities when using thrown weapons. Ammo recovery rate is increased.",
+    "ua": "Ви опанували м'який навісний кидок, але на відбір до баскетбольної команди ще зарано. Трохи покращує бойові показники з метальною зброєю. Збільшує шанс повернути використані набої.",
+    "ctx": "ability description (Underhander)"
+  },
+  "game/skillDB.xml::ability_name::138::Monster Toss": {
+    "en": "Monster Toss",
+    "ua": "Швиргання монстрів",
+    "ctx": "ability name (skill=5 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::138::Monster Toss": {
+    "en": "Don't like that monster? Just toss it away!",
+    "ua": "Не подобається отой монстр? Просто швирніть його геть!",
+    "ctx": "ability description (Monster Toss)"
+  },
+  "game/skillDB.xml::ability_name::139::Peltast": {
+    "en": "Peltast",
+    "ua": "Пельтаст",
+    "ctx": "ability name (skill=5 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::139::Peltast": {
+    "en": "You're skilled in the hit-and-run tactics of a peltast. Well, not much of the running, but you try to dodge. Ammo recovery rate is increased.",
+    "ua": "Ви вправні в тактиці пельтастів «вдар і тікай». Ну, з бігом не дуже складається, зате ви намагаєтеся ухилятися. Збільшує шанс повернути використані набої.",
+    "ctx": "ability description (Peltast)"
+  },
+  "game/skillDB.xml::ability_name::140::Australian Technique": {
+    "en": "Australian Technique",
+    "ua": "Австралійська техніка",
+    "ctx": "ability name (skill=5 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::140::Australian Technique": {
+    "en": "The Australian Technique is tricky, but when you pull it off it will cause your weapon to burrow deep into your target's flesh (or flesh-analogue), causing terrible damage by the sheer thrown power of that Southern Land.",
+    "ua": "Австралійська техніка непроста, але коли вона вдається, ваша зброя вгризається глибоко в плоть (чи її аналог) цілі, завдаючи жахливої шкоди самою лише метальною потугою тієї Південної Землі.",
+    "ctx": "ability description (Australian Technique)"
+  },
+  "game/skillDB.xml::ability_name::141::Regent of Throwing Stuff At People": {
+    "en": "Regent of Throwing Stuff At People",
+    "ua": "Регент жбурляння речей у людей",
+    "ctx": "ability name (skill=5 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::141::Regent of Throwing Stuff At People": {
+    "en": "Though throwing stuff at people is not generally held to be among the nobler of the martial arts, you've managed to bring it a kind of regality. Sort of. Mostly you just throw stuff real hard. Ammo recovery rate is increased.",
+    "ua": "Хоча жбурляння речей у людей зазвичай не вважають шляхетним бойовим мистецтвом, вам вдалося надати йому певної величі. Ну, майже. Переважно ви просто жбурляєте речі дуже сильно. Збільшує шанс повернути використані набої.",
+    "ctx": "ability description (Regent of Throwing Stuff At People)"
+  },
+  "game/skillDB.xml::ability_name::142::Thick Skin": {
+    "en": "Thick Skin",
+    "ua": "Товста шкіра",
+    "ctx": "ability name (skill=11 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::142::Thick Skin": {
+    "en": "You like getting hit, it builds character! Increases your life-force and chance to block attacks.",
+    "ua": "Вам подобається отримувати по пиці — це гартує характер! Підвищує ваш запас здоров'я та Шанс блоку.",
+    "ctx": "ability description (Thick Skin)"
+  },
+  "game/skillDB.xml::ability_name::143::Suit Up": {
+    "en": "Suit Up",
+    "ua": "У лати!",
+    "ctx": "ability name (skill=11 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::143::Suit Up": {
+    "en": "To be armoured you must project the image of being armoured. This skill allows you to tighten the straps on your armour so that you use it more effectively, but this bonus is lost if you get hit too much.",
+    "ua": "Щоб бути броньованим, треба випромінювати образ броньованості. Ця навичка дозволяє тугіше затягти ремені на обладунку, використовуючи його ефективніше, та бонус зникає, якщо вас битимуть надто часто.",
+    "ctx": "ability description (Suit Up)"
+  },
+  "game/skillDB.xml::ability_name::144::Walk It Off": {
+    "en": "Walk It Off",
+    "ua": "Саме загоїться",
+    "ctx": "ability name (skill=11 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::144::Walk It Off": {
+    "en": "It's only a flesh wound, just walk it off. Has a chance to increase health regeneration and stubborness after getting hit.",
+    "ua": "Це лише подряпина, саме загоїться. Має шанс підвищити регенерацію здоров'я та Впертість після отримання удару.",
+    "ctx": "ability description (Walk It Off)"
+  },
+  "game/skillDB.xml::ability_name::145::It Only Makes You Stronger": {
+    "en": "It Only Makes You Stronger",
+    "ua": "Це лише робить тебе сильнішим",
+    "ctx": "ability name (skill=11 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::145::It Only Makes You Stronger": {
+    "en": "Practice being beaten, crushed and stabbed has made you highly skilled in these activities. When you get hit there is a chance that your health, burliness, and piercing resistance will increase temporarily.",
+    "ua": "Практика у сфері побоїв, розчавлювань і ножових поранень зробила вас справжнім знавцем цих справ. Коли ви отримуєте удар, є шанс тимчасово підвищити здоров'я, Кремезність та опір колючій шкоді.",
+    "ctx": "ability description (It Only Makes You Stronger)"
+  },
+  "game/skillDB.xml::ability_name::146::Master of Arms": {
+    "en": "Master of Arms",
+    "ua": "Майстер обладунків",
+    "ctx": "ability name (skill=11 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::146::Master of Arms": {
+    "en": "You sleep in a cuirass, swim in a hauberk, and dance on sabotons. Enhances your defenses and gives a chance to trigger 'Suit Up' when you are hit.",
+    "ua": "Ви спите в кірасі, плаваєте в кольчузі й танцюєте в сабатонах. Посилює ваш захист і дає шанс активувати «У лати!», коли ви отримуєте удар.",
+    "ctx": "ability description (Master of Arms)"
+  },
+  "game/skillDB.xml::ability_name::147::Squire of the Shield": {
+    "en": "Squire of the Shield",
+    "ua": "Зброєносець щита",
+    "ctx": "ability name (skill=8 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::147::Squire of the Shield": {
+    "en": "Practice carrying so many other people's shields has made you rather good at handling your own.",
+    "ua": "Довга практика носіння чужих щитів зробила вас напрочуд вправним у поводженні з власним.",
+    "ctx": "ability description (Squire of the Shield)"
+  },
+  "game/skillDB.xml::ability_name::148::Duck And Cover!": {
+    "en": "Duck And Cover!",
+    "ua": "Пригнись і ховайся!",
+    "ctx": "ability name (skill=8 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::148::Duck And Cover!": {
+    "en": "Fight smarter, not better! Can increase your defense for a while after you are hit.",
+    "ua": "Бийся хитріше, а не краще! Може ненадовго підвищити ваш захист після отримання удару.",
+    "ctx": "ability description (Duck And Cover!)"
+  },
+  "game/skillDB.xml::ability_name::149::Defensive Bash": {
+    "en": "Defensive Bash",
+    "ua": "Оборонний удар щитом",
+    "ctx": "ability name (skill=8 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::149::Defensive Bash": {
+    "en": "Sometimes the best defense is to hit the other guy really hard on the head with your shield. Deals a large, crushing impact to an enemy, perhaps stunning them. Damage scales to your Stubborness.",
+    "ua": "Інколи найкращий захист — добряче вгатити супротивника щитом по голові. Завдає ворогу потужного дробильного удару, який може його приголомшити. Шкода зростає від вашої Впертості.",
+    "ctx": "ability description (Defensive Bash)"
+  },
+  "game/skillDB.xml::ability_name::150::Tortoise Maneuver": {
+    "en": "Tortoise Maneuver",
+    "ua": "Маневр черепахи",
+    "ctx": "ability name (skill=8 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::150::Tortoise Maneuver": {
+    "en": "The Tortoise Maneuver is not particularly feared by anyone because it mostly involves just holding your shield over your head and cowering, but it might help you survive a little longer. Using this skill enhances your defense until you get hit enough that you lose focus.",
+    "ua": "«Маневр черепахи» не вселяє нікому особливого жаху, бо здебільшого зводиться до того, щоб підняти щит над головою й скоцюрбитися, але він може допомогти вам прожити трохи довше. Застосування цієї навички посилює ваш захист, доки достатня кількість ударів не зіб'є вашу концентрацію.",
+    "ctx": "ability description (Tortoise Maneuver)"
+  },
+  "game/skillDB.xml::ability_name::151::Shield Savant": {
+    "en": "Shield Savant",
+    "ua": "Геній щита",
+    "ctx": "ability name (skill=8 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::151::Shield Savant": {
+    "en": "It's like the shield is a part of you. If a part of you didn't get hurt when it got hit by things, and it was really tough, and you held it between you and bad guys. So it's really more like you're really good with shields. Grants a chance to execute the Defensive Bash in combat.",
+    "ua": "Це неначе щит — частина вас самих. Якби якась частина вас не відчувала болю від ударів, була неймовірно міцною і ви тримали б її між собою та поганцями. Тож насправді ви просто чудово володієте щитами. Дає шанс виконати «Оборонний удар щитом» у бою.",
+    "ctx": "ability description (Shield Savant)"
+  },
+  "game/skillDB.xml::ability_name::152::Swift Hands": {
+    "en": "Swift Hands",
+    "ua": "Моторні руки",
+    "ctx": "ability name (skill=7 lvl=0)"
+  }
+}

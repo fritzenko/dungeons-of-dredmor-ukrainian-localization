@@ -1,0 +1,1242 @@
+{
+  "exe_ach::0x1aa3b0": {
+    "en": "Wands Repaired",
+    "ua": "Відремонтовано жезлів",
+    "ctx": "exe string @ 0x1aa3b0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa3c0": {
+    "en": "Potions Mixed",
+    "ua": "Змішано зіль",
+    "ctx": "exe string @ 0x1aa3c0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa3d0": {
+    "en": "Acts of Heroic Vandalism",
+    "ua": "Актів героїчного вандалізму",
+    "ctx": "exe string @ 0x1aa3d0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa3ec": {
+    "en": "Deep Omelettes Eaten",
+    "ua": "З'їдено глибинних омлетів",
+    "ctx": "exe string @ 0x1aa3ec (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa404": {
+    "en": "Zorkmids Found",
+    "ua": "Знайдено зоркмідів",
+    "ctx": "exe string @ 0x1aa404 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa414": {
+    "en": "Levels Gained",
+    "ua": "Здобуто рівнів",
+    "ctx": "exe string @ 0x1aa414 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa424": {
+    "en": "Unsuccessful Krongings",
+    "ua": "Невдалих кронгувань",
+    "ctx": "exe string @ 0x1aa424 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa448": {
+    "en": "Lutefisk Manufactured",
+    "ua": "Виготовлено лютефіску",
+    "ctx": "exe string @ 0x1aa448 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa460": {
+    "en": "Lutefisk Sacrificed",
+    "ua": "Принесено в жертву лютефіску",
+    "ctx": "exe string @ 0x1aa460 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa474": {
+    "en": "Traps Triggered",
+    "ua": "Активовано пасток",
+    "ctx": "exe string @ 0x1aa474 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa484": {
+    "en": "Traps Disarmed",
+    "ua": "Знешкоджено пасток",
+    "ctx": "exe string @ 0x1aa484 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa494": {
+    "en": "Diggle Eggs Eaten",
+    "ua": "З'їдено дігглових яєць",
+    "ctx": "exe string @ 0x1aa494 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa4a8": {
+    "en": "Diggles Killed",
+    "ua": "Вбито дігглів",
+    "ctx": "exe string @ 0x1aa4a8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa4b8": {
+    "en": "Monsters Killed",
+    "ua": "Вбито монстрів",
+    "ctx": "exe string @ 0x1aa4b8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa4d0": {
+    "en": "Permadeath Victories",
+    "ua": "Перемог із пермасмертю",
+    "ctx": "exe string @ 0x1aa4d0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa4f4": {
+    "en": "Simon Belmont",
+    "ua": "Саймон Бельмонт",
+    "ctx": "exe string @ 0x1aa4f4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa504": {
+    "en": "Kill Vlad Digula.",
+    "ua": "Убийте Влада Діггулу.",
+    "ctx": "exe string @ 0x1aa504 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa53c": {
+    "en": "Doctor Strangelove",
+    "ua": "Доктор Стрейнджлав",
+    "ctx": "exe string @ 0x1aa53c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa550": {
+    "en": "Drop the bomb.",
+    "ua": "Скиньте бомбу.",
+    "ctx": "exe string @ 0x1aa550 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa594": {
+    "en": "Paved with Good Intentions",
+    "ua": "Вимощена добрими намірами",
+    "ctx": "exe string @ 0x1aa594 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa5b0": {
+    "en": "Get killed by a Demon Diggle",
+    "ua": "Загиньте від лап діггла-демона.",
+    "ctx": "exe string @ 0x1aa5b0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa60c": {
+    "en": "Developers! Developers! Developers!",
+    "ua": "Розробники! Розробники! Розробники!",
+    "ctx": "exe string @ 0x1aa60c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa630": {
+    "en": "Hit the Ballmer Peak.",
+    "ua": "Досягніть піку Балмера.",
+    "ctx": "exe string @ 0x1aa630 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa67c": {
+    "en": "Make a deal with the Diggle God of Hell.",
+    "ua": "Укладіть угоду з Діггловим Богом Пекла.",
+    "ctx": "exe string @ 0x1aa67c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa6d4": {
+    "en": "Hell Is Other Diggles",
+    "ua": "Пекло — це інші діггли",
+    "ctx": "exe string @ 0x1aa6d4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa6ec": {
+    "en": "Enter Diggle Hell.",
+    "ua": "Увійдіть у Дігглове Пекло.",
+    "ctx": "exe string @ 0x1aa6ec (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa724": {
+    "en": "The Magic of the Wizard's Hangover",
+    "ua": "Магія чарівничого похмілля",
+    "ctx": "exe string @ 0x1aa724 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa748": {
+    "en": "Complete a Wizardland.",
+    "ua": "Пройдіть одну з Чарівних земель.",
+    "ctx": "exe string @ 0x1aa748 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa78c": {
+    "en": "If Lost, Please Return to Wonkdonkler",
+    "ua": "У разі втрати просимо повернути Вонкдонклеру",
+    "ctx": "exe string @ 0x1aa78c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa7b4": {
+    "en": "Find a Set of Wizard Keys.",
+    "ua": "Знайдіть зв'язку ключів чарівника.",
+    "ctx": "exe string @ 0x1aa7b4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa7f4": {
+    "en": "Three Men in a Boat",
+    "ua": "Троє в одному човні",
+    "ctx": "exe string @ 0x1aa7f4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa808": {
+    "en": "Master the Tourism Skill Tree.",
+    "ua": "Опануйте гілку навичок «Туризм».",
+    "ctx": "exe string @ 0x1aa808 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa858": {
+    "en": "The Truth Is Way Out There",
+    "ua": "Істина десь геть далеко",
+    "ctx": "exe string @ 0x1aa858 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa874": {
+    "en": "Master the Paranormal Investigator Skill Tree.",
+    "ua": "Опануйте гілку навичок «Дослідник паранормального».",
+    "ctx": "exe string @ 0x1aa874 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa8ec": {
+    "en": "The Achievement of the Sphinx",
+    "ua": "Досягнення Сфінкса",
+    "ctx": "exe string @ 0x1aa8ec (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa90c": {
+    "en": "Master the Egyptian Magic Skill Tree.",
+    "ua": "Опануйте гілку навичок «Єгипетська магія».",
+    "ctx": "exe string @ 0x1aa90c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa970": {
+    "en": "And Therefore, a Witch!",
+    "ua": "А отже — відьма!",
+    "ctx": "exe string @ 0x1aa970 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa988": {
+    "en": "Master the Magical Law Skill Tree.",
+    "ua": "Опануйте гілку навичок «Магічне право».",
+    "ctx": "exe string @ 0x1aa988 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa9e4": {
+    "en": "Order of Lenin",
+    "ua": "Орден Леніна",
+    "ctx": "exe string @ 0x1aa9e4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aa9f4": {
+    "en": "Master the Communism Skill Tree.",
+    "ua": "Опануйте гілку навичок «Комунізм».",
+    "ctx": "exe string @ 0x1aa9f4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aaa48": {
+    "en": "It's Good to Be a Bankster",
+    "ua": "Добре бути банкстером",
+    "ctx": "exe string @ 0x1aaa48 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aaa64": {
+    "en": "Master the Bankster Skill Tree.",
+    "ua": "Опануйте гілку навичок «Банкстер».",
+    "ctx": "exe string @ 0x1aaa64 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aaac0": {
+    "en": "Golbez Is My New Master Now",
+    "ua": "Відтепер мій новий господар — Голбез",
+    "ctx": "exe string @ 0x1aaac0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aaadc": {
+    "en": "Master the Polearms Skill Tree.",
+    "ua": "Опануйте гілку навичок «Держакова зброя».",
+    "ctx": "exe string @ 0x1aaadc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aab30": {
+    "en": "Stabbity Stabbity Stabbity",
+    "ua": "Штрик-штрик-штрик",
+    "ctx": "exe string @ 0x1aab30 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aab4c": {
+    "en": "Master the Daggers Skill Tree.",
+    "ua": "Опануйте гілку навичок «Кинджали».",
+    "ctx": "exe string @ 0x1aab4c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aab94": {
+    "en": "Some Of Them Are Thirsty",
+    "ua": "Деякі з них спраглі",
+    "ctx": "exe string @ 0x1aab94 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aabb0": {
+    "en": "Get killed by a Thirsty Diggle.",
+    "ua": "Загиньте від лап спраглого діггла.",
+    "ctx": "exe string @ 0x1aabb0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aac04": {
+    "en": "I Don't Remember Their Names, But They're Hungry",
+    "ua": "Не пам'ятаю, як їх звати, але вони голодні",
+    "ctx": "exe string @ 0x1aac04 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aac38": {
+    "en": "Get killed by a Hungry Diggle. We'll let you speculate about what happens next.",
+    "ua": "Загиньте від лап голодного діггла. Про те, що станеться далі, здогадуйтеся самі.",
+    "ctx": "exe string @ 0x1aac38 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aacbc": {
+    "en": "Blinded With Science",
+    "ua": "Засліплений наукою",
+    "ctx": "exe string @ 0x1aacbc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aacd4": {
+    "en": "Master the Rogue Scientist Skill Tree.",
+    "ua": "Опануйте гілку навичок «Науковець-відступник».",
+    "ctx": "exe string @ 0x1aacd4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aad54": {
+    "en": "Master the Clockwork Knight Skill Tree.",
+    "ua": "Опануйте гілку навичок «Механічний лицар».",
+    "ctx": "exe string @ 0x1aad54 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aadb8": {
+    "en": "You Have To Bang The Rocks Together, Guys",
+    "ua": "Хлопці, треба стукати камінням одне об одне",
+    "ctx": "exe string @ 0x1aadb8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aade4": {
+    "en": "Master the Battle Geology Skill Tree.",
+    "ua": "Опануйте гілку навичок «Бойова геологія».",
+    "ctx": "exe string @ 0x1aade4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aae30": {
+    "en": "An Empowering Lemon Bundt",
+    "ua": "Наснажливий лимонний кекс",
+    "ctx": "exe string @ 0x1aae30 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aae4c": {
+    "en": "Master the Warlock Skill Tree.",
+    "ua": "Опануйте гілку навичок «Чорнокнижництво».",
+    "ctx": "exe string @ 0x1aae4c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aae94": {
+    "en": "Look, I'm A Game Developer!",
+    "ua": "Дивіться, я розробник ігор!",
+    "ctx": "exe string @ 0x1aae94 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aaeb0": {
+    "en": "Name the expansion pack.",
+    "ua": "Дайте назву доповненню.",
+    "ctx": "exe string @ 0x1aaeb0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aaf04": {
+    "en": "Playing For Both Teams",
+    "ua": "Гра за обидві команди",
+    "ctx": "exe string @ 0x1aaf04 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aaf1c": {
+    "en": "Play both the male and the female hero.",
+    "ua": "Зіграйте і за героя, і за героїню.",
+    "ctx": "exe string @ 0x1aaf1c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aaf78": {
+    "en": "98 Pound Weakling",
+    "ua": "Хирляк на 98 фунтів",
+    "ctx": "exe string @ 0x1aaf78 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aaf8c": {
+    "en": "Die at the hands of a Muscle Diggle.",
+    "ua": "Загиньте від лап діггла-качка.",
+    "ctx": "exe string @ 0x1aaf8c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aafe4": {
+    "en": "You Know What Time It Is",
+    "ua": "Ви знаєте, котра година",
+    "ctx": "exe string @ 0x1aafe4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab000": {
+    "en": "Equip the Parachute Pants and the Warhammer.",
+    "ua": "Спорядіть штани-парашути й бойовий молот.",
+    "ctx": "exe string @ 0x1ab000 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab064": {
+    "en": "Loyal Soldier of the Empire",
+    "ua": "Вірний солдат Імперії",
+    "ctx": "exe string @ 0x1ab064 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab080": {
+    "en": "Equip the Imperial Boilerplate Armour and the Imperial Boilerplate Helmet.",
+    "ua": "Спорядіть імперський котельний обладунок та імперський котельний шолом.",
+    "ctx": "exe string @ 0x1ab080 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab10c": {
+    "en": "You Used All The Glue on Purpose",
+    "ua": "Ви навмисно витратили весь клей",
+    "ctx": "exe string @ 0x1ab10c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab130": {
+    "en": "Repair 500 wands with the n-Dimensional Lathe.",
+    "ua": "Відремонтуйте 500 жезлів на n-вимірному токарному верстаті.",
+    "ctx": "exe string @ 0x1ab130 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab19c": {
+    "en": "Diggle Nog!",
+    "ua": "Діггл-ног!",
+    "ctx": "exe string @ 0x1ab19c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab1a8": {
+    "en": "Make some Diggle Nog. Who doesn't love a nice cold glass of Diggle Nog?",
+    "ua": "Приготуйте трохи Діггл-ногу. Хто ж не любить скляночку прохолодного Діггл-ногу?",
+    "ctx": "exe string @ 0x1ab1a8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab210": {
+    "en": "Dead Man's Chest",
+    "ua": "Скриня мерця",
+    "ctx": "exe string @ 0x1ab210 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab224": {
+    "en": "Master the Piracy Skill Tree.",
+    "ua": "Опануйте гілку навичок «Піратство».",
+    "ctx": "exe string @ 0x1ab224 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab270": {
+    "en": "The Devil's Achievement",
+    "ua": "Диявольське досягнення",
+    "ctx": "exe string @ 0x1ab270 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab288": {
+    "en": "Master the Demonology Skill tree.",
+    "ua": "Опануйте гілку навичок «Демонологія».",
+    "ctx": "exe string @ 0x1ab288 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab2e4": {
+    "en": "Dr. Livingstone, I Presume",
+    "ua": "Доктор Лівінгстон, якщо не помиляюся",
+    "ctx": "exe string @ 0x1ab2e4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab300": {
+    "en": "Master the Big Game Hunter Skill tree.",
+    "ua": "Опануйте гілку навичок «Мисливець на велику дичину».",
+    "ctx": "exe string @ 0x1ab300 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab368": {
+    "en": "Soylent Green Is... Soy, Actually",
+    "ua": "Зелений сойлент — це... насправді соя",
+    "ctx": "exe string @ 0x1ab368 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab38c": {
+    "en": "Master the Vegan Skill tree.",
+    "ua": "Опануйте гілку навичок «Веган-убивця».",
+    "ctx": "exe string @ 0x1ab38c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab3e0": {
+    "en": "You're Totally Emo",
+    "ua": "Ти справжнісіньке емо",
+    "ctx": "exe string @ 0x1ab3e0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab3f4": {
+    "en": "Master the Emomancy Skill tree.",
+    "ua": "Опануйте гілку навичок «Емомантія».",
+    "ctx": "exe string @ 0x1ab3f4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab448": {
+    "en": "Team... Jacob?",
+    "ua": "Команда... Джейкоба?",
+    "ctx": "exe string @ 0x1ab448 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab458": {
+    "en": "Master the Werediggle Skill tree.",
+    "ua": "Опануйте гілку навичок «Прокляття діггла-перевертня».",
+    "ctx": "exe string @ 0x1ab458 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab4a8": {
+    "en": "The Sea is a Cruel Mistress",
+    "ua": "Море — жорстока пані",
+    "ctx": "exe string @ 0x1ab4a8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab500": {
+    "en": "I Didn't Ask For This",
+    "ua": "Я про це не просив",
+    "ctx": "exe string @ 0x1ab500 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab518": {
+    "en": "Equip two Clockwork Power Limbs, Two Clockwork Chain Axes, and a Clockwork Bolt Thrower.",
+    "ua": "Спорядіть дві механічні силові кінцівки, дві механічні ланцюгові сокири та механічний болтомет.",
+    "ctx": "exe string @ 0x1ab518 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab5b8": {
+    "en": "Meet somebody from Gaslamp Games and consume Alcholic Beverages in their presence.",
+    "ua": "Зустріньте когось із Gaslamp Games і розпийте алкогольні напої в їхній присутності.",
+    "ctx": "exe string @ 0x1ab5b8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab634": {
+    "en": "Heroic Failure",
+    "ua": "Героїчний провал",
+    "ctx": "exe string @ 0x1ab634 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab644": {
+    "en": "Die during the tutorial.",
+    "ua": "Загиньте під час навчання.",
+    "ctx": "exe string @ 0x1ab644 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab68c": {
+    "en": "I Can't Believe That Worked",
+    "ua": "Не віриться, що це спрацювало",
+    "ctx": "exe string @ 0x1ab68c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab6a8": {
+    "en": "Defeat Lord Dredmor with a Random Skills build.",
+    "ua": "Здолайте Лорда Дредмора персонажем із випадковим набором навичок.",
+    "ctx": "exe string @ 0x1ab6a8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab714": {
+    "en": "The Critic",
+    "ua": "Критик",
+    "ctx": "exe string @ 0x1ab714 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab720": {
+    "en": "Perform 500 acts of Heroic Vandalism.",
+    "ua": "Здійсніть 500 актів героїчного вандалізму.",
+    "ctx": "exe string @ 0x1ab720 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab76c": {
+    "en": "Nothing to See Here, Move Along",
+    "ua": "Тут нема на що дивитися, проходьте",
+    "ctx": "exe string @ 0x1ab76c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab78c": {
+    "en": "Stay invisible for 50 turns.",
+    "ua": "Залишайтеся невидимими протягом 50 ходів.",
+    "ctx": "exe string @ 0x1ab78c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab7e0": {
+    "en": "Monsters With Omelettes",
+    "ua": "Монстри з омлетами",
+    "ctx": "exe string @ 0x1ab7e0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab7f8": {
+    "en": "Eat 100 Deep Omelettes.",
+    "ua": "З'їжте 100 глибинних омлетів.",
+    "ctx": "exe string @ 0x1ab7f8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab84c": {
+    "en": "Two Krongs Don't Make A Right",
+    "ua": "Два Кронги добра не роблять",
+    "ctx": "exe string @ 0x1ab84c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab86c": {
+    "en": "Have Krong curse your equipment twice, consecutively.",
+    "ua": "Отримайте прокляття Кронга на спорядження двічі поспіль.",
+    "ctx": "exe string @ 0x1ab86c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab8f0": {
+    "en": "Sir Mix-A-Lot",
+    "ua": "Сер Мікс-а-Лот",
+    "ctx": "exe string @ 0x1ab8f0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab900": {
+    "en": "Make 1000 potions.",
+    "ua": "Зваріть 1000 зіль.",
+    "ctx": "exe string @ 0x1ab900 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab948": {
+    "en": "Die on Floor 1; play a new character with the same skills... and die on Floor 1.",
+    "ua": "Загиньте на 1-му поверсі; почніть новим персонажем із тими самими навичками... і знову загиньте на 1-му поверсі.",
+    "ctx": "exe string @ 0x1ab948 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab9c0": {
+    "en": "Your Kung Fu is Weak",
+    "ua": "Твоє кунг-фу слабке",
+    "ctx": "exe string @ 0x1ab9c0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ab9d8": {
+    "en": "Die to an enemy counter-attack.",
+    "ua": "Загиньте від ворожої контратаки.",
+    "ctx": "exe string @ 0x1ab9d8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aba2c": {
+    "en": "Double Rainbow",
+    "ua": "Подвійна веселка",
+    "ctx": "exe string @ 0x1aba2c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aba40": {
+    "en": "Damage an enemy with a base damage type and every special damage type simultaneously.",
+    "ua": "Завдайте ворогу шкоди базового типу та всіх особливих типів одночасно.",
+    "ctx": "exe string @ 0x1aba40 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abac4": {
+    "en": "Taste the Rainbow",
+    "ua": "Скуштуй веселку",
+    "ctx": "exe string @ 0x1abac4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abad8": {
+    "en": "Damage an enemy with seven (or more) damage types simultaneously.",
+    "ua": "Завдайте ворогу шкоди сімома (або більше) типами одночасно.",
+    "ctx": "exe string @ 0x1abad8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abb50": {
+    "en": "Boil Water Advisory",
+    "ua": "Рекомендація кип'ятити воду",
+    "ctx": "exe string @ 0x1abb50 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abb64": {
+    "en": "Die by drinking acid from a fountain.",
+    "ua": "Загиньте, напившись кислоти з фонтану.",
+    "ctx": "exe string @ 0x1abb64 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abbd0": {
+    "en": "Lose a stack of 100 or more items to a Kleptoblobby, or other Thieving monster.",
+    "ua": "Втратьте стос зі 100 або більше предметів через клептоблоббі чи іншого злодійкуватого монстра.",
+    "ctx": "exe string @ 0x1abbd0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abc5c": {
+    "en": "Imbibe the Root of T'Char.",
+    "ua": "Пригубіть Корінь Т'Чара.",
+    "ctx": "exe string @ 0x1abc5c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abcac": {
+    "en": "Honey Badger Don't Care",
+    "ua": "Медоїду байдуже",
+    "ctx": "exe string @ 0x1abcac (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abcc4": {
+    "en": "Survive an accidental, or deliberate, Thaumiting.",
+    "ua": "Переживіть випадкове або навмисне зараження тавмітами.",
+    "ctx": "exe string @ 0x1abcc4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abd30": {
+    "en": "Not the Bees!",
+    "ua": "Тільки не бджоли!",
+    "ctx": "exe string @ 0x1abd30 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abd40": {
+    "en": "Die at the hands of Thaumites.",
+    "ua": "Загиньте від рук тавмітів.",
+    "ctx": "exe string @ 0x1abd40 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abd90": {
+    "en": "Krong is a Fickle God",
+    "ua": "Кронг — мінливий бог",
+    "ctx": "exe string @ 0x1abd90 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abda8": {
+    "en": "Get cursed by Krong 100 times.",
+    "ua": "Отримайте прокляття Кронга 100 разів.",
+    "ctx": "exe string @ 0x1abda8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abdfc": {
+    "en": "Realms of the Id",
+    "ua": "Володіння Ід",
+    "ctx": "exe string @ 0x1abdfc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abe10": {
+    "en": "Equip the Rusty Helm AND the Green Armour.",
+    "ua": "Спорядіть Іржавий шолом ТА Зелений обладунок.",
+    "ctx": "exe string @ 0x1abe10 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abe64": {
+    "en": "Canadian Pride",
+    "ua": "Канадська гордість",
+    "ctx": "exe string @ 0x1abe64 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abe74": {
+    "en": "Equip the Maple Shield AND the Toque of Kanada.",
+    "ua": "Спорядіть Кленовий щит ТА Шапку Канади.",
+    "ctx": "exe string @ 0x1abe74 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abed0": {
+    "en": "Everybody Loves a Pork Sword",
+    "ua": "Усі люблять свинячий меч",
+    "ctx": "exe string @ 0x1abed0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abef0": {
+    "en": "Craft the Omnipotent Pork Sword.",
+    "ua": "Викуйте Всемогутній свинячий меч.",
+    "ctx": "exe string @ 0x1abef0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abf4c": {
+    "en": "The Lake Wobegon Achievement",
+    "ua": "Досягнення озера Вобегон",
+    "ctx": "exe string @ 0x1abf4c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abf6c": {
+    "en": "Eat some Lutefisk.",
+    "ua": "З'їжте трохи лютефіску.",
+    "ctx": "exe string @ 0x1abf6c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abfc0": {
+    "en": "Create some Fruit.",
+    "ua": "Створіть трохи фруктів.",
+    "ctx": "exe string @ 0x1abfc0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1abff0": {
+    "en": "Respect Mah Authoritah",
+    "ua": "Поважай мій авторіта",
+    "ctx": "exe string @ 0x1abff0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac008": {
+    "en": "Get killed by a Dread Collector.",
+    "ua": "Загиньте від рук Жахливого Колектора.",
+    "ctx": "exe string @ 0x1ac008 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac06c": {
+    "en": "Accidents Happen",
+    "ua": "Нещасні випадки трапляються",
+    "ctx": "exe string @ 0x1ac06c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac080": {
+    "en": "Enrage the Shopkeeper.",
+    "ua": "Розлютіть крамаря.",
+    "ctx": "exe string @ 0x1ac080 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac0cc": {
+    "en": "Crime Doesn't Pay",
+    "ua": "Злочин не окупається",
+    "ctx": "exe string @ 0x1ac0cc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac0e0": {
+    "en": "Get killed by Brax.",
+    "ua": "Загиньте від рук Бракса.",
+    "ctx": "exe string @ 0x1ac0e0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac124": {
+    "en": "High Cholesterol",
+    "ua": "Високий холестерин",
+    "ctx": "exe string @ 0x1ac124 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac138": {
+    "en": "Eat One Hundred Diggle Eggs.",
+    "ua": "З'їжте сотню дігглових яєць.",
+    "ctx": "exe string @ 0x1ac138 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac18c": {
+    "en": "I Tink, Therefore I Am",
+    "ua": "Я винаходжу, отже, я існую",
+    "ctx": "exe string @ 0x1ac18c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac1a4": {
+    "en": "Master the Tinkering Skill Tree.",
+    "ua": "Опануйте гілку навичок «Винахідництво».",
+    "ctx": "exe string @ 0x1ac1a4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac208": {
+    "en": "I Smoulder With Generic Rage",
+    "ua": "Я тлію шаблонною люттю",
+    "ctx": "exe string @ 0x1ac208 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac228": {
+    "en": "Get killed at the hands of an Enraged Diggle.",
+    "ua": "Загиньте від лап розлюченого діггла.",
+    "ctx": "exe string @ 0x1ac228 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac298": {
+    "en": "Perilous Podiatry",
+    "ua": "Підступна подологія",
+    "ctx": "exe string @ 0x1ac298 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac2ac": {
+    "en": "Die by kicking a door down.",
+    "ua": "Загиньте, вибиваючи двері ногою.",
+    "ctx": "exe string @ 0x1ac2ac (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac2f8": {
+    "en": "Mister Smith",
+    "ua": "Містер Сміт",
+    "ctx": "exe string @ 0x1ac2f8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac308": {
+    "en": "Master the Smithing Skill Tree.",
+    "ua": "Опануйте гілку навичок «Ковальство».",
+    "ctx": "exe string @ 0x1ac308 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac358": {
+    "en": "Sallah, I Said No Camels",
+    "ua": "Саллах, я ж казав: жодних верблюдів",
+    "ctx": "exe string @ 0x1ac358 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac374": {
+    "en": "Master the Archaeology Skill Tree.",
+    "ua": "Опануйте гілку навичок «Археологія».",
+    "ctx": "exe string @ 0x1ac374 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac3d0": {
+    "en": "There's Really Nothing Funny About The Phrase \"Wand Lube\"",
+    "ua": "У вислові «Мастило для жезлів» справді немає нічого смішного",
+    "ctx": "exe string @ 0x1ac3d0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac40c": {
+    "en": "Master the Wand Lore Skill Tree.",
+    "ua": "Опануйте гілку навичок «Жезлознавство».",
+    "ctx": "exe string @ 0x1ac40c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac46c": {
+    "en": "Brew Fame, Bottle Glory, Stopper Death",
+    "ua": "Варити славу, розливати велич, закупорювати смерть",
+    "ctx": "exe string @ 0x1ac46c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac494": {
+    "en": "Master the Alchemy Skill Tree.",
+    "ua": "Опануйте гілку навичок «Алхімія».",
+    "ctx": "exe string @ 0x1ac494 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac4e8": {
+    "en": "Love Slave of Yoggoth",
+    "ua": "Любовний раб Юггота",
+    "ctx": "exe string @ 0x1ac4e8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac500": {
+    "en": "Master the Fungus Mastery Skill Tree.",
+    "ua": "Опануйте гілку навичок «Грибне мистецтво».",
+    "ctx": "exe string @ 0x1ac500 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac55c": {
+    "en": "Stick A Knife In It, It's Done",
+    "ua": "Встроми ніж — і готово",
+    "ctx": "exe string @ 0x1ac55c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac57c": {
+    "en": "Master the Assassination Skill Tree",
+    "ua": "Опануйте гілку навичок «Мистецтво вбивці».",
+    "ctx": "exe string @ 0x1ac57c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac5e4": {
+    "en": "Steal This Achievement",
+    "ua": "Вкрадіть це досягнення",
+    "ctx": "exe string @ 0x1ac5e4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac5fc": {
+    "en": "Master the Burglary Skill Tree.",
+    "ua": "Опануйте гілку навичок «Злом».",
+    "ctx": "exe string @ 0x1ac5fc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac678": {
+    "en": "Master the Perception Skill Tree.",
+    "ua": "Опануйте гілку навичок «Спостережливість».",
+    "ctx": "exe string @ 0x1ac678 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac6d0": {
+    "en": "Gettin' Ley'd",
+    "ua": "Лей-інтим",
+    "ctx": "exe string @ 0x1ac6d0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac6e0": {
+    "en": "Master the Ley Lines Skill Tree.",
+    "ua": "Опануйте гілку навичок «Мандрівник лей-ліній».",
+    "ctx": "exe string @ 0x1ac6e0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac730": {
+    "en": "It Tastes Like Pennies",
+    "ua": "На смак як мідяки",
+    "ctx": "exe string @ 0x1ac730 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac748": {
+    "en": "Master the Blood Magic Skill Tree.",
+    "ua": "Опануйте гілку навичок «Маг крові».",
+    "ctx": "exe string @ 0x1ac748 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac7a4": {
+    "en": "Tom Marvolo Riddle Award for Scholastic Merit",
+    "ua": "Премія Тома Марволо Редла за успіхи в навчанні",
+    "ctx": "exe string @ 0x1ac7a4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac7d4": {
+    "en": "Master the Magic Training Skill Tree.",
+    "ua": "Опануйте гілку навичок «Магічний вишкіл».",
+    "ctx": "exe string @ 0x1ac7d4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac83c": {
+    "en": "An Eagle In Every Liver",
+    "ua": "По орлу в кожну печінку",
+    "ctx": "exe string @ 0x1ac83c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac854": {
+    "en": "Master the Promethean Magic Skill Tree",
+    "ua": "Опануйте гілку навичок «Прометеєва магія».",
+    "ctx": "exe string @ 0x1ac854 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac8c0": {
+    "en": "Master the Astrology Skill Tree.",
+    "ua": "Опануйте гілку навичок «Астрологія».",
+    "ctx": "exe string @ 0x1ac8c0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac910": {
+    "en": "Hail Odin!",
+    "ua": "Слава Одіну!",
+    "ctx": "exe string @ 0x1ac910 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac91c": {
+    "en": "Master the Viking Wizardry Skill Tree.",
+    "ua": "Опануйте гілку навичок «Чародійство вікінгів».",
+    "ctx": "exe string @ 0x1ac91c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac98c": {
+    "en": "Master the Necronomiconomics Skill Tree",
+    "ua": "Опануйте гілку навичок «Некрономікономіка».",
+    "ctx": "exe string @ 0x1ac98c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ac9f4": {
+    "en": "Stay Out Of My Head",
+    "ua": "Геть із моєї голови",
+    "ctx": "exe string @ 0x1ac9f4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aca08": {
+    "en": "Master the Psionics Skill Tree.",
+    "ua": "Опануйте гілку навичок «Псіоніка».",
+    "ctx": "exe string @ 0x1aca08 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aca5c": {
+    "en": "Fields Medalist",
+    "ua": "Лауреат медалі Філдса",
+    "ctx": "exe string @ 0x1aca5c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aca6c": {
+    "en": "Master the Mathemagic Skill Tree.",
+    "ua": "Опануйте гілку навичок «Матемагія».",
+    "ctx": "exe string @ 0x1aca6c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acac0": {
+    "en": "It's Alive... And Gross!",
+    "ua": "Воно живе... і гидке!",
+    "ctx": "exe string @ 0x1acac0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acadc": {
+    "en": "Master the Fleshsmithing Skill Tree.",
+    "ua": "Опануйте гілку навичок «Плотековальство».",
+    "ctx": "exe string @ 0x1acadc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acb3c": {
+    "en": "It's Alive!",
+    "ua": "Воно живе!",
+    "ctx": "exe string @ 0x1acb3c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acb48": {
+    "en": "Master the Golemancy Skill Tree.",
+    "ua": "Опануйте гілку навичок «Големантія».",
+    "ctx": "exe string @ 0x1acb48 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acb98": {
+    "en": "Team Edward",
+    "ua": "Команда Едварда",
+    "ctx": "exe string @ 0x1acb98 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acba4": {
+    "en": "Master the Vampirism Skill Tree.",
+    "ua": "Опануйте гілку навичок «Вампіризм».",
+    "ctx": "exe string @ 0x1acba4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acbf0": {
+    "en": "The Humanoid Typhoon",
+    "ua": "Гуманоїдний тайфун",
+    "ctx": "exe string @ 0x1acbf0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acc08": {
+    "en": "Master the Deadshot Skill Tree.",
+    "ua": "Опануйте гілку навичок «Вбивча влучність».",
+    "ctx": "exe string @ 0x1acc08 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acc60": {
+    "en": "Mastery of Mastery of Arms Mastering",
+    "ua": "Майстерність опанування майстерності Майстра обладунків",
+    "ctx": "exe string @ 0x1acc60 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acc88": {
+    "en": "Master the Mastery of Arms Skill Tree.",
+    "ua": "Опануйте гілку навичок «Майстер обладунків».",
+    "ctx": "exe string @ 0x1acc88 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1accf0": {
+    "en": "Slippery Like A Fox",
+    "ua": "Слизький, як лис",
+    "ctx": "exe string @ 0x1accf0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acd04": {
+    "en": "Master the Dodge Skill Tree.",
+    "ua": "Опануйте гілку навичок «Спритний ухильник».",
+    "ctx": "exe string @ 0x1acd04 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acd54": {
+    "en": "AAAAAAAAAGH! Arrrrgh AAAAAAAAAGH (etc.)",
+    "ua": "ААААААААААХ! Арррррх ААААААААААХ (і т. д.)",
+    "ctx": "exe string @ 0x1acd54 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acd7c": {
+    "en": "Master the Berserk Skill Tree.",
+    "ua": "Опануйте гілку навичок «Лють берсерка».",
+    "ctx": "exe string @ 0x1acd7c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acdc8": {
+    "en": "Turtle Power!",
+    "ua": "Черепашача сила!",
+    "ctx": "exe string @ 0x1acdc8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acdd8": {
+    "en": "Master the Shield Skill Tree.",
+    "ua": "Опануйте гілку навичок «Щитоносець».",
+    "ctx": "exe string @ 0x1acdd8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ace24": {
+    "en": "I Am Not Left Handed",
+    "ua": "Я не шульга",
+    "ctx": "exe string @ 0x1ace24 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ace3c": {
+    "en": "Master the Dual Wielding Skill Tree.",
+    "ua": "Опануйте гілку навичок «Парна зброя».",
+    "ctx": "exe string @ 0x1ace3c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ace9c": {
+    "en": "Way of the Foot",
+    "ua": "Шлях стопи",
+    "ctx": "exe string @ 0x1ace9c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1aceac": {
+    "en": "Master the Unarmed Skill Tree.",
+    "ua": "Опануйте гілку навичок «Бій без зброї».",
+    "ctx": "exe string @ 0x1aceac (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acef8": {
+    "en": "Master Ninja",
+    "ua": "Майстер-ніндзя",
+    "ctx": "exe string @ 0x1acef8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acf08": {
+    "en": "Master the Thrown Weaponry Skill Tree.",
+    "ua": "Опануйте гілку навичок «Метальна зброя».",
+    "ctx": "exe string @ 0x1acf08 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acf5c": {
+    "en": "Honorary Bolt Council Member",
+    "ua": "Почесний член Ради болтів",
+    "ctx": "exe string @ 0x1acf5c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acf7c": {
+    "en": "Master the Bow Skill Tree.",
+    "ua": "Опануйте гілку навичок «Арбалети».",
+    "ctx": "exe string @ 0x1acf7c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acfd0": {
+    "en": "It Has A Knob On The End",
+    "ua": "Із набалдашником на кінці",
+    "ctx": "exe string @ 0x1acfd0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1acfec": {
+    "en": "Master the Staff Skill Tree.",
+    "ua": "Опануйте гілку навичок «Посохи».",
+    "ctx": "exe string @ 0x1acfec (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad044": {
+    "en": "Morale Improvement Expert",
+    "ua": "Експерт із підняття бойового духу",
+    "ctx": "exe string @ 0x1ad044 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad060": {
+    "en": "Master the Mace Skill Tree.",
+    "ua": "Опануйте гілку навичок «Булави».",
+    "ctx": "exe string @ 0x1ad060 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad0c4": {
+    "en": "Master the Axe Skill Tree.",
+    "ua": "Опануйте гілку навичок «Сокири».",
+    "ctx": "exe string @ 0x1ad0c4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad108": {
+    "en": "Master Using It And You Can Have This Achievement",
+    "ua": "Опануй його — і отримаєш це досягнення",
+    "ctx": "exe string @ 0x1ad108 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad13c": {
+    "en": "Master the Sword Skill Tree.",
+    "ua": "Опануйте гілку навичок «Мечі».",
+    "ctx": "exe string @ 0x1ad13c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad188": {
+    "en": "My Humps",
+    "ua": "Мої горбики",
+    "ctx": "exe string @ 0x1ad188 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad194": {
+    "en": "Get killed at the \"hands\" of a Thrusty.",
+    "ua": "Загиньте від «рук» Штрикуна.",
+    "ctx": "exe string @ 0x1ad194 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad1e8": {
+    "en": "Left For Dread",
+    "ua": "Покинутий на Дред",
+    "ctx": "exe string @ 0x1ad1e8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad1f8": {
+    "en": "Kill Lord Dredmor. On Going Rogue. With Permadeath. You total badass.",
+    "ua": "Убийте Лорда Дредмора. У режимі «Справжній рогалик». Із пермасмертю. Ви справжній крутелик.",
+    "ctx": "exe string @ 0x1ad1f8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad27c": {
+    "en": "Dread and Buried",
+    "ua": "Дред і похований",
+    "ctx": "exe string @ 0x1ad27c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad290": {
+    "en": "Kill Lord Dredmor, on Dwarven Moderation Mode, with Permadeath.",
+    "ua": "Убийте Лорда Дредмора в режимі «Дворфська помірність» із пермасмертю.",
+    "ctx": "exe string @ 0x1ad290 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad310": {
+    "en": "Dread or Alive",
+    "ua": "Дред чи живий",
+    "ctx": "exe string @ 0x1ad310 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad320": {
+    "en": "Kill Lord Dredmor, on Elvishly Easy Mode, with Permadeath.",
+    "ua": "Убийте Лорда Дредмора в режимі «Ельфійська легкість» із пермасмертю.",
+    "ctx": "exe string @ 0x1ad320 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad398": {
+    "en": "It's MY Dungeon",
+    "ua": "Це МОЄ підземелля",
+    "ctx": "exe string @ 0x1ad398 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad3a8": {
+    "en": "Get killed at the hands of Lord Dredmor.",
+    "ua": "Загиньте від рук Лорда Дредмора.",
+    "ctx": "exe string @ 0x1ad3a8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad414": {
+    "en": "Cause a paradox.",
+    "ua": "Спричиніть парадокс.",
+    "ctx": "exe string @ 0x1ad414 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad454": {
+    "en": "Personal Protection",
+    "ua": "Особистий захист",
+    "ctx": "exe string @ 0x1ad454 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad468": {
+    "en": "Make a piece of Armour.",
+    "ua": "Виготовте елемент броні.",
+    "ctx": "exe string @ 0x1ad468 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad4b4": {
+    "en": "He Who Smelt It",
+    "ua": "Хто понюхав, той і виплавив",
+    "ctx": "exe string @ 0x1ad4b4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad4c4": {
+    "en": "Make an Ingot.",
+    "ua": "Виплавте зливок.",
+    "ctx": "exe string @ 0x1ad4c4 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad500": {
+    "en": "It's Dangerous to Go Alone! Make This",
+    "ua": "Самому йти небезпечно! Змайструй це",
+    "ctx": "exe string @ 0x1ad500 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad528": {
+    "en": "Make a Weapon.",
+    "ua": "Виготовте зброю.",
+    "ctx": "exe string @ 0x1ad528 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad570": {
+    "en": "Bloody Mess",
+    "ua": "Криваве місиво",
+    "ctx": "exe string @ 0x1ad570 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad57c": {
+    "en": "Kill a Monster Zoo. All of it.",
+    "ua": "Перебийте весь Монстрозоопарк. До останнього.",
+    "ctx": "exe string @ 0x1ad57c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad5c0": {
+    "en": "Guess Who's Coming To Dinner?",
+    "ua": "Вгадай, хто прийде на вечерю?",
+    "ctx": "exe string @ 0x1ad5c0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad5e0": {
+    "en": "Find a Monster Zoo.",
+    "ua": "Знайдіть Монстрозоопарк.",
+    "ctx": "exe string @ 0x1ad5e0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad638": {
+    "en": "He Chose... Poorly",
+    "ua": "Він зробив... невдалий вибір",
+    "ctx": "exe string @ 0x1ad638 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad64c": {
+    "en": "Trigger 50 traps.",
+    "ua": "Активуйте 50 пасток.",
+    "ctx": "exe string @ 0x1ad64c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad690": {
+    "en": "The Penitent Man Shall Pass",
+    "ua": "Той, хто кається, пройде",
+    "ctx": "exe string @ 0x1ad690 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad6ac": {
+    "en": "Disarm 50 traps.",
+    "ua": "Знешкодьте 50 пасток.",
+    "ctx": "exe string @ 0x1ad6ac (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad6f8": {
+    "en": "Way of the Dodo",
+    "ua": "Шляхом додо",
+    "ctx": "exe string @ 0x1ad6f8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad708": {
+    "en": "Kill a thousand Diggles.",
+    "ua": "Убийте тисячу дігглів.",
+    "ctx": "exe string @ 0x1ad708 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad750": {
+    "en": "HMS Deagle",
+    "ua": "Корабель Її Величності «Діггл»",
+    "ctx": "exe string @ 0x1ad750 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad75c": {
+    "en": "Kill a hundred Diggles.",
+    "ua": "Убийте сотню дігглів.",
+    "ctx": "exe string @ 0x1ad75c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad7a8": {
+    "en": "Kill ten Diggles.",
+    "ua": "Убийте десятьох дігглів.",
+    "ctx": "exe string @ 0x1ad7a8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad7e8": {
+    "en": "Suddenly The Dungeon Collapses",
+    "ua": "Раптом підземелля обвалюється",
+    "ctx": "exe string @ 0x1ad7e8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad808": {
+    "en": "This achievement is our way of saying \"thank you for participating in our voluntary quality assurance program.\"",
+    "ua": "Це досягнення — наш спосіб сказати: «Дякуємо за участь у нашій добровільній програмі контролю якості.»",
+    "ctx": "exe string @ 0x1ad808 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad8b0": {
+    "en": "Meet Your True Master",
+    "ua": "Зустріньте свого справжнього господаря",
+    "ctx": "exe string @ 0x1ad8b0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad8c8": {
+    "en": "Get killed at the hands of an Arch Diggle.",
+    "ua": "Загиньте від лап архідіггла.",
+    "ctx": "exe string @ 0x1ad8c8 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad930": {
+    "en": "Be All You Can Be",
+    "ua": "Будь усім, чим здатен бути",
+    "ctx": "exe string @ 0x1ad930 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad944": {
+    "en": "Get killed at the hands of a Diggle Commando.",
+    "ua": "Загиньте від лап діггла-командоса.",
+    "ctx": "exe string @ 0x1ad944 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ad9bc": {
+    "en": "Get killed at the hands of a Sickly Diggle.",
+    "ua": "Загиньте від лап хворобливого діггла.",
+    "ctx": "exe string @ 0x1ad9bc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ada18": {
+    "en": "Welcome to Dredmor",
+    "ua": "Ласкаво просимо до Дредмора",
+    "ctx": "exe string @ 0x1ada18 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ada2c": {
+    "en": "Get killed at the hands (flippers?) of a Diggle.",
+    "ua": "Загиньте від рук (ласт?) діггла.",
+    "ctx": "exe string @ 0x1ada2c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ada90": {
+    "en": "Dread More",
+    "ua": "Більше Дреду",
+    "ctx": "exe string @ 0x1ada90 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1ada9c": {
+    "en": "Kill Lord Dredmor on Going Rogue Mode.",
+    "ua": "Убийте Лорда Дредмора в режимі «Справжній рогалик».",
+    "ctx": "exe string @ 0x1ada9c (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1adaf0": {
+    "en": "Dead Dread",
+    "ua": "Мертвий Дред",
+    "ctx": "exe string @ 0x1adaf0 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1adafc": {
+    "en": "Kill Lord Dredmor on Dwarvish Moderation Mode.",
+    "ua": "Убийте Лорда Дредмора в режимі «Дворфська помірність».",
+    "ctx": "exe string @ 0x1adafc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1adb58": {
+    "en": "Dread Less",
+    "ua": "Менше Дреду",
+    "ctx": "exe string @ 0x1adb58 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  },
+  "exe_ach::0x1adb64": {
+    "en": "Kill Lord Dredmor on Elvishly Easy Mode.",
+    "ua": "Убийте Лорда Дредмора в режимі «Ельфійська легкість».",
+    "ctx": "exe string @ 0x1adb64 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
+  }
+}

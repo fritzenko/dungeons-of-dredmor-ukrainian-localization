@@ -1,0 +1,1797 @@
+{
+  "game/skillDB.xml::ability_desc::152::Swift Hands": {
+    "en": "Faster, kill, kill! Basic training allows you to effectively use two weapons at once.",
+    "ua": "Швидше, бий, убивай! Базовий вишкіл дозволяє ефективно битися двома видами зброї одночасно.",
+    "ctx": "ability description (Swift Hands)"
+  },
+  "game/skillDB.xml::ability_name::153::Offensive Maneuvering": {
+    "en": "Offensive Maneuvering",
+    "ua": "Наступальне маневрування",
+    "ctx": "ability name (skill=7 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::153::Offensive Maneuvering": {
+    "en": "Attack now with all the weapons *at the same time*! Your offensive abilities are increased for a short while. You automatically employ this skill when the chance presents itself.",
+    "ua": "Атакуй усією зброєю *одночасно*! Твої наступальні показники ненадовго зростають. Ця здібність спрацьовує автоматично, щойно трапляється слушна нагода.",
+    "ctx": "ability description (Offensive Maneuvering)"
+  },
+  "game/skillDB.xml::ability_name::154::Ambidextrous Defense": {
+    "en": "Ambidextrous Defense",
+    "ua": "Оборона з обох рук",
+    "ctx": "ability name (skill=7 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::154::Ambidextrous Defense": {
+    "en": "You can use twice the blocking power! Increases your ability to defend yourself.",
+    "ua": "Подвійна міць блокування! Підвищує твою здатність захищатися.",
+    "ctx": "ability description (Ambidextrous Defense)"
+  },
+  "game/skillDB.xml::ability_name::155::Combat Momentum": {
+    "en": "Combat Momentum",
+    "ua": "Інерція бою",
+    "ctx": "ability name (skill=7 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::155::Combat Momentum": {
+    "en": "Keep up the momentum of combat for enhanced combat ability. Rip and tear!",
+    "ua": "Не збавляй бойового темпу, щоб посилити свої бойові навички. Рви і шматуй!",
+    "ctx": "ability description (Combat Momentum)"
+  },
+  "game/skillDB.xml::ability_name::156::Not Drizzt": {
+    "en": "Not Drizzt",
+    "ua": "Точно не Дріззт",
+    "ctx": "ability name (skill=7 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::156::Not Drizzt": {
+    "en": "The best part about being misunderstood is that you're also so totally awesome. Greatly increases your ability to counter attacks.",
+    "ua": "Найкраще в тому, що тебе ніхто не розуміє, — це те, що ти при цьому ще й неймовірно крутий. Значно підвищує твою здатність контратакувати.",
+    "ctx": "ability description (Not Drizzt)"
+  },
+  "game/skillDB.xml::ability_name::157::Beginner's Luck": {
+    "en": "Beginner's Luck",
+    "ua": "Удача новачка",
+    "ctx": "ability name (skill=12 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::157::Beginner's Luck": {
+    "en": "With some basic training, you don't miss as much in combat as linear mathematics would suggest.",
+    "ua": "Завдяки базовому вишколу ти промахуєшся в бою рідше, ніж підказує лінійна математика.",
+    "ctx": "ability description (Beginner's Luck)"
+  },
+  "game/skillDB.xml::ability_name::158::True Aim": {
+    "en": "True Aim",
+    "ua": "Влучне око",
+    "ctx": "ability name (skill=12 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::158::True Aim": {
+    "en": "You miss even less in combat of all kinds, and hit even better. You have a chance to score a bleeding-out wound on your enemies.",
+    "ua": "Ти промахуєшся ще рідше в будь-якому бою й б'єш ще влучніше. З'являється шанс завдати ворогам кровоточивої рани.",
+    "ctx": "ability description (True Aim)"
+  },
+  "game/skillDB.xml::ability_name::159::Masterful Marksman": {
+    "en": "Masterful Marksman",
+    "ua": "Неперевершений стрілець",
+    "ctx": "ability name (skill=12 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::159::Masterful Marksman": {
+    "en": "In addition to not missing and hitting critical weak-points, you have a chance to score crippling wounds on your enemies.",
+    "ua": "Ти не лише уникаєш промахів і б'єш по критично вразливих місцях, а й отримуєш шанс завдати ворогам калічних ран.",
+    "ctx": "ability description (Masterful Marksman)"
+  },
+  "game/skillDB.xml::ability_name::160::Poor Impulse Control": {
+    "en": "Poor Impulse Control",
+    "ua": "Слабкий самоконтроль",
+    "ctx": "ability name (skill=9 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::160::Poor Impulse Control": {
+    "en": "When you attack, there is a chance that you'll become really angry! This increases your attack abilties.",
+    "ua": "Коли ти атакуєш, є шанс, що ти добряче розлютишся! Це підсилює твої атакувальні здібності.",
+    "ctx": "ability description (Poor Impulse Control)"
+  },
+  "game/skillDB.xml::ability_name::161::Viking Temperament": {
+    "en": "Viking Temperament",
+    "ua": "Норов вікінга",
+    "ctx": "ability name (skill=9 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::161::Viking Temperament": {
+    "en": "When you defend, there is a chance that you'll become really angry! This also increases your attack abilities.",
+    "ua": "Коли ти захищаєшся, є шанс, що ти добряче розлютишся! Це також підсилює твої атакувальні здібності.",
+    "ctx": "ability description (Viking Temperament)"
+  },
+  "game/skillDB.xml::ability_name::162::Ancestral Body Paint": {
+    "en": "Ancestral Body Paint",
+    "ua": "Бойовий розпис предків",
+    "ctx": "ability name (skill=9 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::162::Ancestral Body Paint": {
+    "en": "The markings of your ancestors will protect you in battle.",
+    "ua": "Бойові візерунки предків оберігатимуть тебе в битві.",
+    "ctx": "ability description (Ancestral Body Paint)"
+  },
+  "game/skillDB.xml::ability_name::163::Berserker Rage": {
+    "en": "Berserker Rage",
+    "ua": "Нестримна лють берсерка",
+    "ctx": "ability name (skill=9 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::163::Berserker Rage": {
+    "en": "In melee combat you are prone to fits of extreme Berserker Rage! Even more! All this anger also causes you to hit harder.",
+    "ua": "У ближньому бою тебе охоплюють напади крайньої люті берсерка! Ще сильніші! Увесь цей гнів також змушує тебе бити дужче.",
+    "ctx": "ability description (Berserker Rage)"
+  },
+  "game/skillDB.xml::ability_name::164::Killing Blow": {
+    "en": "Killing Blow",
+    "ua": "Смертельний удар",
+    "ctx": "ability name (skill=9 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::164::Killing Blow": {
+    "en": "Your next attack is going to make a real splash.",
+    "ua": "Твоя наступна атака наробить чимало бризок.",
+    "ctx": "ability description (Killing Blow)"
+  },
+  "game/skillDB.xml::ability_name::165::Fidgety Fellow": {
+    "en": "Fidgety Fellow",
+    "ua": "Невсидючий тип",
+    "ctx": "ability name (skill=10 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::165::Fidgety Fellow": {
+    "en": "Increases your ability to dodge.",
+    "ua": "Підвищує твою здатність ухилятися.",
+    "ctx": "ability description (Fidgety Fellow)"
+  },
+  "game/skillDB.xml::ability_name::166::Aikido For Adventurers": {
+    "en": "Aikido For Adventurers",
+    "ua": "Айкідо для шукачів пригод",
+    "ctx": "ability name (skill=10 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::166::Aikido For Adventurers": {
+    "en": "You've read an article in the back of Adventurer Monthly about this, now let's see if it works... (Theoretically turns a dodge into a counterattack. Sometimes.)",
+    "ua": "Ти прочитав статтю на останніх сторінках «Щомісячника шукача пригод» — тепер перевірмо, чи воно працює... (Теоретично перетворює ухилення на контратаку. Іноді.)",
+    "ctx": "ability description (Aikido For Adventurers)"
+  },
+  "game/skillDB.xml::ability_name::167::Knightly Leap": {
+    "en": "Knightly Leap",
+    "ua": "Лицарський стрибок",
+    "ctx": "ability name (skill=10 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::167::Knightly Leap": {
+    "en": "With this ability, you can leap out of trouble - or into it.",
+    "ua": "Із цією здібністю ти можеш вистрибнути з халепи — або просто в неї.",
+    "ctx": "ability description (Knightly Leap)"
+  },
+  "game/skillDB.xml::ability_name::168::Transdimensional Dodge": {
+    "en": "Transdimensional Dodge",
+    "ua": "Міжвимірне ухилення",
+    "ctx": "ability name (skill=10 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::168::Transdimensional Dodge": {
+    "en": "Sometimes you can dodge almost out of reality (and then back into it). Whether this ends up being a good thing is to be seen on a per-case basis. You may activate this ability at will.",
+    "ua": "Інколи ти здатен ухилитися майже за межі реальності (а потім повернутися назад). Чи піде це на користь — залежить від конкретного випадку. Цю здібність можна активувати за бажанням.",
+    "ctx": "ability description (Transdimensional Dodge)"
+  },
+  "game/skillDB.xml::ability_name::169::Supremely Sly Side-stepper": {
+    "en": "Supremely Sly Side-stepper",
+    "ua": "Надспритний майстер вивертів",
+    "ctx": "ability name (skill=10 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::169::Supremely Sly Side-stepper": {
+    "en": "Most Dodge! It's amazing you even get hit at all.",
+    "ua": "Максимум ухилення! Дивовижно, що по тобі взагалі хоч інколи влучають.",
+    "ctx": "ability description (Supremely Sly Side-stepper)"
+  },
+  "game/skillDB.xml::ability_name::170::Vending Machine Looter": {
+    "en": "Vending Machine Looter",
+    "ua": "Грабіжник торгових автоматів",
+    "ctx": "ability name (skill=26 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::170::Vending Machine Looter": {
+    "en": "Get one free item from every vending machine. If no one was watching, it wasn't a crime!",
+    "ua": "Отримуй по одному безкоштовному предмету з кожного торгового автомата. Якщо ніхто не бачив — то це й не злочин!",
+    "ctx": "ability description (Vending Machine Looter)"
+  },
+  "game/skillDB.xml::ability_name::171::Lucky Pick": {
+    "en": "Lucky Pick",
+    "ua": "Щаслива відмичка",
+    "ctx": "ability name (skill=26 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::171::Lucky Pick": {
+    "en": "Locked doors pose no impediment to your Lucky Pick.",
+    "ua": "Замкнені двері не стануть на заваді твоїй Щасливій відмичці.",
+    "ctx": "ability description (Lucky Pick)"
+  },
+  "game/skillDB.xml::ability_name::172::Lockup": {
+    "en": "Lockup",
+    "ua": "На замок!",
+    "ctx": "ability name (skill=26 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::172::Lockup": {
+    "en": "Locks an enemy to their current position. Somewhere along the line you also learned something about traps.",
+    "ua": "Намертво приковує ворога на місці. Заодно ти дечому навчився й щодо пасток.",
+    "ctx": "ability description (Lockup)"
+  },
+  "game/skillDB.xml::ability_name::173::Ninja Vanish": {
+    "en": "Ninja Vanish",
+    "ua": "Зникнення ніндзя",
+    "ctx": "ability name (skill=26 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::173::Ninja Vanish": {
+    "en": "Allows you to disappear into the shadows and make a getaway.",
+    "ua": "Дозволяє розчинитися в тінях і дати драла.",
+    "ctx": "ability description (Ninja Vanish)"
+  },
+  "game/skillDB.xml::ability_name::174::Five-Finger Discount": {
+    "en": "Five-Finger Discount",
+    "ua": "Знижка «п'ять пальців»",
+    "ctx": "ability name (skill=26 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::174::Five-Finger Discount": {
+    "en": "Steal an item the first time you enter a shop. Who doesn't love freebies?",
+    "ua": "Укради предмет, уперше заходячи до крамниці. Хто ж не любить халяву?",
+    "ctx": "ability description (Five-Finger Discount)"
+  },
+  "game/skillDB.xml::ability_name::175::Move in Mysterious Way": {
+    "en": "Move in Mysterious Way",
+    "ua": "Таємничі шляхи",
+    "ctx": "ability name (skill=26 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::175::Move in Mysterious Way": {
+    "en": "It's all right, you move in mysterious ways. Perfect for the inconspicuous exit from the scene of a crime.",
+    "ua": "Усе гаразд, твої шляхи незвідані. Ідеально, щоб непомітно зникнути з місця злочину.",
+    "ctx": "ability description (Move in Mysterious Way)"
+  },
+  "game/skillDB.xml::ability_name::176::Potions 101": {
+    "en": "Potions 101",
+    "ua": "Основи зіллєваріння",
+    "ctx": "ability name (skill=29 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::176::Potions 101": {
+    "en": "With basic alchemy knowledge, you can mix small potions more-or-less accurately.",
+    "ua": "Із базовими знаннями алхімії ти можеш більш-менш точно змішувати прості зілля.",
+    "ctx": "ability description (Potions 101)"
+  },
+  "game/skillDB.xml::ability_name::177::Distillistry": {
+    "en": "Distillistry",
+    "ua": "Дистилярство",
+    "ctx": "ability name (skill=29 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::177::Distillistry": {
+    "en": "You can mix more, better, and purer.",
+    "ua": "Ти можеш варити більше, краще та чистіше.",
+    "ctx": "ability description (Distillistry)"
+  },
+  "game/skillDB.xml::ability_name::178::Transmutationer": {
+    "en": "Transmutationer",
+    "ua": "Трансмутатор",
+    "ctx": "ability name (skill=29 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::178::Transmutationer": {
+    "en": "Advanced alchemical training allows you to transmute gems randomly.",
+    "ua": "Поглиблений вишкіл алхімії дозволяє випадковим чином трансмутувати самоцвіти.",
+    "ctx": "ability description (Transmutationer)"
+  },
+  "game/skillDB.xml::ability_name::179::Mixologist": {
+    "en": "Mixologist",
+    "ua": "Міксолог",
+    "ctx": "ability name (skill=29 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::179::Mixologist": {
+    "en": "You can mix all kinds of potions in alarming combinations.",
+    "ua": "Ти можеш змішувати всілякі зілля в тривожних комбінаціях.",
+    "ctx": "ability description (Mixologist)"
+  },
+  "game/skillDB.xml::ability_name::180::High-energy Alchemist": {
+    "en": "High-energy Alchemist",
+    "ua": "Високоенергетичний алхімік",
+    "ctx": "ability name (skill=29 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::180::High-energy Alchemist": {
+    "en": "Oh, what power you can place in a bottle!",
+    "ua": "Ох, яку ж могутність ти здатен закоркувати у пляшці!",
+    "ctx": "ability description (High-energy Alchemist)"
+  },
+  "game/skillDB.xml::ability_name::181::Potionmaster": {
+    "en": "Potionmaster",
+    "ua": "Майстер зіль",
+    "ctx": "ability name (skill=29 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::181::Potionmaster": {
+    "en": "It is potion, elixir, and philter which flow in your veins now more than the base blood of men.",
+    "ua": "У твоїх жилах тепер течуть радше зілля, еліксири та трунки, ніж звичайна людська кров.",
+    "ctx": "ability description (Potionmaster)"
+  },
+  "game/skillDB.xml::ability_name::182::Blackjack": {
+    "en": "Blackjack",
+    "ua": "Кистень",
+    "ctx": "ability name (skill=27 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::182::Blackjack": {
+    "en": "You've filled one of your socks with lead shot and can use it to whack bad guys over the head, leaving them stunned by your foot odour. This ability is automatically used when the opportunity presents itself.",
+    "ua": "Ти напхав одну зі своїх шкарпеток свинцевим дробом і можеш лупити нею поганців по голові, приголомшуючи їх ароматом своїх ніг. Ця здібність спрацьовує автоматично за слушної нагоди.",
+    "ctx": "ability description (Blackjack)"
+  },
+  "game/skillDB.xml::ability_name::183::Slim Customer": {
+    "en": "Slim Customer",
+    "ua": "Слизький тип",
+    "ctx": "ability name (skill=27 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::183::Slim Customer": {
+    "en": "They ought to be keeping an eye on you -- you're a nimble, stealthy sneak.",
+    "ua": "За тобою варто пильнувати — ти спритний і непомітний пройдисвіт.",
+    "ctx": "ability description (Slim Customer)"
+  },
+  "game/skillDB.xml::ability_name::184::Venomous Infusion": {
+    "en": "Venomous Infusion",
+    "ua": "Отруйне просочення",
+    "ctx": "ability name (skill=27 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::184::Venomous Infusion": {
+    "en": "Infuse your weapon (or boot?) with a vile poison. Lasts for only a few attacks so make it count.",
+    "ua": "Намасти свою зброю (чи чобіт?) мерзенною отрутою. Діє лише кілька атак, тож не змарнуй.",
+    "ctx": "ability description (Venomous Infusion)"
+  },
+  "game/skillDB.xml::ability_name::185::Sneaky Shiv": {
+    "en": "Sneaky Shiv",
+    "ua": "Потайна заточка",
+    "ctx": "ability name (skill=27 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::185::Sneaky Shiv": {
+    "en": "Honing the skill in Adventurer Prison, you compulsively construct concealed weapons from everyday items and can use them to perform secretive attacks that may not even by noticed by the target ... until it's too late. This ability is automatically used when the opportunity presents itself.",
+    "ua": "Відточивши цю майстерність у В'язниці шукачів пригод, ти нав'язливо майструєш приховану зброю з підручних речей і завдаєш нею потайних ударів, яких ціль може навіть не помітити... доки не стане запізно. Ця здібність спрацьовує автоматично за слушної нагоди.",
+    "ctx": "ability description (Sneaky Shiv)"
+  },
+  "game/skillDB.xml::ability_name::186::Et tu?": {
+    "en": "Et tu?",
+    "ua": "І ти?",
+    "ctx": "ability name (skill=27 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::186::Et tu?": {
+    "en": "Advanced assassination training makes your attacks mostly deadly.",
+    "ua": "Поглиблений вишкіл убивці робить твої атаки переважно смертельними.",
+    "ctx": "ability description (Et tu?)"
+  },
+  "game/skillDB.xml::ability_name::187::Mushroom Farmer": {
+    "en": "Mushroom Farmer",
+    "ua": "Грибний фермер",
+    "ctx": "ability name (skill=28 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::187::Mushroom Farmer": {
+    "en": "You collect molds, spores, and fungus. You like to grow mushrooms on the bodies of your enemies. Sometimes this comes in handy; usually it's just weird. Spores have a chance to be automatically planted when you defeat an enemy.",
+    "ua": "Ти збираєш плісняву, спори та гриби. Ти любиш вирощувати гриби на тілах своїх ворогів. Іноді це стає в пригоді; зазвичай це просто дивно. Після перемоги над ворогом є шанс автоматично засіяти спори.",
+    "ctx": "ability description (Mushroom Farmer)"
+  },
+  "game/skillDB.xml::ability_name::188::Slime-herder": {
+    "en": "Slime-herder",
+    "ua": "Слизопас",
+    "ctx": "ability name (skill=28 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::188::Slime-herder": {
+    "en": "By studying the lore of the Slime-herders from the Mushroom Jungles of Smome, you gain the ability to summon a fiercly loyal mushroom-beast. You can also plant a greater variety of fungi.",
+    "ua": "Вивчивши перекази слизопасів із Грибних джунглів Смому, ти здобуваєш здатність прикликати відданого до безтями грибозвіра. Ти також можеш вирощувати ширше розмаїття грибів.",
+    "ctx": "ability description (Slime-herder)"
+  },
+  "game/skillDB.xml::ability_name::189::Moldsmith": {
+    "en": "Moldsmith",
+    "ua": "Коваль плісняви",
+    "ctx": "ability name (skill=28 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::189::Moldsmith": {
+    "en": "You can transform a mushroom into another random mushroom, if such a trick tickles your fancy. You can also grow a greater number of mushrooms at the same time.",
+    "ua": "Ти можеш перетворити один гриб на інший випадковий, якщо такий фокус тішить твою душу. А ще ти можеш вирощувати більше грибів одночасно.",
+    "ctx": "ability description (Moldsmith)"
+  },
+  "game/skillDB.xml::ability_name::190::Battle Mycology": {
+    "en": "Battle Mycology",
+    "ua": "Бойова мікологія",
+    "ctx": "ability name (skill=28 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::190::Battle Mycology": {
+    "en": "With increased knowledge of mushrooms, you enhance your melee attacks with occasional clouds of confusing, toxic spores. You will also grow even more mushrooms, like some kind of mycological cornucopia.",
+    "ua": "Завдяки глибшим знанням про гриби твої атаки в ближньому бою часом супроводжуються хмарами спантеличувальних токсичних спор. Ти також вирощуватимеш ще більше грибів, мов якийсь мікологічний ріг достатку.",
+    "ctx": "ability description (Battle Mycology)"
+  },
+  "game/skillDB.xml::ability_name::191::Fungal Master of Yuggoth": {
+    "en": "Fungal Master of Yuggoth",
+    "ua": "Грибний владика Юггота",
+    "ctx": "ability name (skill=28 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::191::Fungal Master of Yuggoth": {
+    "en": "As the Mi-go once did (and shall again), you can summon living weapons of fungus to serve your will. You might also cause mushrooms to burst from the corpses of your fallen enemies.",
+    "ua": "Як колись чинили Мі-го (і ще вчинять знову), ти можеш прикликати живу грибну зброю на службу своїй волі. А ще ти можеш змушувати гриби проростати просто з тіл полеглих ворогів.",
+    "ctx": "ability description (Fungal Master of Yuggoth)"
+  },
+  "game/skillDB.xml::ability_name::192::Superhuman Perception": {
+    "en": "Superhuman Perception",
+    "ua": "Надлюдське сприйняття",
+    "ctx": "ability name (skill=25 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::192::Superhuman Perception": {
+    "en": "You can see very well in the dark - this is useful for missing your attacks less. And finding loot.",
+    "ua": "Ти чудово бачиш у темряві — це допомагає рідше промахуватися. А ще знаходити здобич.",
+    "ctx": "ability description (Superhuman Perception)"
+  },
+  "game/skillDB.xml::ability_name::193::Highly Aware": {
+    "en": "Highly Aware",
+    "ua": "Загострена уважність",
+    "ctx": "ability name (skill=25 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::193::Highly Aware": {
+    "en": "You can see very well, especially traps and other things that would do you harm. Also loot. ",
+    "ua": "Ти бачиш дуже добре, особливо пастки та інші речі, що можуть тобі нашкодити. А ще здобич. ",
+    "ctx": "ability description (Highly Aware)"
+  },
+  "game/skillDB.xml::ability_name::194::Trap Sense": {
+    "en": "Trap Sense",
+    "ua": "Чуття пасток",
+    "ctx": "ability name (skill=25 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::194::Trap Sense": {
+    "en": "You can see traps very nicely, and are better able to dodge attacks against you. Also loot.",
+    "ua": "Ти пречудово бачиш пастки й краще ухиляєшся від ворожих атак. А ще здобич.",
+    "ctx": "ability description (Trap Sense)"
+  },
+  "game/skillDB.xml::ability_name::195::Second Sight": {
+    "en": "Second Sight",
+    "ua": "Другий зір",
+    "ctx": "ability name (skill=25 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::195::Second Sight": {
+    "en": "By using your third, fourth, and sometimes fifth eyes, you can nearly see the future. This may prove useful in a scuffle. Also loot.",
+    "ua": "Користуючись своїм третім, четвертим, а іноді й п'ятим оком, ти майже бачиш майбутнє. Це може стати в пригоді у сутичці. А ще здобич.",
+    "ctx": "ability description (Second Sight)"
+  },
+  "game/skillDB.xml::ability_name::196::Third Sight": {
+    "en": "Third Sight",
+    "ua": "Третій зір",
+    "ctx": "ability name (skill=25 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::196::Third Sight": {
+    "en": "Reveal all that is hidden. Especially more loot.",
+    "ua": "Виявляй усе приховане. Особливо ще більше здобичі.",
+    "ctx": "ability description (Third Sight)"
+  },
+  "game/skillDB.xml::ability_name::197::Eye Lasers": {
+    "en": "Eye Lasers",
+    "ua": "Лазери з очей",
+    "ctx": "ability name (skill=25 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::197::Eye Lasers": {
+    "en": "Yes, really: If you can see it you can kill it. (Better yet: The greater your sight radius, the more damage you do.)",
+    "ua": "Так, серйозно: якщо ти це бачиш — ти можеш це вбити. (І що краще: що більший твій Радіус огляду, то більшої шкоди ти завдаєш.)",
+    "ctx": "ability description (Eye Lasers)"
+  },
+  "game/skillDB.xml::ability_name::198::Rod Charge": {
+    "en": "Rod Charge",
+    "ua": "Заряд жезла",
+    "ctx": "ability name (skill=30 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::198::Rod Charge": {
+    "en": "You've stopped sticking the wand in your ear. This is good, you were starting to run out of ears.",
+    "ua": "Ти нарешті перестав запихати жезл собі у вухо. І це добре, бо вуха вже почали закінчуватися.",
+    "ctx": "ability description (Rod Charge)"
+  },
+  "game/skillDB.xml::ability_name::199::Baton Polisher": {
+    "en": "Baton Polisher",
+    "ua": "Полірувальник жезлів",
+    "ctx": "ability name (skill=30 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::199::Baton Polisher": {
+    "en": "Proper wand polishing is essential for every magician. Just don't do it too much or you'll go blind.",
+    "ua": "Правильне полірування жезла необхідне кожному магові. Тільки не перестарайся, бо ще осліпнеш.",
+    "ctx": "ability description (Baton Polisher)"
+  },
+  "game/skillDB.xml::ability_name::200::Rhabdomantic Hacker": {
+    "en": "Rhabdomantic Hacker",
+    "ua": "Рабдомантичний хакер",
+    "ctx": "ability name (skill=30 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::200::Rhabdomantic Hacker": {
+    "en": "This swishing and flicking is no way for a man to spend his evenings.",
+    "ua": "Усі ці змахи та клацання — не те, на що дорослий чоловік має витрачати свої вечори.",
+    "ctx": "ability description (Rhabdomantic Hacker)"
+  },
+  "game/skillDB.xml::ability_name::201::Adept Wandtwirler": {
+    "en": "Adept Wandtwirler",
+    "ua": "Вправний жезлокрут",
+    "ctx": "ability name (skill=30 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::201::Adept Wandtwirler": {
+    "en": "Just remember, it's not the size of your wand, it's who you shoot it at.",
+    "ua": "Просто пам'ятай: головне не розмір твого жезла, а в кого ти з нього стріляєш.",
+    "ctx": "ability description (Adept Wandtwirler)"
+  },
+  "game/skillDB.xml::ability_name::202::The Power of the Rod": {
+    "en": "The Power of the Rod",
+    "ua": "Могутність жезла",
+    "ctx": "ability name (skill=30 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::202::The Power of the Rod": {
+    "en": "Your wands practically vibrate with magical energies - at least, until they run down.",
+    "ua": "Твої жезли буквально вібрують від магічної енергії — принаймні доки не розрядяться.",
+    "ctx": "ability description (The Power of the Rod)"
+  },
+  "game/skillDB.xml::ability_name::203::Aetherweaver": {
+    "en": "Aetherweaver",
+    "ua": "Етероткач",
+    "ctx": "ability name (skill=30 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::203::Aetherweaver": {
+    "en": "You can twist together famine with plenty, pride with shame, and any other number of abstract analogies into rods built on the pure strain of contradiction.",
+    "ua": "Ти здатен сплести голод із достатком, гордість із ганьбою та безліч інших абстрактних аналогій у жезли, збудовані на самій лише напрузі суперечностей.",
+    "ctx": "ability description (Aetherweaver)"
+  },
+  "game/skillDB.xml::ability_name::204::Rogue Archaeologist": {
+    "en": "Rogue Archaeologist",
+    "ua": "Археолог-авантюрист",
+    "ctx": "ability name (skill=31 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::204::Rogue Archaeologist": {
+    "en": "It's not the years, it's the mileage. Being a Rogue Archaeologist has enhanced your roguish powers. These are helpful for getting out of sticky situations and avoiding traps.",
+    "ua": "Справа не у віці, а в пробігу. Фах археолога-авантюриста посилив твої шахрайські навички, що допомагають вибиратися зі скрутних ситуацій та оминати пастки.",
+    "ctx": "ability description (Rogue Archaeologist)"
+  },
+  "game/skillDB.xml::ability_name::205::It Belongs In A Museum": {
+    "en": "It Belongs In A Museum",
+    "ua": "Цьому місце в музеї!",
+    "ctx": "ability name (skill=31 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::205::It Belongs In A Museum": {
+    "en": "Send an artifact to the giant, secret scary government room full of boxes, and gain experience equal to its value.",
+    "ua": "Відправ артефакт у велетенську таємну й моторошну урядову залу, забиту ящиками, і отримай досвід, рівний його вартості.",
+    "ctx": "ability description (It Belongs In A Museum)"
+  },
+  "game/skillDB.xml::ability_name::206::Remember Your Charlemagne": {
+    "en": "Remember Your Charlemagne",
+    "ua": "Згадай Карла Великого",
+    "ctx": "ability name (skill=31 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::206::Remember Your Charlemagne": {
+    "en": "'Let my armies be the rocks and the trees and the birds in the sky... '",
+    "ua": "'Хай моїм військом стануть скелі, дерева і птахи в небі... '",
+    "ctx": "ability description (Remember Your Charlemagne)"
+  },
+  "game/skillDB.xml::ability_name::207::This Translation is All Wrong!": {
+    "en": "This Translation is All Wrong!",
+    "ua": "Цей переклад геть неправильний!",
+    "ctx": "ability name (skill=31 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::207::This Translation is All Wrong!": {
+    "en": "You can prove that an artifact was not, in fact, what everyone thought it was all along.",
+    "ua": "Ти можеш довести, що артефакт насправді виявився зовсім не тим, чим його весь цей час вважали.",
+    "ctx": "ability description (This Translation is All Wrong!)"
+  },
+  "game/skillDB.xml::ability_name::208::Ancient Kronian Ritual": {
+    "en": "Ancient Kronian Ritual",
+    "ua": "Давній кронгіанський ритуал",
+    "ctx": "ability name (skill=31 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::208::Ancient Kronian Ritual": {
+    "en": "Recharges an Anvil of Krong. The sad thing is, the Ancient Kronian Ritual mainly consists of sitting around the Anvil moping, drinking beer and complaining about why you can't get any Ancient Kronian Women.",
+    "ua": "Перезаряджає Ковадло Кронга. Сумно лише те, що Давній кронгіанський ритуал здебільшого полягає в тому, аби сидіти біля Ковадла, хандрити, пити пиво й бідкатися, чому ж тобі не трапляються давні кронгіанські жінки.",
+    "ctx": "ability description (Ancient Kronian Ritual)"
+  },
+  "game/skillDB.xml::ability_name::209::Honourary Armourer": {
+    "en": "Honourary Armourer",
+    "ua": "Почесний зброяр",
+    "ctx": "ability name (skill=32 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::209::Honourary Armourer": {
+    "en": "After many bruised thumbs and burns, you know the very basics of bashing things out of metal.",
+    "ua": "Після безлічі відбитих пальців та опіків ти опанував самі основи вибивання всячини з металу.",
+    "ctx": "ability description (Honourary Armourer)"
+  },
+  "game/skillDB.xml::ability_name::210::Ingoteer": {
+    "en": "Ingoteer",
+    "ua": "Зливкар",
+    "ctx": "ability name (skill=32 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::210::Ingoteer": {
+    "en": "This is the art of mining cubes then crafting them into useful shapes. You've also picked up something about traps.",
+    "ua": "Це мистецтво видобувати куби й виковувати з них корисні форми. Заодно ти дещо підхопив і про пастки.",
+    "ctx": "ability description (Ingoteer)"
+  },
+  "game/skillDB.xml::ability_name::211::Metallurgical Practitioner": {
+    "en": "Metallurgical Practitioner",
+    "ua": "Практик-металург",
+    "ctx": "ability name (skill=32 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::211::Metallurgical Practitioner": {
+    "en": "You're a practical and practiced metallurgist.",
+    "ua": "Ти — практичний і вправний металург.",
+    "ctx": "ability description (Metallurgical Practitioner)"
+  },
+  "game/skillDB.xml::ability_name::212::Forgekeeper": {
+    "en": "Forgekeeper",
+    "ua": "Хранитель горна",
+    "ctx": "ability name (skill=32 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::212::Forgekeeper": {
+    "en": "You like it hot.",
+    "ua": "Ти любиш гарячіше.",
+    "ctx": "ability description (Forgekeeper)"
+  },
+  "game/skillDB.xml::ability_name::213::Chosen of Krong": {
+    "en": "Chosen of Krong",
+    "ua": "Обранець Кронга",
+    "ctx": "ability name (skill=32 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::213::Chosen of Krong": {
+    "en": "Heft well your mighty hammer, for your metalcraft is a divine calling.",
+    "ua": "Тримай міцно свій могутній молот, бо твоє ковальство — це божественне покликання.",
+    "ctx": "ability description (Chosen of Krong)"
+  },
+  "game/skillDB.xml::ability_name::214::The World-Hammer": {
+    "en": "The World-Hammer",
+    "ua": "Світовий Молот",
+    "ctx": "ability name (skill=32 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::214::The World-Hammer": {
+    "en": "What hath these hands wrought? Why, crafts which even the Forge-Lord of Ulm covets.",
+    "ua": "Що ж сотворили ці руки? Вироби, яким заздрить навіть сам Владика Горна з Ульма.",
+    "ctx": "ability description (The World-Hammer)"
+  },
+  "game/skillDB.xml::ability_name::215::Dabbling Trappist": {
+    "en": "Dabbling Trappist",
+    "ua": "Пасткар-аматор",
+    "ctx": "ability name (skill=33 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::215::Dabbling Trappist": {
+    "en": "You dabble in the construction and disarming of traps. It's amazing you've still got most of your fingers.",
+    "ua": "Ти бавишся змайструванням і знешкодженням пасток. Дивовижно, що більшість твоїх пальців усе ще на місці.",
+    "ctx": "ability description (Dabbling Trappist)"
+  },
+  "game/skillDB.xml::ability_name::216::Mechanicker": {
+    "en": "Mechanicker",
+    "ua": "Механікар",
+    "ctx": "ability name (skill=33 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::216::Mechanicker": {
+    "en": "There's hope yet for a career in repairing (notoriously unreliable) Dwarven Panini Presses.",
+    "ua": "Ще є надія на кар'єру з ремонту (сумнозвісно ненадійних) дворфських пресів для паніні.",
+    "ctx": "ability description (Mechanicker)"
+  },
+  "game/skillDB.xml::ability_name::217::Cog-jockey": {
+    "en": "Cog-jockey",
+    "ua": "Шестернекрут",
+    "ctx": "ability name (skill=33 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::217::Cog-jockey": {
+    "en": "Now you know the difference between a mainspring and an escape wheel and can set cogs spinning at separate but complementary gear ratios.",
+    "ua": "Тепер ти відрізняєш ходову пружину від анкерного колеса й умієш розкручувати шестерні з різними, але взаємодоповняльними передаточними числами.",
+    "ctx": "ability description (Cog-jockey)"
+  },
+  "game/skillDB.xml::ability_name::218::Inventor": {
+    "en": "Inventor",
+    "ua": "Винахідник",
+    "ctx": "ability name (skill=33 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::218::Inventor": {
+    "en": "Your scientific genius is such that pitchfork-wielding peasants may pose a serious hazard.",
+    "ua": "Твій науковий геній сягнув таких висот, що селяни з вилами вже становлять цілком серйозну загрозу.",
+    "ctx": "ability description (Inventor)"
+  },
+  "game/skillDB.xml::ability_name::219::Chief Artificer": {
+    "en": "Chief Artificer",
+    "ua": "Головний конструктор",
+    "ctx": "ability name (skill=33 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::219::Chief Artificer": {
+    "en": "You're a master of the mechanical philosophies. You see the world's wheels turning and all of Being rotating around. It's enough to make one nauseous.",
+    "ua": "Ти — майстер механічних філософій. Ти бачиш, як крутяться коліщата світу й обертається все Буття. Від такого аж нудить.",
+    "ctx": "ability description (Chief Artificer)"
+  },
+  "game/skillDB.xml::ability_name::220::Music of the Gears": {
+    "en": "Music of the Gears",
+    "ua": "Музика шестерень",
+    "ctx": "ability name (skill=33 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::220::Music of the Gears": {
+    "en": "Every gear in place, every cam clacking in tune; Do you hear it? ",
+    "ua": "Кожна шестерня на місці, кожен кулачок клацає в такт; ти це чуєш? ",
+    "ctx": "ability description (Music of the Gears)"
+  },
+  "game/skillDB.xml::ability_desc::221::Daggers": {
+    "en": "Daggers are sneaky! ",
+    "ua": "Кинджали — штука підступна! ",
+    "ctx": "ability description (Daggers)"
+  },
+  "game/skillDB.xml::ability_name::222::Liechtenauer's Switcheroo": {
+    "en": "Liechtenauer's Switcheroo",
+    "ua": "Рокіровка Ліхтенауера",
+    "ctx": "ability name (skill=45 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::222::Liechtenauer's Switcheroo": {
+    "en": "Pull the old Umkehrung on an adjacent opponent, switching places with them while sneaking in an extra daggery attack.",
+    "ua": "Проверни старий добрий умкерунг із сусіднім супротивником, помінявшись із ним місцями й нишком вліпивши додатковий удар кинджалом.",
+    "ctx": "ability description (Liechtenauer's Switcheroo)"
+  },
+  "game/skillDB.xml::ability_name::223::Two Attacks One Dagger!": {
+    "en": "Two Attacks One Dagger!",
+    "ua": "Дві атаки — один кинджал!",
+    "ctx": "ability name (skill=45 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::223::Two Attacks One Dagger!": {
+    "en": "With this skill you have a chance of sneaking in an extra attack with your dagger during combat that does extra sneaky damage depending on how sneaky you are.",
+    "ua": "Із цією навичкою ти маєш шанс нишком завдати додаткового удару кинджалом під час бою, що завдає додаткової підступної шкоди залежно від твоєї Непомітності.",
+    "ctx": "ability description (Two Attacks One Dagger!)"
+  },
+  "game/skillDB.xml::ability_name::224::Silent Deadly Dagger Sneaky Stance": {
+    "en": "Silent Deadly Dagger Sneaky Stance",
+    "ua": "Тиха смертельна підступна стійка з кинджалом",
+    "ctx": "ability name (skill=45 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::224::Silent Deadly Dagger Sneaky Stance": {
+    "en": "What is more deadly than the attack never seen? This combat stance enhances your sneakiness and chance to score critical hits on enemies at the cost of raw melee power.",
+    "ua": "Що може бути смертоноснішим за удар, якого ніхто не бачив? Ця бойова стійка підвищує твою Непомітність і Шанс криту по ворогах ціною грубої Сили ближнього бою.",
+    "ctx": "ability description (Silent Deadly Dagger Sneaky Stance)"
+  },
+  "game/skillDB.xml::ability_name::225::Blood Geyser Strike": {
+    "en": "Blood Geyser Strike",
+    "ua": "Удар «Кривавий гейзер»",
+    "ctx": "ability name (skill=45 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::225::Blood Geyser Strike": {
+    "en": "Providing your enemy has veins, this attack spills the precious fluid contained therein. It doesn't work terribly well on undead robots made of wood. Damage scales to nimbleness.",
+    "ua": "За умови, що ворог має вени, ця атака випускає з них дорогоцінну рідину. На дерев'яних роботах-нежитях працює так собі. Шкода зростає від Спритності.",
+    "ctx": "ability description (Blood Geyser Strike)"
+  },
+  "game/skillDB.xml::ability_name::226::Very Sharp Wall of Blades Stance": {
+    "en": "Very Sharp Wall of Blades Stance",
+    "ua": "Стійка дуже гострої стіни клинків",
+    "ctx": "ability name (skill=45 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::226::Very Sharp Wall of Blades Stance": {
+    "en": "Who would dare try to breach a wall made of very sharp, very fast blades? This combat stance enhances your ability to block and counter attacks at the cost of raw melee power.",
+    "ua": "Хто наважиться прорватися крізь стіну з дуже гострих і дуже швидких клинків? Ця бойова стійка підвищує твій Шанс блоку та Шанс контратаки ціною грубої Сили ближнього бою.",
+    "ctx": "ability description (Very Sharp Wall of Blades Stance)"
+  },
+  "game/skillDB.xml::ability_name::227::Devouring Wound Technique": {
+    "en": "Devouring Wound Technique",
+    "ua": "Техніка пожиральної рани",
+    "ctx": "ability name (skill=45 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::227::Devouring Wound Technique": {
+    "en": "Just one wound inflicted by this most horrible technique will devour an enemy from the inside. This is not generally considered an honourable way to fight, no matter what the Monks of Assassination would have you believe. Damage scales by Caddishness.",
+    "ua": "Лише одна рана, завдана цією моторошною технікою, пожере ворога зсередини. Зазвичай такий спосіб бою не вважається шляхетним, хоч би що там тобі втирали ченці-вбивці. Шкода зростає від Зухвалості.",
+    "ctx": "ability description (Devouring Wound Technique)"
+  },
+  "game/skillDB.xml::ability_desc::228::Polearms": {
+    "en": "When life gives you a Halberd ... what?",
+    "ua": "Коли життя дає тобі алебарду... що тоді?",
+    "ctx": "ability description (Polearms)"
+  },
+  "game/skillDB.xml::ability_name::229::Talhoffer's Lunge Strike": {
+    "en": "Talhoffer's Lunge Strike",
+    "ua": "Випад Тальгоффера",
+    "ctx": "ability name (skill=46 lvl=0)"
+  },
+  "game/skillDB.xml::ability_desc::229::Talhoffer's Lunge Strike": {
+    "en": "Why not strike from far away to better keep your foes at bay? You begin now to understand why Talhoffer lived so long.",
+    "ua": "Чому б не бити здалеку, тримаючи ворогів на відстані? Тепер ти починаєш розуміти, чому Тальгоффер прожив так довго.",
+    "ctx": "ability description (Talhoffer's Lunge Strike)"
+  },
+  "game/skillDB.xml::ability_name::230::The Sensible Swiss Defensive Stance": {
+    "en": "The Sensible Swiss Defensive Stance",
+    "ua": "Розсудлива швейцарська оборонна стійка",
+    "ctx": "ability name (skill=46 lvl=1)"
+  },
+  "game/skillDB.xml::ability_desc::230::The Sensible Swiss Defensive Stance": {
+    "en": "If neutrality doesn't succeed, enact this extremely sensible defensive stance to keep your enemies at bay! Enhances defensive abilities and allows repelling strikes at the cost of offensive damage.",
+    "ua": "Якщо нейтралітет не спрацював, прийми цю надзвичайно розсудливу оборонну стійку, щоб тримати ворогів на відстані! Посилює оборонні показники й дозволяє відкидати супротивників ціною шкоди в атаці.",
+    "ctx": "ability description (The Sensible Swiss Defensive Stance)"
+  },
+  "game/skillDB.xml::ability_name::231::Very Long Stick Damage Enhancement Training": {
+    "en": "Very Long Stick Damage Enhancement Training",
+    "ua": "Вишкіл посилення шкоди від дуже довгої палиці",
+    "ctx": "ability name (skill=46 lvl=2)"
+  },
+  "game/skillDB.xml::ability_desc::231::Very Long Stick Damage Enhancement Training": {
+    "en": "It's not the length of your halberd that matters, it's how hard you hit monsters with it!",
+    "ua": "Важлива не довжина твоєї алебарди, а те, наскільки міцно ти нею лупиш чудовиськ!",
+    "ctx": "ability description (Very Long Stick Damage Enhancement Training)"
+  },
+  "game/skillDB.xml::ability_name::232::Wallenstein's Inevitable Victory Stance": {
+    "en": "Wallenstein's Inevitable Victory Stance",
+    "ua": "Стійка неминучої перемоги Валленштейна",
+    "ctx": "ability name (skill=46 lvl=3)"
+  },
+  "game/skillDB.xml::ability_desc::232::Wallenstein's Inevitable Victory Stance": {
+    "en": "Enhance your basic damage and deliver especially overwhelming attacks through the power of your inevitable victory. This focus on solid offense does somewhat reduce the chance of countering, blocking, and critical hits, but who needs those?",
+    "ua": "Посиль свою базову шкоду й завдавай особливо нищівних ударів силою своєї неминучої перемоги. Така зосередженість на прямому наступі дещо знижує Шанс контратаки, Шанс блоку та Шанс криту — але кому вони потрібні?",
+    "ctx": "ability description (Wallenstein's Inevitable Victory Stance)"
+  },
+  "game/skillDB.xml::ability_name::233::Count Tilly's Long-range Pike Bombardment": {
+    "en": "Count Tilly's Long-range Pike Bombardment",
+    "ua": "Далекобійне пікінерне бомбардування графа Тіллі",
+    "ctx": "ability name (skill=46 lvl=4)"
+  },
+  "game/skillDB.xml::ability_desc::233::Count Tilly's Long-range Pike Bombardment": {
+    "en": "When Count Tilly tells you to attack the fellow on the next street over, you find a way to make it work. This long-range linear attack may stun enemies.",
+    "ua": "Коли граф Тіллі наказує тобі атакувати он того типа на сусідній вулиці, ти знаходиш спосіб це провернути. Ця далекобійна лінійна атака може приголомшити ворогів.",
+    "ctx": "ability description (Count Tilly's Long-range Pike Bombardment)"
+  },
+  "game/skillDB.xml::ability_name::234::Pope of the Polearm Mastery Sweep": {
+    "en": "Pope of the Polearm Mastery Sweep",
+    "ua": "Майстерний замах Папи держакової зброї",
+    "ctx": "ability name (skill=46 lvl=5)"
+  },
+  "game/skillDB.xml::ability_desc::234::Pope of the Polearm Mastery Sweep": {
+    "en": "Sweep aside your enemies like the dirt they are! Performs a stunning knockback area-attack.",
+    "ua": "Змети ворогів геть, мов сміття, яким вони і є! Виконує атаку по площі, що відкидає й приголомшує.",
+    "ctx": "ability description (Pope of the Polearm Mastery Sweep)"
+  },
+  "expansion/game/skillDB.xml::skill_name::34::Big Game Hunter": {
+    "en": "Big Game Hunter",
+    "ua": "Мисливець на велику дичину",
+    "ctx": "skill tree name (type=warrior)"
+  },
+  "expansion/game/skillDB.xml::skill_desc::34::Big Game Hunter": {
+    "en": "The hunt is on.",
+    "ua": "Полювання почалося.",
+    "ctx": "skill tree description (Big Game Hunter)"
+  },
+  "expansion/game/skillDB.xml::skill_name::35::Emomancy": {
+    "en": "Emomancy",
+    "ua": "Емомантія",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "expansion/game/skillDB.xml::skill_desc::35::Emomancy": {
+    "en": "Harness the power of whatever, and, like, stuff. Maybe there's some exploding, you know, if you're up for it.",
+    "ua": "Приборкай силу всякого такого, типу, ну, знаєш. Може, там навіть щось вибухне — якщо тобі, звісно, не лінь.",
+    "ctx": "skill tree description (Emomancy)"
+  },
+  "expansion/game/skillDB.xml::skill_name::36::Werediggle Curse": {
+    "en": "Werediggle Curse",
+    "ua": "Прокляття діггла-перевертня",
+    "ctx": "skill tree name (type=rogue)"
+  },
+  "expansion/game/skillDB.xml::skill_desc::36::Werediggle Curse": {
+    "en": "Werediggles gonna weredig.",
+    "ua": "Діггли-перевертні будуть переривати.",
+    "ctx": "skill tree description (Werediggle Curse)"
+  },
+  "expansion/game/skillDB.xml::skill_name::38::Killer Vegan": {
+    "en": "Killer Vegan",
+    "ua": "Веган-убивця",
+    "ctx": "skill tree name (type=warrior)"
+  },
+  "expansion/game/skillDB.xml::skill_desc::38::Killer Vegan": {
+    "en": "The power of clean living, moral superiority, and gluten-magic.",
+    "ua": "Сила здорового способу життя, моральної переваги та глютенової магії.",
+    "ctx": "skill tree description (Killer Vegan)"
+  },
+  "expansion/game/skillDB.xml::skill_name::39::Piracy": {
+    "en": "Piracy",
+    "ua": "Піратство",
+    "ctx": "skill tree name (type=rogue)"
+  },
+  "expansion/game/skillDB.xml::skill_desc::39::Piracy": {
+    "en": "Yarr, ye knew it had to be.",
+    "ua": "Йарр, ти ж знав, що без цього не обійдеться.",
+    "ctx": "skill tree description (Piracy)"
+  },
+  "expansion/game/skillDB.xml::skill_name::40::Demonologist": {
+    "en": "Demonologist",
+    "ua": "Демонолог",
+    "ctx": "skill tree name (type=rogue)"
+  },
+  "expansion/game/skillDB.xml::skill_desc::40::Demonologist": {
+    "en": "The Church of Demonology is an anvil that has worn out many hammers. Will you take up the path of righteousness, or will you be worn out?",
+    "ua": "Церква Демонології — це ковадло, об яке стерся не один молот. Станеш на шлях праведності чи зітрешся на порох?",
+    "ctx": "skill tree description (Demonologist)"
+  },
+  "expansion/game/skillDB.xml::ability_name::0::Big Game Hunter": {
+    "en": "Big Game Hunter",
+    "ua": "Полювання на велику дичину",
+    "ctx": "ability name (skill=34 lvl=)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::0::Big Game Hunter": {
+    "en": "The hunt is on.",
+    "ua": "Полювання почалося.",
+    "ctx": "ability description (Big Game Hunter)"
+  },
+  "expansion/game/skillDB.xml::ability_name::1::Trophy Collector": {
+    "en": "Trophy Collector",
+    "ua": "Колекціонер трофеїв",
+    "ctx": "ability name (skill=34 lvl=0)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::1::Trophy Collector": {
+    "en": "Carve trophies for vague, grisly rewards. (In other words, you get an experience bonus when killing animals.)",
+    "ua": "Вирізай трофеї заради туманних, моторошних нагород. (Інакше кажучи, ти отримуєш бонус до досвіду за вбивство тварин.)",
+    "ctx": "ability description (Trophy Collector)"
+  },
+  "expansion/game/skillDB.xml::ability_name::2::Butcher": {
+    "en": "Butcher",
+    "ua": "М'ясник",
+    "ctx": "ability name (skill=34 lvl=1)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::2::Butcher": {
+    "en": "You butcher animals for their fresh, fresh, fresh meat. This occurs automatically in the midst of combat due to the butchering reflexes you've honed into muscle-memory, as they say.",
+    "ua": "Ти білуєш тварин заради їхнього свіжого, свіжісінького, найсвіжішого м'яса. Це відбувається автоматично просто в розпалі бою завдяки рефлексам м'ясника, відточеним, як то кажуть, до м'язової пам'яті.",
+    "ctx": "ability description (Butcher)"
+  },
+  "expansion/game/skillDB.xml::ability_name::3::Hunter's Lure": {
+    "en": "Hunter's Lure",
+    "ua": "Мисливська приманка",
+    "ctx": "ability name (skill=34 lvl=2)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::3::Hunter's Lure": {
+    "en": "You can call out to a particular monster and lure them toward you at will. In particular, you've mastered the Diggle mating call which is produced by squeezing ones hands together in a particular manner and waggling your fingers while blowing air through the entire mess.",
+    "ua": "Ти можеш покликати конкретне чудовисько й приманити його до себе за бажанням. Зокрема, ти досконало опанував шлюбний поклик Дігглів, що видається, якщо скласти долоні особливим чином, поворушити пальцями й подути крізь усю цю конструкцію.",
+    "ctx": "ability description (Hunter's Lure)"
+  },
+  "expansion/game/skillDB.xml::ability_name::4::The Most Dangerous Game": {
+    "en": "The Most Dangerous Game",
+    "ua": "Найнебезпечніша дичина",
+    "ctx": "ability name (skill=34 lvl=3)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::4::The Most Dangerous Game": {
+    "en": "If it bleeds we can kill it. If not, we will give it blood so that it bleeds, and then we can kill it. This skill grants you more butchery and Grisly Trophy rewards.",
+    "ua": "Якщо воно стікає кров'ю — ми можемо це вбити. Якщо ні — ми дамо йому кров, щоб воно стікало кров'ю, а вже потім уб'ємо. Ця навичка збільшує нагороди за білування та Моторошні трофеї.",
+    "ctx": "ability description (The Most Dangerous Game)"
+  },
+  "expansion/game/skillDB.xml::ability_name::5::Release The Hounds": {
+    "en": "Release The Hounds",
+    "ua": "Спустити псів",
+    "ctx": "ability name (skill=34 lvl=4)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::5::Release The Hounds": {
+    "en": "Summons a pack of ravenous hunting Diggles.",
+    "ua": "Прикликає зграю ненажерливих мисливських Дігглів.",
+    "ctx": "ability description (Release The Hounds)"
+  },
+  "expansion/game/skillDB.xml::ability_name::6::Emomancy": {
+    "en": "Emomancy",
+    "ua": "Шлях емоманта",
+    "ctx": "ability name (skill=35 lvl=)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::6::Emomancy": {
+    "en": "Harness the power of whatever, and, like, stuff.",
+    "ua": "Приборкай силу всякого такого, типу, ну, знаєш.",
+    "ctx": "ability description (Emomancy)"
+  },
+  "expansion/game/skillDB.xml::ability_name::7::Love Will Teleport Us Apart": {
+    "en": "Love Will Teleport Us Apart",
+    "ua": "Кохання нас розтелепортує",
+    "ctx": "ability name (skill=35 lvl=0)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::7::Love Will Teleport Us Apart": {
+    "en": "You can't be together any more!",
+    "ua": "Ви більше не можете бути разом!",
+    "ctx": "ability description (Love Will Teleport Us Apart)"
+  },
+  "expansion/game/skillDB.xml::ability_name::8::The Cure": {
+    "en": "The Cure",
+    "ua": "Ліки від буття",
+    "ctx": "ability name (skill=35 lvl=1)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::8::The Cure": {
+    "en": "The Cure will heal you, but at a terrible price that will be photographed in your school yearbook.",
+    "ua": "Ліки від буття зцілять тебе, але за жахливу ціну, що назавжди залишиться на фото у шкільному випускному альбомі.",
+    "ctx": "ability description (The Cure)"
+  },
+  "expansion/game/skillDB.xml::ability_name::9::My Chemical Explosion": {
+    "en": "My Chemical Explosion",
+    "ua": "Мій хімічний вибух",
+    "ctx": "ability name (skill=35 lvl=2)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::9::My Chemical Explosion": {
+    "en": "Show the world just how much it hurts with this depressingly sizzly acid ball of nastiness.",
+    "ua": "Покажи світові, як сильно тобі болить, за допомогою цієї гнітюче шиплячої кислотної кулі гидоти.",
+    "ctx": "ability description (My Chemical Explosion)"
+  },
+  "expansion/game/skillDB.xml::ability_name::10::Dampening Field of Angst": {
+    "en": "Dampening Field of Angst",
+    "ua": "Пригнічувальне поле туги",
+    "ctx": "ability name (skill=35 lvl=3)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::10::Dampening Field of Angst": {
+    "en": "As long as this glooming cloud persists magic in its radius will cease to be.",
+    "ua": "Поки тримається ця похмура хмара, магія в її радіусі просто перестає існувати.",
+    "ctx": "ability description (Dampening Field of Angst)"
+  },
+  "expansion/game/skillDB.xml::ability_name::11::Sigil of Whatever": {
+    "en": "Sigil of Whatever",
+    "ua": "Печатка «Та й байдуже»",
+    "ctx": "ability name (skill=35 lvl=4)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::11::Sigil of Whatever": {
+    "en": "Anything that steps on the Sigil of Whatever will suddenly find itself not really caring about anything at all.",
+    "ua": "Усе, що ступить на Печатку «Та й байдуже», раптом зрозуміє, що йому на все геть начхати.",
+    "ctx": "ability description (Sigil of Whatever)"
+  },
+  "expansion/game/skillDB.xml::ability_name::12::Mark of the Black Eyeliner": {
+    "en": "Mark of the Black Eyeliner",
+    "ua": "Знак чорної підводки",
+    "ctx": "ability name (skill=35 lvl=5)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::12::Mark of the Black Eyeliner": {
+    "en": "Take up the mark, and be the saviour of the beaten, the broken and the damned. Or something.",
+    "ua": "Прийми цей знак і стань рятівником побитих, зламаних і проклятих. Ну, чи щось таке.",
+    "ctx": "ability description (Mark of the Black Eyeliner)"
+  },
+  "expansion/game/skillDB.xml::ability_name::13::Depressing Elemental Blast": {
+    "en": "Depressing Elemental Blast",
+    "ua": "Гнітючий стихійний залп",
+    "ctx": "ability name (skill=35 lvl=6)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::13::Depressing Elemental Blast": {
+    "en": "Depressing. So very, VERY depressing. Anyone hit by this beam will be struct with existential despair and passivity.",
+    "ua": "Гнітюче. Так дуже, ДУЖЕ гнітюче. Кожен, кого зачепить цей промінь, порине в екзистенційний відчай і апатію.",
+    "ctx": "ability description (Depressing Elemental Blast)"
+  },
+  "expansion/game/skillDB.xml::ability_name::14::Werediggle Curse": {
+    "en": "Werediggle Curse",
+    "ua": "Кров діггла-перевертня",
+    "ctx": "ability name (skill=36 lvl=)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::14::Werediggle Curse": {
+    "en": "Werediggles gonna weredig.",
+    "ua": "Діггли-перевертні будуть переривати.",
+    "ctx": "ability description (Werediggle Curse)"
+  },
+  "expansion/game/skillDB.xml::ability_name::15::Werediggle Form": {
+    "en": "Werediggle Form",
+    "ua": "Подоба діггла-перевертня",
+    "ctx": "ability name (skill=36 lvl=0)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::15::Werediggle Form": {
+    "en": "Assume the form of a Werediggle! While it lasts, you get multipliers to your attacks, but lose the ability to use non-Werediggle skills until the attack wears off.",
+    "ua": "Прийми подобу діггла-перевертня! Поки діє перетворення, твої атаки отримують потужні множники, але ти втрачаєш змогу користуватися не-дігглоперевертневими навичками, доки ефект не мине.",
+    "ctx": "ability description (Werediggle Form)"
+  },
+  "expansion/game/skillDB.xml::ability_name::16::Diggle Plague": {
+    "en": "Diggle Plague",
+    "ua": "Дігглова чума",
+    "ctx": "ability name (skill=36 lvl=1)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::16::Diggle Plague": {
+    "en": "While in your Werediggle form, you may give enemies the dreaded Diggle Plague.",
+    "ua": "Перебуваючи в подобі діггла-перевертня, ти можеш заразити ворогів страшною Діггловою чумою.",
+    "ctx": "ability description (Diggle Plague)"
+  },
+  "expansion/game/skillDB.xml::ability_name::17::Werediggles of London": {
+    "en": "Werediggles of London",
+    "ua": "Діггли-перевертні Лондона",
+    "ctx": "ability name (skill=36 lvl=2)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::17::Werediggles of London": {
+    "en": "Power up your Werediggle Form with increased damage resistance! (Big dish of beef chow mein not included.)",
+    "ua": "Посиль свою подобу діггла-перевертня підвищеним опором до шкоди! (Велика порція локшини чоу-мейн із яловичиною до комплекту не входить.)",
+    "ctx": "ability description (Werediggles of London)"
+  },
+  "expansion/game/skillDB.xml::ability_name::18::Going Commando": {
+    "en": "Going Commando",
+    "ua": "Режим командос",
+    "ctx": "ability name (skill=36 lvl=3)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::18::Going Commando": {
+    "en": "What's better than a Diggle? An invisible Diggle.",
+    "ua": "Що може бути кращим за Діггла? Невидимий Діггл.",
+    "ctx": "ability description (Going Commando)"
+  },
+  "expansion/game/skillDB.xml::ability_name::19::It Comes out of Where?!": {
+    "en": "It Comes out of Where?!",
+    "ua": "Воно вилазить ЗВІДКИ?!",
+    "ctx": "ability name (skill=36 lvl=4)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::19::It Comes out of Where?!": {
+    "en": "Lay a Diggle Egg! Why would you ever want to do this?!",
+    "ua": "Знеси дігглове яйце! Навіщо взагалі комусь таке робити?!",
+    "ctx": "ability description (It Comes out of Where?!)"
+  },
+  "expansion/game/skillDB.xml::ability_name::20::The Mighty Auger": {
+    "en": "The Mighty Auger",
+    "ua": "Могутній бур",
+    "ctx": "ability name (skill=36 lvl=5)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::20::The Mighty Auger": {
+    "en": "In a hurry? Need to get out of a jam? Use your massive nose to smash through walls!",
+    "ua": "Поспішаєш? Треба вибратися з халепи? Проламай стіни власним здоровенним носом!",
+    "ctx": "ability description (The Mighty Auger)"
+  },
+  "expansion/game/skillDB.xml::ability_name::21::Arch-Diggle Smash": {
+    "en": "Arch-Diggle Smash",
+    "ua": "Троща архідіггла",
+    "ctx": "ability name (skill=36 lvl=6)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::21::Arch-Diggle Smash": {
+    "en": "The mightiest diggles know how to utilize their fearsome auger in devasting attack maneuvers.",
+    "ua": "Наймогутніші Діггли знають, як пустити свій грізний ніс-бур у хід у нищівних бойових маневрах.",
+    "ctx": "ability description (Arch-Diggle Smash)"
+  },
+  "expansion/game/skillDB.xml::ability_name::22::Dr. Diggle and Mr. Hyde": {
+    "en": "Dr. Diggle and Mr. Hyde",
+    "ua": "Доктор Діггл і містер Гайд",
+    "ctx": "ability name (skill=36 lvl=7)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::22::Dr. Diggle and Mr. Hyde": {
+    "en": "Your diggleness is taking over; When in human form, you keep thinking about nests and drilling. You don't know who to talk to about this. The power, though. THE POWER.",
+    "ua": "Твоя діггловість бере гору: навіть у людській подобі ти постійно думаєш про гнізда та буріння. Ти й гадки не маєш, із ким про це поговорити. Але ж ця сила... ЦЯ СИЛА.",
+    "ctx": "ability description (Dr. Diggle and Mr. Hyde)"
+  },
+  "expansion/game/skillDB.xml::ability_name::23::Killer Vegan": {
+    "en": "Killer Vegan",
+    "ua": "Бойове веганство",
+    "ctx": "ability name (skill=38 lvl=)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::23::Killer Vegan": {
+    "en": "The power of clean living, moral superiority, and gluten-magic.",
+    "ua": "Сила здорового способу життя, моральної переваги та глютенової магії.",
+    "ctx": "ability description (Killer Vegan)"
+  },
+  "expansion/game/skillDB.xml::ability_name::24::Green Harvest": {
+    "en": "Green Harvest",
+    "ua": "Зелені жнива",
+    "ctx": "ability name (skill=38 lvl=0)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::24::Green Harvest": {
+    "en": "The streets shall run green with the blood (sap?) of the vegetables -- and legumes, funguses, minerals, robots, homunculi, misc. demons and all other technically non-living beings) -- but particularly vegetables because you can harvest their flesh for Vegan-appropriate nutrition.",
+    "ua": "Вулиці позеленіють від крові (чи то пак соку?) овочів — а також бобових, грибів, мінералів, роботів, гомункулів, усіляких демонів та інших технічно неживих істот — та передусім овочів, адже їхню плоть можна зібрати для цілком веганського харчування.",
+    "ctx": "ability description (Green Harvest)"
+  },
+  "expansion/game/skillDB.xml::ability_name::25::Animal Friend": {
+    "en": "Animal Friend",
+    "ua": "Друг тварин",
+    "ctx": "ability name (skill=38 lvl=1)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::25::Animal Friend": {
+    "en": "Your animal friend will fight for you if you ask them because they love you sooo much. (Go animal friend, fight for me!) Be wary though, for your greater commitment to Veganism may cause greater penalties when you hurt the cute animals.",
+    "ua": "Твій пухнастий друг битиметься за тебе, якщо попросиш, бо любить тебе дуууже сильно. (Уперед, друже-звірятко, бийся за мене!) Та будь обережним: що глибша твоя відданість веганству, то суворіші штрафи за шкоду милим тваринкам.",
+    "ctx": "ability description (Animal Friend)"
+  },
+  "expansion/game/skillDB.xml::ability_name::26::Clean Living": {
+    "en": "Clean Living",
+    "ua": "Здоровий спосіб життя",
+    "ctx": "ability name (skill=38 lvl=2)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::26::Clean Living": {
+    "en": "Attention to correct nutrition enhances your health (and killing vegetables will give you experience rewards). Be wary though, for your greater commitment to Veganism may cause greater penalties when you hurt the cute animals.",
+    "ua": "Увага до правильного харчування зміцнює твоє здоров'я (а винищення овочів приносить додатковий досвід). Та будь обережним: що глибша твоя відданість веганству, то суворіші штрафи за шкоду милим тваринкам.",
+    "ctx": "ability description (Clean Living)"
+  },
+  "expansion/game/skillDB.xml::ability_name::27::Aura of Self-Righteousness": {
+    "en": "Aura of Self-Righteousness",
+    "ua": "Аура самовдоволеної праведності",
+    "ctx": "ability name (skill=38 lvl=3)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::27::Aura of Self-Righteousness": {
+    "en": "Your ethical standards imbue your attacks with burning righteousness! And, in turn, when you attack there is a chance for your righteousness to blind your enemies with its shining moral superiority.",
+    "ua": "Твої етичні стандарти насичують атаки палкою праведністю! А під час удару твоя праведність має шанс осліпити ворогів сяйвом твоєї моральної переваги.",
+    "ctx": "ability description (Aura of Self-Righteousness)"
+  },
+  "expansion/game/skillDB.xml::ability_name::28::Level 5 Vegan": {
+    "en": "Level 5 Vegan",
+    "ua": "Веган 5-го рівня",
+    "ctx": "ability name (skill=38 lvl=4)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::28::Level 5 Vegan": {
+    "en": "Having achieved the purity and perfection of the fifth level of Veganism, you are privy to the inner secrets and methods of The Vegans.",
+    "ua": "Досягнувши чистоти й досконалості п'ятого рівня веганства, ти стаєш втаємниченим у потаємні секрети й методи Веганів.",
+    "ctx": "ability description (Level 5 Vegan)"
+  },
+  "expansion/game/skillDB.xml::ability_name::29::Piracy": {
+    "en": "Piracy",
+    "ua": "Морський розбій",
+    "ctx": "ability name (skill=39 lvl=)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::29::Piracy": {
+    "en": "Yarr, ye knew it had to be.",
+    "ua": "Йарр, ти ж знав, що без цього не обійдеться.",
+    "ctx": "ability description (Piracy)"
+  },
+  "expansion/game/skillDB.xml::ability_name::30::Plundering": {
+    "en": "Plundering",
+    "ua": "Грабунок",
+    "ctx": "ability name (skill=39 lvl=0)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::30::Plundering": {
+    "en": "Yarr, ye plunder all the booty there be - and more that be not 'til ye plundered thereso reifying ye avarice as golden rewards to-hand, its being itself not being in question at this point. Yarr.",
+    "ua": "Йарр, ти грабуєш усю здобич, яка тільки є — і навіть ту, якої ще не було, доки ти її не пограбував, уречевлюючи тим самим власну пожадливість у дзвінке золото просто в руках, чиє буття як таке вже не підлягає сумніву. Йарр.",
+    "ctx": "ability description (Plundering)"
+  },
+  "expansion/game/skillDB.xml::ability_name::31::Swashbuckling": {
+    "en": "Swashbuckling",
+    "ua": "Корсарське фехтування",
+    "ctx": "ability name (skill=39 lvl=1)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::31::Swashbuckling": {
+    "en": "You've learned dirty swashbuckling tactics from your time on the seas. Allows you to counter ALL of the next few attacks against yourself.",
+    "ua": "За роки в морі ти навчився брудних корсарських прийомів. Дозволяє контратакувати ВСІ кілька наступних атак проти тебе.",
+    "ctx": "ability description (Swashbuckling)"
+  },
+  "expansion/game/skillDB.xml::ability_name::32::Mists of the Corsair": {
+    "en": "Mists of the Corsair",
+    "ua": "Тумани корсара",
+    "ctx": "ability name (skill=39 lvl=2)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::32::Mists of the Corsair": {
+    "en": "The Mists of the Corsair serve to hide all manner of piratical activity from the eyes of authorities - and can be very useful to escape a tight spot. Can only be called upon every so often.",
+    "ua": "Тумани корсара приховують усілякі піратські витівки від очей влади — і стають у пригоді, коли треба вислизнути зі скрути. Викликати їх можна лише час від часу.",
+    "ctx": "ability description (Mists of the Corsair)"
+  },
+  "expansion/game/skillDB.xml::ability_name::33::The Black Spot": {
+    "en": "The Black Spot",
+    "ua": "Чорна мітка",
+    "ctx": "ability name (skill=39 lvl=3)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::33::The Black Spot": {
+    "en": "Whoever is marked with the Black Spot can hope only for a quick death, or the next best thing: deep-fried cheesecake on a stick. The point is the marked target is utterly doomed so watch where you point this thing.",
+    "ua": "Той, на кому лежить Чорна мітка, може сподіватися лише на швидку смерть — або на наступне найкраще, що є у світі: чізкейк у фритюрі на паличці. Суть у тому, що помічена ціль цілковито приречена, тож пильнуй, куди ти нею тицяєш.",
+    "ctx": "ability description (The Black Spot)"
+  },
+  "expansion/game/skillDB.xml::ability_name::34::Broadside": {
+    "en": "Broadside",
+    "ua": "Бортовий залп",
+    "ctx": "ability name (skill=39 lvl=4)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::34::Broadside": {
+    "en": "Give 'em the broadside, me hearties! (Don't ask where the cannon is hidden.)",
+    "ua": "Вліпіть їм бортовим залпом, шибайголови! (Тільки не питай, де схована гармата.)",
+    "ctx": "ability description (Broadside)"
+  },
+  "expansion/game/skillDB.xml::ability_name::35::Demonologist": {
+    "en": "Demonologist",
+    "ua": "Демонологія",
+    "ctx": "ability name (skill=40 lvl=)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::35::Demonologist": {
+    "en": "The Church of Demonology is an anvil that has worn out many hammers.",
+    "ua": "Церква Демонології — це ковадло, об яке стерся не один молот.",
+    "ctx": "ability description (Demonologist)"
+  },
+  "expansion/game/skillDB.xml::ability_name::36::Turn Demon": {
+    "en": "Turn Demon",
+    "ua": "Вигнання демона",
+    "ctx": "ability name (skill=40 lvl=0)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::36::Turn Demon": {
+    "en": "The power of Krong compels you - Get OUT! Demons, I saayyyy... Get OUT!",
+    "ua": "Сила Кронга велить тобі — ГЕТЬ! Демони, я кааажу... ГЕТЬ!",
+    "ctx": "ability description (Turn Demon)"
+  },
+  "expansion/game/skillDB.xml::ability_name::37::Fervor of the Flagellant": {
+    "en": "Fervor of the Flagellant",
+    "ua": "Запал флагеланта",
+    "ctx": "ability name (skill=40 lvl=1)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::37::Fervor of the Flagellant": {
+    "en": "As the beatings continue, your morale improves. Fighting demons has a chance to send you into righteous focus, enhancing your ability to defeat evil. On the downside this also really hurts.",
+    "ua": "Побої тривають — бойовий дух зростає. Бій із демонами має шанс ввести тебе в стан праведної зосередженості, посилюючи здатність долати зло. Зворотний бік: це ще й страшенно боляче.",
+    "ctx": "ability description (Fervor of the Flagellant)"
+  },
+  "expansion/game/skillDB.xml::ability_name::38::Celestial Circle": {
+    "en": "Celestial Circle",
+    "ua": "Небесне коло",
+    "ctx": "ability name (skill=40 lvl=2)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::38::Celestial Circle": {
+    "en": "You put your demonologist hand in, you put your demonologist hand out and shake it all about. As long as you stay IN the circle, they shouldn't be able to hurt you.",
+    "ua": "Ти простягаєш руку демонолога всередину, ти витягаєш руку демонолога назовні й добряче нею трусиш. Доки ти лишаєшся УСЕРЕДИНІ кола, вони начебто не зможуть тобі зашкодити.",
+    "ctx": "ability description (Celestial Circle)"
+  },
+  "expansion/game/skillDB.xml::ability_name::39::Abyssal Fire": {
+    "en": "Abyssal Fire",
+    "ua": "Вогонь Безодні",
+    "ctx": "ability name (skill=40 lvl=3)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::39::Abyssal Fire": {
+    "en": "Suffer your enemies with the barbecue of The Pit as you wreath yourself in the fire of demons.",
+    "ua": "Влаштуй ворогам барбекю з Прірви, огорнувши себе полум'ям демонів.",
+    "ctx": "ability description (Abyssal Fire)"
+  },
+  "expansion/game/skillDB.xml::ability_name::40::Infernal Contract": {
+    "en": "Infernal Contract",
+    "ua": "Пекельний контракт",
+    "ctx": "ability name (skill=40 lvl=4)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::40::Infernal Contract": {
+    "en": "Oh, the power that can be yours! Summons a pack of demonic denizens to do your bidding. (And watch out 'cause this deal is getting worse all the time.)",
+    "ua": "Ох, яка могутність може стати твоєю! Прикликає зграю мешканців пекла виконувати твої накази. (І пильнуй, бо умови цієї угоди дедалі гіршають.)",
+    "ctx": "ability description (Infernal Contract)"
+  },
+  "expansion/game/skillDB.xml::ability_name::41::Flames of The Heckforge": {
+    "en": "Flames of The Heckforge",
+    "ua": "Полум'я Кузні Пеклечка",
+    "ctx": "ability name (skill=40 lvl=5)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::41::Flames of The Heckforge": {
+    "en": "Unleash abyssal fire on your equipment to cleanse it of its corruption. (Fortunately, the fires of Heck are not hot enough to damage your items.)",
+    "ua": "Вивільни вогонь безодні на своє спорядження, щоб очистити його від скверни. (На щастя, вогні Пеклечка недостатньо гарячі, щоб пошкодити твої речі.)",
+    "ctx": "ability description (Flames of The Heckforge)"
+  },
+  "expansion/game/skillDB.xml::ability_name::42::No, You Are The Demons": {
+    "en": "No, You Are The Demons",
+    "ua": "Ні, демони — це ти",
+    "ctx": "ability name (skill=40 lvl=6)"
+  },
+  "expansion/game/skillDB.xml::ability_desc::42::No, You Are The Demons": {
+    "en": "The abyss has looked back into you and taken up residence on your couch. It doesn't even take out the trash. Sometimes ... it takes over.",
+    "ua": "Безодня зазирнула в тебе у відповідь і оселилася в тебе на дивані. Вона навіть сміття не виносить. А іноді... перебирає контроль.",
+    "ctx": "ability description (No, You Are The Demons)"
+  },
+  "expansion3/game/skillDB.xml::skill_name::47::Bankster": {
+    "en": "Bankster",
+    "ua": "Банкстер",
+    "ctx": "skill tree name (type=rogue)"
+  },
+  "expansion3/game/skillDB.xml::skill_desc::47::Bankster": {
+    "en": "There's nothing an adventurer can't face with a bunch of derivatives, a diversified stock portfolio, and absolutely no morals whatsoever.",
+    "ua": "Немає такої напасті, перед якою спасував би шукач пригод із купою деривативів, диверсифікованим портфелем акцій і цілковитою відсутністю будь-якої моралі.",
+    "ctx": "skill tree description (Bankster)"
+  },
+  "expansion3/game/skillDB.xml::skill_name::48::Communist": {
+    "en": "Communist",
+    "ua": "Комуніст",
+    "ctx": "skill tree name (type=warrior)"
+  },
+  "expansion3/game/skillDB.xml::skill_desc::48::Communist": {
+    "en": "Workers Unite!",
+    "ua": "Пролетарі всіх країн, єднайтеся!",
+    "ctx": "skill tree description (Communist)"
+  },
+  "expansion3/game/skillDB.xml::skill_name::49::Egyptian Magic": {
+    "en": "Egyptian Magic",
+    "ua": "Єгипетська магія",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "expansion3/game/skillDB.xml::skill_desc::49::Egyptian Magic": {
+    "en": "Ignore what the guy in the Astrology skill tree says - it's up to YOU to harness pyramid power!",
+    "ua": "Не слухай, що там верзе той тип із гілки Астрології — саме ТОБІ судилося приборкати силу пірамід!",
+    "ctx": "skill tree description (Egyptian Magic)"
+  },
+  "expansion3/game/skillDB.xml::skill_name::50::Magical Law": {
+    "en": "Magical Law",
+    "ua": "Магічне право",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "expansion3/game/skillDB.xml::skill_desc::50::Magical Law": {
+    "en": "When crimes are committed by Wizards, only Wizards can bring them to Magical Justice.",
+    "ua": "Коли злочини скоюють Чарівники, лише Чарівники здатні притягнути їх до Магічного Правосуддя.",
+    "ctx": "skill tree description (Magical Law)"
+  },
+  "expansion3/game/skillDB.xml::skill_name::51::Paranormal Investigator": {
+    "en": "Paranormal Investigator",
+    "ua": "Дослідник паранормального",
+    "ctx": "skill tree name (type=rogue)"
+  },
+  "expansion3/game/skillDB.xml::skill_desc::51::Paranormal Investigator": {
+    "en": "The truth is in here, somewhere.",
+    "ua": "Істина десь тут, неподалік.",
+    "ctx": "skill tree description (Paranormal Investigator)"
+  },
+  "expansion3/game/skillDB.xml::skill_name::52::Tourist": {
+    "en": "Tourist",
+    "ua": "Турист",
+    "ctx": "skill tree name (type=wizard)"
+  },
+  "expansion3/game/skillDB.xml::skill_desc::52::Tourist": {
+    "en": "Look, Martha! It's a dungeon full of quaint folksy crafting items and charming native monster populations! Let me get the camera...",
+    "ua": "Глянь, Марто! Це підземелля, повне колоритних народних ремісничих виробів і чарівної місцевої популяції чудовиськ! Де мій фотоапарат...",
+    "ctx": "skill tree description (Tourist)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::0::Bankster": {
+    "en": "Bankster",
+    "ua": "Банкстерство",
+    "ctx": "ability name (skill=47 lvl=)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::0::Bankster": {
+    "en": "There's nothing an adventurer can't face with a bunch of derivatives, a diversified stock portfolio, and absolutely no morals whatsoever.",
+    "ua": "Немає такої напасті, перед якою спасував би шукач пригод із купою деривативів, диверсифікованим портфелем акцій і цілковитою відсутністю будь-якої моралі.",
+    "ctx": "ability description (Bankster)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::1::High Interest Loan": {
+    "en": "High Interest Loan",
+    "ua": "Позика під шалені відсотки",
+    "ctx": "ability name (skill=47 lvl=0)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::1::High Interest Loan": {
+    "en": "Take out a new line of credit from the First International Bank of Diggle today!",
+    "ua": "Оформи нову кредитну лінію в Першому Міжнародному Банку Дігглів уже сьогодні!",
+    "ctx": "ability description (High Interest Loan)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::2::Dump Toxic Assets": {
+    "en": "Dump Toxic Assets",
+    "ua": "Скидання токсичних активів",
+    "ctx": "ability name (skill=47 lvl=1)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::2::Dump Toxic Assets": {
+    "en": "Some investments are simply no good - make them someone else's responsibility! This dumps any Bankster-related penalties onto your target and deals toxic damage based on your Caddishness.",
+    "ua": "Деякі інвестиції просто нікуди не годяться — переклади відповідальність за них на когось іншого! Скидає всі банкстерські штрафи на твою ціль і завдає токсичної шкоди залежно від твоєї Зухвалості.",
+    "ctx": "ability description (Dump Toxic Assets)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::3::Insurance Fraud": {
+    "en": "Insurance Fraud",
+    "ua": "Страхове шахрайство",
+    "ctx": "ability name (skill=47 lvl=2)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::3::Insurance Fraud": {
+    "en": "Insurance, gambling... what's the difference? Take out a policy on yourself, or an enemy, and profit! The payout scales to your Savvy.",
+    "ua": "Страхування, азартні ігри... яка різниця? Оформи поліс на себе або на ворога — і рахуй бариші! Виплата зростає від твоєї Кмітливості.",
+    "ctx": "ability description (Insurance Fraud)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::4::Hire Contractor": {
+    "en": "Hire Contractor",
+    "ua": "Найняти підрядника",
+    "ctx": "ability name (skill=47 lvl=3)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::4::Hire Contractor": {
+    "en": "Hire one of Dredmor's minions as a 'contractor' for 50 turns. ('Bribery' is such an ugly word.)",
+    "ua": "Найми одного з посіпак Дредмора як «підрядника» на 50 ходів. («Хабарництво» — таке негарне слово.)",
+    "ctx": "ability description (Hire Contractor)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::5::Fiscal Hedge": {
+    "en": "Fiscal Hedge",
+    "ua": "Фінансове хеджування",
+    "ctx": "ability name (skill=47 lvl=4)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::5::Fiscal Hedge": {
+    "en": "Make an investment in your own safety; trade your hard 'earned' zorkmids for damage mitigation of up to half of all damage done to you.",
+    "ua": "Інвестуй у власну безпеку: обмінюй чесно «зароблені» зоркміди на зменшення аж до половини всієї шкоди, якої тобі завдають.",
+    "ctx": "ability description (Fiscal Hedge)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::6::Bailout": {
+    "en": "Bailout",
+    "ua": "Фінансовий порятунок",
+    "ctx": "ability name (skill=47 lvl=5)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::6::Bailout": {
+    "en": "You're too big to fail now! Get a bailout to remove all the consequences of your fiscal irresponsibility.",
+    "ua": "Тепер ти надто великий, щоб збанкрутувати! Отримай державний порятунок і зніми з себе всі наслідки своєї фінансової безвідповідальності.",
+    "ctx": "ability description (Bailout)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::7::Communist": {
+    "en": "Communist",
+    "ua": "Комунізм",
+    "ctx": "ability name (skill=48 lvl=)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::7::Communist": {
+    "en": "Workers Unite!",
+    "ua": "Пролетарі всіх країн, єднайтеся!",
+    "ctx": "ability description (Communist)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::8::Guerrilla Attack": {
+    "en": "Guerrilla Attack",
+    "ua": "Партизанський наліт",
+    "ctx": "ability name (skill=48 lvl=0)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::8::Guerrilla Attack": {
+    "en": "Popular front to be sneak attackink imperialists, then is disappearing before caught!",
+    "ua": "Народний фронт нишком завдає удару по імперіалістах і зникає швидше, ніж вони встигають оговтатися!",
+    "ctx": "ability description (Guerrilla Attack)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::9::Socialized Healthcare": {
+    "en": "Socialized Healthcare",
+    "ua": "Соціалістична медицина",
+    "ctx": "ability name (skill=48 lvl=1)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::9::Socialized Healthcare": {
+    "en": "Glorious Socialist Health Care of Kanadian comrades closes wounds at the steady bureaucratic pace.",
+    "ua": "Славна соціалістична охорона здоров'я канадійських товаришів загоює рани у розміреному бюрократичному темпі.",
+    "ctx": "ability description (Socialized Healthcare)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::10::General Winter": {
+    "en": "General Winter",
+    "ua": "Генерал Мороз",
+    "ctx": "ability name (skill=48 lvl=2)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::10::General Winter": {
+    "en": "General Winter will defendink revolution! When you are attack, winter strike down enemies for you.",
+    "ua": "Генерал Мороз стоїть на варті Революції! Коли тебе атакують, зима сама карає ворогів замість тебе.",
+    "ctx": "ability description (General Winter)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::11::Dialectical Materialism": {
+    "en": "Dialectical Materialism",
+    "ua": "Діалектичний матеріалізм",
+    "ctx": "ability name (skill=48 lvl=3)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::11::Dialectical Materialism": {
+    "en": "Revolutionary Science will sweep away the irrationality and superstitions of old! (Removes one random curse and replaces it with a random Communism effect.)",
+    "ua": "Революційна наука змете ірраціональність і забобони старого світу! (Знімає одне випадкове прокляття й замінює його випадковим ефектом комунізму.)",
+    "ctx": "ability description (Dialectical Materialism)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::12::Vanguard Party": {
+    "en": "Vanguard Party",
+    "ua": "Авангард партії",
+    "ctx": "ability name (skill=48 lvl=4)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::12::Vanguard Party": {
+    "en": "Join Vanguard Party and lead Workink Class to Glorious Victory! (Certain foul Revisionist Anarchists suggest that there is a possibility of negative effects resulting from joinink the Vanguard Party. Ignore enemies of Party, forward revolution at any cost!)",
+    "ua": "Вступай до Авангарду партії та веди робітничий клас до славної перемоги! (Певні мерзенні анархісти-ревізіоністи натякають, що вступ до Авангарду партії нібито може мати негативні наслідки. Ігноруй ворогів партії — уперед до революції за будь-яку ціну!)",
+    "ctx": "ability description (Vanguard Party)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::13::Iron Curtain": {
+    "en": "Iron Curtain",
+    "ua": "Залізна завіса",
+    "ctx": "ability name (skill=48 lvl=5)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::13::Iron Curtain": {
+    "en": "Superior power of Iron Curtain to be protektink the Revolution! (Not by keeping danger OUT, but by keeping Communism IN.)",
+    "ua": "Неперевершена міць Залізної завіси боронить Революцію! (Не тим, що не пускає небезпеку ВСЕРЕДИНУ, а тим, що не випускає Комунізм НАЗОВНІ.)",
+    "ctx": "ability description (Iron Curtain)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::14::They've got The Bomb!": {
+    "en": "They've got The Bomb!",
+    "ua": "У них є Бомба!",
+    "ctx": "ability name (skill=48 lvl=6)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::14::They've got The Bomb!": {
+    "en": "Only by splitting the thaumaturgon and harnessing its power can you keep the Revolution safe.",
+    "ua": "Лише розщепивши тавматургон і приборкавши його силу, ти зможеш убезпечити Революцію.",
+    "ctx": "ability description (They've got The Bomb!)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::15::Egyptian Magic": {
+    "en": "Egyptian Magic",
+    "ua": "Сила пірамід",
+    "ctx": "ability name (skill=49 lvl=)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::15::Egyptian Magic": {
+    "en": "Ignore what the guy in the Astrology skill tree says - it's up to YOU to harness pyramid power!",
+    "ua": "Не слухай, що там верзе той тип із гілки Астрології — саме ТОБІ судилося приборкати силу пірамід!",
+    "ctx": "ability description (Egyptian Magic)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::16::Glyph of the Asp": {
+    "en": "Glyph of the Asp",
+    "ua": "Гліф Аспіда",
+    "ctx": "ability name (skill=49 lvl=0)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::16::Glyph of the Asp": {
+    "en": "Call upon the poisonous power of poisonous snakes. (Why did it have to be snakes!?)",
+    "ua": "Приклич отруйну силу отруйних змій. (Чому саме змії?!)",
+    "ctx": "ability description (Glyph of the Asp)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::17::Glyph of Imhotep": {
+    "en": "Glyph of Imhotep",
+    "ua": "Гліф Імхотепа",
+    "ctx": "ability name (skill=49 lvl=1)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::17::Glyph of Imhotep": {
+    "en": "Call upon the powers of Imhotep, the great physician / architect / chancellor / priest / engineer / etc. ...just think of him as the Egyptian Fonz.",
+    "ua": "Приклич сили Імхотепа — великого лікаря / архітектора / канцлера / жерця / інженера тощо... просто вважай його єгипетським Фонзі.",
+    "ctx": "ability description (Glyph of Imhotep)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::18::Call the Sandstorm": {
+    "en": "Call the Sandstorm",
+    "ua": "Поклик піщаної бурі",
+    "ctx": "ability name (skill=49 lvl=2)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::18::Call the Sandstorm": {
+    "en": "Channel the fury of nature and the Ruin of Time to blast away your enemies. The Sandstorm becomes more powerful with each Egyptian Glyph you have active.",
+    "ua": "Спрямуй лють природи й Руїну Часу, щоб змести ворогів. Піщана буря стає тим могутнішою, чим більше єгипетських гліфів у тебе активно.",
+    "ctx": "ability description (Call the Sandstorm)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::19::Glyph of Anubis": {
+    "en": "Glyph of Anubis",
+    "ua": "Гліф Анубіса",
+    "ctx": "ability name (skill=49 lvl=3)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::19::Glyph of Anubis": {
+    "en": "The god Anubis is responsible for death, mummies, and the care and feeding of Ammit, the Eater of Hearts. It's best to stay on his good side.",
+    "ua": "Бог Анубіс відповідає за смерть, мумій, а також догляд і годування Аміт, Пожирачки Сердець. Із ним краще не сваритися.",
+    "ctx": "ability description (Glyph of Anubis)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::20::Call the Nile": {
+    "en": "Call the Nile",
+    "ua": "Поклик Нілу",
+    "ctx": "ability name (skill=49 lvl=4)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::20::Call the Nile": {
+    "en": "Call upon the fertile waters of the great Nile!",
+    "ua": "Приклич родючі води великого Нілу!",
+    "ctx": "ability description (Call the Nile)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::21::Glyph of the Eye of Ra": {
+    "en": "Glyph of the Eye of Ra",
+    "ua": "Гліф Ока Ра",
+    "ctx": "ability name (skill=49 lvl=5)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::21::Glyph of the Eye of Ra": {
+    "en": "Call upon the terrifying burning Eye of Ra!",
+    "ua": "Приклич моторошне палюче Око Ра!",
+    "ctx": "ability description (Glyph of the Eye of Ra)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::22::Magical Law": {
+    "en": "Magical Law",
+    "ua": "Магічне правосуддя",
+    "ctx": "ability name (skill=50 lvl=)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::22::Magical Law": {
+    "en": "When crimes are committed by Wizards, only Wizards can bring them to Magical Justice.",
+    "ua": "Коли злочини скоюють Чарівники, лише Чарівники здатні притягнути їх до Магічного Правосуддя.",
+    "ctx": "ability description (Magical Law)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::23::Confiscate Evidence": {
+    "en": "Confiscate Evidence",
+    "ua": "Конфіскація доказів",
+    "ctx": "ability name (skill=50 lvl=0)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::23::Confiscate Evidence": {
+    "en": "Cast on items far away to shove them in your inventory. Nothing exceeds the reach of the law!",
+    "ua": "Застосуй на далекі предмети, щоб затягти їх собі в інвентар. Від довгих рук закону не втече ніщо!",
+    "ctx": "ability description (Confiscate Evidence)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::24::Polymorphic Injunction": {
+    "en": "Polymorphic Injunction",
+    "ua": "Поліморфна ухвала",
+    "ctx": "ability name (skill=50 lvl=1)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::24::Polymorphic Injunction": {
+    "en": "Using powerful legalese, obtain an injunction against a monster for transformation plus damages.",
+    "ua": "Оперуючи могутнім канцеляритом, добудь судову ухвалу проти чудовиська про примусове перетворення плюс відшкодування збитків.",
+    "ctx": "ability description (Polymorphic Injunction)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::25::Gag Order": {
+    "en": "Gag Order",
+    "ua": "Припис про мовчання",
+    "ctx": "ability name (skill=50 lvl=2)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::25::Gag Order": {
+    "en": "Mutes spellcasting and causes asphyxiative damage, scaling slightly to your lawyerly Savvy.",
+    "ua": "Забороняє чаклувати й завдає задушливої шкоди, що трохи зростає від твоєї адвокатської Кмітливості.",
+    "ctx": "ability description (Gag Order)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::26::Rune of Objection": {
+    "en": "Rune of Objection",
+    "ua": "Руна «Протестую!»",
+    "ctx": "ability name (skill=50 lvl=3)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::26::Rune of Objection": {
+    "en": "Overturn a random debuff, forcing it onto your target instead.",
+    "ua": "Оскаржує випадковий негативний ефект і перекладає його натомість на твою ціль.",
+    "ctx": "ability description (Rune of Objection)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::27::Writ of Counterspelling": {
+    "en": "Writ of Counterspelling",
+    "ua": "Ордер на контрзакляття",
+    "ctx": "ability name (skill=50 lvl=4)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::27::Writ of Counterspelling": {
+    "en": "As advertised on late-night TV, obtain a Writ of Counterspelling to reflect dangerous spells back at your foes.",
+    "ua": "Точнісінько як у нічній телерекламі: отримай Ордер на контрзакляття, щоб відбивати небезпечні чари назад у ворогів.",
+    "ctx": "ability description (Writ of Counterspelling)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::28::Wright's Irrefutable Argument": {
+    "en": "Wright's Irrefutable Argument",
+    "ua": "Неспростовний аргумент Райта",
+    "ctx": "ability name (skill=50 lvl=5)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::28::Wright's Irrefutable Argument": {
+    "en": "Your honour, by lack of ex post facto mens rea in extremis, sine qua non the gravamen of the plaintiff's case plumbeus est and the plaintiff non compos mentis, I motion that one of my client's cooldowns be reset, at random.",
+    "ua": "Ваша честь, з огляду на відсутність зворотної сили злочинного умислу в крайній необхідності, без чого суть позову позивача є цілковито свинцевою, а сам позивач — не при своєму розумі, заявляю клопотання про випадкове скидання перезарядки однієї зі здібностей мого підзахисного.",
+    "ctx": "ability description (Wright's Irrefutable Argument)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::29::Paranormal Investigator": {
+    "en": "Paranormal Investigator",
+    "ua": "Паранормальне розслідування",
+    "ctx": "ability name (skill=51 lvl=)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::29::Paranormal Investigator": {
+    "en": "The truth is in here, somewhere.",
+    "ua": "Істина десь тут, неподалік.",
+    "ctx": "ability description (Paranormal Investigator)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::30::There Must Be A Rational Explanation": {
+    "en": "There Must Be A Rational Explanation",
+    "ua": "Цьому має бути раціональне пояснення",
+    "ctx": "ability name (skill=51 lvl=0)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::30::There Must Be A Rational Explanation": {
+    "en": "Raise your resistance to magic. The downside? You will also be unable to cast spells. But why should it matter? Magic is a hoax!",
+    "ua": "Підвищує твій Опір магії. Недолік? Ти також не зможеш накладати закляття. Та яка різниця? Магія — це містифікація!",
+    "ctx": "ability description (There Must Be A Rational Explanation)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::31::Close Encounter": {
+    "en": "Close Encounter",
+    "ua": "Близький контакт",
+    "ctx": "ability name (skill=51 lvl=1)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::31::Close Encounter": {
+    "en": "Flip switches, operate doors, open chests all at a distance with your strange, new powers. They did this to you for a reason. This means something.",
+    "ua": "Перемикай важелі, відчиняй двері й скрині на відстані за допомогою своїх дивних нових сил. Вони зробили це з тобою недарма. Це щось означає.",
+    "ctx": "ability description (Close Encounter)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::32::Skepticism": {
+    "en": "Skepticism",
+    "ua": "Скептицизм",
+    "ctx": "ability name (skill=51 lvl=2)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::32::Skepticism": {
+    "en": "You're going to bust this conspiracy wide open, and expose this monster for what it really is!",
+    "ua": "Ти викриєш цю змову дощенту й покажеш, ким насправді є це чудовисько!",
+    "ctx": "ability description (Skepticism)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::33::Xenochemistry": {
+    "en": "Xenochemistry",
+    "ua": "Ксенохімія",
+    "ctx": "ability name (skill=51 lvl=3)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::33::Xenochemistry": {
+    "en": "Transmute one potion into another using experimental alien compounds. WARNING: exposure to experimental substances may result in super powers and/or death.",
+    "ua": "Трансмутуй одне зілля в інше за допомогою експериментальних іншопланетних сполук. УВАГА: контакт з експериментальними речовинами може призвести до суперздібностей та/або смерті.",
+    "ctx": "ability description (Xenochemistry)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::34::Alien Autopsy": {
+    "en": "Alien Autopsy",
+    "ua": "Розтин прибульця",
+    "ctx": "ability name (skill=51 lvl=4)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::34::Alien Autopsy": {
+    "en": "Occasionally discover crafting recipes from the bodies of fallen monsters. The secrets of alien technology can be yours!",
+    "ua": "Час від часу знаходь рецепти ремесла у тілах полеглих чудовиськ. Таємниці іншопланетних технологій можуть стати твоїми!",
+    "ctx": "ability description (Alien Autopsy)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::35::Alien Weapon": {
+    "en": "Alien Weapon",
+    "ua": "Зброя прибульців",
+    "ctx": "ability name (skill=51 lvl=5)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::35::Alien Weapon": {
+    "en": "Employ alien biomagnetic technology to pull meteors from the heavens and onto a monster. (It is strongly recommended you do not stand next to them while doing this.)",
+    "ua": "Застосуй іншопланетну біомагнітну технологію, щоб притягнути метеорити з небес просто на голову чудовиську. (Наполегливо рекомендується не стояти поруч із ним у цей момент.)",
+    "ctx": "ability description (Alien Weapon)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::36::Tourist": {
+    "en": "Tourist",
+    "ua": "Туризм",
+    "ctx": "ability name (skill=52 lvl=)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::36::Tourist": {
+    "en": "You had such a lovely time last year vacationing in another dungeon, you thought you'd try the Dungeons of Dredmor this year. Such a lovely place and what beautiful scenery!",
+    "ua": "Минулого року ти так чудово відпочив у відпустці в іншому підземеллі, що цьогоріч вирішив завітати до Підземелля Дредмора. Яка чудова місцина і які мальовничі краєвиди!",
+    "ctx": "ability description (Tourist)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::37::Relax and Unwind": {
+    "en": "Relax and Unwind",
+    "ua": "Розслабся й відпочинь",
+    "ctx": "ability name (skill=52 lvl=0)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::37::Relax and Unwind": {
+    "en": "Escape the rat-race, and let the relaxing atmosphere of your vacation refresh your body and mind, boosting your natural health and mana regeneration.",
+    "ua": "Утечи від щоденної метушні й дозволь розслаблювальній атмосфері відпустки освіжити твоє тіло та розум, прискорюючи природне відновлення здоров'я й мани.",
+    "ctx": "ability description (Relax and Unwind)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::38::See the Sights": {
+    "en": "See the Sights",
+    "ua": "Огляд визначних місць",
+    "ctx": "ability name (skill=52 lvl=1)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::38::See the Sights": {
+    "en": "Increase your range of vision. Seeing further will help you pick out those interesting bits of local culture. The downside? You stick out like a sore thumb, gawking like that.",
+    "ua": "Збільшує твій Радіус огляду. Бачачи далі, легше розгледіти цікаві зразки місцевої культури. Недолік? Отак витріщаючись, ти впадаєш у вічі за версту.",
+    "ctx": "ability description (See the Sights)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::39::Handle Strange Foreign Currencies": {
+    "en": "Handle Strange Foreign Currencies",
+    "ua": "Обіг дивних іноземних валют",
+    "ctx": "ability name (skill=52 lvl=2)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::39::Handle Strange Foreign Currencies": {
+    "en": "Receive more Zorkmids from pickups due to the exchange rate. Why is the money so weird in foreign parts?",
+    "ua": "Отримуй більше Зоркмідів зі знахідок завдяки вигідному обмінному курсу. І чому в закордонних краях такі дивні гроші?",
+    "ctx": "ability description (Handle Strange Foreign Currencies)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::40::Meet Interesting People": {
+    "en": "Meet Interesting People",
+    "ua": "Знайомство з цікавими людьми",
+    "ctx": "ability name (skill=52 lvl=3)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::40::Meet Interesting People": {
+    "en": "Say hello to the locals by welcoming a random dungeon denizen into your midst. I hope they're friendly!",
+    "ua": "Привітайся з місцевими, запросивши до свого товариства випадкового мешканця підземелля. Сподіваймося, він виявиться привітним!",
+    "ctx": "ability description (Meet Interesting People)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::41::Sample the Local Cuisine": {
+    "en": "Sample the Local Cuisine",
+    "ua": "Дегустація місцевої кухні",
+    "ctx": "ability name (skill=52 lvl=4)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::41::Sample the Local Cuisine": {
+    "en": "In foreign parts, people eat all kinds of things! Use this on any item to consume it.",
+    "ua": "У далеких краях люди їдять усіляку всячину! Застосуй на будь-який предмет, щоб його з'їсти.",
+    "ctx": "ability description (Sample the Local Cuisine)"
+  },
+  "expansion3/game/skillDB.xml::ability_name::42::Get Away from It All": {
+    "en": "Get Away from It All",
+    "ua": "Утекти від усього",
+    "ctx": "ability name (skill=52 lvl=5)"
+  },
+  "expansion3/game/skillDB.xml::ability_desc::42::Get Away from It All": {
+    "en": "Tired of grinding for experience amidst mortal danger? Whisk yourself up a dungeon level to safety. (The management is not responsible for any lost luggage.)",
+    "ua": "Стомився набивати досвід посеред смертельної небезпеки? Перенесися на один рівень підземелля вгору, у безпеку. (Адміністрація не несе відповідальності за втрачений багаж.)",
+    "ctx": "ability description (Get Away from It All)"
+  }
+}
