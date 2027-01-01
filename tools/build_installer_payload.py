@@ -12,7 +12,7 @@ UI_UA = 'localization_ua/ui_ua'
 FONT_UA = 'localization_ua/fonts/Austin_ua.ttf'
 STRINGS_DIR = 'localization_ua/strings'
 INST_DIR = 'localization_ua/installer'
-VERSION = '1.0.0'
+VERSION = '1.1.0'
 
 
 def compute_exe_hunks(orig: bytes, patched: bytes):

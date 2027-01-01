@@ -17,8 +17,8 @@ using Microsoft.Win32;
 [assembly: AssemblyTitle("Dungeons of Dredmor — Українізатор")]
 [assembly: AssemblyDescription("Повна українська локалізація Dungeons of Dredmor (базова гра + 2 DLC + шрифт + 378 UI-графік + бінарний патч)")]
 [assembly: AssemblyProduct("Dungeons of Dredmor — Українізатор")]
-[assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.1.0.0")]
+[assembly: AssemblyFileVersion("1.1.0.0")]
 
 namespace DredmorUkInstaller
 {
@@ -560,7 +560,7 @@ namespace DredmorUkInstaller
                 string tmpExe = exeDstPath + ".uktmp";
                 File.WriteAllBytes(tmpExe, patchedBuf);
                 ReplaceFileAtomic(tmpExe, exeDstPath);
-                report(96, "   [OK] Бінарний патч застосовано (781 рядок логу/UI/досягнень + фікс спавну монстрів, SHA-256 OK).");
+                report(96, "   [OK] Бінарний патч застосовано (884 рядки логу/UI/досягнень + виправлення вікон, введення й збережень, SHA-256 OK).");
             }
             else if (BytesEqual(origSha, payload.PatchedExeSha256))
             {
@@ -675,7 +675,7 @@ namespace DredmorUkInstaller
 
         public MainForm()
         {
-            Text = "Dungeons of Dredmor — Українізатор v1.0";
+            Text = "Dungeons of Dredmor — Українізатор v1.1";
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
             ClientSize = new Size(640, 524);
@@ -735,7 +735,7 @@ namespace DredmorUkInstaller
             header.Controls.Add(lblTitle);
 
             Label lblSub = new Label();
-            lblSub.Text = "v1.0 • 100% переклад (6 454 рядки + 2 DLC) • Шрифт • 378 UI-текстур • Лог та досягнення";
+            lblSub.Text = "v1.1 • 100% переклад (6 560 рядків + 2 DLC) • Шрифт • 378 UI-текстур • Лог та досягнення";
             lblSub.Font = new Font("Segoe UI", 8.8f, FontStyle.Regular);
             lblSub.ForeColor = TextMuted;
             lblSub.BackColor = Color.Transparent;
@@ -1139,13 +1139,13 @@ namespace DredmorUkInstaller
 
         private static void PrintUsage()
         {
-            Console.WriteLine("Dungeons of Dredmor — Українізатор v1.0");
+            Console.WriteLine("Dungeons of Dredmor — Українізатор v1.1");
             Console.WriteLine("Використання:");
-            Console.WriteLine("  Dredmor_UK_Installer_v1.0.exe                                         — графічний режим (GUI)");
-            Console.WriteLine("  Dredmor_UK_Installer_v1.0.exe --install \"<шлях_до_гри>\"               — встановити з CLI");
-            Console.WriteLine("  Dredmor_UK_Installer_v1.0.exe --restore \"<шлях_до_гри>\"               — відновити оригінал");
-            Console.WriteLine("  Dredmor_UK_Installer_v1.0.exe --status  \"<шлях_до_гри>\"               — перевірити стан");
-            Console.WriteLine("  Dredmor_UK_Installer_v1.0.exe /S /D=\"<шлях_до_гри>\"                   — тихе встановлення (лаунчери)");
+            Console.WriteLine("  Dredmor_UK_Installer_v1.1.exe                                         — графічний режим (GUI)");
+            Console.WriteLine("  Dredmor_UK_Installer_v1.1.exe --install \"<шлях_до_гри>\"               — встановити з CLI");
+            Console.WriteLine("  Dredmor_UK_Installer_v1.1.exe --restore \"<шлях_до_гри>\"               — відновити оригінал");
+            Console.WriteLine("  Dredmor_UK_Installer_v1.1.exe --status  \"<шлях_до_гри>\"               — перевірити стан");
+            Console.WriteLine("  Dredmor_UK_Installer_v1.1.exe /S /D=\"<шлях_до_гри>\"                   — тихе встановлення (лаунчери)");
         }
     }
 }

@@ -69,7 +69,7 @@ PATCH_STRINGS.update({
     "Pick Up": "Підібрати",
     "Pick Up Trap": "Підібрати пастку",
     "Disarm Trap": "Знешкодити пастку",
-    "Try to disarm the trap? You have a %i percent chance of success.": "Спробувати знешкодити пастку? Шанс успіху: %i%.",
+    "Try to disarm the trap? You have a %i percent chance of success.": "Спробувати знешкодити пастку? Шанс успіху: %i%%.",
     "The trap is destroyed when you disarm it.": "Пастка знищується при знешкодженні.",
     "You crave the blood of innocents, not this food of mortals!": "Ви прагнете крові невинних, а не цієї їжі смертних!",
     # Armor & Weapon class labels
@@ -99,7 +99,6 @@ PATCH_STRINGS.update({
     "Crafts Dispenser": "Автомат для крафту",
     "Handheld Weaponry Dispenser": "Автомат метальної зброї",
     "Purchase Goods": "Придбати товари",
-    "Bookshelf": "Книжкова шафа",
     # Quest Log
     "NO QUESTS": "НЕМАЄ ЗАВДАНЬ",
     "Are you sure you wish to abandon this quest?": "Ви справді хочете відмовитися від цього завдання?",
@@ -108,7 +107,8 @@ PATCH_STRINGS.update({
 
 # Load ALL translated combat log, synced items/spells, and achievements from 09a & 09b!
 FMT_RE = re.compile(r'%[0-9.\-+#]*[sidufc]')
-for batch in ['localization_ua/strings/09a_exe_combat_log_ui.json', 'localization_ua/strings/09b_exe_achievements_stats.json']:
+for batch in ['localization_ua/strings/09a_exe_combat_log_ui.json', 'localization_ua/strings/09b_exe_achievements_stats.json',
+              'localization_ua/strings/09c_exe_leftovers.json']:
     if not os.path.exists(batch): continue
     with open(batch, 'r', encoding='utf-8') as f:
         bdata = json.load(f)
@@ -129,6 +129,7 @@ for batch in ['localization_ua/strings/09a_exe_combat_log_ui.json', 'localizatio
         PATCH_STRINGS[en] = ua
 
 # Tooltip-ONLY selective patching for internal class names (leaves serialization/engine checks untouched!)
+# These names are also the class identifiers in saved games: translating every reference breaks loading.
 TOOLTIP_ONLY_CLASS_NAMES = {
     "Item": "Предмет",
     "Reagent": "Реагент",
@@ -138,7 +139,25 @@ TOOLTIP_ONLY_CLASS_NAMES = {
     "Mushroom": "Гриб",
     "Gem": "Самоцвіт",
     "Trap": "Пастка",
+    "Bookshelf": "Книжкова шафа",
+    "Chest": "Скриня",
+    "Coffin": "Труна",
+    "Door": "Двері",
+    "Lever": "Важіль",
+    "Stairs": "Сходи",
+    "BBQ": "Мангал",
 }
+for name in TOOLTIP_ONLY_CLASS_NAMES:
+    PATCH_STRINGS.pop(name, None)
+
+# Compared with a name that stays English in the XML data (shrine rooms, <effect type="spawn" itemname="Lockpick">)
+PATCH_STRINGS.pop('Diggle Devil', None)
+KEEP_ENGLISH_AT = {0x522D73}
+
+# A lone '%' followed by '.' or a letter is a broken printf format and can crash the game
+for en, ua in PATCH_STRINGS.items():
+    if FMT_RE.search(en):
+        assert '%' not in FMT_RE.sub('', ua).replace('%%', ''), ua
 
 with open(EXE_ORIG, 'rb') as f:
     exe = bytearray(f.read())
@@ -166,7 +185,7 @@ def align_up(val, a):
 
 ua_sec_va = align_up(last_sec_va + last_sec_vsize, sec_align)
 ua_sec_roff = align_up(last_sec_roff + last_sec_rsize, file_align)
-ua_sec_size = 0x20000  # 128 KB clean read-only PE section!
+ua_sec_size = 0x20000  # 128 KB clean PE section: strings, then the code hooks
 new_sec_hdr_off = sec_off + num_sec * 40
 assert all(b == 0 for b in exe[new_sec_hdr_off:new_sec_hdr_off+40])
 
@@ -177,28 +196,132 @@ exe.extend(b'\x00' * ua_sec_size)
 hdr = struct.pack('<8sIIIIIIHHI',
     b'.ua\x00\x00\x00\x00\x00',
     ua_sec_size, ua_sec_va, ua_sec_size, ua_sec_roff,
-    0, 0, 0, 0, 0x40000040
+    0, 0, 0, 0, 0x60000060   # code + data, readable + executable, never writable
 )
 exe[new_sec_hdr_off:new_sec_hdr_off+40] = hdr
 struct.pack_into('<H', exe, pe_off + 6, num_sec + 1)
 struct.pack_into('<I', exe, pe_off + 24 + 56, ua_sec_va + ua_sec_size)
 
-# FIX 1: Monster lookup bug in 0x4b5590 (GetMonsterDataByName)
-MON_LEA_OFF = 0xb5684
-assert bytes(exe[MON_LEA_OFF:MON_LEA_OFF+3]) == b'\x8d\x4f\x7c'
-exe[MON_LEA_OFF + 2] = 0x44
+# Code hooks (exe_hooks/hooks.c): text fitting, UTF-8 text input, monster lookup
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'exe_hooks', 'hooks.json'), 'r', encoding='utf-8') as f:
+    HOOKS = json.load(f)
+HOOKS_CODE = bytes.fromhex(HOOKS['code'])
+HOOKS_OFF = HOOKS['va'] - img_base - ua_sec_va
+assert 0 < HOOKS_OFF and HOOKS_OFF + len(HOOKS_CODE) <= ua_sec_size
+exe[ua_sec_roff + HOOKS_OFF:ua_sec_roff + HOOKS_OFF + len(HOOKS_CODE)] = HOOKS_CODE
+
+
+def rel32(at, target):
+    return struct.pack('<i', target - (at + 5))
+
+
+def call_hook(at, name):
+    return b'\xe8' + rel32(at, HOOKS['entries'][name])
+
+
+def patch_code(va, old_hex, new):
+    """Replace the code at va; old_hex is the start of the expected original code, the rest is padded with nops."""
+    size, old = old_hex[0], bytes.fromhex(old_hex[1])
+    off = va - img_base
+    assert bytes(exe[off:off + len(old)]) == old, f'unexpected code at {va:08X}'
+    assert len(new) <= size, f'patch at {va:08X} is too long'
+    exe[off:off + size] = new.ljust(size, b'\x90')
+
+
+def redirect_call(va, old_target, name):
+    patch_code(va, (5, (b'\xe8' + rel32(va, old_target)).hex()), call_hook(va, name))
+
+
+DRAW_LINE, DRAW_BOX, DRAW_BOX_MID, MEASURE_BOX, BOX_HEIGHT = 0x54A150, 0x54B360, 0x54BD40, 0x54B8A0, 0x54C2C0
+for call_va, target, hook in [
+    (0x45931B, 0x433790, 'god_statue'),        # 'Statue of the ' + name of a Diggle God
+    (0x45942C, 0x433790, 'god_pray'),          # 'Pray to the ' + name
+    (0x5154FD, DRAW_LINE,    'fit_skill_name'),      # skill selection: name
+    (0x5155C7, DRAW_BOX,     'fit_skill_text'),      # skill selection: description
+    (0x45371A, DRAW_BOX,     'fit_box'),             # "Level Up!" window: text on the scroll
+    (0x452969, DRAW_BOX,     'fit_box'),             # quest offer
+    (0x450A7B, BOX_HEIGHT,   'fit_reward_height'),   # quest completed: reward text
+    (0x450ACA, DRAW_BOX_MID, 'fit_reward_draw'),
+    (0x4ED902, DRAW_BOX,     'fit_quest_entry'),     # quest log
+    (0x4EDCC2, MEASURE_BOX,  'fit_quest_measure'),
+    (0x4505FF, DRAW_BOX_MID, 'fit_box_mid'),         # event windows with a caption
+    (0x4508E2, DRAW_BOX_MID, 'fit_box_mid'),
+    (0x454206, DRAW_BOX,     'fit_box'),             # yes/no dialogs
+    (0x4551BA, DRAW_BOX,     'fit_box'),             # item dialogs
+]:
+    redirect_call(call_va, target, hook)
+
+# Monster lookup: the game searches by display name, which is translated. Search by the internal name first
+# (hardcoded names, spells, rooms), then by the display name (saved games store it).
+FIND_MONSTER = 0x4B5590
+found = [va for va in range(img_base + 0x1000, img_base + 0x1A8000)
+         if exe[va - img_base] == 0xE8 and va + 5 + struct.unpack_from('<i', exe, va - img_base + 1)[0] == FIND_MONSTER]
+assert len(found) == 24, len(found)
+for call_va in found:
+    redirect_call(call_va, FIND_MONSTER, 'find_monster')
+
+# Regiment numbers ("Lord Dredmor's 42nd platoon"): the "nd" branch takes its length from a register,
+# so it is switched off and the number falls through to the "th" suffix
+patch_code(0x547102, (2, '7508'), b'\xeb\x08')
+
+# Hero name: the forbidden character filter looked at the low byte only, so "м", "о", "п"... were rejected
+patch_code(0x4B3426, (26, '32d2b03cb90ca65b00'), bytes.fromhex(
+    '32d2'            #     xor   dl, dl
+    'b90ca65b00'      #     mov   ecx, offset "<>:..."
+    '0fb601'          # L:  movzx eax, byte ptr [ecx]
+    '41'              #     inc   ecx
+    '663bd8'          #     cmp   bx, ax
+    '7502'            #     jne   $+4
+    'b201'            #     mov   dl, 1
+    '84c0'            #     test  al, al
+    '75f1'))          #     jne   L
+# Hero name: append the character as UTF-8
+patch_code(0x4B345B, (53, '8d50018bff8a08'), (
+    bytes.fromhex('0fb7c3' '50' 'ffb42480000000' '56')          # movzx eax,bx; push eax; push [len]; push esi
+    + call_hook(0x4B345B + 12, 'input_name_append')
+    + bytes.fromhex('83c40c' '85c0')                            # add esp,12; test eax,eax
+    + b'\x0f\x84' + struct.pack('<i', 0x4B35D3 - (0x4B345B + 28))   # je  next event
+    + b'\xeb' + bytes([0x4B3490 - (0x4B345B + 30)])))            # jmp redraw
+# Hero name: Backspace removes a whole character
+patch_code(0x4B32D4, (25, '8b4c247c8b0185c0'),
+    bytes.fromhex('8b4c247c' '8b74242c' '51' '56')              # mov ecx,[len]; mov esi,[buf]; push ecx; push esi
+    + call_hook(0x4B32D4 + 10, 'input_name_backspace') + bytes.fromhex('83c408'))
+# Main menu text field: the same two fixes
+patch_code(0x4B08B0, (58, '8b94248c00000032c9'),
+    bytes.fromhex('0fb784248c000000' '50') + call_hook(0x4B08B0 + 9, 'input_menu_append') + bytes.fromhex('83c404')
+    + b'\xe9' + rel32(0x4B08B0 + 17, 0x4B0627))
+patch_code(0x4B05CF, (9, '8b15d8c35f0083c2ff'), call_hook(0x4B05CF, 'input_menu_backspace') + bytes.fromhex('8bd0'))
 
 ua_cursor = 0
 def alloc_ua_str(ua_text):
     global ua_cursor
     raw = ua_text.encode('utf-8')
     data = raw + b'\x00'
-    assert ua_cursor + len(data) <= ua_sec_size, 'Out of .ua section space!'
+    assert ua_cursor + len(data) <= HOOKS_OFF, 'Out of .ua string space!'
     off = ua_sec_roff + ua_cursor
     va = img_base + ua_sec_va + ua_cursor
     exe[off:off+len(data)] = data
     ua_cursor = (ua_cursor + len(data) + 3) & ~3
     return va, len(raw)
+
+# std::string assign / append / compare and the class name hash: all take (text, length)
+LENGTH_FUNCS = {0x402820, 0x40B3B0, 0x4014E0, 0x466F50}
+
+
+def takes_length(hit_off):
+    """Does the next call after `push offset text` receive the text together with its length?"""
+    start = hit_off + 4
+    if exe[start] == 0xEB:      # the pushes of several branches share one call
+        start += 2 + struct.unpack_from('<b', exe, start + 1)[0]
+    elif exe[start] == 0xE9:
+        start += 5 + struct.unpack_from('<i', exe, start + 1)[0]
+    for p in range(start, start + 32):
+        if exe[p] == 0xE8:
+            target = img_base + p + 5 + struct.unpack_from('<i', exe, p + 1)[0]
+            if img_base + 0x1000 <= target < img_base + 0x1A9000:
+                return target in LENGTH_FUNCS
+    return False
+
 
 def find_len_immediate(hit_off, en_len):
     ins_off = hit_off - 1
@@ -208,14 +331,14 @@ def find_len_immediate(hit_off, en_len):
         if idx32 != -1:
             return ('imm32', idx32 + 1)
         return None
-    else:
-        for back in (2, 3, 4, 8, 12):
-            cand = ins_off - back
-            if cand >= 0x1000 and exe[cand] == 0x6a and exe[cand + 1] == en_len:
-                return ('imm8', cand + 1)
-        return None
+    # the usual distances first, then any other distance if the called function needs a length
+    for back in (2, 3, 4, 8, 12) + (tuple(range(5, 32)) if takes_length(hit_off) else ()):
+        cand = ins_off - back
+        if cand >= 0x1000 and exe[cand] == 0x6a and exe[cand + 1] == en_len:
+            return ('imm8', cand + 1)
+    return None
 
-VALID_OPCODES = {0x68, 0xb8, 0xb9, 0xba, 0xbb, 0xbd, 0xbe, 0xbf}
+VALID_OPCODES = {0x68, 0x25, 0xb8, 0xb9, 0xba, 0xbb, 0xbd, 0xbe, 0xbf}
 patched_strings = 0
 total_xrefs = 0
 total_lens = 0
@@ -239,6 +362,9 @@ for en, ua in PATCH_STRINGS.items():
     while True:
         hit = exe.find(old_va_b, p, 0x1a9000)
         if hit == -1: break
+        if img_base + hit in KEEP_ENGLISH_AT:
+            p = hit + 4
+            continue
         op = exe[hit - 1]
         is_c7 = (hit >= 3 and exe[hit-3] == 0xc7) or (hit >= 4 and exe[hit-4] == 0xc7) or (hit >= 7 and exe[hit-7] == 0xc7)
         if op in VALID_OPCODES or is_c7:
@@ -247,6 +373,8 @@ for en, ua in PATCH_STRINGS.items():
                 skipped_imm8.append((en, ua_len))
                 safe = False
                 break
+            # length in a register: only a text of exactly the same size is safe
+            assert op != 0x68 or len_fix or ua_len == en_len or not takes_length(hit), (hex(img_base + hit), en, ua_len)
             hits.append((hit, len_fix))
         else:
             safe = False
@@ -292,6 +420,6 @@ os.makedirs(os.path.dirname(EXE_BUILD), exist_ok=True)
 with open(EXE_BUILD, 'wb') as f:
     f.write(exe)
 
-print(f'\nBuilt {EXE_BUILD}: {patched_strings} UI/Log/Achievement/Item/Spell strings ({total_xrefs} xrefs, {total_lens} std::string lens), {tooltip_patched} tooltip-only classes, used {ua_cursor}/{ua_sec_size}B in .ua section.')
+print(f'\nBuilt {EXE_BUILD}: {patched_strings} UI/Log/Achievement/Item/Spell strings ({total_xrefs} xrefs, {total_lens} std::string lens), {tooltip_patched} tooltip-only classes, used {ua_cursor}/{HOOKS_OFF}B of .ua strings, {len(HOOKS_CODE)}B of hooks.')
 if skipped_imm8:
     print(f'  [WARN] Skipped {len(skipped_imm8)} imm8 > 127B strings:', skipped_imm8[:10])

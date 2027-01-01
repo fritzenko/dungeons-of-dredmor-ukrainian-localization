@@ -1,0 +1,532 @@
+{
+  "exe_left::quest:: on the ": {
+    "en": " on the ",
+    "ua": ", місце: ",
+    "ctx": "quest"
+  },
+  "exe_left::quest:: and all members of ": {
+    "en": " and all members of ",
+    "ua": " та всю ватагу: ",
+    "ctx": "quest"
+  },
+  "exe_left::quest:: and recover the artifact ": {
+    "en": " and recover the artifact ",
+    "ua": " і поверніть артефакт: ",
+    "ctx": "quest"
+  },
+  "exe_left::quest:: and use ": {
+    "en": " and use ",
+    "ua": " і застосуйте: ",
+    "ctx": "quest"
+  },
+  "exe_left::quest:: and their commander, ": {
+    "en": " and their commander, ",
+    "ua": " та їхнього ватажка: ",
+    "ctx": "quest"
+  },
+  "exe_left::quest::, claim ": {
+    "en": ", claim ",
+    "ua": ", заберіть: ",
+    "ctx": "quest"
+  },
+  "exe_left::quest:: and destroy it at the ": {
+    "en": " and destroy it at the ",
+    "ua": " і знищте, місце: ",
+    "ctx": "quest"
+  },
+  "exe_left::quest:: and defeat its guardians, the ": {
+    "en": " and defeat its guardians, the ",
+    "ua": " і здолайте вартових: ",
+    "ctx": "quest"
+  },
+  "exe_left::quest:: and defeat its guardian, ": {
+    "en": " and defeat its guardian, ",
+    "ua": " і здолайте вартового: ",
+    "ctx": "quest"
+  },
+  "exe_left::quest:: and take it to the ": {
+    "en": " and take it to the ",
+    "ua": " і віднесіть, місце: ",
+    "ctx": "quest"
+  },
+  "exe_left::quest:: by using ": {
+    "en": " by using ",
+    "ua": ", застосувавши: ",
+    "ctx": "quest"
+  },
+  "exe_left::quest:: to the ": {
+    "en": " to the ",
+    "ua": ", місце: ",
+    "ctx": "quest"
+  },
+  "exe_left::quest::Monolith": {
+    "en": "Monolith",
+    "ua": "Моноліт",
+    "ctx": "quest"
+  },
+  "exe_left::shop::Quit wavin' that thing at me. You gonna buy it or aincha?": {
+    "en": "Quit wavin' that thing at me. You gonna buy it or aincha?",
+    "ua": "Годі махати цим у мене перед носом. Ти купуєш чи ні?",
+    "ctx": "shop"
+  },
+  "exe_left::shop::I'll give you %i zorkmids for it.": {
+    "en": "I'll give you %i zorkmids for it.",
+    "ua": "Дам тобі за це зоркмідів: %i.",
+    "ctx": "shop"
+  },
+  "exe_left::shop::I ain't buying that!": {
+    "en": "I ain't buying that!",
+    "ua": "Я такого не купую!",
+    "ctx": "shop"
+  },
+  "exe_left::shop::You don't have the money, punk!": {
+    "en": "You don't have the money, punk!",
+    "ua": "У тебе немає грошей, шмаркачу!",
+    "ctx": "shop"
+  },
+  "exe_left::shop::That'll be %i zorkmids. You have %i zorkmids. You want it or": {
+    "en": "That'll be %i zorkmids. You have %i zorkmids. You want it or don'tcha?",
+    "ua": "З тебе зоркмідів: %i. У тебе є: %i. Береш чи ні?",
+    "ctx": "shop"
+  },
+  "exe_left::shop::Buy something, will ya?": {
+    "en": "Buy something, will ya?",
+    "ua": "Та купи вже щось!",
+    "ctx": "shop"
+  },
+  "exe_left::shop::There's giant wrenches, demon feeders, Dredmor statues, aqua": {
+    "en": "There's giant wrenches, demon feeders, Dredmor statues, aqua regia, piles of spores and old fedoras, three uncursed scrolls of amnesia, pressure plates and copper wires, steampunk goggles, chariot tires, 8-bit palettes, Viking mallets, magic dehumidifiers...",
+    "ua": "Є велетенські гайкові ключі, годівнички для демонів, статуї Дредмора, царська вода, купи спор і старі федори, три непрокляті сувої амнезії, натискні плити й мідні дроти, стимпанкові окуляри, шини для колісниць, 8-бітні палітри, вікінзькі киянки, чарівні осушувачі...",
+    "ctx": "shop"
+  },
+  "exe_left::shop::Battered kite shields, ancient maps, panini presses, Dwarven": {
+    "en": "Battered kite shields, ancient maps, panini presses, Dwarven traps, aluminum tubes and Lutefisk Cubes and wizard staves with matching caps, Voltaic cells, undead sneezes, porta-stills, Thrusty diseases, Skatha's roots, blue velvet boots, all forty thousand kinds of cheeses...",
+    "ua": "Пом'яті щити, стародавні мапи, преси для паніні, гномські пастки, алюмінієві трубки, Куби лютефіску й чарівницькі посохи з ковпаками в тон, вольтові стовпи, чхання мерців, порта-дистилятори, химерні хвороби, корені Скати, сині оксамитові чоботи, усі сорок тисяч сортів сиру...",
+    "ctx": "shop"
+  },
+  "exe_left::shop::Pan-galactic Gargle Blasters, statues made from oleaster, Di": {
+    "en": "Pan-galactic Gargle Blasters, statues made from oleaster, Diggle eggs and Blobby legs and Automatic Goblin Sanders, boards with nails, wizard gowns, Sir Albrecht's Helm, used coffee grounds, some magic crowns, explosive rounds, and don't forget the Shield of Caketown!",
+    "ua": "Пангалактичні горлодери, статуї з маслинки, яйця дігглів, ноги желейок і автоматичні шліфувалки для гоблінів, дошки з цвяхами, чарівницькі мантії, Шолом сера Альбрехта, кавова гуща, кілька магічних корон, вибухові набої, і не забудь про Щит Кейктауна!",
+    "ctx": "shop"
+  },
+  "exe_left::shop::You hear the sounds of a cash register.": {
+    "en": "You hear the sounds of a cash register.",
+    "ua": "Ви чуєте дзенькіт касового апарата.",
+    "ctx": "shop"
+  },
+  "exe_left::shop::Perform Feats of Shopping": {
+    "en": "Perform Feats of Shopping",
+    "ua": "Звершити подвиги закупів",
+    "ctx": "shop"
+  },
+  "exe_left::shop::Shop Pedestal": {
+    "en": "Shop Pedestal",
+    "ua": "Крамничний п'єдестал",
+    "ctx": "shop"
+  },
+  "exe_left::shop::Drop an item on the Pedestal to sell it!": {
+    "en": "Drop an item on the Pedestal to sell it!",
+    "ua": "Покладіть предмет на п'єдестал, щоб продати його!",
+    "ctx": "shop"
+  },
+  "exe_left::action::Search": {
+    "en": "Search",
+    "ua": "Обшукати",
+    "ctx": "action"
+  },
+  "exe_left::action::Open": {
+    "en": "Open",
+    "ua": "Відчинити",
+    "ctx": "action"
+  },
+  "exe_left::action::Close Door": {
+    "en": "Close Door",
+    "ua": "Зачинити двері",
+    "ctx": "action"
+  },
+  "exe_left::action::Attack Monster": {
+    "en": "Attack Monster",
+    "ua": "Атакувати монстра",
+    "ctx": "action"
+  },
+  "exe_left::action::Drink": {
+    "en": "Drink",
+    "ua": "Випити",
+    "ctx": "action"
+  },
+  "exe_left::action::Drink Potion": {
+    "en": "Drink Potion",
+    "ua": "Випити зілля",
+    "ctx": "action"
+  },
+  "exe_left::action::Pray": {
+    "en": "Pray",
+    "ua": "Помолитися",
+    "ctx": "action"
+  },
+  "exe_left::action::Read Sign": {
+    "en": "Read Sign",
+    "ua": "Прочитати знак",
+    "ctx": "action"
+  },
+  "exe_left::action::Break": {
+    "en": "Break",
+    "ua": "Зламати",
+    "ctx": "action"
+  },
+  "exe_left::action::Beat it": {
+    "en": "Beat it",
+    "ua": "Гатити",
+    "ctx": "action"
+  },
+  "exe_left::action::put away": {
+    "en": "put away",
+    "ua": "прибрали",
+    "ctx": "action"
+  },
+  "exe_left::action::take out": {
+    "en": "take out",
+    "ua": "дістали",
+    "ctx": "action"
+  },
+  "exe_left::object::Ring of Protection": {
+    "en": "Ring of Protection",
+    "ua": "Захисне коло",
+    "ctx": "object"
+  },
+  "exe_left::object::UberChest(TM)": {
+    "en": "UberChest(TM)",
+    "ua": "Надскриня (ТМ)",
+    "ctx": "object"
+  },
+  "exe_left::object::Dark Rift": {
+    "en": "Dark Rift",
+    "ua": "Темний розлом",
+    "ctx": "object"
+  },
+  "exe_left::object::Signpost": {
+    "en": "Signpost",
+    "ua": "Вказівник",
+    "ctx": "object"
+  },
+  "exe_left::object::Foreboding Scribble": {
+    "en": "Foreboding Scribble",
+    "ua": "Зловісні карлючки",
+    "ctx": "object"
+  },
+  "exe_left::object::Satanic Displacement Glyph": {
+    "en": "Satanic Displacement Glyph",
+    "ua": "Сатанинський гліф переміщення",
+    "ctx": "object"
+  },
+  "exe_left::object::Adventurer": {
+    "en": "Adventurer",
+    "ua": "Шукач пригод",
+    "ctx": "object"
+  },
+  "exe_left::log::You have tithed ": {
+    "en": "You have tithed ",
+    "ua": "Віддали: ",
+    "ctx": "log"
+  },
+  "exe_left::log:: pieces of lutefisk.": {
+    "en": " pieces of lutefisk.",
+    "ua": " шт. лютефіску.",
+    "ctx": "log"
+  },
+  "exe_left::log::from a spell mine": {
+    "en": "from a spell mine",
+    "ua": "від чарівної міни",
+    "ctx": "log"
+  },
+  "exe_left::log::by a spell": {
+    "en": "by a spell",
+    "ua": "від закляття",
+    "ctx": "log"
+  },
+  "exe_left::log:: collapses in a pile of ": {
+    "en": " collapses in a pile of ",
+    "ua": " падає й перетворюється на купу: ",
+    "ctx": "log"
+  },
+  "exe_left::log:: drinks a ": {
+    "en": " drinks a ",
+    "ua": " випиває: ",
+    "ctx": "log"
+  },
+  "exe_left::log:: eats a ": {
+    "en": " eats a ",
+    "ua": " з'їдає: ",
+    "ctx": "log"
+  },
+  "exe_left::log:: turns remaining)": {
+    "en": " turns remaining)",
+    "ua": " ходів лишилося)",
+    "ctx": "log"
+  },
+  "exe_left::log:: charges left]": {
+    "en": " charges left]",
+    "ua": " зарядів]",
+    "ctx": "log"
+  },
+  "exe_left::log::Game autosaved.": {
+    "en": "Game autosaved.",
+    "ua": "Гру автоматично збережено.",
+    "ctx": "log"
+  },
+  "exe_left::log::Automatic Save": {
+    "en": "Automatic Save",
+    "ua": "Автозбереження",
+    "ctx": "log"
+  },
+  "exe_left::log::Random Hero": {
+    "en": "Random Hero",
+    "ua": "Випадковий герой",
+    "ctx": "log"
+  },
+  "exe_left::log::Hero": {
+    "en": "Hero",
+    "ua": "Герой",
+    "ctx": "log"
+  },
+  "exe_left::nickname::\"He ": {
+    "en": "\"He ",
+    "ua": "\"",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname::\"She ": {
+    "en": "\"She ",
+    "ua": "\"",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname::\"The ": {
+    "en": "\"The ",
+    "ua": "\"",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname:: like a ": {
+    "en": " like a ",
+    "ua": ", мов ",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname:: like an ": {
+    "en": " like an ",
+    "ua": ", мов ",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname::Lord Dredmor's ": {
+    "en": "Lord Dredmor's ",
+    "ua": "Дредморів ",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname::rd": {
+    "en": "rd",
+    "ua": "-й",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname::st": {
+    "en": "st",
+    "ua": "-й",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname::th": {
+    "en": "th",
+    "ua": "-й",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname:: platoon": {
+    "en": " platoon",
+    "ua": " взвод",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname:: company": {
+    "en": " company",
+    "ua": " загін",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname:: regiment": {
+    "en": " regiment",
+    "ua": " полк",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname:: cohort": {
+    "en": " cohort",
+    "ua": " легіон",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname:: flank": {
+    "en": " flank",
+    "ua": " ескадрон",
+    "ctx": "nickname"
+  },
+  "exe_left::nickname:: brigade": {
+    "en": " brigade",
+    "ua": " курінь",
+    "ctx": "nickname"
+  },
+  "exe_left::keys::Up": {
+    "en": "Up",
+    "ua": "Угору",
+    "ctx": "keys"
+  },
+  "exe_left::keys::Down": {
+    "en": "Down",
+    "ua": "Униз",
+    "ctx": "keys"
+  },
+  "exe_left::keys::Left": {
+    "en": "Left",
+    "ua": "Ліворуч",
+    "ctx": "keys"
+  },
+  "exe_left::keys::Right": {
+    "en": "Right",
+    "ua": "Праворуч",
+    "ctx": "keys"
+  },
+  "exe_left::keys::Rest": {
+    "en": "Rest",
+    "ua": "Відпочити",
+    "ctx": "keys"
+  },
+  "exe_left::keys::Skills": {
+    "en": "Skills",
+    "ua": "Вміння",
+    "ctx": "keys"
+  },
+  "exe_left::keys::Inventory": {
+    "en": "Inventory",
+    "ua": "Сумка",
+    "ctx": "keys"
+  },
+  "exe_left::keys::Equipment": {
+    "en": "Equipment",
+    "ua": "Герой",
+    "ctx": "keys"
+  },
+  "exe_left::keys::Menu": {
+    "en": "Menu",
+    "ua": "Меню",
+    "ctx": "keys"
+  },
+  "exe_left::keys::Quests": {
+    "en": "Quests",
+    "ua": "Квести",
+    "ctx": "keys"
+  },
+  "exe_left::keys::Crafting": {
+    "en": "Crafting",
+    "ua": "Крафт",
+    "ctx": "keys"
+  },
+  "exe_left::keys::Autosave": {
+    "en": "Autosave",
+    "ua": "Автозбереження",
+    "ctx": "keys"
+  },
+  "exe_left::stat::Krongings": {
+    "en": "Krongings",
+    "ua": "Звернень до Кронга",
+    "ctx": "stat"
+  },
+  "exe_left::stat::Deaths": {
+    "en": "Deaths",
+    "ua": "Смертей",
+    "ctx": "stat"
+  },
+  "exe_left::stat::Victories": {
+    "en": "Victories",
+    "ua": "Перемог",
+    "ctx": "stat"
+  },
+  "exe_left::achievement::Faust": {
+    "en": "Faust",
+    "ua": "Фауст",
+    "ctx": "achievement"
+  },
+  "exe_left::achievement::Drown.": {
+    "en": "Drown.",
+    "ua": "Потонути.",
+    "ctx": "achievement"
+  },
+  "exe_left::achievement::Normandy": {
+    "en": "Normandy",
+    "ua": "Нормандія",
+    "ctx": "achievement"
+  },
+  "exe_left::achievement::Kleptomania": {
+    "en": "Kleptomania",
+    "ua": "Клептоманія",
+    "ctx": "achievement"
+  },
+  "exe_left::achievement::Fruit": {
+    "en": "Fruit",
+    "ua": "Фрукти",
+    "ctx": "achievement"
+  },
+  "exe_left::achievement::Starstruck": {
+    "en": "Starstruck",
+    "ua": "Зоряна хвороба",
+    "ctx": "achievement"
+  },
+  "exe_left::achievement::Necronomiconeconomist": {
+    "en": "Necronomiconeconomist",
+    "ua": "Некрономіконекономіст",
+    "ctx": "achievement"
+  },
+  "exe_left::achievement::Ornithologist": {
+    "en": "Ornithologist",
+    "ua": "Орнітолог",
+    "ctx": "achievement"
+  },
+  "exe_left::achievement::Gesundheit": {
+    "en": "Gesundheit",
+    "ua": "Будьте здорові",
+    "ctx": "achievement"
+  },
+  "exe_left::achievement::What Is Best In Life?": {
+    "en": "What Is Best In Life?",
+    "ua": "Що в житті найкраще?",
+    "ctx": "achievement"
+  },
+  "exe_left::achievement::On Her Majesty's Steampunk Service": {
+    "en": "On Her Majesty's Steampunk Service",
+    "ua": "На стимпанковій службі Її Величності",
+    "ctx": "achievement"
+  },
+  "exe_left::achievement::That Which Is Seen Cannot Be Unseen": {
+    "en": "That Which Is Seen Cannot Be Unseen",
+    "ua": "Побаченого не розбачити",
+    "ctx": "achievement"
+  },
+  "exe_left::title::Inconceivable": {
+    "en": "Inconceivable",
+    "ua": "Немислимо",
+    "ctx": "title"
+  },
+  "exe_left::title::You Have To Name The Expansion Pack": {
+    "en": "You Have To Name The Expansion Pack",
+    "ua": "Назвіть доповнення самі",
+    "ctx": "title"
+  },
+  "exe_left::workshop::Downloading subscriptions": {
+    "en": "Downloading subscriptions",
+    "ua": "Завантаження підписок",
+    "ctx": "workshop"
+  },
+  "exe_left::workshop::Getting subscription details": {
+    "en": "Getting subscription details",
+    "ua": "Отримання даних підписок",
+    "ctx": "workshop"
+  },
+  "exe_left::workshop::Getting subscription list": {
+    "en": "Getting subscription list",
+    "ua": "Отримання списку підписок",
+    "ctx": "workshop"
+  },
+  "exe_left::object::Booze": {
+    "en": "Booze",
+    "ua": "Випивка",
+    "ctx": "object"
+  }
+}

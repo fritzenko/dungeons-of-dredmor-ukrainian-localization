@@ -656,7 +656,7 @@
   },
   "exe_log::0x1b3948": {
     "en": "You must learn a new skill from your Skill Tome to gain the full effect of your new level.",
-    "ua": "Вивчіть нову навичку у своєму Томі навичок, щоб повною мірою відчути новий рівень.",
+    "ua": "Вивчіть нове вміння у своїй Книзі вмінь, щоб сповна скористатися новим рівнем.",
     "ctx": "exe string @ 0x1b3948 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
   },
   "exe_log::0x1b39a4": {
@@ -766,7 +766,7 @@
   },
   "exe_log::0x1b3ecc": {
     "en": "Statue of the ",
-    "ua": "Статуя: ",
+    "ua": "Статуя ",
     "ctx": "exe string @ 0x1b3ecc (PRESERVE SPACES & %s/%i/%d! imm8=False)"
   },
   "exe_log::0x1b3edc": {
@@ -781,7 +781,7 @@
   },
   "exe_log::0x1b3f14": {
     "en": "Pray to the ",
-    "ua": "Помолитися: ",
+    "ua": "Помолитися ",
     "ctx": "exe string @ 0x1b3f14 (PRESERVE SPACES & %s/%i/%d! imm8=False)"
   },
   "exe_log::0x1b4008": {
@@ -1906,7 +1906,7 @@
   },
   "exe_log::0x1c05f0": {
     "en": "Mellow Shrine",
-    "ua": "Лагідне святилище",
+    "ua": "Умиротворений вівтар",
     "ctx": "exe string @ 0x1c05f0 (PRESERVE SPACES & %s/%i/%d! imm8=True)"
   },
   "exe_log::0x1c0614": {

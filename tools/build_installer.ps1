@@ -20,9 +20,9 @@ try {
     python (Join-Path $ScriptsDir "build_installer_payload.py")
     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-    Write-Host "`n=== 4/5 Compiling Dredmor_UK_Installer_v1.0.exe ==="
+    Write-Host "`n=== 4/5 Compiling Dredmor_UK_Installer_v1.1.exe ==="
     New-Item -ItemType Directory -Force -Path $ReleaseDir | Out-Null
-    $OutExe = Join-Path $ReleaseDir "Dredmor_UK_Installer_v1.0.exe"
+    $OutExe = Join-Path $ReleaseDir "Dredmor_UK_Installer_v1.1.exe"
     & $Csc /nologo /target:winexe /platform:anycpu /optimize+ `
         "/win32icon:$InstDir\dredmor_uk.ico" `
         "/resource:$InstDir\uk_patch_payload.dat,uk_patch_payload.dat" `
@@ -34,7 +34,7 @@ try {
 
     Write-Host "`n=== 5/5 Packaging ZIP archive & SHA-256 checksums ==="
     $ReadmeTxt = Join-Path $ReleaseDir "README_UK.txt"
-    $OutZip = Join-Path $ReleaseDir "Dredmor_UK_Installer_v1.0.zip"
+    $OutZip = Join-Path $ReleaseDir "Dredmor_UK_Installer_v1.1.zip"
     if (Test-Path $OutZip) { Remove-Item $OutZip -Force }
     Compress-Archive -Path $OutExe, $ReadmeTxt -DestinationPath $OutZip -CompressionLevel Optimal
 
@@ -44,9 +44,9 @@ try {
     $szZip = (Get-Item $OutZip).Length
 
     $shaText = @"
-SHA-256 контрольні суми (Dungeons of Dredmor — Українізатор v1.0)
-Dredmor_UK_Installer_v1.0.exe ($szExe байт): $hExe
-Dredmor_UK_Installer_v1.0.zip ($szZip байт): $hZip
+SHA-256 контрольні суми (Dungeons of Dredmor — Українізатор v1.1)
+Dredmor_UK_Installer_v1.1.exe ($szExe байт): $hExe
+Dredmor_UK_Installer_v1.1.zip ($szZip байт): $hZip
 "@
     Set-Content -Path (Join-Path $ReleaseDir "SHA256.txt") -Value $shaText -Encoding UTF8
     Write-Host $shaText

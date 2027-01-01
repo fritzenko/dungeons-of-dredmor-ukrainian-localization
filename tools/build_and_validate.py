@@ -21,6 +21,12 @@ TAXA_MAP = {
     'Vegetable': 'Овоч',
 }
 
+QUEST_STATUES = {
+    'Monolith': 'Моноліт',
+    'Eyeball Shrine': 'Вівтар очних яблук',
+    'Mellow Shrine': 'Умиротворений вівтар',
+}
+
 def map_taxa(val):
     return TAXA_MAP.get(val, val)
 
@@ -198,6 +204,8 @@ def build_all():
             el.attrib['name'] = get_ua(tr, f'game/quests.xml::item_name::{idx}', el.attrib['name'])
         elif el.tag == 'blocker' and 'text' in el.attrib:
             el.attrib['text'] = get_ua(tr, f'game/quests.xml::blocker_text::{idx}', el.attrib['text'])
+            # 'Monolith' and 'Mellow Shrine' are compared in the exe: keep in sync with 09a / 09c
+            el.attrib['name'] = QUEST_STATUES.get(el.attrib['name'], el.attrib['name'])
     write_build('game/quests.xml', q_root)
 
     # scrollDB.xml

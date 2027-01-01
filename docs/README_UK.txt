@@ -1,9 +1,9 @@
 ====================================================================
-Dungeons of Dredmor — Повна українська локалізація (v1.0.0)
+Dungeons of Dredmor — Повна українська локалізація (v1.1.0)
 ====================================================================
 
 ЩО ВХОДИТЬ У ЛОКАЛІЗАЦІЮ:
-- 100% переклад усіх текстів гри (6 454 рядки у 34 XML-файлах):
+- 100% переклад усіх текстів гри (6 560 рядків у 34 XML-файлах):
   базова гра, Realm of the Diggle Gods та Conquest of the Wizardlands.
 - Калібрований український шрифт (Austin.ttf) із повною підтримкою
   літер І, і, Ї, ї, Є, є, Ґ, ґ без обрізання діакритики.
@@ -13,13 +13,13 @@ Dungeons of Dredmor — Повна українська локалізація (
   Бог Лютефіску, Монстрозоопарк, квести, фонтан) та всі 13 бойових
   спливаючих написів.
 - Безпечний бінарний дельта-патч Dungeons of Dredmor.exe (Steam v1.1.4):
-  781 вшитий рядок (бойовий лог, події, досягнення, 13 базових навичок,
-  43 предмети, 5 заклять, підказки типів предметів) + виправлення
-  движкового багу пошуку монстрів GetMonsterDataByName.
+  884 вшиті рядки (бойовий лог, події, досягнення, 13 базових навичок,
+  43 предмети, 5 заклять, підказки типів предметів) + виправлення вікон
+  навичок і квестів, введення українською та завантаження збережень.
 
 ЯК ВСТАНОВИТИ:
 1. Закрийте гру Dungeons of Dredmor.
-2. Запустіть Dredmor_UK_Installer_v1.0.exe.
+2. Запустіть Dredmor_UK_Installer_v1.1.exe.
    (Якщо Windows SmartScreen покаже попередження — натисніть
    "Докладніше" -> "Виконати все одно". Повний вихідний код відкритий
    на GitHub.)
@@ -33,10 +33,10 @@ Dungeons of Dredmor — Повна українська локалізація (
 - Або виконайте перевірку цілісності файлів у Steam / GOG.
 
 ТИХИЙ РЕЖИМ (LBK LAUNCHER / STEAM DECK / CLI):
-  Dredmor_UK_Installer_v1.0.exe --install "C:\Шлях\до\Dungeons of Dredmor" --silent
-  Dredmor_UK_Installer_v1.0.exe /S /D="C:\Шлях\до\Dungeons of Dredmor"
-  Dredmor_UK_Installer_v1.0.exe --restore "C:\Шлях\до\Dungeons of Dredmor" --silent
-  Dredmor_UK_Installer_v1.0.exe --status  "C:\Шлях\до\Dungeons of Dredmor"
+  Dredmor_UK_Installer_v1.1.exe --install "C:\Шлях\до\Dungeons of Dredmor" --silent
+  Dredmor_UK_Installer_v1.1.exe /S /D="C:\Шлях\до\Dungeons of Dredmor"
+  Dredmor_UK_Installer_v1.1.exe --restore "C:\Шлях\до\Dungeons of Dredmor" --silent
+  Dredmor_UK_Installer_v1.1.exe --status  "C:\Шлях\до\Dungeons of Dredmor"
 
 РЕПОЗИТОРІЙ ТА ПІДТРИМКА:
   https://github.com/fritzenko/dungeons-of-dredmor-ukrainian-localization
